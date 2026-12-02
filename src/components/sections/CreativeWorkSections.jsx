@@ -57,7 +57,13 @@ const VideoCard = ({ item, index, onOpen, plain = false, hidden = false }) => {
       {...(plain ? {} : { transition: { ...fadeUp.transition, delay: (index % 4) * 0.06 } })}
     >
       {isImage && <img className="cw-image-bg" src={item.image} alt="" aria-hidden="true" loading="lazy" decoding="async" />}
-      <img className="cw-poster" src={isImage ? item.image : item.poster} alt="" width="360" height="640" loading="lazy" decoding="async" />
+      <img
+        className="cw-poster"
+        src={isImage ? item.image : item.poster}
+        srcSet={!isImage && item.posterSm ? `${item.posterSm} 240w, ${item.poster} 360w` : undefined}
+        sizes={!isImage && item.posterSm ? '(max-width: 760px) 138px, 210px' : undefined}
+        alt="" width="360" height="640" loading="lazy" decoding="async"
+      />
       {!isImage && <video ref={ref} className="cw-preview" src={item.video} muted loop playsInline preload="none" aria-hidden="true" tabIndex={-1} />}
       <span className="cw-badge">{item.category}</span>
       {!isImage && <span className="cw-play" aria-hidden="true"><FiPlay /></span>}
