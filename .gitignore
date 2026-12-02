@@ -21,3 +21,9 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Raw original videos (site uses the compressed copies in src/assets/videos-web)
+/src/assets/videos/orizova2.mp4
+/src/assets/videos/project 3 final.mp4
+/src/assets/videos/WEDDING AD NEW  (1).mp4
+/src/assets/videos/wedding plan second video.mp4

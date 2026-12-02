@@ -28,6 +28,15 @@ import aiPlots from '../../assets/videos-web/ai-plots-ugc-shadnagar.mp4';
 import aiVilla from '../../assets/videos-web/ai-villa-ugc-hyderabad.mp4';
 import pAiPlots from '../../assets/videos-web/posters/ai-plots-ugc-shadnagar.webp';
 import pAiVilla from '../../assets/videos-web/posters/ai-villa-ugc-hyderabad.webp';
+// Added 2 Dec 2026 — AI presenter (own brand), AI villa walkthrough, 2 wedding planner ads.
+import aiOrizova from '../../assets/videos-web/ai-orizova-presenter.mp4';
+import aiVillaWalk from '../../assets/videos-web/ai-villa-walkthrough-taramatipet.mp4';
+import weddingFilm from '../../assets/videos-web/wedding-planner-brand-film.mp4';
+import weddingDecor from '../../assets/videos-web/royal-wedding-decor-reel.mp4';
+import pAiOrizova from '../../assets/videos-web/posters/ai-orizova-presenter.webp';
+import pAiVillaWalk from '../../assets/videos-web/posters/ai-villa-walkthrough-taramatipet.webp';
+import pWeddingFilm from '../../assets/videos-web/posters/wedding-planner-brand-film.webp';
+import pWeddingDecor from '../../assets/videos-web/posters/royal-wedding-decor-reel.webp';
 
 // Only real, local videos from src/assets/videos/ — nothing here links out to Instagram.
 
@@ -53,8 +62,12 @@ import pAiVilla from '../../assets/videos-web/posters/ai-villa-ugc-hyderabad.web
 const creativeWork = [
   { id: 12, title: "AI Presenter Plot Ad", client: "Villa plots, Shadnagar", category: "AI Videos", kind: "ugc", video: aiPlots, poster: pAiPlots },
   { id: 13, title: "AI Luxury Villa Ad", client: "Villa project, Hyderabad", category: "AI Videos", kind: "ugc", video: aiVilla, poster: pAiVilla },
+  { id: 14, title: "AI Presenter Agency Ad", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiOrizova, poster: pAiOrizova },
+  { id: 15, title: "AI Villa Walkthrough Ad", client: "Villa project, Taramatipet (Hyderabad)", category: "AI Videos", kind: "ugc", video: aiVillaWalk, poster: pAiVillaWalk },
   { id: 11, title: "AI Gift Hamper Ad", client: "Festive gift hampers", category: "AI Videos", kind: "product", video: hamper, poster: pHamper },
   { id: 1, title: "Shopping Mall Brand Film", client: "Pehnawa Shopping Mall", category: "Brand Films & Ads", video: pehnawaReelEdit, poster: pPehnawa },
+  { id: 16, title: "Wedding Planner Brand Film", client: "Wedding planner", category: "Brand Films & Ads", video: weddingFilm, poster: pWeddingFilm },
+  { id: 17, title: "Royal Wedding Décor Reel", client: "Wedding planner", category: "Brand Films & Ads", video: weddingDecor, poster: pWeddingDecor },
   { id: 2, title: "Diagnostic Lab Promo", client: "Diagnostic lab", category: "Brand Films & Ads", video: drPathLab, poster: pDrPath },
   { id: 10, title: "Magazine-Style Ad", client: "Ad creative", category: "Brand Films & Ads", video: magzine, poster: pMag },
   { id: 3, title: "Paint Dealer Reel", client: "Ravi Traders", category: "Reels & Social", video: raviTraderReel3, poster: pRavi },
