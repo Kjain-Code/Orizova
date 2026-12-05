@@ -210,8 +210,11 @@ export const Cards = ({ tag, h2, intro, items }) => (
 );
 
 /* Social media management price plans (data/services/socialPricing.js).
-   Usage in page data: { type: 'pricing', tag, h2, intro, note } */
-export const Pricing = ({ tag = 'Pricing', h2 = 'Social media management plans', intro, note, context = 'social media management' }) => (
+   Usage in page data: { type: 'pricing', tag, h2, intro, note, compact }
+   compact: true shows only name, price and the reels/posts/stories counts
+   (used on city pages, so 22 city pages don't repeat the full plan lists —
+   the full lists live on /services/social-media-marketing#pricing). */
+export const Pricing = ({ tag = 'Pricing', h2 = 'Social media management plans', intro, note, context = 'social media management', compact = false }) => (
   <div className="loc-block" id="pricing">
     <SectionHead tag={tag} h2={h2} />
     {intro && <p className="loc-text cb-intro"><Inline text={intro} /></p>}
@@ -221,11 +224,17 @@ export const Pricing = ({ tag = 'Pricing', h2 = 'Social media management plans',
           <p className="cb-plan-tier">{plan.tier}</p>
           <h3 className="cb-plan-name">{plan.name}</h3>
           <p className="cb-plan-price"><strong>{formatINR(plan.price)}</strong><span>/ month</span></p>
-          <p className="cb-plan-for">{plan.bestFor}</p>
-          <ul>
-            {plan.items.map((it) => <li key={it}><FiCheck aria-hidden="true" /> {it}</li>)}
-          </ul>
-          {plan.platforms && <p className="cb-plan-platforms">{plan.platforms}</p>}
+          {compact ? (
+            <p className="cb-plan-for">{plan.items.slice(0, 3).join(' · ')}</p>
+          ) : (
+            <>
+              <p className="cb-plan-for">{plan.bestFor}</p>
+              <ul>
+                {plan.items.map((it) => <li key={it}><FiCheck aria-hidden="true" /> {it}</li>)}
+              </ul>
+            </>
+          )}
+          {!compact && plan.platforms && <p className="cb-plan-platforms">{plan.platforms}</p>}
           <a
             href={waLink(`Hi Orizova Digital, I'm interested in the ${plan.name} plan (${formatINR(plan.price)}/month) for ${context}. Can we discuss?`)}
             target="_blank" rel="noopener noreferrer"
@@ -236,9 +245,10 @@ export const Pricing = ({ tag = 'Pricing', h2 = 'Social media management plans',
         </div>
       ))}
     </div>
-    <p className="cb-plan-note">
+    {compact && <p className="cb-plan-note"><Inline text="[See everything included in each plan](/services/social-media-marketing#pricing). Paid ads are separate; the ad budget is paid to Meta directly." /></p>}
+    {!compact && <p className="cb-plan-note">
       {note || 'Prices are our monthly management fee. Paid ads (Meta Ads) are a separate service, and the ad budget is paid to Meta directly. Need LinkedIn, extra reels or an on-location shoot? Ask for a custom quote.'}
-    </p>
+    </p>}
   </div>
 );
 

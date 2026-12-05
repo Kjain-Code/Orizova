@@ -7,10 +7,14 @@ import services from '../../data/services/services';
 import './Contact.css';
 import EmailLink, { EmailText } from '../common/EmailLink';
 
-// Optional: set REACT_APP_WEB3FORMS_KEY (free key from web3forms.com) in
-// .env.production to receive enquiries by email without a backend.
-// Without a key, the form hands the enquiry to WhatsApp — far more reliable
-// on phones than a mailto: link. {{TODO: add REACT_APP_WEB3FORMS_KEY}}
+// Every enquiry is emailed to CONTACT.email, so none is lost when a visitor
+// fills the form but never taps "send" in WhatsApp (common on laptops).
+// - With REACT_APP_WEB3FORMS_KEY set (free key from web3forms.com) it goes
+//   through Web3Forms.
+// - Without a key it goes through FormSubmit (formsubmit.co, free, no key).
+//   The FIRST enquiry triggers a one-time "Activate form" email to
+//   CONTACT.email — open it and click Activate, or enquiries won't arrive.
+// If sending fails, the enquiry is handed to WhatsApp instead.
 const FORM_KEY = process.env.REACT_APP_WEB3FORMS_KEY;
 
 const BUDGETS = ['Not sure yet', 'Under ₹25,000', '₹25,000 – ₹75,000', '₹75,000 – ₹2 lakh', 'Above ₹2 lakh', 'Monthly marketing retainer'];
@@ -44,31 +48,36 @@ const Contact = () => {
     e.preventDefault();
     // Spam trap: real visitors never see or tick this hidden box; bots do.
     if (e.currentTarget.elements.botcheck && e.currentTarget.elements.botcheck.checked) { setStatus('sent'); return; }
-    if (!FORM_KEY) {
+    setStatus('sending');
+    const subject = `New website enquiry: ${form.name || 'visitor'}${form.service ? ` — ${form.service}` : ''}${form.city ? ` (${form.city})` : ''}`;
+    const page = typeof window !== 'undefined' ? window.location.href : '';
+    try {
+      let ok = false;
+      if (FORM_KEY) {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ access_key: FORM_KEY, subject, from_name: 'Orizova Digital website', page, ...form }),
+        });
+        const data = await res.json();
+        ok = !!data.success;
+      } else {
+        const res = await fetch(`https://formsubmit.co/ajax/${CONTACT.email}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ _subject: subject, _template: 'table', _captcha: 'false', page, ...form }),
+        });
+        const data = await res.json();
+        ok = data.success === true || data.success === 'true';
+      }
+      if (!ok) throw new Error('Failed');
+      trackLead();
+      setStatus('sent');
+    } catch (err) {
+      // Email service down or blocked — don't lose the lead: hand it to WhatsApp.
       sendToWhatsApp();
       trackLead();
-      setStatus('sent');
-      return;
-    }
-    setStatus('sending');
-    try {
-      const res = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({
-          access_key: FORM_KEY,
-          subject: `New enquiry from ${form.name || 'website'}${form.service ? ` — ${form.service}` : ''}`,
-          from_name: 'Orizova Digital website',
-          ...form,
-        }),
-      });
-      const data = await res.json();
-      if (!data.success) throw new Error(data.message || 'Failed');
-      trackLead();
-      setStatus('sent');
-      setForm(EMPTY);
-    } catch (err) {
-      setStatus('error');
+      setStatus('wa');
     }
   };
 
@@ -187,14 +196,17 @@ const Contact = () => {
             </div>
             <input type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hp-field" />
             <button type="submit" className="btn-primary submit-btn" disabled={status === 'sending'}>
-              {FORM_KEY ? <FiSend aria-hidden="true" /> : <FaWhatsapp aria-hidden="true" />}
-              {status === 'sending' ? 'Sending…' : FORM_KEY ? 'Send enquiry' : 'Send enquiry on WhatsApp'}
+              <FiSend aria-hidden="true" />
+              {status === 'sending' ? 'Sending…' : 'Send enquiry'}
             </button>
             <p className="form-status" role="status" aria-live="polite">
-              {status === 'sent' && (FORM_KEY
-                ? 'Thank you — your enquiry has been sent. We will get back to you soon.'
-                : 'WhatsApp has opened with your message — just tap send. If it did not open, call or email us.')}
-              {status === 'error' && 'Sorry, something went wrong. Please WhatsApp or call us instead.'}
+              {status === 'sent' && (
+                <>
+                  Thank you — your enquiry has reached us and we will call or WhatsApp you soon.{' '}
+                  <button type="button" className="content-link form-wa-link" onClick={sendToWhatsApp}>Want a faster reply? Send it on WhatsApp too.</button>
+                </>
+              )}
+              {status === 'wa' && 'WhatsApp has opened with your message — just tap send. If it did not open, please call us.'}
             </p>
             <p className="form-note">We only use your details to reply to your enquiry. See our <a href="/privacy-policy" className="content-link">privacy policy</a>.</p>
           </m.form>

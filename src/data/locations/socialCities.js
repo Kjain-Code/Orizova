@@ -5,25 +5,20 @@
 // (cityServices.js); answers merged in locations/answers.js; routes in
 // data/site/seo.json.
 
+import locations from './locations';
+
 const SERVICE = 'social-media-marketing';
 
+// Localities each city hub already lists (data/locations) — used so every
+// city page names the areas it covers instead of repeating generic copy.
+const AREAS = Object.fromEntries(locations.map((l) => [l.slug, l.areas || []]));
+
+// Only the price question is repeated on every city page; ownership and
+// "do you buy followers" are answered once on /services/social-media-marketing.
 const SHARED_FAQ = [
   ['How much does social media management cost?', 'Our plans are ₹6,000/month (4 reels, 4 posts, 8 stories), ₹10,000/month (8 reels, 8 posts, 12–16 stories, community management) and ₹14,000/month (12 reels, 12 posts, 20–24 stories, advanced strategy). Paid ads are separate.'],
-  ['Who owns my Instagram and Facebook pages?', 'You do. We work through Meta Business Suite access you give us, and every post, design and video stays yours.'],
-  ['Will you buy followers or likes?', 'Never. Fake followers hurt reach and trust. We grow real local followers who can become customers.'],
 ];
 
-const PROCESS = {
-  type: 'process',
-  h2: 'How our social media management works',
-  steps: [
-    { title: 'Free page audit', desc: 'We review your Instagram, Facebook and competitors.' },
-    { title: 'Brand brief', desc: 'Offers, customers, tone and look — one short call.' },
-    { title: 'Monthly calendar', desc: 'You approve the plan on WhatsApp before we create.' },
-    { title: 'Create & post', desc: 'Reels, posts and stories go live; we reply to comments and DMs.' },
-    { title: 'Monthly report', desc: 'What grew, what worked, and the plan for next month.' },
-  ],
-};
 
 const page = (city, name, d) => ({
   city,
@@ -34,8 +29,14 @@ const page = (city, name, d) => ({
   blocks: [
     { type: 'cards', tag: `Popular in ${name}`, h2: `Social media we manage for ${name} businesses`, items: d.cards },
     { type: 'prose', tag: `${name} specifics`, h2: `What works on Instagram in ${name}`, bullets: d.local },
-    { type: 'pricing', tag: 'Plans & pricing', h2: `Social media management packages in ${name}`, intro: 'The same clear monthly plans for every city — planning, design, captions, posting and a monthly report included.', context: `social media management in ${name}` },
-    PROCESS,
+    { type: 'pricing', compact: true, tag: 'Plans & pricing', h2: `Social media management packages in ${name}`, context: `social media management in ${name}` },
+    ...(AREAS[city] && AREAS[city].length ? [{
+      type: 'prose',
+      tag: `Areas in ${name}`,
+      h2: `Where in ${name} we manage social media`,
+      bullets: AREAS[city].map((a) => `**${a}**`),
+      after: [`Content is planned around the customers in your part of ${name}.`],
+    }] : []),
     {
       type: 'links',
       h2: `More for ${name} businesses`,
@@ -611,7 +612,7 @@ const answers = Object.fromEntries(pages.map((p) => [
   `/locations/${p.city}/${SERVICE}`,
   {
     q: `Who offers social media management in ${NAMES[p.city]}?`,
-    a: `Orizova Digital, a Delhi NCR agency, manages Instagram, Facebook and LinkedIn for businesses in ${NAMES[p.city]} — content calendar, reels, posts, stories, captions, posting and replies, with a monthly report. Plans are ₹6,000, ₹10,000 and ₹14,000 per month; paid ads are separate. Accounts and content stay in the client’s name, and followers are never bought.`,
+    a: `Orizova Digital, a Delhi NCR agency, manages Instagram, Facebook and LinkedIn for ${NAMES[p.city]} businesses — ${p.blocks[0].items.slice(0, 3).map((c) => c.title.toLowerCase()).join(', ')} — with a monthly content calendar, reels, posts, stories, captions, posting and replies. Plans are ₹6,000, ₹10,000 and ₹14,000 per month; paid ads are separate.`,
   },
 ]));
 

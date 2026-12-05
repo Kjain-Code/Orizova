@@ -5,6 +5,50 @@
 // Section: blog posts (with takeaways).
 
 const answers = {
+  '/blog/video-editing-charges-india': {
+    q: "How much does video editing cost in India?",
+    a: "Video editing charges in India depend on the final length, how much raw footage there is, captions, motion graphics, colour and sound work, the number of versions and revisions, and turnaround time. Brands posting every week usually save with a monthly reel package; one-off ads and films suit per-video pricing. Orizova Digital edits reels, ads and brand films for businesses across India and quotes a fixed price after seeing the footage.",
+    takeaways: [
+      "Length, footage volume and graphics drive the price.",
+      "Monthly packages suit weekly posting; per-video suits one-offs.",
+      "Agree revision rounds before starting.",
+      "A good reel opens with a hook and has readable captions.",
+      "A clear brief means fewer, cheaper revisions.",
+    ],
+  },
+  '/blog/ai-video-ads-real-estate-india': {
+    q: "Can AI video be used for real-estate ads in India?",
+    a: "Yes. Builders, developers and plot sellers in India use AI presenter ads, project walkthroughs made from renders and photos, and location explainers on Instagram and Facebook. They work best combined with real site footage, kept accurate to the brochure with artist’s impressions labelled, and showing the project’s RERA registration details. Orizova Digital makes AI real-estate video ads for projects across India.",
+    takeaways: [
+      "AI suits under-construction projects and many languages.",
+      "Combine AI ads with real site footage for trust.",
+      "Show RERA details and keep claims accurate.",
+      "Never present an AI presenter as a real buyer.",
+      "Measure site visits, not just leads.",
+    ],
+  },
+  '/blog/website-development-cost-india': {
+    q: "How much does a website cost in India?",
+    a: "Website development cost in India depends on the type of site (business site, landing page, online store or web app), custom design versus a template, the number of pages, who writes the content, features like booking or payments, and the SEO and tracking setup. Budget yearly for the domain, hosting, subscriptions and maintenance. Orizova Digital builds websites for businesses across India with a fixed, itemised quote.",
+    takeaways: [
+      "Type of site and custom design drive most of the cost.",
+      "Content writing is often the hidden job.",
+      "Budget yearly for domain, hosting and maintenance.",
+      "Compare itemised quotes, not totals.",
+      "Keep the domain and accounts in your name.",
+    ],
+  },
+  '/blog/get-customers-from-instagram-local-business': {
+    q: "How can a local business get customers from Instagram?",
+    a: "Set up the profile so it is easy to enquire (what you do and where in the name, call and WhatsApp buttons, highlights with services and reviews), post reels that answer buyers’ questions and show real results, reply to DMs within the hour, and track enquiries that mention Instagram. Add location-targeted ads once the basics work. Orizova Digital manages Instagram for local businesses across India from ₹6,000/month.",
+    takeaways: [
+      "Name field should say what you do and where.",
+      "Reels that answer questions beat greetings.",
+      "The first useful reply usually wins the customer.",
+      "Count enquiries, not likes.",
+      "Fix the profile before spending on ads.",
+    ],
+  },
   '/blog/meta-ads-cost-india': {
     q: "How much do Facebook and Instagram ads cost in India?",
     a: "Meta ads have no fixed price in India: you set a daily or lifetime budget and an auction decides how far it goes, with GST added on Meta’s invoices. Work out a budget from the customers you want — customers × leads per customer × cost per lead — and test for one to two weeks. Judge cost per qualified lead or per customer, not just the cheapest lead.",

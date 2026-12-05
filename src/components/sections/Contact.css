@@ -105,3 +105,13 @@
   .contact-form::before { left: 18px; right: 18px; }
   .form-row { grid-template-columns: 1fr; gap: 18px; }
 }
+
+/* "Send it on WhatsApp too" link inside the success message */
+.form-wa-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+}

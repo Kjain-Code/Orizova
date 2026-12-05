@@ -11,18 +11,8 @@ const SHARED_FAQ = [
   ['Whose name is the ad account in?', 'Yours. We work inside your own Meta Business account and ad account, so the page, data and history always stay with you.'],
   ['Is GST added to Meta ad spend?', 'Yes. For businesses billed in India, Meta adds GST to ad spend on its invoices. Our management fee is separate from the ad budget.'],
 ];
+// (The 5-step process lives once on /services/meta-ads, not on every city page.)
 
-const PROCESS = {
-  type: 'process',
-  h2: 'How we run Meta ads',
-  steps: [
-    { title: 'Audit & tracking', desc: 'Page, ad account, Pixel and Conversions API checked or set up.' },
-    { title: 'Offer & audience', desc: 'What we promote, to whom, where — and the qualifying questions.' },
-    { title: 'Creatives', desc: 'Reels, statics and carousels made for the feed, including AI video.' },
-    { title: 'Launch & learn', desc: 'Controlled budget in the learning phase, daily checks.' },
-    { title: 'Optimise & report', desc: 'Scale what brings real customers, weekly lead-quality review.' },
-  ],
-};
 
 // Build one city page from its own content.
 const page = (city, name, d) => ({
@@ -34,7 +24,6 @@ const page = (city, name, d) => ({
   blocks: [
     { type: 'cards', tag: `Popular in ${name}`, h2: `Meta campaigns we run for ${name} businesses`, items: d.cards },
     { type: 'prose', tag: `${name} specifics`, h2: d.localH2, paras: d.localParas, bullets: d.local },
-    PROCESS,
     {
       type: 'links',
       h2: `More for ${name} businesses`,
