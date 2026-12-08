@@ -4,6 +4,7 @@
 
 import aiVideoPages from './aiVideoPages';
 import socialPages from './socialPages';
+import clinicWebsitePage from './clinicWebsitePage';
 
 const servicePages = {
   /* ------------------------------------------------------------------ */
@@ -70,14 +71,32 @@ const servicePages = {
           'Platform: hand-coded, WordPress or Shopify',
           'Ongoing support, hosting management and SEO after launch',
         ],
-        after: ['Our guide [how much does a website cost in Delhi NCR](/blog/website-cost-in-delhi-ncr) explains these factors in more detail.'],
+      },
+      {
+        type: 'prose',
+        tag: 'Typical prices',
+        h2: 'How much does a website cost in India?',
+        paras: ['These are typical prices from small agencies and freelancers in India in 2026, before GST, so you know what to expect:'],
+        table: {
+          caption: 'Typical website prices in India (2026, small agencies & freelancers)',
+          head: ['Type of website', 'Typical price', 'Good for'],
+          rows: [
+            ['Small business website (5–10 pages)', '₹10,000 – ₹30,000', 'Local services, consultants, shops'],
+            ['Custom business website with SEO content', '₹30,000 – ₹80,000', 'Businesses that want to rank and get enquiries'],
+            ['Clinic / doctor website', '₹8,000 – ₹80,000', 'Doctor profiles, treatments, booking — see [clinic websites](/services/clinic-website-development)'],
+            ['Online store', '₹25,000 – ₹1,50,000+', 'Shopify, WooCommerce or custom stores'],
+            ['Custom web app or portal', '₹80,000+', 'Bookings, dashboards, logins, workflows'],
+          ],
+          note: 'Typical small-agency prices in India in 2026, before GST — not Orizova Digital’s price list. We give a fixed, itemised quote after a short call.',
+        },
+        after: ['Read [website development cost in India](/blog/website-development-cost-india) for the full breakdown, or [what a website costs in Delhi NCR](/blog/website-cost-in-delhi-ncr).'],
       },
       {
         type: 'cards',
         tag: 'Who it is for',
         h2: 'Websites for your industry',
         items: [
-          { title: 'Clinics & doctors', desc: 'Doctor profiles, treatments, timings and appointment booking.', to: '/industries/clinics' },
+          { title: 'Clinics & doctors', desc: 'Doctor profiles, treatments, timings and appointment booking.', to: '/services/clinic-website-development' },
           { title: 'Architects & interior designers', desc: 'Project galleries that load fast and attract the right clients.', to: '/industries/architects' },
           { title: 'Real estate', desc: 'Project landing pages built for lead generation.', to: '/industries/real-estate' },
           { title: 'Restaurants & cafes', desc: 'Menus, reservations, delivery links and maps.', to: '/industries/restaurants-cafes' },
@@ -120,6 +139,8 @@ const servicePages = {
           ['Do you write the content?', 'We can. Many clients give us the basics and we write clear, search-friendly page content, which you approve before it goes live.'],
           ['Who owns the website and domain?', 'You do. The domain, hosting account and website files are registered in your name or handed over to you.'],
           ['Do you offer maintenance after launch?', 'Yes — updates, backups, security checks and small content changes can be covered under a monthly support plan.'],
+          ['How much does a website cost in India?', 'Typical prices in 2026: a small business website ₹10,000–₹30,000, a custom business site with SEO content ₹30,000–₹80,000, and an online store ₹25,000 upwards. Orizova Digital gives a fixed, itemised quote after a short call.'],
+          ['Do you make websites for doctors and clinics?', 'Yes — doctor profiles, treatment pages, appointment booking, WhatsApp and Google Maps, within medical advertising rules. See [clinic & doctor websites](/services/clinic-website-development).'],
         ],
       },
     ],
@@ -1054,6 +1075,7 @@ const servicePages = {
   },
   ...aiVideoPages,
   ...socialPages,
+  ...clinicWebsitePage,
 };
 
 export default servicePages;

@@ -37,6 +37,13 @@ import pAiOrizova from '../../assets/videos-web/posters/ai-orizova-presenter.web
 import pAiVillaWalk from '../../assets/videos-web/posters/ai-villa-walkthrough-taramatipet.webp';
 import pWeddingFilm from '../../assets/videos-web/posters/wedding-planner-brand-film.webp';
 import pWeddingDecor from '../../assets/videos-web/posters/royal-wedding-decor-reel.webp';
+// Added 8 Dec 2026 — 2 AI presenter ads for our own brand (social media + Meta ads) and an AI Christmas story film.
+import aiSocialPresenter from '../../assets/videos-web/ai-social-media-presenter.mp4';
+import aiMetaPresenter from '../../assets/videos-web/ai-meta-ads-presenter.mp4';
+import aiChristmas from '../../assets/videos-web/ai-christmas-story-film.mp4';
+import pAiSocialPresenter from '../../assets/videos-web/posters/ai-social-media-presenter.webp';
+import pAiMetaPresenter from '../../assets/videos-web/posters/ai-meta-ads-presenter.webp';
+import pAiChristmas from '../../assets/videos-web/posters/ai-christmas-story-film.webp';
 
 // Small (240×427) posters for phones — used via srcSet in the gallery cards.
 import pPehnawaSm from '../../assets/videos-web/posters/sm/pehnawa-brand-film.webp';
@@ -56,6 +63,9 @@ import pAiOrizovaSm from '../../assets/videos-web/posters/sm/ai-orizova-presente
 import pAiVillaWalkSm from '../../assets/videos-web/posters/sm/ai-villa-walkthrough-taramatipet.webp';
 import pWeddingFilmSm from '../../assets/videos-web/posters/sm/wedding-planner-brand-film.webp';
 import pWeddingDecorSm from '../../assets/videos-web/posters/sm/royal-wedding-decor-reel.webp';
+import pAiSocialPresenterSm from '../../assets/videos-web/posters/sm/ai-social-media-presenter.webp';
+import pAiMetaPresenterSm from '../../assets/videos-web/posters/sm/ai-meta-ads-presenter.webp';
+import pAiChristmasSm from '../../assets/videos-web/posters/sm/ai-christmas-story-film.webp';
 
 // Only real, local videos from src/assets/videos/ — nothing here links out to Instagram.
 
@@ -83,6 +93,9 @@ const creativeWork = [
   { id: 12, title: "AI Presenter Plot Ad", client: "Villa plots, Shadnagar", category: "AI Videos", kind: "ugc", video: aiPlots, poster: pAiPlots, posterSm: pAiPlotsSm },
   { id: 13, title: "AI Luxury Villa Ad", client: "Villa project, Hyderabad", category: "AI Videos", kind: "ugc", video: aiVilla, poster: pAiVilla, posterSm: pAiVillaSm },
   { id: 14, title: "AI Presenter Agency Ad", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiOrizova, poster: pAiOrizova, posterSm: pAiOrizovaSm },
+  { id: 18, title: "AI Presenter Social Media Ad", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiSocialPresenter, poster: pAiSocialPresenter, posterSm: pAiSocialPresenterSm },
+  { id: 19, title: "AI Presenter Meta Ads Explainer", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiMetaPresenter, poster: pAiMetaPresenter, posterSm: pAiMetaPresenterSm },
+  { id: 20, title: "AI Christmas Story Film", client: "Festive storytelling reel", category: "AI Videos", kind: "reel", video: aiChristmas, poster: pAiChristmas, posterSm: pAiChristmasSm },
   { id: 15, title: "AI Villa Walkthrough Ad", client: "Villa project, Taramatipet (Hyderabad)", category: "AI Videos", kind: "ugc", video: aiVillaWalk, poster: pAiVillaWalk, posterSm: pAiVillaWalkSm },
   { id: 11, title: "AI Gift Hamper Ad", client: "Festive gift hampers", category: "AI Videos", kind: "product", video: hamper, poster: pHamper, posterSm: pHamperSm },
   { id: 1, title: "Shopping Mall Brand Film", client: "Pehnawa Shopping Mall", category: "Brand Films & Ads", video: pehnawaReelEdit, poster: pPehnawa, posterSm: pPehnawaSm },

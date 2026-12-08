@@ -115,6 +115,23 @@ const postsE = [
     ],
     sections: [
       {
+        h2: 'Quick answer: what AI videos cost in India (2026)',
+        table: {
+          caption: 'AI video costs in India — typical 2026 ranges (per finished video, before GST)',
+          head: ['Option', 'Typical range', 'What you get'],
+          rows: [
+            ['Do-it-yourself AI tool', 'Subscriptions from about ₹1,000 a month', 'Raw AI output; you write, generate, fix and edit everything yourself'],
+            ['AI UGC or AI presenter ad from a freelancer or small agency', '₹3,000 – ₹15,000 per video', 'Script, AI presenter or scenes, voice, captions and editing for one ad'],
+            ['Full AI ad production by a larger agency', '₹20,000 – ₹50,000 per video', 'Strategy, several versions, more revisions and brand approvals'],
+            ['For comparison: human UGC creator video', '₹5,000 – ₹15,000+ per video', 'Plus shoot time, reshoots and usage rights for ads'],
+          ],
+          note: 'Ranges compiled from published Indian UGC and AI video pricing in 2026. Monthly packages of several videos usually cost less per video than one-off orders.',
+        },
+        after: [
+          'The real question is cost per **finished, ad-ready** video — script, consistent presenter, voice, captions, music and the right sizes for Reels and YouTube — not the price of raw AI clips. The rest of this guide explains what changes the price.',
+        ],
+      },
+      {
         h2: 'What you are really paying for',
         paras: [
           'The AI tools themselves are only part of the cost. Most of the value — and the work — is in the parts around them:',
@@ -182,6 +199,7 @@ const postsE = [
       },
     ],
     faqs: [
+      ['How much does one AI video ad cost in India?', 'Typical 2026 ranges: about ₹3,000–₹15,000 per finished AI UGC or AI presenter ad from a freelancer or small agency, and ₹20,000–₹50,000 for full production by a larger agency, before GST. Monthly packages cost less per video.'],
       ['Are AI videos cheaper than a normal shoot?', 'Usually per version, yes — especially when you need many hooks, languages or product videos. For a single hero film with real people, a shoot can still be the better choice.'],
       ['Why do AI video quotes vary so much?', 'Because some quotes are for raw AI clips and others include scripting, editing, versions and checks. Compare finished samples, not just prices.'],
       ['Is a monthly AI video package worth it?', 'If you advertise continuously, yes: setup is shared and each batch can build on what performed.'],

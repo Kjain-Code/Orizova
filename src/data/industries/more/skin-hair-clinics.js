@@ -15,7 +15,7 @@ const industry = {
       tag: 'What we do',
       h2: 'Marketing services for skin, hair & aesthetic clinics',
       items: [
-        { title: 'Treatment-led website', desc: 'A page for each treatment: who it suits, process, sessions, recovery, risks and FAQs.', to: '/services/website-development' },
+        { title: 'Treatment-led website', desc: 'A page for each treatment: who it suits, process, sessions, recovery, risks and FAQs.', to: '/services/clinic-website-development' },
         { title: 'Google Ads by treatment', desc: 'Search campaigns for hair transplant, laser, PRP, chemical peels and more.', to: '/services/google-ads' },
         { title: 'Meta lead campaigns', desc: 'Consultation forms that ask about concern, area and timeline to qualify leads.', to: '/services/meta-ads' },
         { title: 'Doctor-led reels', desc: 'Scripts and edits for reels where your doctors explain treatments and myths.', to: '/services/video-editing' },

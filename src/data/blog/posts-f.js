@@ -111,6 +111,23 @@ const postsF = [
     ],
     sections: [
       {
+        h2: 'Quick answer: what Meta ads cost in India (2026)',
+        table: {
+          caption: 'Meta (Facebook & Instagram) ads costs in India — typical 2026 ranges',
+          head: ['Cost', 'Typical range', 'Notes'],
+          rows: [
+            ['Ad budget (paid to Meta)', 'You choose — many local businesses test with ₹5,000–₹20,000 a month', '18% GST is added by Meta on Indian accounts'],
+            ['Cost per lead', 'About ₹60 – ₹500 for most local businesses', 'Can cross ₹1,000 in competitive categories such as real estate and finance'],
+            ['Agency management fee', '₹8,000 – ₹25,000 a month for small businesses', 'Separate from the ad budget; larger accounts pay more or a % of spend'],
+            ['Ad creatives (videos, images)', 'Included in some plans, charged extra in others', 'Fresh creatives every few weeks keep costs down'],
+          ],
+          note: 'Ranges compiled from published Indian Meta ads benchmarks and agency pricing pages in 2026. Your city, offer, audience and creatives decide your real numbers.',
+        },
+        after: [
+          'Always separate the **agency fee** from the **ad budget** when comparing quotes — a low fee with a tiny budget rarely produces results. The sections below show how to work out a budget from the number of leads you need.',
+        ],
+      },
+      {
         h2: 'How Meta ads pricing works',
         paras: [
           'Every time someone opens Facebook or Instagram, Meta runs an auction to decide which ads they see. The winner is not simply the highest bidder: Meta weighs your bid, how likely the person is to take the action you want, and how relevant and good your ad is. A strong ad can reach the right people for less than a weak ad with a bigger budget.',
@@ -198,7 +215,8 @@ const postsF = [
     faqs: [
       ['What is the minimum budget for Facebook ads in India?', 'Meta has very low technical minimums, but a budget that is too small gets too few results to learn from. Work out a budget from the number of leads you want and test for one to two weeks before scaling.'],
       ['Is GST charged on Facebook and Instagram ads?', 'Yes. For businesses billed in India, GST is added to ad spend on Meta invoices. GST-registered businesses should add their GSTIN in billing settings.'],
-      ['What is a good cost per lead on Meta?', 'It depends on your industry, city and offer. A better test is cost per qualified lead or cost per customer — compare those, not just the cheapest lead.'],
+      ['What is a good cost per lead on Meta?', 'For most local businesses in India it falls roughly between ₹60 and ₹500, and can cross ₹1,000 in competitive categories like real estate and finance. A better test is cost per qualified lead or cost per customer — compare those, not just the cheapest lead.'],
+      ['How much do agencies charge to manage Meta ads in India?', 'Small businesses typically pay about ₹8,000–₹25,000 a month as a management fee, separate from the ad budget paid to Meta. Check whether ad creatives and reporting are included.'],
       ['Should I boost posts or run ads from Ads Manager?', 'Ads Manager. It gives you proper goals, targeting, placements, testing and tracking. Boosting is fine for a quick visibility push, not for lead generation.'],
       ['How soon do Meta ads bring leads?', 'Often within the first few days. Expect one to three weeks before costs settle and you can judge the campaign fairly.'],
     ],

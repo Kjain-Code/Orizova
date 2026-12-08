@@ -27,9 +27,20 @@ const answers = {
       "Measure site visits, not just leads.",
     ],
   },
+  '/blog/doctor-clinic-website-cost-india': {
+    q: 'How much does a doctor or clinic website cost in India?',
+    a: 'In 2026 a basic single-doctor website in India typically costs ₹8,000–₹20,000, a clinic website with treatment pages ₹20,000–₹45,000, a multi-doctor site with online booking ₹40,000–₹80,000 and a multi-branch clinic or small hospital ₹80,000–₹2,00,000 or more, before GST. Budget yearly for domain, hosting and maintenance. Orizova Digital builds clinic websites across India with a fixed, itemised quote.',
+    takeaways: [
+      'Basic doctor site: ₹8,000–₹20,000; clinic with treatment pages: ₹20,000–₹45,000.',
+      'Treatment pages and content writing drive most of the cost.',
+      'Booking, more doctors, branches and languages push the price up.',
+      'Budget yearly for domain, hosting and maintenance.',
+      'Keep the domain and logins in the clinic’s name.',
+    ],
+  },
   '/blog/website-development-cost-india': {
     q: "How much does a website cost in India?",
-    a: "Website development cost in India depends on the type of site (business site, landing page, online store or web app), custom design versus a template, the number of pages, who writes the content, features like booking or payments, and the SEO and tracking setup. Budget yearly for the domain, hosting, subscriptions and maintenance. Orizova Digital builds websites for businesses across India with a fixed, itemised quote.",
+    a: "In 2026 a small business website in India typically costs ₹10,000–₹30,000, a custom business site with SEO content ₹30,000–₹80,000 and an online store ₹25,000 upwards. The cost depends on the type of site (business site, landing page, online store or web app), custom design versus a template, the number of pages, who writes the content, features like booking or payments, and the SEO and tracking setup. Orizova Digital builds websites for businesses across India with a fixed, itemised quote.",
     takeaways: [
       "Type of site and custom design drive most of the cost.",
       "Content writing is often the hidden job.",
@@ -51,7 +62,7 @@ const answers = {
   },
   '/blog/meta-ads-cost-india': {
     q: "How much do Facebook and Instagram ads cost in India?",
-    a: "Meta ads have no fixed price in India: you set a daily or lifetime budget and an auction decides how far it goes, with GST added on Meta’s invoices. Work out a budget from the customers you want — customers × leads per customer × cost per lead — and test for one to two weeks. Judge cost per qualified lead or per customer, not just the cheapest lead.",
+    a: "Meta ads have no fixed price in India: you set the budget and an auction decides how far it goes, with GST added on Meta’s invoices. Most local businesses see roughly ₹60–₹500 per lead and pay an agency about ₹8,000–₹25,000 a month to manage ads, separate from the budget. Work out a budget from the customers you want — customers × leads per customer × cost per lead — and test for one to two weeks.",
     takeaways: [
       "You set the budget; the auction sets the price.",
       "GST is added to ad spend for India billing.",
@@ -126,7 +137,7 @@ const answers = {
   },
   '/blog/ai-video-production-cost-india': {
     q: 'How much do AI videos cost in India?',
-    a: 'There is no single price: the cost of AI video production depends on the type of video, how many videos and versions you need, languages, stock presenter vs custom digital twin, and editing depth. Per version, AI is usually much cheaper than a shoot because extra hooks, sizes and languages are fast to make. Very cheap quotes often mean raw, unedited AI clips, so compare finished samples.',
+    a: 'In 2026 a finished AI UGC or AI presenter ad in India typically costs about ₹3,000–₹15,000 from a freelancer or small agency and ₹20,000–₹50,000 from a larger agency. The cost depends on the type of video, how many videos and versions you need, languages, stock presenter vs custom digital twin, and editing depth. Per version, AI is usually much cheaper than a shoot because extra hooks, sizes and languages are fast to make.',
     takeaways: [
       'Scripting and editing are most of the value, not the AI tool.',
       'Versions, languages and custom avatars raise the price.',

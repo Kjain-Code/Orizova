@@ -9,6 +9,10 @@ const answers = {
     q: 'What does Orizova Digital’s website development service include?',
     a: 'Orizova Digital is a website development company that builds business websites, landing pages for ads, portfolio sites, WordPress sites, online stores and custom web apps for businesses across India. Every site is coded mobile-first, set up for Google from day one (titles, schema, sitemap, Search Console) and connected to WhatsApp, Google Business Profile, Meta Pixel and Analytics. A focused business website usually takes a few weeks once content is ready.',
   },
+  '/services/clinic-website-development': {
+    q: 'How much does a clinic or doctor website cost, and what does Orizova Digital include?',
+    a: 'Orizova Digital builds websites for doctors, clinics, dentists, diagnostic labs and small hospitals across India: doctor profiles, a page per treatment, OPD timings, appointment booking, WhatsApp, Google Maps and medical schema, written within NMC and ad-platform rules. In India a basic single-doctor site typically costs ₹8,000–₹20,000 and a clinic site with treatment pages ₹20,000–₹45,000 (typical small-agency prices); Orizova gives a fixed quote after a short call.',
+  },
   '/services/ecommerce-solutions': {
     q: 'Can Orizova Digital build an online store?',
     a: 'Yes. Orizova Digital builds Shopify, WooCommerce and custom online stores with fast product pages, a short checkout and Indian payment gateways that accept UPI, cards, net banking and wallets. It also migrates existing stores — products, customers and orders where the platform allows — and redirects old URLs to protect search traffic.',

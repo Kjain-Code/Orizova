@@ -15,7 +15,7 @@ const industry = {
       tag: 'What we do',
       h2: 'Digital marketing services for dental clinics',
       items: [
-        { title: 'Dental clinic website', desc: 'Dentist profiles, treatment pages, clinic photos, timings, map and appointment requests.', to: '/services/website-development' },
+        { title: 'Dental clinic website', desc: 'Dentist profiles, treatment pages, clinic photos, timings, map and appointment requests.', to: '/services/clinic-website-development' },
         { title: 'Google Maps & local SEO', desc: 'Correct categories, services, photos and posts so you rank for "dentist near me".', to: '/services/local-seo' },
         { title: 'Treatment pages that rank', desc: 'Implants, aligners, RCT, braces, crowns, whitening, kids’ dentistry — each explained clearly.', to: '/services/seo' },
         { title: 'Google Ads for high-value treatments', desc: 'Search campaigns for implants and aligners with call and form tracking.', to: '/services/google-ads' },

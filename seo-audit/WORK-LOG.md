@@ -286,3 +286,33 @@ Speed:
 - Below-the-fold posters / portfolio shot now lazy; case-studies hero screenshot fetchpriority=high.
 Checked: CI build, 0 sideways scroll on all 215 pages at 320/390/768/1366, SEO/Accessibility/Best-practices 100 (instagram-management), navigation + no console errors.
 Known: 2 pages (services/instagram-management, services/google-ads) can still shift a little on slow phones when the heading font swaps (CLS ~0.15–0.2 in throttled test); most pages 0.
+
+## 8 Dec 2026 — Creative Work: 3 new AI videos
+**New files** (720p H.264 web copies + 360×640 posters + 240×427 phone posters, same as the other AI videos)
+- src/assets/videos-web/ai-social-media-presenter.mp4 — AI male presenter, Orizova social media management ad
+- src/assets/videos-web/ai-meta-ads-presenter.mp4 — AI female presenter, "Boost ≠ Ads" Meta ads explainer
+- src/assets/videos-web/ai-christmas-story-film.mp4 — AI cinematic Christmas story film
+- matching posters in src/assets/videos-web/posters/ and posters/sm/
+
+**Changed:** src/data/work/creativeWork.js — ids 18 & 19 (kind "avatar"), id 20 (kind "reel"), all category "AI Videos". They also show on the AI video service pages automatically.
+
+
+## 8 Dec 2026 (afternoon) — SEO audit: clinic websites + real price ranges
+**Why:** Search Console (25 Nov export) showed 84 of 215 URLs not indexed, including /services/website-development, /services/google-ads and /services/ai-ugc-videos. Every "cost" guide had zero ₹ figures, so the site could not answer "kitne ki banti hai" / "how much does it cost" searches. There was also no page for "clinic / doctor website development".
+
+**New pages**
+- /services/clinic-website-development — src/data/services/clinicWebsitePage.js (sub-service of Website Development; shows in the Services menu). Includes a market price table, compliance section, process and 8 FAQs (FAQ schema).
+- /blog/doctor-clinic-website-cost-india — src/data/blog/posts-h.js (new file, listed first in blog/index.js).
+
+**Changed**
+- Market ₹ ranges (clearly labelled "market ranges, not our price list") added as a first "Quick answer" table in: /blog/website-development-cost-india, /blog/meta-ads-cost-india, /blog/ai-video-production-cost-india; price FAQs and quick answers updated to match.
+- /services/website-development: pricing table + 2 new FAQs; "Clinics & doctors" card now links to the clinic website page.
+- /industries/clinics, /industries/dental-clinics, /industries/skin-hair-clinics: website cards link to /services/clinic-website-development.
+- services.js (id 20), servicePages.js, services/answers.js, blog/answers.js, siteIndex.js (postsIndex, guideIndex, serviceIndustries), seo.json (2 routes + lastmod 2026-12-08 on 8 updated pages).
+
+**Rule kept:** no Orizova prices invented. To show your own "starting from" price later, edit the Pricing block in clinicWebsitePage.js and the website-development Pricing block.
+
+**Tested:** lint ✅, CI build ✅ (221 pages, sitemap 221 URLs), 0 broken internal links, 1 H1 per new page, FAQ + Service/BlogPosting schema present, no sideways scroll at 390 px, no console errors.
+
+## 8 Dec 2026 (13:00) — Prices lowered
+Kritika felt the ranges were too high. All ₹ tables/FAQs/quick answers now show typical small-agency & freelancer prices (lower end), e.g. single-doctor site ₹8,000–₹20,000, clinic with treatment pages ₹20,000–₹45,000, small business website ₹10,000–₹30,000, Meta ads management ₹8,000–₹25,000/month, AI UGC/presenter ad ₹3,000–₹15,000. Website-development page: price table moved into its own block ("How much does a website cost in India?") because the bullet layout doesn't render tables. Build ✅ lint ✅. Search Console now shows 208 pages indexed.

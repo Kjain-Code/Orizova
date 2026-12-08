@@ -21,7 +21,7 @@ const industries = [
         tag: 'What we do',
         h2: 'Digital marketing services for clinics',
         items: [
-          { title: 'Clinic website', desc: 'Doctor profiles with qualifications, treatment pages, OPD timings, map, appointment request and WhatsApp.', to: '/services/website-development' },
+          { title: 'Clinic website', desc: 'Doctor profiles with qualifications, treatment pages, OPD timings, map, appointment request and WhatsApp.', to: '/services/clinic-website-development' },
           { title: 'Google Business Profile', desc: 'Correct categories, services, photos, timings, Q&A and appointment link.', to: '/services/local-seo' },
           { title: 'Reviews routine', desc: 'A simple, compliant way to ask patients for honest reviews after their visit.' },
           { title: 'Google Ads for treatments', desc: 'Search ads for specific treatments in your area, with call tracking.', to: '/services/google-ads' },
@@ -66,6 +66,8 @@ const industries = [
         type: 'links',
         h2: 'Useful reading & local pages',
         links: [
+          { to: '/services/clinic-website-development', label: 'Websites for doctors & clinics' },
+          { to: '/blog/doctor-clinic-website-cost-india', label: 'Clinic website cost in India' },
           { to: '/blog/get-more-patients-clinic-online', label: 'How to get more patients online' },
           { to: '/blog/google-business-profile-guide', label: 'Google Business Profile guide' },
           { to: '/locations/ghaziabad/seo', label: 'SEO in Ghaziabad' },

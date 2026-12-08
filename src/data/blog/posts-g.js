@@ -200,6 +200,24 @@ const postsG = [
     ],
     sections: [
       {
+        h2: 'Quick answer: typical website prices in India (2026)',
+        table: {
+          caption: 'Website development cost in India (2026, typical small-agency prices, before GST)',
+          head: ['Type of website', 'Typical range', 'What you usually get'],
+          rows: [
+            ['Small business website (5–10 pages)', '₹10,000 – ₹30,000', 'Template or light custom design, contact form, WhatsApp, basic SEO'],
+            ['Custom business website with SEO content', '₹30,000 – ₹80,000', 'Custom design, a page per service, content writing, schema, tracking'],
+            ['Clinic or doctor website', '₹8,000 – ₹80,000', 'Doctor profiles, treatment pages, booking — see [clinic website cost](/blog/doctor-clinic-website-cost-india)'],
+            ['Online store', '₹25,000 – ₹1,50,000+', 'Shopify, WooCommerce or custom; payments, shipping, product upload'],
+            ['Custom web app or portal', '₹80,000 and up', 'Logins, bookings, dashboards, integrations'],
+          ],
+          note: 'Typical prices from small agencies and freelancers in India in 2026. Large agencies often charge more.',
+        },
+        after: [
+          '**Yearly costs on top:** domain renewal (usually ₹600–₹1,500), hosting (roughly ₹2,000–₹8,000 for most business sites) and optional maintenance (often ₹5,000–₹20,000 a year). The rest of this guide explains what moves a quote up or down.',
+        ],
+      },
+      {
         h2: 'The main types of website',
         table: {
           caption: 'Types of website and what drives their cost',
@@ -263,7 +281,7 @@ const postsG = [
       },
     ],
     faqs: [
-      ['How much does a website cost in India?', 'It depends on the type of site, custom design or template, how many pages, who writes the content, the features needed and the SEO and tracking setup. Ask for an itemised, fixed quote so you can compare like with like.'],
+      ['How much does a website cost in India?', 'Typical small-agency prices in 2026: a small business website ₹10,000–₹30,000, a custom business site with SEO content ₹30,000–₹80,000, a clinic website ₹8,000–₹80,000 and an online store ₹25,000 upwards, before GST. The type of site, design, number of pages, content and features decide where you fall — ask for an itemised, fixed quote.'],
       ['What yearly costs come after the website is built?', 'Domain renewal, hosting, any platform or plugin subscriptions and maintenance. Marketing such as SEO or ads is separate.'],
       ['Is a cheap template website enough?', 'For a simple online presence it can be. If you want the site to rank on Google and bring enquiries, you need proper pages for each service, fast loading and tracking — which takes more work.'],
       ['How long does it take to build a website?', 'A small business website usually takes a few weeks, mostly depending on how quickly content and feedback arrive. Online stores and custom apps take longer.'],
