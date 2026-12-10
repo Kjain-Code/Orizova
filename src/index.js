@@ -55,7 +55,7 @@ if (preMain) {
 // Pre-rendered pages already carry the tag (scripts/prerender.js); this is
 // only a fallback for a page that wasn't pre-rendered.
 const GA_ID = process.env.REACT_APP_GA_ID;
-if (GA_ID && !window.gtag) {
+if (GA_ID && !window.gtag && !window.__ORZ_GTM__) { // GTM present → GA4 runs inside the container
   window.dataLayer = window.dataLayer || [];
   window.gtag = function gtag() { window.dataLayer.push(arguments); }; // eslint-disable-line prefer-rest-params
   window.gtag('js', new Date());

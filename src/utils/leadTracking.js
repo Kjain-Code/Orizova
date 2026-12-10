@@ -52,7 +52,16 @@ const linkLocation = (el) => {
 
 const send = (gaEvent, pixelEvent, params) => {
   try {
-    if (typeof window.gtag === 'function') window.gtag('event', gaEvent, params);
+    // Google Tag Manager (scripts/prerender.js sets window.__ORZ_GTM__): push a
+    // dataLayer event — in GTM, a "Custom Event" trigger with the same name
+    // (whatsapp_click, phone_click, email_click, generate_lead) fires the GA4
+    // event tag. Without GTM, fall back to a direct gtag.js call.
+    if (window.__ORZ_GTM__) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: gaEvent, ...params });
+    } else if (typeof window.gtag === 'function') {
+      window.gtag('event', gaEvent, params);
+    }
     if (typeof window.fbq === 'function') window.fbq('track', pixelEvent, { content_name: params.method, content_category: params.page_type });
   } catch (e) { /* tracking must never break the page */ }
 };

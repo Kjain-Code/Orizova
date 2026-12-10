@@ -62,7 +62,24 @@ const VERIFY_TAGS = [
 // into every page's <head> so Google and audit tools can see it, but the
 // gtag.js library itself only downloads after the page has loaded — no
 // PageSpeed cost.
-const GA_ID = readEnv('REACT_APP_GA_ID');
+// Google Tag Manager (preferred): container GTM-NHXCPRZL. GA4, Google Ads and
+// any other tags are configured INSIDE the container (tagmanager.google.com),
+// not in this code. Override with REACT_APP_GTM_ID; set it to "off" to remove.
+// Written once into every page's <head>. The container loads when the page has
+// finished loading (after first paint), so it doesn't slow down LCP; events
+// pushed before that (e.g. an early WhatsApp tap) wait in dataLayer and are
+// sent as soon as GTM arrives.
+const GTM_ID = readEnv('REACT_APP_GTM_ID') || 'GTM-NHXCPRZL';
+const GTM_ON = /^GTM-[A-Z0-9]+$/i.test(GTM_ID);
+const GTM_TAG = GTM_ON
+  ? `<script>window.dataLayer=window.dataLayer||[];window.__ORZ_GTM__='${GTM_ID}';`
+    + `(function(w,d,i){var done=false;function load(){if(done)return;done=true;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});`
+    + `var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+i;d.head.appendChild(s);}`
+    + `if(d.readyState==='complete')load();else w.addEventListener('load',load);})(window,document,'${GTM_ID}');</script>`
+  : '';
+// With GTM on, GA4 lives in the container — the direct gtag.js loader below is
+// skipped so GA4 is never loaded (and counted) twice.
+const GA_ID = GTM_ON ? '' : readEnv('REACT_APP_GA_ID');
 const GA_TAG = /^G-[A-Z0-9]+$/i.test(GA_ID)
   ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`
     + `window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;`
@@ -186,7 +203,7 @@ const buildPage = (template, html) => {
   // Title, description and other SEO tags go right after the viewport tag —
   // before the large inline stylesheet — so the browser tab shows the page
   // title immediately and crawlers find the tags in the first bytes.
-  const headTags = `${VERIFY_TAGS}${tags.map(markRh).join('')}${GA_TAG}`;
+  const headTags = `${VERIFY_TAGS}${tags.map(markRh).join('')}${GTM_TAG}${GA_TAG}`;
   const viewport = out.match(/<meta name="viewport"[^>]*>/i);
   out = viewport ? out.replace(viewport[0], `${viewport[0]}${headTags}`) : out.replace('</head>', `${headTags}</head>`);
   // Inline the main stylesheet (≈14 KB gzipped): removes the render-blocking
@@ -389,6 +406,7 @@ ${indexable
     console.log(`  ✓ IndexNow key file /${INDEXNOW_KEY}.txt`);
   }
   if (VERIFY_TAGS) console.log('  ✓ search-engine verification meta tags added');
+  if (GTM_ON) console.log(`  ✓ Google Tag Manager ${GTM_ID} in every page head`);
 
   console.log(`prerender: ${seo.routes.length} pages + 404.html + sitemap.xml (${indexable.length} URLs) for ${SITE_URL}`);
   if (failures) {

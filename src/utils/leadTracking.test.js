@@ -61,6 +61,19 @@ describe('lead tracking', () => {
     expect(() => click('nav-wa')).not.toThrow();
   });
 
+  test('with GTM: pushes dataLayer events instead of gtag', () => {
+    window.__ORZ_GTM__ = 'GTM-TEST';
+    window.dataLayer = [];
+    click('call');
+    trackFormLead({ service: 'SEO', name: 'Secret Name' });
+    expect(window.gtag).not.toHaveBeenCalled();
+    expect(window.dataLayer[0]).toEqual(expect.objectContaining({ event: 'phone_click', method: 'phone', link_location: 'svc-hero' }));
+    expect(window.dataLayer[1]).toEqual(expect.objectContaining({ event: 'generate_lead', form_service: 'SEO' }));
+    expect(JSON.stringify(window.dataLayer)).not.toMatch(/Secret Name/);
+    expect(window.fbq).toHaveBeenCalledTimes(2);
+    delete window.__ORZ_GTM__;
+  });
+
   test('page types', () => {
     expect(pageType('/locations/noida/seo')).toBe('city_service');
     expect(pageType('/locations/noida')).toBe('city');
