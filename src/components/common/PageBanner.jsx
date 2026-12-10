@@ -88,10 +88,10 @@ const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, c
           {subtitle && <p className="pb-sub">{subtitle}</p>}
           {actions && (
             <div className="pb-actions">
-              <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="pb-btn pb-btn--primary">
+              <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="pb-btn pb-btn--primary" data-cta="page_hero">
                 <FaWhatsapp aria-hidden="true" /> WhatsApp us
               </a>
-              <a href={`tel:${CONTACT.phoneTel}`} className="pb-btn pb-btn--ghost">
+              <a href={`tel:${CONTACT.phoneTel}`} className="pb-btn pb-btn--ghost" data-cta="page_hero">
                 <FiPhone aria-hidden="true" /> {CONTACT.phoneDisplay}
               </a>
               <Link to="/contact" className="pb-link">

@@ -70,7 +70,7 @@ const ZONES = {
   'Uttar Pradesh': ['lucknow', 'meerut', 'agra', 'kanpur', 'varanasi'],
   'Punjab, Haryana & Chandigarh Tricity': ['chandigarh', 'mohali', 'panchkula', 'ludhiana'],
   'Rajasthan & Uttarakhand': ['jaipur', 'dehradun'],
-  'South & West India': ['hyderabad', 'bengaluru', 'pune', 'mumbai'],
+  'South & West India': ['hyderabad', 'bengaluru', 'chennai', 'pune', 'mumbai', 'ahmedabad'],
 };
 const zoneOf = (slug) => { const z = Object.entries(ZONES).find(([, l]) => l.includes(slug)); if (!z) warn.push('no zone ' + slug); return z ? z[0] : 'Other'; };
 const zoneOrder = Object.values(ZONES).flat();

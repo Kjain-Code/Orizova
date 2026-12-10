@@ -221,7 +221,7 @@ const Hero = () => {
           </Link>
           <a
             href={waLink('Hi Orizova Digital, I saw your website. I want more enquiries for my business — can we talk?')}
-            className="hm-btn hm-btn--ghost" target="_blank" rel="noopener noreferrer"
+            className="hm-btn hm-btn--ghost" target="_blank" rel="noopener noreferrer" data-cta="home_hero"
           >
             <FaWhatsapp aria-hidden="true" /> WhatsApp Us
           </a>

@@ -21,7 +21,7 @@ const facts = {
     'Delhi NCR: Delhi, Noida, Greater Noida, Ghaziabad, Indirapuram, Gurugram, Faridabad',
     'Uttar Pradesh: Lucknow, Meerut, Agra, Kanpur, Varanasi',
     'Chandigarh Tricity & Punjab: Chandigarh, Mohali, Panchkula, Ludhiana',
-    'Jaipur, Dehradun, Hyderabad, Pune, Bengaluru, Mumbai',
+    'Jaipur, Dehradun, Hyderabad, Pune, Bengaluru, Mumbai, Ahmedabad, Chennai',
   ],
   services: [
     'Website development', 'E-commerce stores (Shopify, WooCommerce, custom)', 'Mobile app development (Android, iOS, React Native, Flutter)',

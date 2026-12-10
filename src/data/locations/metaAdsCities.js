@@ -537,6 +537,7 @@ const pages = [
     intro: [
       'Hyderabad’s largest Meta advertisers are real-estate projects in Kokapet, Tellapur, Shadnagar and the growth corridors, hospitals, restaurants, IT-training institutes in Ameerpet and startups in HITEC City. Each audience speaks a different language — Telugu, Hindi or English — and expects different ads.',
       'We run [Meta ads](/services/meta-ads) for Hyderabad businesses with language-specific creatives, housing-compliant property campaigns, qualifying questions and CRM or WhatsApp follow-up.',
+      'A real example: click-to-WhatsApp ads for a Hyderabad villa-plot project brought 39 enquiries in 6 days on ₹2,626.75 of ad spend (about ₹67 per enquiry, 18–23 Nov 2026). The Ads Manager report is on our [case studies page](/case-studies).',
     ],
     cards: [
       { title: 'Plot & villa project leads', desc: 'Campaigns within housing-ad rules for projects across the city’s growth corridors.', to: '/industries/real-estate' },

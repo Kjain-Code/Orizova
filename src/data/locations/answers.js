@@ -13,7 +13,7 @@ import socialCities from './socialCities';
 const answers = {
   '/locations': {
     q: 'Which cities does Orizova Digital serve?',
-    a: 'Orizova Digital works with businesses across India over calls, video and WhatsApp. Its team is based in Delhi NCR, and it has local pages for 22 cities and areas — including Delhi, Noida, Gurugram, Ghaziabad, Lucknow, Meerut, Agra, Kanpur, Varanasi, Chandigarh, Mohali, Ludhiana, Jaipur, Dehradun, Hyderabad, Pune, Bengaluru and Mumbai — each with website development and SEO pages.',
+    a: 'Orizova Digital works with businesses across India over calls, video and WhatsApp. Its team is based in Delhi NCR, and it has local pages for 24 cities and areas — including Delhi, Noida, Gurugram, Ghaziabad, Lucknow, Meerut, Agra, Kanpur, Varanasi, Chandigarh, Mohali, Ludhiana, Jaipur, Dehradun, Hyderabad, Pune, Bengaluru, Mumbai, Ahmedabad and Chennai — each with website development and SEO pages.',
   },
   '/locations/ghaziabad': {
     q: 'Which digital marketing agency serves Ghaziabad businesses?',

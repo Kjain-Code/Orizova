@@ -1,8 +1,25 @@
 import React, { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import { FaWhatsapp, FaInstagram } from 'react-icons/fa';
 import { FiX } from 'react-icons/fi';
-import CONTACT, { whatsappLink } from '../../data/site/contact';
+import CONTACT, { whatsappLink, waLink } from '../../data/site/contact';
+import seo from '../../data/site/seo.json';
 import './FloatingButtons.css';
+
+/* The WhatsApp chat opens with a message that says which page the visitor was
+   on (e.g. "SEO Company in Noida"), so the first reply can be specific instead
+   of "how can we help?". Built from the page H1 in seo.json, so the
+   pre-rendered HTML and the browser produce the same link. */
+const H1_BY_PATH = Object.fromEntries(seo.routes.map((r) => [r.path, r.h1]));
+const GENERIC = /^\/(|services|locations|industries|faq|about|contact|privacy-policy|terms)$/;
+const contextualWaLink = (path) => {
+  const h1 = H1_BY_PATH[path];
+  if (!h1 || GENERIC.test(path)) return whatsappLink;
+  const topic = h1.split(/ — | – /)[0].trim();
+  if (path.startsWith('/blog/')) return waLink(`Hi Orizova Digital, I read your guide "${topic}" and have a question about my business.`);
+  if (/^\/(portfolio|case-studies|creative-work)/.test(path)) return waLink(`Hi Orizova Digital, I saw your work ("${topic}") and want something similar for my business.`);
+  return waLink(`Hi Orizova Digital, I'm on your "${topic}" page and want to discuss my project.`);
+};
 
 /* Floating contact buttons on every page (Instagram above WhatsApp, bottom
    right), plus a small greeting bubble that appears once the visitor scrolls past
@@ -13,6 +30,8 @@ const SEEN_KEY = 'orz-greet-closed';
 
 const FloatingButtons = () => {
   const [greet, setGreet] = useState(false);
+  const { pathname } = useLocation();
+  const chatLink = contextualWaLink(pathname.replace(/(.)\/$/, '$1'));
 
   useEffect(() => {
     let closed = false;
@@ -52,14 +71,14 @@ const FloatingButtons = () => {
           </button>
           <p className="float-greet-title">Hi there 👋</p>
           <p className="float-greet-text">Need a website, more enquiries or better Google ranking? Ask us anything — we usually reply within minutes.</p>
-          <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="float-greet-btn" onClick={closeGreet}>
+          <a href={chatLink} target="_blank" rel="noopener noreferrer" className="float-greet-btn" onClick={closeGreet}>
             <FaWhatsapp aria-hidden="true" /> Chat on WhatsApp
           </a>
         </div>
       )}
 
       <a
-        href={whatsappLink}
+        href={chatLink}
         target="_blank"
         rel="noopener noreferrer"
         className="float-btn float-whatsapp"

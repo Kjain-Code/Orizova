@@ -47,7 +47,7 @@ const faqGroups = [
   {
     title: 'Working with Orizova Digital',
     faqs: [
-      ['Which areas do you serve?', 'Businesses across India — most of our work happens online. Our team is based in Delhi NCR, and we have local pages for 22 cities and areas, from Delhi NCR, Lucknow and Chandigarh to Jaipur, Hyderabad, Pune, Bengaluru and Mumbai — see [all cities](/locations).'],
+      ['Which areas do you serve?', 'Businesses across India — most of our work happens online. Our team is based in Delhi NCR, and we have local pages for 24 cities and areas, from Delhi NCR, Lucknow and Chandigarh to Jaipur, Ahmedabad, Mumbai, Pune, Hyderabad, Bengaluru and Chennai — see [all cities](/locations).'],
       ['Do I need to meet you in person?', 'Not necessarily. Most projects run over calls, video meetings and WhatsApp.'],
       ['How do I start?', 'Message us on WhatsApp, call, or fill the [contact form](/contact). We will ask a few questions and suggest next steps.'],
       ['Which industries do you work with?', 'Many — especially [clinics](/industries/clinics), [architects](/industries/architects), [real estate](/industries/real-estate), [restaurants & cafes](/industries/restaurants-cafes) and [finance professionals](/industries/finance-loan-agents).'],

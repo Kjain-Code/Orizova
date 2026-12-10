@@ -21,6 +21,15 @@ const hub = {
       ],
     },
     {
+      type: 'prose',
+      tag: 'Real result in Hyderabad',
+      h2: '39 WhatsApp enquiries in 6 days for a Hyderabad villa-plot project',
+      paras: [
+        'In November 2026 we ran click-to-WhatsApp Meta ads for a villa-plot project in Hyderabad: 39 enquiries from interested plot buyers in 6 days (18–23 Nov), on a total ad spend of ₹2,626.75 — about ₹67 per enquiry, taken from the Meta Ads Manager report. The ads used project-focused creatives with the price and location up front, targeted at buyers in and around the project area.',
+        'The full breakdown and the Ads Manager screenshot are on our [case studies page](/case-studies). Results depend on the project, price and follow-up, so we never promise a fixed number — but this is the kind of reporting you get. See [Meta ads in Hyderabad](/locations/hyderabad/meta-ads).',
+      ],
+    },
+    {
       type: 'cards',
       tag: 'Where to start',
       h2: 'Popular starting points in Hyderabad',

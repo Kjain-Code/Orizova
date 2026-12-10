@@ -316,3 +316,16 @@ Known: 2 pages (services/instagram-management, services/google-ads) can still sh
 
 ## 8 Dec 2026 (13:00) — Prices lowered
 Kritika felt the ranges were too high. All ₹ tables/FAQs/quick answers now show typical small-agency & freelancer prices (lower end), e.g. single-doctor site ₹8,000–₹20,000, clinic with treatment pages ₹20,000–₹45,000, small business website ₹10,000–₹30,000, Meta ads management ₹8,000–₹25,000/month, AI UGC/presenter ad ₹3,000–₹15,000. Website-development page: price table moved into its own block ("How much does a website cost in India?") because the bullet layout doesn't render tables. Build ✅ lint ✅. Search Console now shows 208 pages indexed.
+
+## 10 Dec 2026 — Full audit + lead tracking (branch seo-cro-audit-2026-12, not deployed)
+- Audit: live crawl of 221 URLs, all clean technically (200, self-canonical, 1 H1, unique meta, valid JSON-LD, 0 broken links, 0 orphans). Keyword Planner volumes for 120 terms; city-page similarity check (social 0.47 / meta-ads 0.38 shared text; website-dev 0.17, SEO 0.19). Reports: SEO-AUDIT-REPORT.md, KEYWORD-MAPPING.md, INDIA-CITY-SEO-STRATEGY.md, LEAD-GENERATION-PLAN.md, SEO-IMPLEMENTATION-REPORT.md.
+- New src/utils/leadTracking.js: GA4 whatsapp_click / phone_click / email_click / generate_lead + Meta Pixel Contact / Lead, one delegated listener (8 tests in leadTracking.test.js).
+- FloatingButtons: WhatsApp message now names the page the visitor is on (from seo.json H1).
+- Build ✅ 221 pages, lint ✅, tests ✅ 9/9, SEO fields identical to live.
+- Pending owner: REACT_APP_GA_ID, form delivery test, approval for social-page retitle and Ahmedabad/Chennai pages.
+
+## 10 Dec 2026 (pass 2) — new cities, social retitle, links
+- New: /locations/ahmedabad, /locations/ahmedabad/website-development, /locations/ahmedabad/seo, /locations/chennai, /locations/chennai/website-development, /locations/chennai/seo (cities/ahmedabad.js, chennai.js; zone South & West India).
+- 22 social city pages retitled "Social Media Marketing Agency in {City}" (URLs unchanged). Noida website page: "website designing". Hyderabad hub + meta-ads: real villa-plot case study.
+- guideIndex: +47 contextual guide links (weak blogs + new cities). data-cta labels on key buttons. City counts 22 → 24.
+- Build ✅ 227 pages, lint ✅, tests ✅; only intended SEO fields differ from live.

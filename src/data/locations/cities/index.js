@@ -19,10 +19,12 @@ import hyderabad from './hyderabad';
 import pune from './pune';
 import bengaluru from './bengaluru';
 import mumbai from './mumbai';
+import ahmedabad from './ahmedabad';
+import chennai from './chennai';
 
 const cities = [
   lucknow, indirapuram, gurugram, faridabad, greaterNoida, meerut, mohali, panchkula,
-  jaipur, agra, kanpur, dehradun, ludhiana, hyderabad, pune, bengaluru, mumbai,
+  jaipur, agra, kanpur, dehradun, ludhiana, hyderabad, pune, bengaluru, mumbai, ahmedabad, chennai,
 ];
 
 export default cities;

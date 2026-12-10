@@ -15,6 +15,7 @@ import './components/home/HomeSections.css';
 import './components/home/TrustSections.css';
 import './components/common/GoalPicker.css';
 import reportWebVitals from './reportWebVitals';
+import { installLeadTracking } from './utils/leadTracking';
 // Styles for the code-split pages ship in the main stylesheet. The
 // pre-rendered HTML only links main.css, so when these lived in lazy chunks the
 // page first painted unstyled and then jumped (CLS ≈ 0.43 on desktop).
@@ -68,6 +69,9 @@ if (GA_ID && !window.gtag) {
     }, 1500);
   });
 }
+
+// WhatsApp / call / email clicks → GA4 + Meta Pixel events (src/utils/leadTracking.js).
+installLeadTracking();
 
 // Every URL ships fully pre-rendered HTML (scripts/prerender.js). Hydrating it
 // — instead of throwing it away and rendering again — keeps the text that is

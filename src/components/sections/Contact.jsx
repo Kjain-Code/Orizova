@@ -6,6 +6,7 @@ import CONTACT, { whatsappLink } from '../../data/site/contact';
 import services from '../../data/services/services';
 import './Contact.css';
 import EmailLink, { EmailText } from '../common/EmailLink';
+import { trackFormLead } from '../../utils/leadTracking';
 
 // Every enquiry is emailed to CONTACT.email, so none is lost when a visitor
 // fills the form but never taps "send" in WhatsApp (common on laptops).
@@ -26,9 +27,8 @@ const Contact = () => {
 
   const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
 
-  const trackLead = () => {
-    if (typeof window !== 'undefined' && typeof window.fbq === 'function') window.fbq('track', 'Lead');
-  };
+  // GA4 generate_lead + Meta Pixel Lead (src/utils/leadTracking.js).
+  const trackLead = () => trackFormLead(form);
 
   const sendToWhatsApp = () => {
     const lines = [

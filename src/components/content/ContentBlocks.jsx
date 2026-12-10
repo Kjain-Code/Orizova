@@ -47,10 +47,10 @@ export const Breadcrumbs = ({ items }) => (
  *  in Lucknow") so every page starts the conversation with context. */
 export const CtaButtons = ({ center = false, label = 'Get a free consultation', message }) => (
   <div className={`cta-buttons ${center ? 'is-center' : ''}`}>
-    <a href={message ? waLink(message) : whatsappLink} target="_blank" rel="noopener noreferrer" className="btn-primary">
+    <a href={message ? waLink(message) : whatsappLink} target="_blank" rel="noopener noreferrer" className="btn-primary" data-cta="cta_band">
       <FaWhatsapp aria-hidden="true" /> WhatsApp us
     </a>
-    <a href={`tel:${CONTACT.phoneTel}`} className="btn-outline">
+    <a href={`tel:${CONTACT.phoneTel}`} className="btn-outline" data-cta="cta_band">
       <FiPhone aria-hidden="true" /> Call {CONTACT.phoneDisplay}
     </a>
     <Link to="/contact" className="cta-text-link">
@@ -239,6 +239,7 @@ export const Pricing = ({ tag = 'Pricing', h2 = 'Social media management plans',
             href={waLink(`Hi Orizova Digital, I'm interested in the ${plan.name} plan (${formatINR(plan.price)}/month) for ${context}. Can we discuss?`)}
             target="_blank" rel="noopener noreferrer"
             className={`cb-plan-btn${plan.popular ? ' is-primary' : ''}`}
+            data-cta="pricing_plan"
           >
             <FaWhatsapp aria-hidden="true" /> Choose {plan.name}
           </a>
@@ -290,7 +291,7 @@ export const Faqs = ({ h2 = 'Frequently asked questions', faqs, tag = 'FAQs' }) 
     <div className="cb-faqs-left">
       <SectionHead tag={tag} h2={h2} />
       <p className="loc-text">Can&apos;t find your answer? Ask us directly — we usually reply quickly on WhatsApp.</p>
-      <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="cb-faq-cta">
+      <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="cb-faq-cta" data-cta="faq">
         <FaWhatsapp aria-hidden="true" /> Ask on WhatsApp
       </a>
     </div>
@@ -367,7 +368,7 @@ export const VideoSamples = ({ tag = 'Our AI videos', h2 = 'AI videos we have ma
             <p className="vs-empty-title">Want to see samples for your kind of product?</p>
             <p>Message us on WhatsApp with your product or category — we&apos;ll share AI videos close to what you need.</p>
           </div>
-          <a className="btn-primary" href={waLink('Hi Orizova Digital, please share AI video samples for my product / business.')} target="_blank" rel="noopener noreferrer">Get samples on WhatsApp</a>
+          <a className="btn-primary" href={waLink('Hi Orizova Digital, please share AI video samples for my product / business.')} target="_blank" rel="noopener noreferrer" data-cta="video_samples">Get samples on WhatsApp</a>
         </div>
       )}
     </div>

@@ -23,7 +23,7 @@ const SHARED_FAQ = [
 const page = (city, name, d) => ({
   city,
   service: SERVICE,
-  label: `Social media management in ${name}`,
+  label: `Social media marketing agency in ${name}`,
   banner: d.banner,
   intro: { h2: d.h2, paras: d.intro },
   blocks: [

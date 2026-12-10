@@ -268,9 +268,9 @@
       "path": "/locations/noida/website-development",
       "priority": "0.9",
       "title": "Website Development Company in Noida | Orizova Digital",
-      "description": "Website development company in Noida for startups, IT firms, schools, real estate and local businesses in Greater Noida West — fast, SEO-ready websites.",
+      "description": "Website designing & development company in Noida for startups, IT firms, schools, real estate and Greater Noida West businesses — fast, SEO-ready.",
       "h1": "Website Development Company in Noida",
-      "lastmod": "2026-10-24"
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:noida/seo",
@@ -729,7 +729,7 @@
       "title": "Digital Marketing Agency in Hyderabad | Orizova",
       "description": "Websites, SEO, Google & Meta Ads for Hyderabad SaaS and IT companies, hospitals, real-estate developers, restaurants and training institutes.",
       "h1": "Digital Marketing Agency in Hyderabad",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:hyderabad/website-development",
@@ -1170,7 +1170,7 @@
       "title": "Meta Ads Agency in Hyderabad – Facebook & Instagram Ads",
       "description": "Meta ads for Hyderabad real-estate developers, hospitals, restaurants, training institutes and startups — campaigns in English, Telugu and Hindi with.",
       "h1": "Meta Ads Agency in Hyderabad",
-      "lastmod": "2026-12-05"
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:bengaluru/meta-ads",
@@ -1203,199 +1203,253 @@
       "key": "cityservice:delhi/social-media-marketing",
       "path": "/locations/delhi/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Delhi | Instagram & FB",
+      "title": "Social Media Marketing Agency in Delhi | Orizova",
       "description": "Social media management in Delhi for restaurants, boutiques, clinics & coaching institutes. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Delhi",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Delhi",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:noida/social-media-marketing",
       "path": "/locations/noida/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Noida | Instagram & FB",
+      "title": "Social Media Marketing Agency in Noida | Orizova",
       "description": "Social media management in Noida for restaurants, salons, clinics & real-estate brokers. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Noida",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Noida",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:greater-noida/social-media-marketing",
       "path": "/locations/greater-noida/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Greater Noida | Instagram & FB",
+      "title": "Social Media Marketing Agency in Greater Noida | Orizova",
       "description": "Social media management in Greater Noida for gyms, salons, cafés, schools & coaching. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Greater Noida",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Greater Noida",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:ghaziabad/social-media-marketing",
       "path": "/locations/ghaziabad/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Ghaziabad | Instagram & FB",
+      "title": "Social Media Marketing Agency in Ghaziabad | Orizova",
       "description": "Social media management in Ghaziabad for shops, showrooms, clinics & coaching institutes. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Ghaziabad",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Ghaziabad",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:indirapuram/social-media-marketing",
       "path": "/locations/indirapuram/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Indirapuram | Instagram & FB",
+      "title": "Social Media Marketing Agency in Indirapuram | Orizova",
       "description": "Social media management in Indirapuram for cafés, salons, clinics, tutors & boutiques. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Indirapuram",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Indirapuram",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:gurugram/social-media-marketing",
       "path": "/locations/gurugram/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Gurugram | Instagram & FB",
+      "title": "Social Media Marketing Agency in Gurugram | Orizova",
       "description": "Social media management in Gurugram for restaurants, salons, real-estate firms & startups. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Gurugram",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Gurugram",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:faridabad/social-media-marketing",
       "path": "/locations/faridabad/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Faridabad | Instagram & FB",
+      "title": "Social Media Marketing Agency in Faridabad | Orizova",
       "description": "Social media management in Faridabad for retailers, clinics, schools, gyms & manufacturers. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Faridabad",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Faridabad",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:lucknow/social-media-marketing",
       "path": "/locations/lucknow/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Lucknow | Instagram & FB",
+      "title": "Social Media Marketing Agency in Lucknow | Orizova",
       "description": "Social media management in Lucknow for restaurants, sweet shops, boutiques & clinics. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Lucknow",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Lucknow",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:meerut/social-media-marketing",
       "path": "/locations/meerut/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Meerut | Instagram & FB",
+      "title": "Social Media Marketing Agency in Meerut | Orizova",
       "description": "Social media management in Meerut for sports-goods brands, jewellers, showrooms & schools. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Meerut",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Meerut",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:agra/social-media-marketing",
       "path": "/locations/agra/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Agra | Instagram & FB",
+      "title": "Social Media Marketing Agency in Agra | Orizova",
       "description": "Social media management in Agra for hotels, restaurants, handicraft & marble shops. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Agra",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Agra",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:kanpur/social-media-marketing",
       "path": "/locations/kanpur/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Kanpur | Instagram & FB",
+      "title": "Social Media Marketing Agency in Kanpur | Orizova",
       "description": "Social media management in Kanpur for leather & textile businesses, showrooms & clinics. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Kanpur",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Kanpur",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:varanasi/social-media-marketing",
       "path": "/locations/varanasi/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Varanasi | Instagram & FB",
+      "title": "Social Media Marketing Agency in Varanasi | Orizova",
       "description": "Social media management in Varanasi for hotels, guest houses & Banarasi saree sellers. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Varanasi",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Varanasi",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:chandigarh/social-media-marketing",
       "path": "/locations/chandigarh/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Chandigarh | Instagram & FB",
+      "title": "Social Media Marketing Agency in Chandigarh | Orizova",
       "description": "Social media management in Chandigarh for cafés, salons, clinics & immigration consultants. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Chandigarh",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Chandigarh",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:mohali/social-media-marketing",
       "path": "/locations/mohali/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Mohali | Instagram & FB",
+      "title": "Social Media Marketing Agency in Mohali | Orizova",
       "description": "Social media management in Mohali for IT companies, immigration consultants & clinics. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Mohali",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Mohali",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:panchkula/social-media-marketing",
       "path": "/locations/panchkula/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Panchkula | Instagram & FB",
+      "title": "Social Media Marketing Agency in Panchkula | Orizova",
       "description": "Social media management in Panchkula for clinics, schools, salons, gyms & cafés. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Panchkula",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Panchkula",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:ludhiana/social-media-marketing",
       "path": "/locations/ludhiana/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Ludhiana | Instagram & FB",
+      "title": "Social Media Marketing Agency in Ludhiana | Orizova",
       "description": "Social media management in Ludhiana for hosiery & garment brands, manufacturers & showrooms. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Ludhiana",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Ludhiana",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:jaipur/social-media-marketing",
       "path": "/locations/jaipur/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Jaipur | Instagram & FB",
+      "title": "Social Media Marketing Agency in Jaipur | Orizova",
       "description": "Social media management in Jaipur for hotels, restaurants, jewellers & handicraft brands. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Jaipur",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Jaipur",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:dehradun/social-media-marketing",
       "path": "/locations/dehradun/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Dehradun | Instagram & FB",
+      "title": "Social Media Marketing Agency in Dehradun | Orizova",
       "description": "Social media management in Dehradun for schools, coaching institutes, cafés & homestays. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Dehradun",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Dehradun",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:hyderabad/social-media-marketing",
       "path": "/locations/hyderabad/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Hyderabad | Instagram & FB",
+      "title": "Social Media Marketing Agency in Hyderabad | Orizova",
       "description": "Social media management in Hyderabad for restaurants, real-estate projects & clinics. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Hyderabad",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Hyderabad",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:bengaluru/social-media-marketing",
       "path": "/locations/bengaluru/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Bengaluru | Instagram & FB",
+      "title": "Social Media Marketing Agency in Bengaluru | Orizova",
       "description": "Social media management in Bengaluru for startups, D2C brands, cafés, clinics & gyms. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Bengaluru",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Bengaluru",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:pune/social-media-marketing",
       "path": "/locations/pune/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Pune | Instagram & FB",
+      "title": "Social Media Marketing Agency in Pune | Orizova",
       "description": "Social media management in Pune for cafés, coaching, colleges, clinics & real estate. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Pune",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Pune",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "cityservice:mumbai/social-media-marketing",
       "path": "/locations/mumbai/social-media-marketing",
       "priority": "0.9",
-      "title": "Social Media Management in Mumbai | Instagram & FB",
+      "title": "Social Media Marketing Agency in Mumbai | Orizova",
       "description": "Social media management in Mumbai for restaurants, salons, boutiques & real estate. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
-      "h1": "Social Media Management in Mumbai",
-      "lastmod": "2026-12-05"
+      "h1": "Social Media Marketing Agency in Mumbai",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "key": "city:ahmedabad",
+      "path": "/locations/ahmedabad",
+      "priority": "0.8",
+      "title": "Digital Marketing Agency in Ahmedabad | Orizova Digital",
+      "description": "Websites, SEO and ads for Ahmedabad manufacturers, exporters, real-estate developers, clinics, institutes and showrooms — English and Gujarati.",
+      "h1": "Digital Marketing Agency in Ahmedabad",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "key": "cityservice:ahmedabad/website-development",
+      "path": "/locations/ahmedabad/website-development",
+      "priority": "0.9",
+      "title": "Website Development Company in Ahmedabad | Orizova",
+      "description": "Exporter, manufacturer, real-estate, clinic and showroom websites for Ahmedabad businesses — fast, mobile-first, SEO-ready, with a fixed quote.",
+      "h1": "Website Development Company in Ahmedabad",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "key": "cityservice:ahmedabad/seo",
+      "path": "/locations/ahmedabad/seo",
+      "priority": "0.9",
+      "title": "SEO Company in Ahmedabad – B2B, Export & Local SEO",
+      "description": "SEO for Ahmedabad manufacturers, exporters and local businesses — product pages, technical SEO and Google Maps, with monthly enquiry reports.",
+      "h1": "SEO Company in Ahmedabad",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "key": "city:chennai",
+      "path": "/locations/chennai",
+      "priority": "0.8",
+      "title": "Digital Marketing Agency in Chennai | Orizova Digital",
+      "description": "Websites, SEO and ads for Chennai SaaS and IT firms, auto and electronics suppliers, hospitals, institutes, real estate and retail.",
+      "h1": "Digital Marketing Agency in Chennai",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "key": "cityservice:chennai/website-development",
+      "path": "/locations/chennai/website-development",
+      "priority": "0.9",
+      "title": "Website Development Company in Chennai | Orizova",
+      "description": "SaaS, supplier, hospital, institute, real-estate and retail websites for Chennai businesses — fast, SEO-ready and quoted at a fixed price.",
+      "h1": "Website Development Company in Chennai",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "key": "cityservice:chennai/seo",
+      "path": "/locations/chennai/seo",
+      "priority": "0.9",
+      "title": "SEO Company in Chennai – B2B, Healthcare & Local SEO",
+      "description": "SEO for Chennai SaaS and IT companies, manufacturers, hospitals and local businesses — technical, content and Google Maps, reported monthly.",
+      "h1": "SEO Company in Chennai",
+      "lastmod": "2026-12-10"
     },
     {
       "key": "industries",
