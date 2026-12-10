@@ -35,11 +35,13 @@ const ScrollReveal = () => {
         });
       }, { rootMargin: '0px 0px 12% 0px', threshold: 0 });
 
-      els.forEach((el) => {
-        if (el.classList.contains('rv')) return;
-        if (el.getBoundingClientRect().top < fold) return; // already visible
-        const siblings = el.parentElement ? Array.from(el.parentElement.children) : [];
-        const idx = Math.max(0, siblings.indexOf(el));
+      // Read every position first, then write. Interleaving reads
+      // (getBoundingClientRect) with writes (class/style changes) forced a
+      // fresh layout per element — a long main-thread task on pages with
+      // 100+ cards. Same result, one layout.
+      const below = els.filter((el) => !el.classList.contains('rv') && el.getBoundingClientRect().top >= fold);
+      below.forEach((el) => {
+        const idx = el.parentElement ? Math.max(0, Array.prototype.indexOf.call(el.parentElement.children, el)) : 0;
         el.style.setProperty('--rv-delay', `${Math.min(idx, 4) * 0.05}s`);
         el.classList.add('rv');
         io.observe(el);
@@ -53,15 +55,29 @@ const ScrollReveal = () => {
   }, [pathname]);
 
   useEffect(() => {
-    const onMove = (e) => {
-      const card = e.target.closest && e.target.closest('.spot');
+    // Pointer events can fire several times per frame; update the glow at
+    // most once per animation frame (same visual, less main-thread work).
+    let raf = 0;
+    let last = null;
+    const apply = () => {
+      raf = 0;
+      const e = last;
+      const card = e && e.target.closest && e.target.closest('.spot');
       if (!card) return;
       const r = card.getBoundingClientRect();
       card.style.setProperty('--mx', `${e.clientX - r.left}px`);
       card.style.setProperty('--my', `${e.clientY - r.top}px`);
     };
+    const onMove = (e) => {
+      if (e.pointerType === 'touch') return; // no hover glow on touch screens
+      last = e;
+      if (!raf) raf = requestAnimationFrame(apply);
+    };
     document.addEventListener('pointermove', onMove, { passive: true });
-    return () => document.removeEventListener('pointermove', onMove);
+    return () => {
+      document.removeEventListener('pointermove', onMove);
+      if (raf) cancelAnimationFrame(raf);
+    };
   }, []);
 
   return null;

@@ -88,7 +88,10 @@
   transform: skewX(-20deg); animation: hm-shine 5s ease-in-out 2s infinite;
 }
 .hm-btn--primary:hover .hm-btn-shine { animation-duration: 1.2s; animation-delay: 0s; }
-@keyframes hm-shine { 0%, 70% { left: -60%; } 100% { left: 130%; } }
+/* Moves the stripe from left:-60% to left:130% of the button (= 190% of the
+   button = 475% of the 40%-wide stripe) with transform instead of "left", so
+   it runs on the compositor instead of re-running layout every frame. */
+@keyframes hm-shine { 0%, 70% { transform: translateX(0) skewX(-20deg); } 100% { transform: translateX(475%) skewX(-20deg); } }
 .hm-btn--primary:hover { background: var(--primary-dark); transform: translateY(-2px); }
 .hm-btn--primary:hover svg { transform: translateX(4px); }
 .hm-btn--ghost { background: #fff; color: var(--ink); border: 1.5px solid #E2D7F2; }
@@ -159,10 +162,12 @@
 .hm-tab-name { font-size: 13px; font-weight: 700; color: var(--text-light); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hm-tab.is-on .hm-tab-name { color: var(--ink); }
 .hm-tab-bar { display: block; height: 3px; border-radius: 3px; background: #EEE7F8; overflow: hidden; }
-.hm-tab-bar i { display: block; height: 100%; width: 0; background: var(--primary); border-radius: 3px; }
-.hm-tab.is-on .hm-tab-bar i { width: 100%; }
-.is-playing .hm-tab.is-on .hm-tab-bar i { width: 0; animation: hm-progress 5s linear forwards; }
-@keyframes hm-progress { to { width: 100%; } }
+/* Progress bar grows with transform: scaleX (compositor) instead of width
+   (layout on every frame). Same look. */
+.hm-tab-bar i { display: block; height: 100%; width: 100%; transform: scaleX(0); transform-origin: left center; background: var(--primary); border-radius: 3px; }
+.hm-tab.is-on .hm-tab-bar i { transform: scaleX(1); }
+.is-playing .hm-tab.is-on .hm-tab-bar i { transform: scaleX(0); animation: hm-progress 5s linear forwards; }
+@keyframes hm-progress { to { transform: scaleX(1); } }
 .hm-tab-all { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 0 8px; font-size: 13px; font-weight: 700; color: var(--primary); text-decoration: none; }
 .hm-tab-all svg { transition: transform .25s ease; }
 .hm-tab-all:hover svg { transform: translateX(3px); }
