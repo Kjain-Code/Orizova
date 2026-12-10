@@ -57,33 +57,34 @@ const VERIFY_TAGS = [
   ['google-site-verification', readEnv('GOOGLE_SITE_VERIFICATION')],
   ['msvalidate.01', readEnv('BING_SITE_VERIFICATION')],
 ].filter(([, v]) => v).map(([n, v]) => `<meta name="${n}" content="${esc(v)}"/>`).join('');
-// Google Analytics 4 (optional): set REACT_APP_GA_ID=G-XXXXXXXXXX in Vercel →
-// Settings → Environment Variables (or .env.production). The tag is written
-// into every page's <head> so Google and audit tools can see it, but the
-// gtag.js library itself only downloads after the page has loaded — no
-// PageSpeed cost.
-// Google Tag Manager (preferred): container GTM-NHXCPRZL. GA4, Google Ads and
-// any other tags are configured INSIDE the container (tagmanager.google.com),
-// not in this code. Override with REACT_APP_GTM_ID; set it to "off" to remove.
-// Written once into every page's <head>. The container loads when the page has
-// finished loading (after first paint), so it doesn't slow down LCP; events
-// pushed before that (e.g. an early WhatsApp tap) wait in dataLayer and are
-// sent as soon as GTM arrives.
-const GTM_ID = readEnv('REACT_APP_GTM_ID') || 'GTM-NHXCPRZL';
+// Analytics — exactly ONE Google tag is written into every page's <head>.
+//
+// Default: Google Analytics 4 via the Google tag (gtag.js), ID G-QJN8FE59CY.
+// Override with REACT_APP_GA_ID in Vercel → Settings → Environment Variables.
+// The tag (config + queue) is inline in <head>; the gtag.js library downloads
+// once the page has finished loading, so it never delays the first paint.
+// Events fired before that (e.g. an early WhatsApp tap) wait in dataLayer.
+// WhatsApp / call / email clicks and form leads are sent as GA4 events by
+// src/utils/leadTracking.js.
+//
+// Optional alternative: Google Tag Manager. Set REACT_APP_GTM_ID=GTM-NHXCPRZL
+// to load the container INSTEAD of gtag.js (then GA4 must be set up inside
+// GTM, and lead events arrive as dataLayer custom events). Never both — that
+// would count every visit twice.
+const GTM_ID = readEnv('REACT_APP_GTM_ID');
 const GTM_ON = /^GTM-[A-Z0-9]+$/i.test(GTM_ID);
+const LOAD_AFTER_PAGE = (src) => `(function(w,d){var done=false;function load(){if(done)return;done=true;${src}}`
+  + `if(d.readyState==='complete')load();else w.addEventListener('load',load);})(window,document);`;
 const GTM_TAG = GTM_ON
   ? `<script>window.dataLayer=window.dataLayer||[];window.__ORZ_GTM__='${GTM_ID}';`
-    + `(function(w,d,i){var done=false;function load(){if(done)return;done=true;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});`
-    + `var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+i;d.head.appendChild(s);}`
-    + `if(d.readyState==='complete')load();else w.addEventListener('load',load);})(window,document,'${GTM_ID}');</script>`
+    + LOAD_AFTER_PAGE(`w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';d.head.appendChild(s);`)
+    + '</script>'
   : '';
-// With GTM on, GA4 lives in the container — the direct gtag.js loader below is
-// skipped so GA4 is never loaded (and counted) twice.
-const GA_ID = GTM_ON ? '' : readEnv('REACT_APP_GA_ID');
+const GA_ID = GTM_ON ? '' : (readEnv('REACT_APP_GA_ID') || 'G-QJN8FE59CY');
 const GA_TAG = /^G-[A-Z0-9]+$/i.test(GA_ID)
   ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`
-    + `window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;`
-    + `s.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(s);},1500);});</script>`
+    + LOAD_AFTER_PAGE(`var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';d.head.appendChild(s);`)
+    + '</script>'
   : '';
 // IndexNow (Bing, Yandex, Seznam, Naver): key file served from the site root.
 const INDEXNOW_KEY = readEnv('INDEXNOW_KEY');
@@ -407,6 +408,7 @@ ${indexable
   }
   if (VERIFY_TAGS) console.log('  ✓ search-engine verification meta tags added');
   if (GTM_ON) console.log(`  ✓ Google Tag Manager ${GTM_ID} in every page head`);
+  if (GA_TAG) console.log(`  ✓ Google tag (GA4 ${GA_ID}) in every page head`);
 
   console.log(`prerender: ${seo.routes.length} pages + 404.html + sitemap.xml (${indexable.length} URLs) for ${SITE_URL}`);
   if (failures) {

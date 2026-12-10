@@ -6,10 +6,12 @@
  * click listener on the document recognises them.
  *
  * Events sent (only to tools that are already loaded — nothing new is added):
- *   Google Analytics 4 (when REACT_APP_GA_ID is set):
+ *   Google Analytics 4 (G-QJN8FE59CY, Google tag written by scripts/prerender.js):
  *     whatsapp_click · phone_click · email_click · generate_lead (form)
  *     with parameters link_location (navbar, footer, floating, hero, …) and
  *     page_type (service, city, blog, …). Mark them as Key events in GA4.
+ *   (If REACT_APP_GTM_ID is set instead, the same events go to dataLayer as
+ *   custom events for Tag Manager.)
  *   Meta Pixel: "Contact" for WhatsApp / phone / email, "Lead" for the form.
  *
  * No personal data is sent: only which button was used and on which page.
