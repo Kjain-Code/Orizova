@@ -5,6 +5,7 @@ import React from 'react';
 import { StaticRouter } from 'react-router';
 import { HelmetProvider } from 'react-helmet-async';
 import { prerenderToNodeStream } from 'react-dom/static';
+import { loadRouteMeta } from './data/site/routeMeta';
 import { AppShell } from './App';
 
 // Plain data for the build-time /llms.txt generator (scripts/prerender.js).
@@ -31,6 +32,7 @@ const streamToString = (stream) =>
   });
 
 export async function render(url) {
+  await loadRouteMeta(url);
   const { prelude } = await prerenderToNodeStream(
     <HelmetProvider>
       <StaticRouter location={url}>

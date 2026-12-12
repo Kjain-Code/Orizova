@@ -6,7 +6,8 @@ import { FiExternalLink, FiArrowRight } from 'react-icons/fi';
 import PageBanner from '../../components/common/PageBanner';
 import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
-import Seo, { SITE_URL, routesByPath } from '../../components/seo/Seo';
+import Seo, { SITE_URL } from '../../components/seo/Seo';
+import { readRouteMeta } from '../../data/site/routeMeta';
 import { CtaButtons, Inline, Prose, LinkChips } from '../../components/content/ContentBlocks';
 import projects from '../../data/work/projects';
 import { ScoreRings, psiUrl } from '../../components/sections/Projects';
@@ -42,7 +43,7 @@ const PortfolioDetail = () => {
           genre: p.category,
         }]}
       />
-      <PageBanner crumbs={crumbs} title={`${p.title} —`} highlight={((routesByPath[path] || {}).h1 || '').split(' — ')[1] || 'Website Case Study'} subtitle={p.desc} chips={[p.industry, ...p.tags].slice(0, 5)} />
+      <PageBanner crumbs={crumbs} title={`${p.title} —`} highlight={((readRouteMeta(path) || {}).h1 || '').split(' — ')[1] || 'Website Case Study'} subtitle={p.desc} chips={[p.industry, ...p.tags].slice(0, 5)} />
       <section className="loc-section content-section">
         <div className="container">
           <div className="loc-intro">

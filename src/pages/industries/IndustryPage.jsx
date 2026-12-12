@@ -6,7 +6,8 @@ import PageBanner, { splitHeading } from '../../components/common/PageBanner';
 import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
 import AuditForm from '../../components/common/AuditForm';
-import Seo, { routesByPath } from '../../components/seo/Seo';
+import Seo from '../../components/seo/Seo';
+import { readRouteMeta } from '../../data/site/routeMeta';
 import {
   Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema,
 } from '../../components/content/ContentBlocks';
@@ -33,7 +34,7 @@ const IndustryPage = () => {
   if (!ind) return <NotFound />;
 
   const path = `/industries/${ind.slug}`;
-  const route = routesByPath[path] || {};
+  const route = readRouteMeta(path) || {};
   const focus = !!ind.focus;
   const [h1Main, h1Place] = splitHeading(route.h1 || ind.name, / (?=for [A-Z]|in [A-Z]|— )/);
   const faqs = collectFaqs(ind.blocks);

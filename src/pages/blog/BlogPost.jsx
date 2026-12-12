@@ -5,7 +5,8 @@ import { useParams } from 'react-router-dom';
 import PageBanner from '../../components/common/PageBanner';
 import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
-import Seo, { SITE_URL, SITE_NAME, routesByPath } from '../../components/seo/Seo';
+import Seo, { SITE_URL, SITE_NAME } from '../../components/seo/Seo';
+import { readRouteMeta } from '../../data/site/routeMeta';
 import { CtaButtons, Faqs, Prose, Inline, faqSchema } from '../../components/content/ContentBlocks';
 import posts, { AUTHOR } from '../../data/blog';
 import BlogCards, { formatDate } from '../../components/common/BlogCards';
@@ -23,7 +24,7 @@ const BlogPost = () => {
 
   const path = `/blog/${post.slug}`;
   // Freshness signal for search and AI engines: last meaningful update.
-  const modified = post.updated || (routesByPath[path] || {}).lastmod || post.date;
+  const modified = post.updated || (readRouteMeta(path) || {}).lastmod || post.date;
   const crumbs = [{ name: 'Blog', path: '/blog' }, { name: post.title, path }];
   const hasAudit = Object.prototype.hasOwnProperty.call(auditCtaPosts, post.slug);
   const auditFocus = hasAudit && auditCtaPosts[post.slug] ? focusIndustries.find((f) => f.slug === auditCtaPosts[post.slug]) : null;

@@ -9,7 +9,8 @@ import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
 import { Blocks, Cards, CtaButtons, Faqs, LinkChips, RealWork, RelatedGuides, faqSchema } from '../../components/content/ContentBlocks';
 import { cityServicesIndex as cityServices, citiesIndex } from '../../data/site/siteIndex';
-import Seo, { SITE_URL, routesByPath } from '../../components/seo/Seo';
+import Seo, { SITE_URL } from '../../components/seo/Seo';
+import { readRouteMeta } from '../../data/site/routeMeta';
 import locations from '../../data/locations/locations';
 import services from '../../data/services/services';
 import NotFound from '../core/NotFound';
@@ -21,7 +22,7 @@ const LocationPage = () => {
   if (!loc) return <NotFound />;
 
   const path = `/locations/${loc.slug}`;
-  const route = routesByPath[path] || {};
+  const route = readRouteMeta(path) || {};
   const [h1Main, h1Place] = splitHeading(route.h1 || `Digital Agency in ${loc.city}`, / (?=in [A-Z])/);
   // Nearby cities (same zone) first, then the rest of India.
   const zone = (citiesIndex.find((c) => c.slug === loc.slug) || {}).zone;

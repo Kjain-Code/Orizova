@@ -3,17 +3,15 @@ import { useLocation } from 'react-router-dom';
 import { FaWhatsapp, FaInstagram } from 'react-icons/fa';
 import { FiX } from 'react-icons/fi';
 import CONTACT, { whatsappLink, waLink } from '../../data/site/contact';
-import seo from '../../data/site/seo.json';
+import { loadRouteMeta, peekRouteMeta } from '../../data/site/routeMeta';
 import './FloatingButtons.css';
 
 /* The WhatsApp chat opens with a message that says which page the visitor was
    on (e.g. "SEO Company in Noida"), so the first reply can be specific instead
-   of "how can we help?". Built from the page H1 in seo.json, so the
+   of "how can we help?". Built from the page H1 (seo.json via routeMeta), so the
    pre-rendered HTML and the browser produce the same link. */
-const H1_BY_PATH = Object.fromEntries(seo.routes.map((r) => [r.path, r.h1]));
 const GENERIC = /^\/(|services|locations|industries|faq|about|contact|thank-you|privacy-policy|terms)$/;
-const contextualWaLink = (path) => {
-  const h1 = H1_BY_PATH[path];
+const contextualWaLink = (path, h1) => {
   if (!h1 || GENERIC.test(path)) return whatsappLink;
   const topic = h1.split(/ — | – /)[0].trim();
   if (path.startsWith('/blog/')) return waLink(`Hi Orizova Digital, I read your guide "${topic}" and have a question about my business.`);
@@ -31,7 +29,14 @@ const SEEN_KEY = 'orz-greet-closed';
 const FloatingButtons = () => {
   const [greet, setGreet] = useState(false);
   const { pathname } = useLocation();
-  const chatLink = contextualWaLink(pathname.replace(/(.)\/$/, '$1'));
+  const path = pathname.replace(/(.)\/$/, '$1');
+  const [meta, setMeta] = useState(() => ({ path, h1: (peekRouteMeta(path) || {}).h1 }));
+  useEffect(() => {
+    let live = true;
+    loadRouteMeta(path).then((group) => { if (live) setMeta({ path, h1: (group[path] || {}).h1 }); });
+    return () => { live = false; };
+  }, [path]);
+  const chatLink = contextualWaLink(path, meta.path === path ? meta.h1 : (peekRouteMeta(path) || {}).h1);
 
   useEffect(() => {
     let closed = false;

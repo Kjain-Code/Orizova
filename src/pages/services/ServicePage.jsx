@@ -6,7 +6,8 @@ import { FiCheckCircle } from 'react-icons/fi';
 import PageBanner, { splitHeading } from '../../components/common/PageBanner';
 import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
-import Seo, { routesByPath } from '../../components/seo/Seo';
+import Seo from '../../components/seo/Seo';
+import { readRouteMeta } from '../../data/site/routeMeta';
 import {
   Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, hasPricing,
 } from '../../components/content/ContentBlocks';
@@ -27,7 +28,7 @@ const ServicePage = () => {
   }
 
   const path = `/services/${service.slug}`;
-  const route = routesByPath[path] || {};
+  const route = readRouteMeta(path) || {};
   const [h1Main, h1Place] = splitHeading(route.h1 || service.title, / (?=in [A-Z]|— )/);
   const faqs = collectFaqs(page.blocks);
   // Related: a pillar lists its specialised pages first; a sub-service lists its

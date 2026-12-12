@@ -1,6 +1,6 @@
 import React from 'react';
 import { FiZap } from 'react-icons/fi';
-import { routesByPath } from '../seo/Seo';
+import { readRouteMeta } from '../../data/site/routeMeta';
 import Inline from './Inline';
 
 /* ---------- AEO / GEO: answer-first summary ---------- */
@@ -27,7 +27,7 @@ const formatDay = (iso) => {
 const QuickAnswer = ({ answers, path, label = 'In short', className = '' }) => {
   const item = answers && answers[path];
   if (!item) return null;
-  const updated = (routesByPath[path] || {}).lastmod;
+  const updated = (readRouteMeta(path) || {}).lastmod;
   return (
     <section className={`qa ${className}`} aria-label={label}>
       <div className="qa-side">

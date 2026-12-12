@@ -6,6 +6,7 @@ import { AnimatePresence, LazyMotion } from 'framer-motion';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import FloatingButtons from './components/layout/FloatingButtons';
+import { loadRouteMeta } from './data/site/routeMeta';
 import ScrollToTop from './components/layout/ScrollToTop';
 import ScrollProgress from './components/layout/ScrollProgress';
 import ScrollReveal from './components/layout/ScrollReveal';
@@ -149,6 +150,7 @@ const prefetchPage = (name) => {
 const prefetchPath = (pathname) => {
   const hit = ROUTE_LOADERS.find(([re]) => re.test(pathname));
   if (hit) prefetchPage(hit[1]);
+  loadRouteMeta(pathname.replace(/(.)\/$/, '$1'));
 };
 
 const LinkPrefetcher = () => {
