@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { m } from 'framer-motion';
 import {
-  FiArrowRight, FiPhoneOff, FiMapPin, FiTrendingDown, FiMessageSquare, FiInstagram, FiUsers, FiStar,
+  FiArrowRight, FiPhoneOff, FiMapPin, FiTrendingDown, FiMessageSquare, FiInstagram, FiBarChart2, FiStar,
 } from 'react-icons/fi';
 import { reviews, clientNames, googleRating } from '../../data/site/reviews';
 import { tone, toneStyle } from '../../utils/tone';
@@ -17,12 +17,12 @@ const fadeUp = {
 
 /* ---------- Problems we fix (pain point → fix → service) ---------- */
 const problems = [
-  { Icon: FiPhoneOff, color: '#E11D48', pain: 'People visit my website, but nobody calls.', fix: 'We rebuild key pages around one clear action — call, WhatsApp or book — with proof, speed and mobile-first design.', to: '/services/website-development', label: 'Website development' },
-  { Icon: FiMapPin, color: '#C2650C', pain: 'Competitors show up on Google Maps. I don’t.', fix: 'We optimise your Google Business Profile, build genuine reviews and fix your business details across the web.', to: '/services/local-seo', label: 'Local SEO' },
-  { Icon: FiTrendingDown, color: '#7C3AED', pain: 'Ads spend money, but the leads are junk.', fix: 'We tighten targeting, forms and offers, track every enquiry and move budget to what brings real customers.', to: '/services/meta-ads', label: 'Meta & Google Ads' },
-  { Icon: FiMessageSquare, color: '#0EA5E9', pain: 'ChatGPT and Google’s AI recommend others.', fix: 'We make your business easy for AI answers to understand and trust — answer-first pages, schema, reviews and mentions.', to: '/services/ai-search-optimization', label: 'AI search optimization' },
-  { Icon: FiInstagram, color: '#DB2777', pain: 'We post on Instagram, but it brings no enquiries.', fix: 'We plan content around what buyers ask, edit reels that hold attention and add a clear next step to every post.', to: '/services/social-media-marketing', label: 'Social media & video' },
-  { Icon: FiUsers, color: '#16A34A', pain: 'Three vendors, and nobody owns the results.', fix: 'One team plans your website, SEO, ads and content together — with one report and one person to call.', to: '/services/digital-marketing', label: 'Digital marketing' },
+  { Icon: FiPhoneOff, color: '#E11D48', pain: 'People visit my website, but nobody calls.', fix: 'We rebuild key pages around one clear action — call, WhatsApp or book — fast and mobile-first.', to: '/services/website-development', label: 'Website development' },
+  { Icon: FiMapPin, color: '#C2650C', pain: 'Competitors show up on Google Maps. I don’t.', fix: 'We complete your Google Business Profile and fix your business details across the web.', to: '/services/local-seo', label: 'Local SEO' },
+  { Icon: FiTrendingDown, color: '#7C3AED', pain: 'Ads spend money, but the enquiries are junk.', fix: 'We tighten targeting and forms, track every enquiry and move budget to what brings real customers.', to: '/services/meta-ads', label: 'Meta & Google Ads' },
+  { Icon: FiMessageSquare, color: '#0EA5E9', pain: 'ChatGPT and Google’s AI recommend others.', fix: 'Answer-first pages, schema and consistent details make your business easy for AI answers to quote.', to: '/services/ai-search-optimization', label: 'AI search optimization' },
+  { Icon: FiInstagram, color: '#DB2777', pain: 'We post on Instagram, but it brings no enquiries.', fix: 'Content around what buyers ask, reels that hold attention and a clear next step on every post.', to: '/services/social-media-marketing', label: 'Social media & video' },
+  { Icon: FiBarChart2, color: '#16A34A', pain: 'I don’t know which marketing is actually working.', fix: 'We track calls, WhatsApp clicks and forms by channel and send a plain monthly report.', to: '/services/digital-marketing', label: 'Digital marketing' },
 ];
 
 export const ProblemsWeFix = () => (
@@ -31,7 +31,7 @@ export const ProblemsWeFix = () => (
       <m.div className="text-center" {...fadeUp}>
         <span className="section-tag">Sound Familiar?</span>
         <h2 className="section-title">Problems We Fix for <span>Growing Businesses</span></h2>
-        <p className="section-subtitle">If any of these sound like you, we can help — and we will tell you honestly if we can’t.</p>
+        <p className="section-subtitle">If one of these sounds like you, we can help — and we’ll tell you honestly if we can’t.</p>
       </m.div>
       <div className="tr-problems-grid">
         {problems.map(({ Icon, color, pain, fix, to, label }, i) => (

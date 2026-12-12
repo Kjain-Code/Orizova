@@ -155,10 +155,10 @@ const StepIcon = ({ n }) => {
 };
 
 const steps = [
-  { title: 'Free consultation', desc: 'A short call or WhatsApp chat to understand your business, customers and goals.' },
+  { title: 'Free audit', desc: 'Ask for a free audit — we reply on WhatsApp within 24 working hours, then review your website and Google listing and send the top fixes.' },
   { title: 'Plan & fixed quote', desc: 'A written plan with scope, timeline and a fixed price — agreed before work starts.' },
   { title: 'Build & launch', desc: 'Website, campaigns and tracking set up, reviewed with you and launched.' },
-  { title: 'Grow & report', desc: 'Monthly improvements and a clear report on calls, leads and cost per enquiry.' },
+  { title: 'Grow & report', desc: 'Monthly improvements and a plain report on calls, WhatsApp chats and form enquiries.' },
 ];
 
 export const HowWeWork = () => (

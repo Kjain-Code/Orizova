@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
-  FiMenu, FiX, FiPhone, FiChevronDown, FiArrowRight, FiMonitor, FiSmartphone, FiTrendingUp,
+  FiMenu, FiX, FiChevronDown, FiArrowRight, FiMonitor, FiSmartphone, FiTrendingUp,
   FiPenTool, FiSearch, FiShoppingCart, FiInstagram, FiFacebook, FiLinkedin, FiTarget, FiMousePointer, FiMapPin, FiVideo, FiCpu, FiFilm,
 } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
-import CONTACT, { whatsappLink } from '../../data/site/contact';
+import { whatsappLink } from '../../data/site/contact';
 import services, { allServices } from '../../data/services/services';
 import { industriesIndex, focusIndustries } from '../../data/site/siteIndex';
 import { tone, toneStyle } from '../../utils/tone';
@@ -14,6 +14,18 @@ import logo from '../../assets/logo.webp';
 
 // Specialised sub-pages (e.g. AI UGC videos) listed under their main service.
 const childrenOf = (slug) => allServices.filter((s) => s.parent === slug);
+// Chips under the "Build" services, so every Build item has them (not just
+// one). A chip links to its own page only when that page exists; otherwise
+// it links to the parent service page.
+const BUILD_CHIPS = {
+  'website-development': [['Business Websites', 'website-development'], ['Landing Pages', 'website-development'], ['Clinic Websites', 'clinic-website-development']],
+  'ecommerce-solutions': [['Shopify', 'ecommerce-solutions'], ['WooCommerce', 'ecommerce-solutions']],
+  'app-development': [['Android & iOS', 'app-development']],
+};
+const pageExists = (slug) => allServices.some((s) => s.slug === slug);
+const chipsOf = (slug) => (BUILD_CHIPS[slug]
+  ? BUILD_CHIPS[slug].map(([label, to]) => ({ label, slug: pageExists(to) ? to : slug }))
+  : childrenOf(slug).map((c) => ({ label: c.title.replace(/^AI /, ''), slug: c.slug })));
 
 const ICONS = {
   FiMonitor, FiSmartphone, FiTrendingUp, FiPenTool, FiSearch, FiShoppingCart,
@@ -30,6 +42,7 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
   const [mobileSvcOpen, setMobileSvcOpen] = useState(false);
+  const [mobileIndOpen, setMobileIndOpen] = useState(false);
   const closeTimer = React.useRef(null);
   const { pathname } = useLocation();
 
@@ -100,11 +113,11 @@ const Navbar = () => {
                                   <small>{x.shortDesc}</small>
                                 </span>
                               </Link>
-                              {childrenOf(x.slug).length > 0 && (
+                              {chipsOf(x.slug).length > 0 && (
                                 <div className="mega-kids">
-                                  {childrenOf(x.slug).map((c) => (
-                                    <Link key={c.slug} to={`/services/${c.slug}`} className="mega-kid" onClick={() => setMegaOpen(false)}>
-                                      {c.title.replace(/^AI /, '')}
+                                  {chipsOf(x.slug).map((c) => (
+                                    <Link key={c.label} to={`/services/${c.slug}`} className="mega-kid" onClick={() => setMegaOpen(false)}>
+                                      {c.label}
                                     </Link>
                                   ))}
                                 </div>
@@ -150,10 +163,6 @@ const Navbar = () => {
         </ul>
 
         <div className="navbar-actions">
-          <a href={`tel:${CONTACT.phoneTel}`} className="navbar-cta" aria-label={`Call us on ${CONTACT.phoneDisplay}`}>
-            <FiPhone size={16} aria-hidden="true" />
-            <span className="navbar-cta-txt">Call Us</span>
-          </a>
           <Link to="/contact#audit" className="navbar-audit" data-cta="navbar_audit">
             Get Free Audit
           </Link>
@@ -195,6 +204,20 @@ const Navbar = () => {
               </div>
             </div>
           </div>
+        ) : link.name === 'Industries' ? (
+          <div key="ind" className={`mobile-group ${mobileIndOpen ? 'open' : ''}`}>
+            <button type="button" className="mobile-link mobile-group-btn" aria-expanded={mobileIndOpen} onClick={() => setMobileIndOpen(!mobileIndOpen)}>
+              Industries <FiChevronDown aria-hidden="true" />
+            </button>
+            <div className="mobile-sub">
+              <div>
+                {focusIndustries.map((i) => (
+                  <Link key={i.slug} to={`/industries/${i.slug}`} className="mobile-sub-link" onClick={() => setMenuOpen(false)}>{i.label}</Link>
+                ))}
+                <Link to="/industries" className="mobile-sub-link mobile-sub-all" onClick={() => setMenuOpen(false)}>All {industriesIndex.length} industries</Link>
+              </div>
+            </div>
+          </div>
         ) : (
           <NavLink
             key={link.name}
@@ -209,9 +232,6 @@ const Navbar = () => {
         <Link to="/contact#audit" className="mobile-cta mobile-cta--audit" onClick={() => setMenuOpen(false)} data-cta="navbar_audit">
           Get Free Audit <FiArrowRight size={16} aria-hidden="true" />
         </Link>
-        <a href={`tel:${CONTACT.phoneTel}`} className="mobile-cta">
-          <FiPhone size={16} /> {CONTACT.phoneDisplay}
-        </a>
       </div>
     </nav>
   );

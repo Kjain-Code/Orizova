@@ -1,13 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { FiArrowRight, FiPlay } from 'react-icons/fi';
+import { preload } from 'react-dom';
+import { FiArrowRight, FiPlay, FiCheckCircle, FiTrendingUp } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
 import './Hero.css';
-import services from '../../data/services/services';
-import { industriesIndex } from '../../data/site/siteIndex';
 import { waLink, AUDIT_MESSAGE } from '../../data/site/contact';
 import projects from '../../data/work/projects';
 import creativeWork from '../../data/work/creativeWork';
+import { heroProof } from './HomeResults';
 import morphicSm from '../../assets/portfolio/small/morphic-spaces-720.webp';
 import fpsSm from '../../assets/portfolio/small/fps-subtitle-720.webp';
 import ganeshSm from '../../assets/portfolio/small/ganesh-creation-720.webp';
@@ -16,13 +16,8 @@ import ganeshSm from '../../assets/portfolio/small/ganesh-creation-720.webp';
    and SEO heading). Right: a "showreel" — one large browser that cycles
    through real client websites (tabs with a progress bar, click to switch,
    pauses on hover), a phone playing a real reel, and the site's real Google
-   PageSpeed scores when a tested site is on screen. No counters. */
-
-const stats = [
-  { value: `${services.length}+`, label: 'Services under one roof' },
-  { value: `${industriesIndex.length}+`, label: 'Industries we plan for' },
-  { value: 'Free', label: 'Website & Google audit' },
-];
+   PageSpeed scores when a tested site is on screen. Under the buttons: one
+   line of real proof from data/work/caseStudies.js (no typed numbers). */
 
 const bySlug = Object.fromEntries(projects.map((p) => [p.slug, p]));
 // Showreel slides: real client websites. `focus` = which part of the
@@ -103,7 +98,13 @@ const useHeroMotion = () => {
 
 const SCORE_LABELS = [['performance', 'Performance'], ['accessibility', 'Accessibility'], ['bestPractices', 'Best practices'], ['seo', 'SEO']];
 
+const HERO_SIZES = '(max-width: 600px) 92vw, (max-width: 1100px) 680px, 640px';
+const srcSetOf = (s) => (s.small ? `${s.small} 720w, ${s.project.image} ${s.w || 1000}w` : undefined);
+
 const Showreel = () => {
+  // First screenshot = likely LCP on desktop: preload it in the pre-rendered
+  // <head> (React 19 hoists this link) with high priority.
+  if (SHOWREEL[0]) preload(SHOWREEL[0].project.image, { as: 'image', imageSrcSet: srcSetOf(SHOWREEL[0]), imageSizes: HERO_SIZES, fetchPriority: 'high' });
   const [i, setI] = useState(0);
   const [paused, setPaused] = useState(false);
   const [auto, setAuto] = useState(false);
@@ -153,15 +154,15 @@ const Showreel = () => {
               aria-hidden={k !== i} tabIndex={k === i ? 0 : -1}
               aria-label={`${s.project.title} — website case study`}
             >
-              {(k === 0 || warm) && <img src={s.project.image} srcSet={s.small ? `${s.small} 720w, ${s.project.image} ${s.w || 1000}w` : undefined} sizes="(max-width: 600px) 92vw, (max-width: 1100px) 680px, 640px" alt="" width="1000" height="423" loading={k === 0 ? 'eager' : 'lazy'} decoding="async" style={{ objectPosition: s.focus }} />}
+              {(k === 0 || warm) && <img src={s.project.image} srcSet={srcSetOf(s)} sizes={HERO_SIZES} alt="" width="1000" height="423" loading={k === 0 ? 'eager' : 'lazy'} fetchPriority={k === 0 ? 'high' : undefined} decoding="async" style={{ objectPosition: s.focus }} />}
             </Link>
           ))}
         </div>
       </div>
 
       {sc && (
-        <div className="hm-speed" key={`sp-${cur.slug}`} aria-label={`Google PageSpeed scores for ${host(cur)} on mobile`}>
-          <strong>Google PageSpeed <small>· mobile</small></strong>
+        <div className="hm-speed" key={`sp-${cur.slug}`} aria-label={`Google PageSpeed mobile scores of ${host(cur)}, a client website we built`}>
+          <strong>Client site we built <small>· Google PageSpeed, mobile</small></strong>
           <span className="hm-speed-rings">
             {SCORE_LABELS.map(([k, label], n) => (
               <span key={k} className="hm-ring" style={{ '--v': sc[k], '--i': n }}>
@@ -228,11 +229,20 @@ const Hero = () => {
           </a>
         </div>
 
-        <dl className="hm-stats">
-          {stats.map((s) => (
-            <div key={s.label}><dt>{s.label}</dt><dd>{s.value}</dd></div>
-          ))}
-        </dl>
+        <ul className="hm-proof">
+          {heroProof && (
+            <li>
+              <Link to="/case-studies" className="hm-proof-link" data-cta="home_hero_proof">
+                <span className="hm-proof-ico" aria-hidden="true"><FiTrendingUp /></span>
+                <span><strong>{heroProof.text}</strong> <small>({heroProof.note}) · see case study</small></span>
+              </Link>
+            </li>
+          )}
+          <li className="hm-proof-plain">
+            <span className="hm-proof-ico hm-proof-ico--ok" aria-hidden="true"><FiCheckCircle /></span>
+            <span>Free audit — we reply on WhatsApp within 24 working hours</span>
+          </li>
+        </ul>
       </div>
 
       <div className="hm-stage">

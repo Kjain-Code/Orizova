@@ -177,7 +177,7 @@ const postsF = [
         tip: {
           tone: 'example',
           title: 'Worked example (example numbers only)',
-          text: 'A clinic wants 15 new patients a month. Roughly 1 in 8 leads books, so it needs about 120 leads. If a test shows a cost per lead of around ₹150, the ad budget is about 120 × ₹150 = ₹18,000 a month plus GST. Your city, offer and creative will give different numbers — use the method, not these figures.',
+          text: 'A coaching institute wants 15 new admissions a month. Roughly 1 in 8 leads enrols, so it needs about 120 leads. If a test shows a cost per lead of around ₹150, the ad budget is about 120 × ₹150 = ₹18,000 a month plus GST. Your city, offer and creative will give different numbers — use the method, not these figures.',
         },
       },
       {
@@ -208,7 +208,7 @@ const postsF = [
       {
         h2: 'Want Meta ads that bring real customers?',
         paras: [
-          'Orizova Digital runs [Meta Ads](/services/meta-ads) for clinics, real estate, education, local services and brands across India — with lead-quality filters, tracking, creatives (including [AI video ads](/services/ai-ugc-videos)) and plain monthly reports. The ad account stays in your name. [Talk to us](/contact) for a free review of your current ads or a launch plan.',
+          'Orizova Digital runs [Meta Ads](/services/meta-ads) for real estate, education, local services and brands across India — with lead-quality filters, tracking, creatives (including [AI video ads](/services/ai-ugc-videos)) and plain monthly reports. The ad account stays in your name. [Talk to us](/contact) for a free review of your current ads or a launch plan.',
         ],
       },
     ],

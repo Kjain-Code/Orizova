@@ -520,7 +520,7 @@ const cityServices = [
         tag: 'Examples',
         h2: 'What this looks like for Delhi businesses',
         items: [
-          { title: 'Dental clinic in Dwarka', desc: 'Treatment pages, before-visit FAQs, review routine and Business Profile posts.', to: '/industries/clinics' },
+          { title: 'Dental clinic in Dwarka', desc: 'Treatment information pages, before-visit FAQs and an accurate Business Profile.', to: '/industries/clinics' },
           { title: 'Cafe in Hauz Khas', desc: 'Menu and events pages, photo-rich profile, reviews and Instagram links.', to: '/industries/restaurants-cafes' },
           { title: 'CA firm in Nehru Place', desc: 'Service pages for GST, audit and tax filing, plus helpful articles.', to: '/industries/finance-loan-agents' },
         ],

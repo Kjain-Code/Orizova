@@ -1,0 +1,97 @@
+/* One CTA system for the whole site (loaded last in src/index.js).
+   Primary  = orange "Get Free Audit" (or "Get Free Idea & Quote" on AI video
+              pages): warm gradient, deep-purple text (contrast ≥ 5:1).
+   Secondary = WhatsApp outline: white, green border, green icon.
+   Every other button keeps its own style. */
+:root {
+  --cta-orange: #E07B0A;
+  --cta-grad: linear-gradient(135deg, #F5A623 0%, #E07B0A 100%);
+  --cta-text: #2A0A4A;
+  --cta-shadow: 0 8px 20px rgba(224, 123, 10, .28);
+  --cta-shadow-hover: 0 12px 28px rgba(224, 123, 10, .38);
+}
+
+.hm-btn--primary,
+.pb-btn--primary,
+.cta-buttons .btn-primary[data-cta="cta_buttons_audit"],
+.navbar-audit,
+.mobile-cta--audit,
+.cta-band .btn-gold,
+.audit-box-btn:not(.audit-box-btn--ghost),
+.audit-form .submit-btn {
+  background: var(--cta-grad);
+  color: var(--cta-text);
+  font-weight: 800;
+  border: 0;
+  box-shadow: var(--cta-shadow);
+  min-height: 48px;
+}
+.hm-btn--primary:hover,
+.pb-btn--primary:hover,
+.cta-buttons .btn-primary[data-cta="cta_buttons_audit"]:hover,
+.navbar-audit:hover,
+.mobile-cta--audit:hover,
+.cta-band .btn-gold:hover,
+.audit-box-btn:not(.audit-box-btn--ghost):hover,
+.audit-form .submit-btn:hover {
+  background: var(--cta-grad);
+  color: var(--cta-text);
+  box-shadow: var(--cta-shadow-hover);
+  filter: saturate(1.08) brightness(.98);
+  transform: translateY(-2px);
+}
+.audit-form .submit-btn:disabled { opacity: .7; transform: none; }
+.navbar-audit { min-height: 44px; }
+
+/* Secondary: WhatsApp outline */
+.hm-btn--ghost,
+.pb-btn--ghost,
+.cta-buttons .btn-outline[data-cta="cta_band"] {
+  background: #fff;
+  color: var(--ink);
+  border: 2px solid #25D366;
+  min-height: 48px;
+}
+.hm-btn--ghost svg,
+.pb-btn--ghost svg,
+.cta-buttons .btn-outline[data-cta="cta_band"] svg { color: #16A34A; }
+.hm-btn--ghost:hover,
+.pb-btn--ghost:hover,
+.cta-buttons .btn-outline[data-cta="cta_band"]:hover {
+  background: #F0FBF4;
+  color: var(--ink);
+  border-color: #16A34A;
+}
+
+/* ---------- Home page rhythm ----------
+   One vertical padding for every home section, and alternating backgrounds
+   so two sections of the same colour never sit together (that is what made
+   the big empty gaps). */
+:root { --section-y: 96px; }
+@media (max-width: 768px) { :root { --section-y: 64px; } }
+.home-page > section:not(.hm-hero):not(.cta-band) { padding-top: var(--section-y); padding-bottom: var(--section-y); }
+.home-page > .hr-results { background: var(--paper); }
+.home-page > .tr-problems { background: var(--lilac); }
+.home-page > .services-section { background: var(--cream); }
+.home-page > .hi-section { background: var(--paper); }
+.home-page > .hs-process { background: var(--lilac); }
+.home-page > .whyus-section { background: var(--paper); }
+.home-page > .projects-section { background: var(--lilac); }
+.home-page > .home-faq-section { background: var(--paper); }
+.home-page > .areas-section--cream { background: var(--cream); }
+.home-page > .home-audit { background: var(--paper); }
+
+/* ---------- Tap targets (44px minimum on phones) ---------- */
+.pb-proof-link, .csx-service { min-height: 44px; }
+.footer-socials a { width: 44px; height: 44px; }
+@media (max-width: 768px) {
+  .footer-links ul li a,
+  .footer-legal a { min-height: 44px; }
+  .footer-areas-list { line-height: 1.6; }
+  .footer-areas-list a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+}
+/* "Get Free Audit" pill inside the purple services card */
+.svc-card--cta .svc-link { background: var(--cta-grad); color: var(--cta-text); font-weight: 800; min-height: 44px; }
+/* City chips in the side card (industry / service / city pages) */
+.content-section ul.loc-areas li:has(> a) { padding: 0; }
+.content-section ul.loc-areas li > a:only-child { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; margin: 0; }

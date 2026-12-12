@@ -100,11 +100,17 @@
 .hm-btn--ghost svg { color: #16A34A; font-size: 18px; }
 .hm-btn--ghost:hover { border-color: var(--primary); transform: translateY(-2px); }
 
-.hm-stats { display: flex; gap: 0; margin: 0; padding-top: 24px; border-top: 1px solid #E8DEF5; max-width: 560px; }
-.hm-stats div { flex: 1; display: flex; flex-direction: column-reverse; gap: 4px; padding-right: 16px; }
-.hm-stats div + div { padding-left: 20px; border-left: 1px solid #E8DEF5; }
-.hm-stats dd { margin: 0; font-family: 'Bricolage Grotesque', 'Bricolage Fallback', 'Bricolage Fallback R', sans-serif; font-size: 1.7rem; font-weight: 800; color: var(--primary); line-height: 1; }
-.hm-stats dt { font-size: 13px; color: var(--text-light); }
+/* Real proof under the buttons (numbers from data/work/caseStudies.js). */
+.hm-proof { list-style: none; margin: 0; padding: 22px 0 0; border-top: 1px solid #E8DEF5; max-width: 560px; display: grid; gap: 10px; }
+.hm-proof li { margin: 0; }
+.hm-proof-link, .hm-proof-plain { display: flex; align-items: flex-start; gap: 12px; font-size: 14.5px; line-height: 1.45; color: var(--text); }
+.hm-proof-link { min-height: 44px; align-items: center; padding: 8px 12px 8px 8px; margin-left: -8px; border-radius: 14px; transition: background .2s ease; }
+.hm-proof-link:hover { background: rgba(255, 255, 255, .7); }
+.hm-proof-link strong { color: var(--ink); font-weight: 700; }
+.hm-proof-link small { font-size: 13px; color: var(--text-light); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #D7C9EC; }
+.hm-proof-plain { align-items: center; padding-left: 0; }
+.hm-proof-ico { flex: none; width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; background: #FDF1E2; color: var(--gold-text, #A85507); font-size: 17px; }
+.hm-proof-ico--ok { background: #E8F7EE; color: #15803D; }
 
 /* ---- stage: showreel of real websites + phone ---- */
 .hm-stage {
@@ -231,9 +237,7 @@
   .hm-title { font-size: clamp(2.3rem, 10vw, 2.9rem); }
   .hm-desc { font-size: 1rem; }
   .hm-actions .hm-btn { flex: 1 1 100%; justify-content: center; }
-  .hm-stats dd { font-size: 1.35rem; }
-  .hm-stats dt { font-size: 12px; }
-  .hm-stats div + div { padding-left: 12px; }
+  .hm-proof-link, .hm-proof-plain { font-size: 14px; }
   .hm-stage { padding-bottom: 0; }
   .hm-reel { margin-right: 0; }
   .hm-speed { display: none; }

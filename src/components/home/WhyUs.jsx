@@ -1,17 +1,19 @@
 import React from 'react';
 import { m } from 'framer-motion';
-import { FiZap, FiTarget, FiUsers, FiBarChart2, FiShield, FiClock } from 'react-icons/fi';
+import { FiFileText, FiTarget, FiKey, FiBarChart2, FiShield, FiZap } from 'react-icons/fi';
 import { SquiggleUnderline } from '../common/Doodles';
 import { tone, toneStyle } from '../../utils/tone';
 import './WhyUs.css';
 
+/* One "why us" section on the home page (it replaces the old "growth
+   partner", "measured, not guessed" and "why choose us" blocks). Max 6 cards. */
 const reasons = [
-  { icon: FiZap, title: 'Fixed, Written Quotes', desc: 'Scope, timeline and price are agreed in writing before any work starts.', color: '#D97706' },
-  { icon: FiTarget, title: 'Built to Be Measured', desc: 'Calls, WhatsApp clicks and form enquiries are tracked, so you can see what works.', color: '#4C0E82' },
-  { icon: FiUsers, title: 'You Own Everything', desc: 'Domain, website, ad accounts, pages and data stay in your name — always.', color: '#8B5CF6' },
-  { icon: FiBarChart2, title: 'SEO From Day One', desc: 'Every site ships with clean code, fast pages, schema and Search Console set up.', color: '#4C0E82' },
-  { icon: FiShield, title: 'Honest Marketing', desc: 'No fake reviews, spam links or promises of guaranteed rankings.', color: '#C2650C' },
-  { icon: FiClock, title: 'Responsive Support', desc: 'Reach us on WhatsApp, phone or email — and get clear answers, not runarounds.', color: '#8B5CF6' },
+  { icon: FiFileText, title: 'Fixed, Written Quotes', desc: 'Scope, timeline and price are agreed in writing before any work starts — no surprises.', color: '#D97706' },
+  { icon: FiTarget, title: 'Every Enquiry Tracked', desc: 'Calls, WhatsApp clicks and forms are tracked with GA4, Search Console and the Meta Pixel from day one.', color: '#4C0E82' },
+  { icon: FiBarChart2, title: 'Plain Monthly Reports', desc: 'What we did, enquiries from each channel and what we will change next — budgets move to what works.', color: '#16A34A' },
+  { icon: FiKey, title: 'You Own Everything', desc: 'Domain, website, ad accounts, Google profile and data stay in your name — always.', color: '#8B5CF6' },
+  { icon: FiZap, title: 'Fast, SEO-Ready Sites', desc: 'Every site ships mobile-first with clean code, schema and Search Console set up.', color: '#C2650C' },
+  { icon: FiShield, title: 'Honest Marketing', desc: 'No fake reviews, spam links or promises of guaranteed rankings — and we say so if we can’t help.', color: '#E11D48' },
 ];
 
 const WhyUs = () => {
@@ -30,7 +32,7 @@ const WhyUs = () => {
             The <span>Orizova Advantage<SquiggleUnderline className="title-squiggle" /></span>
           </h2>
           <p className="section-subtitle">
-            Websites, SEO and ads under one roof — with clear quotes, honest reporting and quick replies.
+            Clear quotes, tracked enquiries, honest reporting and quick replies on WhatsApp.
           </p>
         </m.div>
 

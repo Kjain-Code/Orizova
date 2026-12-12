@@ -1,18 +1,21 @@
 import React from 'react';
 import Seo from '../../components/seo/Seo';
 import Hero from '../../components/home/Hero';
+import HomeResults from '../../components/home/HomeResults';
 import Services from '../../components/home/Services';
 import WhyUs from '../../components/home/WhyUs';
 import FeaturedWork from '../../components/home/FeaturedWork';
-import AreasServed, { homeFaqs } from '../../components/home/AreasServed';
+import HomeFaq, { homeFaqs } from '../../components/home/AreasServed';
 import CtaBand from '../../components/common/CtaBand';
-import { IndustriesStrip, LatestPosts, WhoWeHelp } from '../../components/home/HomeExtras';
-import { IntroSplit, HowWeWork, AtAGlance, TrackingSplit } from '../../components/home/HomeSections';
-import { ProblemsWeFix, ToolsStrip, Reviews } from '../../components/home/TrustSections';
-import GoalPicker from '../../components/common/GoalPicker';
+import { HomeIndustries, LatestPosts } from '../../components/home/HomeExtras';
+import { HowWeWork } from '../../components/home/HomeSections';
+import { ProblemsWeFix } from '../../components/home/TrustSections';
 import PageTransition from '../../components/layout/PageTransition';
 import AuditForm from '../../components/common/AuditForm';
 
+/* Home page, conversion-first: proof → problems → services → industries →
+   process → why us → work → FAQ → guides → audit form → closing CTA.
+   Cities are linked from the footer and /locations; the blog from the nav. */
 const Home = () => {
   return (
     <PageTransition>
@@ -29,21 +32,16 @@ const Home = () => {
         }]}
       />
 
+      <div className="home-page">
       <Hero />
-      <WhoWeHelp />
-      <IntroSplit />
+      <HomeResults />
       <ProblemsWeFix />
       <Services />
-      <GoalPicker />
+      <HomeIndustries />
       <HowWeWork />
-      <AtAGlance />
-      <IndustriesStrip />
-      <TrackingSplit />
       <WhyUs />
       <FeaturedWork />
-      <Reviews />
-      <ToolsStrip />
-      <AreasServed />
+      <HomeFaq />
       <LatestPosts />
       <section className="home-audit">
         <div className="container">
@@ -52,8 +50,9 @@ const Home = () => {
       </section>
       <CtaBand to="/#audit"
         title="Ready for More Enquiries?"
-        subtitle="Tell us what you sell and where. We'll show you where your customers are searching — on Google, Maps, AI answers and social — and how to reach them."
+        subtitle="Get a free audit of your website and Google listing — we reply on WhatsApp within 24 working hours."
       />
+      </div>
     </PageTransition>
   );
 };

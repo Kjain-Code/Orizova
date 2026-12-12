@@ -15,9 +15,9 @@ export const industryGroups = [
 ];
 
 export const industriesIndex = [
-  { slug: 'clinics', group: 'Healthcare', featured: true, name: 'Doctors & Clinics', short: 'NMC-compliant websites, Google Maps visibility and careful ads for doctors, dentists, dermatologists, physiotherapists and diagnostic centres.' },
-  { slug: 'dental-clinics', group: 'Healthcare', featured: true, name: 'Dental Clinics', short: 'Treatment pages, Google Maps ranking, genuine reviews and Google Ads for implants, aligners, root canals and family dentistry.' },
-  { slug: 'skin-hair-clinics', group: 'Healthcare', name: 'Skin, Hair & Aesthetic Clinics', short: 'Compliant marketing for dermatology, hair transplant, laser and aesthetic clinics — treatment pages, consultations and qualified leads.' },
+  { slug: 'clinics', group: 'Healthcare', featured: true, name: 'Doctors & Clinics', short: 'NMC-compliant websites, accurate Google Maps listings and factual announcement ads for clinics, small hospitals and diagnostic centres.' },
+  { slug: 'dental-clinics', group: 'Healthcare', featured: true, name: 'Dental Clinics', short: 'Factual websites, accurate Google Maps listings, treatment information and announcement ads for dental clinics.' },
+  { slug: 'skin-hair-clinics', group: 'Healthcare', name: 'Skin, Hair & Aesthetic Clinics', short: 'Honest treatment pages, educational content and factual announcement ads for dermatology, hair and aesthetic clinics.' },
   { slug: 'real-estate', group: 'Property, design & home', featured: true, name: 'Real Estate', short: 'Project landing pages, Meta lead ads, Google search and WhatsApp follow-up for builders, brokers and channel partners.' },
   { slug: 'architects', group: 'Property, design & home', featured: true, name: 'Interior Designers & Architects', short: 'Portfolio-led websites, Instagram and local SEO for architects, interior designers and design-build studios.' },
   { slug: 'home-services', group: 'Property, design & home', name: 'Home Services', short: 'Leads for packers and movers, AC and appliance repair, pest control, cleaning, modular kitchens and other home services.' },
@@ -39,7 +39,7 @@ export const industriesIndex = [
 // The 5 focus industries (Noida / Delhi NCR landing pages). Order = display order
 // in the home "Who we help" strip, the /industries hub, the navbar and footer.
 export const focusIndustries = [
-  { slug: 'clinics', label: 'Doctors & Clinics', line: 'More patient calls and bookings — within NMC rules' },
+  { slug: 'clinics', label: 'Doctors & Clinics', line: 'Factual, NMC-compliant information patients can find' },
   { slug: 'real-estate', label: 'Real Estate', line: 'Site-visit leads for builders, brokers and channel partners' },
   { slug: 'education', label: 'Coaching & Education', line: 'Demo-class bookings and admission enquiries' },
   { slug: 'architects', label: 'Interior Designers & Architects', line: 'Portfolio websites and qualified project leads' },
