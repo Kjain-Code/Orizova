@@ -5,7 +5,7 @@ const CONTACT = {
   phoneDisplay: '+91 70608 24503',
   phoneTel: '+917060824503',
   whatsappNumber: '917060824503',
-  whatsappMessage: 'Hi Orizova Digital, I want to discuss a project',
+  whatsappMessage: 'Hi Orizova, I want a free audit for my business',
   email: 'orizovadigital@gmail.com',
   instagramUrl: 'https://www.instagram.com/orizova.digital/',
   linkedinUrl: 'https://www.linkedin.com/company/orizova',
@@ -32,6 +32,9 @@ CONTACT.sameAs = [...CONTACT.sameAs, CONTACT.xUrl, CONTACT.youtubeUrl].filter(Bo
 /** WhatsApp link with a pre-written message (used for service-, city- and
  *  goal-specific "talk to us" buttons so the chat starts with context). */
 export const waLink = (message) => `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(message || CONTACT.whatsappMessage)}`;
+
+/** Default "free audit" WhatsApp message (sticky button, Get Free Audit CTAs). */
+export const AUDIT_MESSAGE = CONTACT.whatsappMessage;
 
 export const whatsappLink = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(CONTACT.whatsappMessage)}`;
 

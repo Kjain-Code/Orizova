@@ -45,17 +45,17 @@ export const Breadcrumbs = ({ items }) => (
 
 /** `message` pre-fills the WhatsApp chat (e.g. "Hi, I need SEO for my clinic
  *  in Lucknow") so every page starts the conversation with context. */
-export const CtaButtons = ({ center = false, label = 'Get a free consultation', message }) => (
+export const CtaButtons = ({ center = false, label = 'Get Free Audit', message, auditTo = '/contact#audit' }) => (
   <div className={`cta-buttons ${center ? 'is-center' : ''}`}>
-    <a href={message ? waLink(message) : whatsappLink} target="_blank" rel="noopener noreferrer" className="btn-primary" data-cta="cta_band">
-      <FaWhatsapp aria-hidden="true" /> WhatsApp us
-    </a>
-    <a href={`tel:${CONTACT.phoneTel}`} className="btn-outline" data-cta="cta_band">
-      <FiPhone aria-hidden="true" /> Call {CONTACT.phoneDisplay}
-    </a>
-    <Link to="/contact" className="cta-text-link">
+    <Link to={auditTo} className="btn-primary" data-cta="cta_buttons_audit">
       {label} <FiArrowRight aria-hidden="true" />
     </Link>
+    <a href={message ? waLink(message) : whatsappLink} target="_blank" rel="noopener noreferrer" className="btn-outline" data-cta="cta_band">
+      <FaWhatsapp aria-hidden="true" /> WhatsApp us
+    </a>
+    <a href={`tel:${CONTACT.phoneTel}`} className="cta-text-link" data-cta="cta_band">
+      <FiPhone aria-hidden="true" /> Call {CONTACT.phoneDisplay}
+    </a>
   </div>
 );
 
@@ -90,7 +90,7 @@ const ArticleSteps = ({ steps }) => (
 
 /** Comparison table: { caption, head: [..], rows: [[..], ..], note } */
 const ArticleTable = ({ table }) => (
-  <figure className="cb-table">
+  <figure className={`cb-table${table.even ? ' cb-table--even' : ''}`}>
     {table.caption && <p className="cb-table-title" aria-hidden="true">{table.caption}</p>}
     <p className="cb-table-hint" aria-hidden="true">Swipe to see all columns →</p>
     <div className="cb-table-scroll" tabIndex={0} role="region" aria-label={table.caption || 'Comparison table'}>
@@ -375,6 +375,28 @@ export const VideoSamples = ({ tag = 'Our AI videos', h2 = 'AI videos we have ma
   );
 };
 
+/* ---------- industry landing-page blocks ---------- */
+
+/** Sample campaign ideas. Always labelled as examples, never as results.
+ *  { type: 'examples', tag, h2, intro, groups: [{ title, items: [..] }] } */
+export const Examples = ({ tag = 'Examples', h2, intro, groups }) => (
+  <div className="loc-block">
+    <SectionHead tag={tag} h2={h2} />
+    <p className="ex-note"><FiCompass aria-hidden="true" /> These are example ideas to show how we think — not results from past clients.</p>
+    {intro && <p className="loc-text cb-intro"><Inline text={intro} /></p>}
+    <div className="ex-grid">
+      {groups.map((g) => (
+        <div key={g.title} className="ex-card spot">
+          <h3>{g.title}</h3>
+          <ul>
+            {g.items.map((it) => <li key={it.slice(0, 40)}><FiCheck aria-hidden="true" /> <span><Inline text={it} /></span></li>)}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+);
+
 export const Blocks = ({ blocks }) =>
   blocks.map((b, i) => {
     const key = `${b.type}-${i}`;
@@ -387,6 +409,7 @@ export const Blocks = ({ blocks }) =>
       case 'links': return <LinkChips key={key} {...b} />;
       case 'work': return <RealWork key={key} {...b} />;
       case 'videos': return <VideoSamples key={key} {...b} />;
+      case 'examples': return <Examples key={key} {...b} />;
       case 'cta': return <div key={key} className="loc-block"><CtaButtons /></div>;
       default: return null;
     }

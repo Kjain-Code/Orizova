@@ -106,7 +106,7 @@ const LocationsPage = () => (
         </div>
       </div>
     </section>
-    <CtaBand title="Grow your business online — wherever you are" subtitle="Websites, SEO and ads for businesses across India." buttonText="Get Free Consultation" />
+    <CtaBand title="Grow your business online — wherever you are" subtitle="Websites, SEO and ads for businesses across India." />
   </PageTransition>
 );
 

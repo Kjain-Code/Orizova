@@ -76,8 +76,8 @@ const clinicWebsitePage = {
         tag: 'Compliance',
         h2: 'Built within medical advertising rules',
         paras: [
-          'Doctors in India can share factual information about their qualifications, services and timings online, but claims must not be misleading. The National Medical Commission’s professional conduct rules, the Drugs and Magic Remedies Act, consumer protection law and Google’s and Meta’s healthcare policies all apply.',
-          'So our clinic websites avoid guaranteed cures, misleading before-and-after photos, fake testimonials and “best doctor in the city” claims. Results are shown only with patient consent and honest context, and you approve every medical statement before it goes live. This protects your registration and your ad accounts — and patients trust a clinic that communicates responsibly.',
+          'Doctors in India can share factual information about their qualifications, services and timings online, but claims must not be misleading. The National Medical Commission’s Guidelines on Ethical Advertising and Public Communication (in force since 6 October 2026) cover websites, social media and messaging apps, alongside the Drugs and Magic Remedies Act, consumer protection law and Google’s and Meta’s healthcare policies.',
+          'So our clinic websites avoid guaranteed cures, before-and-after photos, promotional patient testimonials, fake or paid reviews and “best doctor in the city” claims, and you approve every medical statement before it goes live. This protects your registration and your ad accounts — and patients trust a clinic that communicates responsibly.',
         ],
       },
       {
@@ -109,7 +109,7 @@ const clinicWebsitePage = {
           ['Can patients book appointments on the website?', 'Yes. We can add an appointment request form that reaches the front desk on WhatsApp or email, a slot-based booking system, or a link to the clinic software you already use.'],
           ['Will my clinic website show up on Google?', 'Every page is set up for search with titles, medical schema and a sitemap, and submitted to Google Search Console. Ranking for competitive treatment searches takes time and usually needs ongoing local SEO and reviews.'],
           ['Can you make my website in Hindi?', 'Yes — Hindi, English or bilingual, so every patient can read it comfortably.'],
-          ['Can I show before-and-after photos?', 'Only where medical guidelines and platform policies allow it, with written patient consent and without misleading claims. Many clinics avoid them altogether.'],
+          ['Can I show before-and-after photos?', 'We don’t put before-and-after photos on clinic websites. The NMC advertising guidelines in force since 6 October 2026 restrict them, and so do Google’s and Meta’s healthcare policies. This is our working practice, not legal advice — check the official NMC notification for your case.'],
           ['Do you work with clinics outside Delhi NCR?', 'Yes. Orizova Digital builds clinic websites for doctors across India and works remotely over calls, WhatsApp and video meetings.'],
           ['Who owns the website and domain?', 'You do. The domain, hosting and website files are in the clinic’s or doctor’s name, and all logins are handed over.'],
         ],

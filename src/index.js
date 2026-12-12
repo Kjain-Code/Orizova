@@ -16,6 +16,7 @@ import './components/home/TrustSections.css';
 import './components/common/GoalPicker.css';
 import reportWebVitals from './reportWebVitals';
 import { installLeadTracking } from './utils/leadTracking';
+import { loadRouteMeta } from './data/site/routeMeta';
 // Styles for the code-split pages ship in the main stylesheet. The
 // pre-rendered HTML only links main.css, so when these lived in lazy chunks the
 // page first painted unstyled and then jumped (CLS ≈ 0.43 on desktop).
@@ -40,6 +41,8 @@ import './styles/utilities.css';
 // the live per-page tags itself — remove the static copies so there are no
 // duplicates when visitors navigate between pages.
 document.querySelectorAll('head [data-rh]').forEach((node) => node.remove());
+// Fetch this page's title/description file now, in parallel with the page chunk.
+loadRouteMeta(window.location.pathname.replace(/(.)\/$/, '$1'));
 
 // Keep the pre-rendered page content so the first lazy page chunk can show it
 // while it downloads (see PageFallback in App.js) — no blank flash.

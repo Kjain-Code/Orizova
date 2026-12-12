@@ -59,7 +59,7 @@ const ProofCard = () => (
   </aside>
 );
 
-const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true }) => {
+const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true, auditTo = '/contact#audit', waHref = whatsappLink, ctaLabel = 'Get Free Audit' }) => {
   const titleWords = String(title || '').split(' ').filter(Boolean).length;
   // A leading/trailing em dash is kept as a plain-text separator so the H1
   // reads "Local SEO Services — Rank on Google Maps", not "...Services Rank...".
@@ -88,15 +88,15 @@ const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, c
           {subtitle && <p className="pb-sub">{subtitle}</p>}
           {actions && (
             <div className="pb-actions">
-              <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="pb-btn pb-btn--primary" data-cta="page_hero">
+              <Link to={auditTo} className="pb-btn pb-btn--primary" data-cta="page_hero_audit">
+                {ctaLabel} <FiArrowRight aria-hidden="true" />
+              </Link>
+              <a href={waHref} target="_blank" rel="noopener noreferrer" className="pb-btn pb-btn--ghost" data-cta="page_hero">
                 <FaWhatsapp aria-hidden="true" /> WhatsApp us
               </a>
-              <a href={`tel:${CONTACT.phoneTel}`} className="pb-btn pb-btn--ghost" data-cta="page_hero">
+              <a href={`tel:${CONTACT.phoneTel}`} className="pb-link" data-cta="page_hero">
                 <FiPhone aria-hidden="true" /> {CONTACT.phoneDisplay}
               </a>
-              <Link to="/contact" className="pb-link">
-                Free consultation <FiArrowRight aria-hidden="true" />
-              </Link>
             </div>
           )}
         </div>

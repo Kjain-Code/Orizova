@@ -18,7 +18,7 @@ const seo = require('../src/data/site/seo.json');
 const env = fs.existsSync(path.join(ROOT, '.env.production')) ? fs.readFileSync(path.join(ROOT, '.env.production'), 'utf8') : '';
 const get = (k) => process.env[k] || ((env.match(new RegExp(`^${k}=(.*)$`, 'm')) || [])[1] || '').trim();
 
-const SITE_URL = (get('REACT_APP_SITE_URL') || seo.defaultSiteUrl).replace(/\/$/, '');
+const SITE_URL = (get('REACT_APP_SITE_URL') || seo.defaultSiteUrl).trim().replace(/\/$/, '').replace(/^http:\/\//, 'https://').replace('://www.', '://');
 const KEY = get('INDEXNOW_KEY');
 if (!KEY) { console.error('INDEXNOW_KEY is not set in .env.production'); process.exit(1); }
 

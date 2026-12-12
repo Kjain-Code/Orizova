@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { FiArrowRight, FiGrid } from 'react-icons/fi';
 import { industryIcons as IND_ICON } from '../../data/site/industryIcons';
-import { industriesIndex as industries, postsIndex as posts } from '../../data/site/siteIndex';
+import { industriesIndex as industries, postsIndex as posts, focusIndustries } from '../../data/site/siteIndex';
 import BlogCards from '../common/BlogCards';
 import { tone, toneStyle } from '../../utils/tone';
 import './AreasServed.css';
@@ -10,6 +10,37 @@ import '../content/ContentPage.css';
 
 /* Home-page strips: industries we serve + latest guides. Reuse the
    AreasServed card styles so they look native. */
+/* "Who we help" — the 5 focus industries, right under the hero. */
+export const WhoWeHelp = () => (
+  <section className="who-help" aria-labelledby="who-help-h">
+    <div className="container">
+      <div className="who-help-head">
+        <h2 id="who-help-h" className="who-help-title">Who we help</h2>
+        <p className="who-help-sub">Five industries we know inside out — in Noida, Delhi NCR and across India.</p>
+      </div>
+      <ul className="who-help-grid">
+        {focusIndustries.map((f) => {
+          const [Icon, c] = IND_ICON[f.slug] || [];
+          return (
+            <li key={f.slug}>
+              <Link to={`/industries/${f.slug}`} className="who-help-card">
+                {Icon && <span className={`ind-ico ${tone(c)}`} style={toneStyle(c)} aria-hidden="true"><Icon /></span>}
+                <strong>{f.label}</strong>
+                <span>{f.line}</span>
+                <span className="who-help-go">See how <FiArrowRight aria-hidden="true" /></span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+      <p className="who-help-foot">
+        Not in these five? We work with <Link to="/industries">{industries.length} industries</Link> —{' '}
+        <Link to="/contact#audit" className="who-help-audit">get a free audit <FiArrowRight aria-hidden="true" /></Link>
+      </p>
+    </div>
+  </section>
+);
+
 export const IndustriesStrip = () => (
   <section className="areas-section home-industries">
     <div className="container">

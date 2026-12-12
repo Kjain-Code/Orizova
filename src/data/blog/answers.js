@@ -5,6 +5,17 @@
 // Section: blog posts (with takeaways).
 
 const answers = {
+  '/blog/nmc-advertising-guidelines-doctors-clinics': {
+    q: 'What do the NMC advertising guidelines 2026 allow doctors and clinics to post?',
+    a: 'The NMC Guidelines on Ethical Advertising and Public Communication, in force from 6 October 2026, allow doctors and clinics to share factual, verifiable information (name, qualifications, registration number, services, facilities, timings, location and fees) and non-promotional health education. They prohibit promotional testimonials and reviews, before-and-after photos, guarantees and superiority claims, fake or paid engagement, inducements and AI-generated promotional campaigns. This is a summary, not legal advice.',
+    takeaways: [
+      'Show name, qualifications and SMC/NMR registration number on online posts.',
+      'No promotional testimonials or patient reviews, even with consent.',
+      'No before-and-after photos, guarantees, “best” or “No.1” claims.',
+      'AI promotional campaigns are prohibited; compliant AI content must be labelled.',
+      'Doctors stay responsible for what agencies and influencers publish.',
+    ],
+  },
   '/blog/video-editing-charges-india': {
     q: "How much does video editing cost in India?",
     a: "Video editing charges in India depend on the final length, how much raw footage there is, captions, motion graphics, colour and sound work, the number of versions and revisions, and turnaround time. Brands posting every week usually save with a monthly reel package; one-off ads and films suit per-video pricing. Orizova Digital edits reels, ads and brand films for businesses across India and quotes a fixed price after seeing the footage.",

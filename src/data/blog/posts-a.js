@@ -344,7 +344,7 @@ const postsA = [
       {
         h2: '6. Use Meta for awareness and local events',
         paras: [
-          'Facebook and Instagram are better for announcing a new branch or specialist, a free screening camp, or a seasonal health message to people living nearby. Keep claims factual and avoid sensational before-and-after imagery.',
+          'Facebook and Instagram are better for announcing a new branch or specialist, a free screening camp, or a seasonal health message to people living nearby. Keep claims factual, and don’t use before-and-after images or patient testimonials: the NMC advertising guidelines in force since 6 October 2026 restrict both.',
         ],
       },
       {

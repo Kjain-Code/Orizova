@@ -38,7 +38,14 @@ const readEnvUrl = () => {
   }
   return seo.defaultSiteUrl;
 };
-const SITE_URL = readEnvUrl().replace(/\/$/, '');
+// Canonicals, OG URLs and the sitemap must always use the production domain
+// without www (www -> non-www is a 308 in Vercel Domains). Guard against a
+// www or *.vercel.app value set by mistake in the environment.
+const canonicalSiteUrl = (raw) => {
+  const url = String(raw || '').trim().replace(/\/$/, '').replace(/^http:\/\//, 'https://').replace('://www.', '://');
+  return /\.vercel\.app$/i.test(url) || !/^https:\/\//.test(url) ? seo.defaultSiteUrl.replace(/\/$/, '') : url;
+};
+const SITE_URL = canonicalSiteUrl(readEnvUrl());
 
 /** Read an optional setting from the environment or .env.production. */
 const readEnv = (name) => {

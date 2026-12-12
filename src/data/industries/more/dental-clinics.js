@@ -41,8 +41,8 @@ const industry = {
       tag: 'Compliance',
       h2: 'Responsible dental marketing',
       paras: [
-        'Dental advertising is covered by professional conduct rules for dentists, consumer protection law and Google and Meta healthcare policies. That means no guaranteed results, no misleading before-and-after images, no fake reviews and no pressure tactics such as false "limited time" offers.',
-        'We keep content factual and educational, and before-and-after images are used only with patient consent and where rules allow. You review all clinical claims before anything goes live.',
+        'Dentists are regulated by the Dental Council of India’s code of ethics, along with consumer protection law and Google and Meta healthcare policies. Medical advertising rules in India became noticeably stricter in October 2026, when the NMC issued new advertising guidelines for doctors, and we apply the same careful standard to dental clinics. That means no guaranteed results, no misleading before-and-after images, no fake reviews and no pressure tactics such as false "limited time" offers.',
+        'We keep content factual and educational. We don’t use patient testimonials or before-and-after images to promote a clinic, and you review all clinical claims before anything goes live.',
       ],
     },
     {
@@ -60,6 +60,7 @@ const industry = {
       type: 'links',
       h2: 'Useful reading & related pages',
       links: [
+        { to: '/blog/nmc-advertising-guidelines-doctors-clinics', label: 'NMC advertising guidelines 2026 (and how they compare for dentists)' },
         { to: '/blog/get-more-patients-clinic-online', label: 'How clinics get more patients online' },
         { to: '/blog/google-business-profile-guide', label: 'Google Business Profile guide' },
         { to: '/industries/clinics', label: 'Marketing for clinics & doctors' },
@@ -79,7 +80,7 @@ const industry = {
       faqs: [
         ['How can my dental clinic rank for "dentist near me"?', 'Mainly through a complete, active Google Business Profile with the right categories and services, regular genuine reviews, accurate timings and a website with clear treatment and location information. See our [local SEO service](/services/local-seo).'],
         ['Are Google Ads worth it for dental implants and aligners?', 'Often, yes — these are high-value treatments people actively search for. Campaigns need tight keywords, a strong treatment page and call tracking so you can see the cost per patient.'],
-        ['Can we show before-and-after photos?', 'Only with patient consent and where professional rules and platform policies allow, without exaggerated claims. Many clinics prefer patient-education content instead.'],
+        ['Can we show before-and-after photos?', 'We don’t use before-and-after photos in ads or promotional posts: they are easy to make misleading and are restricted by platform healthcare policies and professional rules. Patient-education content — diagrams, procedure explainers, aftercare — builds trust without that risk. Check the Dental Council of India’s current guidance or a legal adviser for your specific case.'],
         ['Should we show treatment prices?', 'Some clinics show "starting from" prices for common treatments, which filters enquiries; others prefer consultation first. We help you decide based on your market.'],
         ['Can you set up online appointment booking?', 'Yes — a request form, WhatsApp booking or integration with your practice-management software.'],
       ],

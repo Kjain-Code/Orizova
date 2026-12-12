@@ -1,12 +1,17 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import CONTACT from '../../data/site/contact';
-import seo from '../../data/site/seo.json';
+import { SITE, KEY_PATHS, readRouteMeta } from '../../data/site/routeMeta';
 import { allServices as services } from '../../data/services/services';
 import { citiesIndex } from '../../data/site/siteIndex';
 
-const SITE_URL = (process.env.REACT_APP_SITE_URL || seo.defaultSiteUrl).replace(/\/$/, '');
-const SITE_NAME = seo.siteName;
+// Always the production domain without www (never *.vercel.app), so previews
+// and mis-set env values can't leak into canonicals or OG URLs.
+const SITE_URL = (() => {
+  const url = String(process.env.REACT_APP_SITE_URL || SITE.defaultSiteUrl).trim().replace(/\/$/, '').replace(/^http:\/\//, 'https://').replace('://www.', '://');
+  return /\.vercel\.app$/i.test(url) || !/^https:\/\//.test(url) ? SITE.defaultSiteUrl.replace(/\/$/, '') : url;
+})();
+const SITE_NAME = SITE.siteName;
 const DEFAULT_IMAGE = `${SITE_URL}/og-image.png`;
 const LOGO = `${SITE_URL}/logo512.png`;
 // Pan-India, plus every city we have a local page for (kept in sync with
@@ -18,18 +23,13 @@ const AREAS_SERVED = ['India', 'Delhi NCR', ...citiesIndex.map((c) => c.city)];
 // the page source.
 const jsonLd = (item) => JSON.stringify(item).replace(/([A-Za-z0-9._%+-])@([A-Za-z0-9-]+\.)/g, '$1\\u0040$2');
 
-const routesByKey = Object.fromEntries(seo.routes.map((r) => [r.key, r]));
-const routesByPath = Object.fromEntries(seo.routes.map((r) => [r.path, r]));
-
-// Kept for backwards compatibility with pages that import pageDefaults.
-const pageDefaults = {
-  ...routesByKey,
-  notFound: {
-    title: 'Page Not Found | Orizova Digital',
-    description: 'The page you requested could not be found. Explore Orizova Digital web development, SEO and digital marketing services.',
-    path: '/',
-    noindex: true,
-  },
+// Route meta is loaded per section (see data/site/routeMeta.js) so it no longer
+// sits in the main bundle. KEY_PATHS maps <Seo page="key"> to a path.
+const NOT_FOUND = {
+  title: 'Page Not Found | Orizova Digital',
+  description: 'The page you requested could not be found. Explore Orizova Digital web development, SEO and digital marketing services.',
+  path: '/',
+  noindex: true,
 };
 
 const businessSchema = {
@@ -45,7 +45,7 @@ const businessSchema = {
   telephone: CONTACT.phoneTel,
   priceRange: '₹₹',
   description:
-    'Web development and digital marketing agency based in Delhi NCR, serving businesses across India: websites, mobile apps, e-commerce, SEO, Meta & Google Ads, social media, branding and video.',
+    'Digital marketing and website agency serving Noida, Delhi NCR and businesses across India: websites, SEO, Google Business Profile, Meta & Google Ads, social media, branding and video.',
   areaServed: AREAS_SERVED.map((name) => ({ '@type': name === 'India' ? 'Country' : (name === 'Delhi NCR' ? 'Place' : 'City'), name })),
   knowsAbout: [
     'Website Development', 'Web Design', 'Mobile App Development', 'Search Engine Optimization',
@@ -102,7 +102,9 @@ const breadcrumbSchema = (crumbs) => ({
  * static HTML for Google and social previews.
  */
 const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex, type = 'website', speakable = false }) => {
-  const route = (page && pageDefaults[page]) || (path && routesByPath[path]) || pageDefaults.home;
+  const lookupPath = page === 'notFound' ? null : (path || KEY_PATHS[page] || '/');
+  const meta = readRouteMeta(lookupPath);
+  const route = page === 'notFound' ? NOT_FOUND : { path: lookupPath, title: SITE_NAME, ...(meta || {}) };
   const resolvedPath = path || route.path || '/';
   const resolvedTitle = title || route.title;
   const resolvedDescription = description || route.description;
@@ -125,7 +127,7 @@ const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex
     isPartOf: { '@id': `${SITE_URL}/#website` },
     about: { '@id': `${SITE_URL}/#organization` },
     primaryImageOfPage: { '@type': 'ImageObject', url: DEFAULT_IMAGE },
-    ...((routesByPath[resolvedPath] || {}).lastmod ? { dateModified: routesByPath[resolvedPath].lastmod } : {}),
+    ...(route.lastmod ? { dateModified: route.lastmod } : {}),
     ...(speakable ? { speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.qa-q', '.qa-a'] } } : {}),
   };
 
@@ -170,5 +172,5 @@ const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex
   );
 };
 
-export { SITE_URL, SITE_NAME, AREAS_SERVED, pageDefaults, routesByPath };
+export { SITE_URL, SITE_NAME, AREAS_SERVED };
 export default Seo;

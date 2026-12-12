@@ -89,6 +89,30 @@
   box-shadow: 0 6px 18px rgba(76, 14, 130, .28);
 }
 
+/* Header actions: Call Us + Get Free Audit */
+.navbar-actions { display: flex; align-items: center; gap: 8px; }
+.navbar-audit {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 20px;
+  border-radius: 100px;
+  background: var(--gold);
+  color: #2A0A4A;
+  font-weight: 800;
+  font-size: 14px;
+  white-space: nowrap;
+  transition: .35s;
+  box-shadow: 0 6px 18px rgba(245, 166, 35, .35);
+}
+.navbar-audit:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(245, 166, 35, .45); }
+/* Tight desktop widths: keep everything on one line. */
+@media (min-width: 1141px) and (max-width: 1320px) {
+  .navbar-inner { gap: 16px; }
+  .nav-link { padding: 10px 10px; }
+  .navbar-cta { padding: 12px 14px; }
+  .navbar-cta-txt { display: none; }
+}
+
 .navbar-cta:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 26px rgba(76, 14, 130, .38);
@@ -187,6 +211,10 @@
   .navbar-cta {
     display: none;
   }
+
+  /* Mobile/tablet: a compact, always-visible Get Free Audit pill next to the menu button. */
+  .navbar-actions { margin-left: auto; }
+  .navbar-audit { padding: 9px 14px; font-size: 13px; box-shadow: none; }
 
   .menu-toggle {
     display: block;
@@ -351,3 +379,6 @@
 .mobile-sub-link { padding: 9px 0; font-size: 15px; font-weight: 500; color: var(--text); }
 .mobile-sub-kid { padding: 7px 0 7px 14px; font-size: 14px; color: var(--text-light); border-left: 2px solid var(--lilac); }
 .mobile-sub-all { font-weight: 700; color: var(--primary); padding-top: 12px; }
+
+/* Mobile menu: Get Free Audit above the phone button */
+.mobile-cta--audit { background: var(--gold); color: #2A0A4A; margin-bottom: 0; }

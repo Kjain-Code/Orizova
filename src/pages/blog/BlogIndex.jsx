@@ -41,7 +41,7 @@ const BlogIndex = () => (
         <div className="mt-56"><QuickAnswer answers={sectionAnswers} path="/blog" /></div>
       </div>
     </section>
-    <CtaBand title="Prefer to talk it through?" subtitle="Send us your question on WhatsApp — we're happy to point you in the right direction." buttonText="Contact Us" />
+    <CtaBand title="Prefer to talk it through?" subtitle="Send us your question on WhatsApp — we're happy to point you in the right direction." />
   </PageTransition>
 );
 

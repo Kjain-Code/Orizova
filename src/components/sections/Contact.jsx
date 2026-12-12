@@ -6,24 +6,22 @@ import CONTACT, { whatsappLink } from '../../data/site/contact';
 import services from '../../data/services/services';
 import './Contact.css';
 import EmailLink, { EmailText } from '../common/EmailLink';
+import { useNavigate } from 'react-router-dom';
 import { trackFormLead } from '../../utils/leadTracking';
+import submitLead from '../../utils/submitLead';
 
-// Every enquiry is emailed to CONTACT.email, so none is lost when a visitor
-// fills the form but never taps "send" in WhatsApp (common on laptops).
-// - With REACT_APP_WEB3FORMS_KEY set (free key from web3forms.com) it goes
-//   through Web3Forms.
-// - Without a key it goes through FormSubmit (formsubmit.co, free, no key).
-//   The FIRST enquiry triggers a one-time "Activate form" email to
-//   CONTACT.email — open it and click Activate, or enquiries won't arrive.
-// If sending fails, the enquiry is handed to WhatsApp instead.
-const FORM_KEY = process.env.REACT_APP_WEB3FORMS_KEY;
+// Every enquiry is emailed to CONTACT.email through src/utils/submitLead.js
+// (Web3Forms when REACT_APP_WEB3FORMS_KEY is set, otherwise FormSubmit).
+// Success → /thank-you. Failure → a clear error with WhatsApp / call options,
+// so nobody sees a "thank you" for an enquiry that never arrived.
 
 const BUDGETS = ['Not sure yet', 'Under ₹25,000', '₹25,000 – ₹75,000', '₹75,000 – ₹2 lakh', 'Above ₹2 lakh', 'Monthly marketing retainer'];
 const EMPTY = { name: '', phone: '', email: '', city: '', service: '', budget: '', message: '' };
 
 const Contact = () => {
   const [form, setForm] = useState(EMPTY);
-  const [status, setStatus] = useState('idle'); // idle | sending | sent | error
+  const [status, setStatus] = useState('idle'); // idle | sending | error
+  const navigate = useNavigate();
 
   const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
 
@@ -47,37 +45,16 @@ const Contact = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     // Spam trap: real visitors never see or tick this hidden box; bots do.
-    if (e.currentTarget.elements.botcheck && e.currentTarget.elements.botcheck.checked) { setStatus('sent'); return; }
+    if (e.currentTarget.elements.botcheck && e.currentTarget.elements.botcheck.checked) { navigate('/thank-you'); return; }
     setStatus('sending');
     const subject = `New website enquiry: ${form.name || 'visitor'}${form.service ? ` — ${form.service}` : ''}${form.city ? ` (${form.city})` : ''}`;
-    const page = typeof window !== 'undefined' ? window.location.href : '';
     try {
-      let ok = false;
-      if (FORM_KEY) {
-        const res = await fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ access_key: FORM_KEY, subject, from_name: 'Orizova Digital website', page, ...form }),
-        });
-        const data = await res.json();
-        ok = !!data.success;
-      } else {
-        const res = await fetch(`https://formsubmit.co/ajax/${CONTACT.email}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ _subject: subject, _template: 'table', _captcha: 'false', page, ...form }),
-        });
-        const data = await res.json();
-        ok = data.success === true || data.success === 'true';
-      }
-      if (!ok) throw new Error('Failed');
+      await submitLead({ subject, fields: form });
       trackLead();
-      setStatus('sent');
+      navigate('/thank-you', { state: { name: form.name, source: 'contact_form' } });
     } catch (err) {
-      // Email service down or blocked — don't lose the lead: hand it to WhatsApp.
-      sendToWhatsApp();
-      trackLead();
-      setStatus('wa');
+      // Not sent: say so clearly and offer WhatsApp / call. No lead is tracked.
+      setStatus('error');
     }
   };
 
@@ -150,7 +127,7 @@ const Contact = () => {
             viewport={{ once: true }}
           >
             <div className="form-head">
-              <h2 className="form-title">Tell us about your project</h2>
+              <h2 className="form-title">Bigger project? Tell us more</h2>
               <p className="form-sub">Takes under a minute. Fields marked * are required.</p>
             </div>
             <div className="form-row">
@@ -199,15 +176,15 @@ const Contact = () => {
               <FiSend aria-hidden="true" />
               {status === 'sending' ? 'Sending…' : 'Send enquiry'}
             </button>
-            <p className="form-status" role="status" aria-live="polite">
-              {status === 'sent' && (
-                <>
-                  Thank you — your enquiry has reached us and we will call or WhatsApp you soon.{' '}
-                  <button type="button" className="content-link form-wa-link" onClick={sendToWhatsApp}>Want a faster reply? Send it on WhatsApp too.</button>
-                </>
+            <div aria-live="assertive">
+              {status === 'error' && (
+                <p className="form-error" role="alert">
+                  <strong>Sorry, your enquiry could not be sent.</strong> Please try again in a moment, or reach us directly:{' '}
+                  <button type="button" className="content-link form-wa-link" onClick={sendToWhatsApp}>send it on WhatsApp</button>{' '}
+                  or call <a href={`tel:${CONTACT.phoneTel}`} className="content-link">{CONTACT.phoneDisplay}</a>.
+                </p>
               )}
-              {status === 'wa' && 'WhatsApp has opened with your message — just tap send. If it did not open, please call us.'}
-            </p>
+            </div>
             <p className="form-note">We only use your details to reply to your enquiry. See our <a href="/privacy-policy" className="content-link">privacy policy</a>.</p>
           </m.form>
         </div>

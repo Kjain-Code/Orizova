@@ -73,11 +73,11 @@ const Services = () => (
           // CTA fills the rest of the last row: full width, or two columns when one card is left over
           className={`svc-cell${services.length % 3 === 0 ? ' svc-cell--wide' : ''}${services.length % 3 === 1 ? ' svc-cell--span2' : ''}`}
         >
-          <Link to="/contact" className="svc-card svc-card--cta">
+          <Link to="/contact#audit" className="svc-card svc-card--cta">
             <span className="svc-cta-kicker">Not sure what you need?</span>
             <h3 className="svc-title">Get a free plan for your business</h3>
             <p className="svc-desc">Tell us your goal and budget. We&apos;ll suggest the right mix of website, SEO and ads — no obligation.</p>
-            <span className="svc-link">Get free consultation <FiArrowRight aria-hidden="true" /></span>
+            <span className="svc-link">Get Free Audit <FiArrowRight aria-hidden="true" /></span>
           </Link>
         </m.div>
       </div>

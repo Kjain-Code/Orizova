@@ -34,7 +34,7 @@ const FaqPage = () => (
         </div>
       </div>
     </section>
-    <CtaBand title="Let's talk about your business" subtitle="A short conversation is often the fastest way to an answer." buttonText="Contact Us" />
+    <CtaBand title="Let's talk about your business" subtitle="A short conversation is often the fastest way to an answer." />
   </PageTransition>
 );
 

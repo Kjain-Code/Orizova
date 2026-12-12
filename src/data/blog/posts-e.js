@@ -280,7 +280,7 @@ const postsE = [
         tip: {
           tone: 'example',
           title: 'Example',
-          text: 'A skin clinic might use real patient-consented before-and-after photos and the doctor on camera for treatment advice, and AI videos for clinic timings, offers, FAQs about booking and multilingual versions of general information.',
+          text: 'A skin clinic might put the doctor on camera for treatment advice (no before-and-after photos — the NMC advertising guidelines from October 2026 restrict them), and use clearly labelled AI videos for clinic timings, offers, FAQs about booking and multilingual versions of general information.',
         },
       },
       {

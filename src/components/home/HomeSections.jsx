@@ -131,7 +131,7 @@ export const IntroSplit = () => (
           ))}
         </ul>
         <div className="hs-actions">
-          <Link to="/contact" className="btn-primary">Get Free Consultation <FiArrowRight aria-hidden="true" /></Link>
+          <Link to="/contact#audit" className="btn-primary">Get Free Audit <FiArrowRight aria-hidden="true" /></Link>
           <Link to="/about" className="hs-textlink">About Orizova <FiArrowRight aria-hidden="true" /></Link>
         </div>
       </m.div>

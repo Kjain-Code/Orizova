@@ -75,11 +75,12 @@ const channelOf = (href) => {
   return null;
 };
 
-/** Contact form sent (or handed to WhatsApp because email failed). */
-export const trackFormLead = (form = {}) => {
+/** A form enquiry was delivered (contact form or audit form). Called only
+ *  after a confirmed successful send — never on failure. */
+export const trackFormLead = (form = {}, method = 'contact_form') => {
   send('generate_lead', 'Lead', {
-    method: 'contact_form',
-    form_service: form.service || 'not_selected',
+    method,
+    form_service: form.service || form.industry || 'not_selected',
     form_budget: form.budget || 'not_selected',
     page_type: pageType(),
     page_path: window.location.pathname,

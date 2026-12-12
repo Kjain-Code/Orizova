@@ -3,22 +3,22 @@ import { useLocation } from 'react-router-dom';
 import { FaWhatsapp, FaInstagram } from 'react-icons/fa';
 import { FiX } from 'react-icons/fi';
 import CONTACT, { whatsappLink, waLink } from '../../data/site/contact';
-import seo from '../../data/site/seo.json';
+import { loadRouteMeta, peekRouteMeta } from '../../data/site/routeMeta';
+import { isAiVideoPath, AI_VIDEO_MESSAGE } from '../../data/site/aiVideo';
 import './FloatingButtons.css';
 
 /* The WhatsApp chat opens with a message that says which page the visitor was
    on (e.g. "SEO Company in Noida"), so the first reply can be specific instead
-   of "how can we help?". Built from the page H1 in seo.json, so the
+   of "how can we help?". Built from the page H1 (seo.json via routeMeta), so the
    pre-rendered HTML and the browser produce the same link. */
-const H1_BY_PATH = Object.fromEntries(seo.routes.map((r) => [r.path, r.h1]));
-const GENERIC = /^\/(|services|locations|industries|faq|about|contact|privacy-policy|terms)$/;
-const contextualWaLink = (path) => {
-  const h1 = H1_BY_PATH[path];
+const GENERIC = /^\/(|services|locations|industries|faq|about|contact|thank-you|privacy-policy|terms)$/;
+const contextualWaLink = (path, h1) => {
+  if (isAiVideoPath(path)) return waLink(AI_VIDEO_MESSAGE);
   if (!h1 || GENERIC.test(path)) return whatsappLink;
   const topic = h1.split(/ — | – /)[0].trim();
   if (path.startsWith('/blog/')) return waLink(`Hi Orizova Digital, I read your guide "${topic}" and have a question about my business.`);
   if (/^\/(portfolio|case-studies|creative-work)/.test(path)) return waLink(`Hi Orizova Digital, I saw your work ("${topic}") and want something similar for my business.`);
-  return waLink(`Hi Orizova Digital, I'm on your "${topic}" page and want to discuss my project.`);
+  return waLink(`Hi Orizova, I'm on your "${topic}" page. I want a free audit for my business.`);
 };
 
 /* Floating contact buttons on every page (Instagram above WhatsApp, bottom
@@ -31,7 +31,15 @@ const SEEN_KEY = 'orz-greet-closed';
 const FloatingButtons = () => {
   const [greet, setGreet] = useState(false);
   const { pathname } = useLocation();
-  const chatLink = contextualWaLink(pathname.replace(/(.)\/$/, '$1'));
+  const path = pathname.replace(/(.)\/$/, '$1');
+  const [meta, setMeta] = useState(() => ({ path, h1: (peekRouteMeta(path) || {}).h1 }));
+  useEffect(() => {
+    let live = true;
+    loadRouteMeta(path).then((group) => { if (live) setMeta({ path, h1: (group[path] || {}).h1 }); });
+    return () => { live = false; };
+  }, [path]);
+  const chatLink = contextualWaLink(path, meta.path === path ? meta.h1 : (peekRouteMeta(path) || {}).h1);
+  const ai = isAiVideoPath(path);
 
   useEffect(() => {
     let closed = false;
@@ -70,9 +78,11 @@ const FloatingButtons = () => {
             <FiX aria-hidden="true" />
           </button>
           <p className="float-greet-title">Hi there 👋</p>
-          <p className="float-greet-text">Need a website, more enquiries or better Google ranking? Ask us anything — we usually reply within minutes.</p>
+          <p className="float-greet-text">{ai
+            ? 'Planning an AI video? Tell us what it’s for — we’ll send a free idea and a fixed quote on WhatsApp.'
+            : <>Want more enquiries from Google and Instagram? Get a free Website &amp; Google Visibility Audit — just say hi on WhatsApp.</>}</p>
           <a href={chatLink} target="_blank" rel="noopener noreferrer" className="float-greet-btn" onClick={closeGreet}>
-            <FaWhatsapp aria-hidden="true" /> Chat on WhatsApp
+            <FaWhatsapp aria-hidden="true" /> {ai ? 'Get AI video quote on WhatsApp' : 'Get Free Audit on WhatsApp'}
           </a>
         </div>
       )}
@@ -82,10 +92,10 @@ const FloatingButtons = () => {
         target="_blank"
         rel="noopener noreferrer"
         className="float-btn float-whatsapp"
-        aria-label="Chat with us on WhatsApp"
+        aria-label={ai ? 'Get an AI video quote on WhatsApp' : 'Get a free audit on WhatsApp'}
       >
         <FaWhatsapp size={26} />
-        <span className="float-tooltip">Chat with us</span>
+        <span className="float-tooltip">{ai ? 'Get AI Video Quote' : 'Get Free Audit'}</span>
       </a>
     </>
   );

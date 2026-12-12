@@ -45,7 +45,6 @@ const AboutPage = () => {
       <CtaBand
         title="Let's Talk About Your Business"
         subtitle="Tell us what you sell and who you want to reach — we'll suggest the smallest set of work that brings enquiries."
-        buttonText="Get a Free Consultation"
       />
     </PageTransition>
   );

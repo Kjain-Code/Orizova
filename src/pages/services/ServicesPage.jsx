@@ -97,7 +97,6 @@ const ServicesPage = () => {
       <CtaBand
         title="Not Sure Which Service You Need?"
         subtitle="Tell us about your goals and we'll recommend the right mix of services for your business."
-        buttonText="Talk To Us"
       />
     </PageTransition>
   );

@@ -1,5 +1,7 @@
 import React from 'react';
 import QuickAnswer from '../../components/content/QuickAnswer';
+import AuditCtaBox from '../../components/common/AuditCtaBox';
+import FocusIndustries, { SPECIALIST_CITIES } from '../../components/content/FocusIndustries';
 import sectionAnswers from '../../data/locations/answers';
 import { useParams } from 'react-router-dom';
 import { FiCheckCircle, FiMapPin } from 'react-icons/fi';
@@ -8,7 +10,8 @@ import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
 import { Blocks, Cards, CtaButtons, Faqs, LinkChips, RealWork, RelatedGuides, faqSchema } from '../../components/content/ContentBlocks';
 import { cityServicesIndex as cityServices, citiesIndex } from '../../data/site/siteIndex';
-import Seo, { SITE_URL, routesByPath } from '../../components/seo/Seo';
+import Seo, { SITE_URL } from '../../components/seo/Seo';
+import { readRouteMeta } from '../../data/site/routeMeta';
 import locations from '../../data/locations/locations';
 import services from '../../data/services/services';
 import NotFound from '../core/NotFound';
@@ -20,7 +23,7 @@ const LocationPage = () => {
   if (!loc) return <NotFound />;
 
   const path = `/locations/${loc.slug}`;
-  const route = routesByPath[path] || {};
+  const route = readRouteMeta(path) || {};
   const [h1Main, h1Place] = splitHeading(route.h1 || `Digital Agency in ${loc.city}`, / (?=in [A-Z])/);
   // Nearby cities (same zone) first, then the rest of India.
   const zone = (citiesIndex.find((c) => c.slug === loc.slug) || {}).zone;
@@ -77,8 +80,11 @@ const LocationPage = () => {
             </aside>
           </div>
           <QuickAnswer answers={sectionAnswers} path={path} />
+          <AuditCtaBox cta="city_audit_box" />
 
           <Blocks blocks={loc.sections || []} />
+
+          {SPECIALIST_CITIES.includes(loc.slug) && <FocusIndustries city={loc.city} />}
 
           <Cards
             tag={`Services in ${loc.city}`}
@@ -117,7 +123,6 @@ const LocationPage = () => {
       <CtaBand
         title={`Grow Your ${loc.city} Business Online`}
         subtitle="Tell us about your business — we'll suggest the right website and marketing plan, free."
-        buttonText="Get Free Consultation"
       />
     </PageTransition>
   );
