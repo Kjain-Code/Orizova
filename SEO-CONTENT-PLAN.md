@@ -2,13 +2,15 @@
 
 **Branch:** `content-phase-4` · **Written:** 12 Dec 2026
 
-Two buyer-intent blog posts for each of the 5 focus industries: 10 posts in all. Each one targets a search made by someone who is close to hiring help or spending money. Each one ends on the matching industry page, which carries the audit form.
+Two buyer-intent blog posts for each of the 5 focus industries, plus 3 for AI video: 13 posts in all. Each one targets a search made by someone who is close to hiring help or spending money. Each one ends on the page with the right form: the industry page (website audit) or the AI video pages (free AI video idea & quote).
+
+**Why AI video gets its own section:** in Search Console (last 3 months), `/blog/ai-video-production-cost-india` had the most impressions on the site (2,032). AI video pages also bring clicks: `/services/ai-avatar-videos` (8), `/locations/delhi/ai-video-production` (7), `/services/ai-video-production` (6) and `/locations/mohali/ai-video-production` (4). People already search for this; more posts can catch more of it.
 
 ## Rules for every post
 
 - **Never invent facts.** No made-up stats, client names, results or reviews. Where a post needs a number, use a range, labelled as typical market prices or an estimate, as the existing cost guides do.
 - **Check keywords before writing.** The keywords below are written from buyer intent, not pulled from a tool. Before writing, check them in Google Keyword Planner and Search Console. If a closer variant has more impressions, use it.
-- **Links:** the audit box goes in the middle of each post: add the slug to `src/data/blog/auditCta.js` with its industry. Link to the industry page in the intro or first section and again in the closing CTA. Add the post to `guideIndex` in `src/data/site/siteIndex.js` so it appears in "Helpful guides" on the relevant pages.
+- **Links:** the call-out box goes in the middle of each post: add the slug to `src/data/blog/auditCta.js` with its industry, or `'ai-video'` for AI video posts (the AI video form is then added at the end of the post automatically). Link to the industry page in the intro or first section and again in the closing CTA. Add the post to `guideIndex` in `src/data/site/siteIndex.js` so it appears in "Helpful guides" on the relevant pages.
 - **Format:** 1,500–2,000 words, with a quick answer near the top, one table where it helps, a checklist with steps, and 4–6 FAQs (these give FAQPage schema).
 - **Clinic posts:** follow the NMC guidelines in force from 6 Oct 2026, with no testimonials, before/after images or guaranteed results. See `/blog/nmc-advertising-guidelines-doctors-clinics`.
 - **Publishing a post:** add it to `src/data/blog/posts-*.js`, `answers.js` and `seo.json` (title ≤ 60 characters, description 140–155 characters). Then `npm run build`, and request indexing in Search Console.
@@ -188,12 +190,62 @@ Two buyer-intent blog posts for each of the 5 focus industries: 10 posts in all.
 
 ---
 
+## 6. AI Video → `/services/ai-video-production` and `/services/ai-avatar-videos`
+
+These posts use the **free AI video idea & quote** offer, not the website audit. Set their `auditCta.js` value to `'ai-video'`.
+
+### 6a. "AI Avatar Video Cost in India (2026): Stock Presenter vs Your Own Digital Twin"
+- **Target keyword:** ai avatar video cost india
+- **Secondary keywords:** ai spokesperson video price, digital twin video cost, ai presenter video hindi
+- **Search intent:** a business that has decided on an avatar video and is comparing prices.
+- **Outline:**
+  1. Quick answer table: typical market ranges, clearly labelled. Research them first; never invent them.
+  2. Stock presenter vs consent-based digital twin
+  3. What drives cost: script length, languages, number of versions, edits
+  4. Hindi/English and regional versions
+  5. Consent and labelling (AI disclosure)
+  6. Hidden costs
+  7. Checklist for comparing quotes
+  8. FAQs
+- **Links to:** `/services/ai-avatar-videos` (main), `/blog/ai-video-production-cost-india`, `/services/ai-video-production`
+
+### 6b. "AI UGC Ads vs Real Creator Videos: Which Gets Better Results for Indian Brands?"
+- **Target keyword:** ai ugc ads vs real ugc
+- **Secondary keywords:** ai ugc video india, ugc ads for d2c brands, ai ugc cost
+- **Search intent:** a D2C or local brand choosing a creative route for Meta ads.
+- **Outline:**
+  1. Quick answer: when each one fits
+  2. Speed and cost per version
+  3. Trust and disclosure: AI labels, ASCI influencer rules for real creators
+  4. Testing plan: run both, compare cost per result
+  5. Categories where real creators still win (food, skincare demos)
+  6. A comparison table
+  7. FAQs
+- **Links to:** `/services/ai-video-production`, `/services/ai-ugc-videos`, `/industries/ecommerce-d2c`, `/blog/ai-ugc-video-ads-guide`
+
+### 6c. "AI Video Ads for Local Businesses in Delhi NCR: 12 Ideas You Can Run This Month"
+- **Target keyword:** ai video ads for business
+- **Secondary keywords:** ai video production delhi, ai reels for business, ai video marketing noida
+- **Search intent:** a local business owner curious about AI video who wants concrete examples before asking for a quote.
+- **Outline:**
+  1. Quick answer
+  2. 12 ideas grouped by goal: enquiries, store visits, offers, explainers. Label them as ideas, not past results.
+  3. Which format suits which platform (reels, Meta ads, YouTube Shorts, WhatsApp status)
+  4. Script structure: hook, proof, CTA
+  5. What to avoid: fake testimonials, AI "customers", misleading claims, and the NMC rules for clinics
+  6. How to brief an agency
+  7. FAQs
+- **Links to:** `/services/ai-video-production`, `/locations/delhi/ai-video-production`, `/locations/noida/ai-video-production`
+
+---
+
 ## Suggested order
 
-1. **1a** (Clinics GBP): links from the new NMC post and has a strong local angle.
-2. **2a** (Real estate leads in Noida): high commercial intent in your home market.
-3. **5a** (Shopify cost): cost guides are already your strongest post type.
-4. **3a** (Coaching admissions): publish 6–8 weeks before the April and July admission peaks.
-5. **4a** (Interior designers): then the rest, about one post every two weeks.
+1. **6a** (AI avatar cost): builds on your most-seen page type (AI video cost) and links to `/services/ai-avatar-videos`, which already gets clicks.
+2. **1a** (Clinics GBP): links from the new NMC post and has a strong local angle.
+3. **2a** (Real estate leads in Noida): high commercial intent in your home market.
+4. **5a** (Shopify cost): cost guides are already your strongest post type.
+5. **3a** (Coaching admissions): publish 6–8 weeks before the April and July admission peaks.
+6. **6c** (AI video ideas for Delhi NCR), then **4a** (interior designers), then the rest, about one post every two weeks.
 
 After each post goes live, request indexing in Search Console. After about 6 weeks, compare its clicks and enquiries with the other posts, and do more of whichever kind works.

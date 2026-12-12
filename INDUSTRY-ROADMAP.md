@@ -2,7 +2,9 @@
 
 **Branch:** `content-phase-4` · **Written:** 12 Dec 2026
 
-How to bring the remaining industry pages up to the template used by the 5 focus pages (`/industries/clinics`, `/real-estate`, `/education`, `/architects`, `/ecommerce-d2c`). Start with salons, weddings, restaurants, CA/professional services and gyms.
+How to bring the remaining industry pages up to the template used by the 5 focus pages (`/industries/clinics`, `/real-estate`, `/education`, `/architects`, `/ecommerce-d2c`). Order: **restaurants first**, then salons, weddings, CA/professional services and gyms.
+
+**Why restaurants first:** `/blog/instagram-ideas-restaurants-cafes` is the site's top blog post in Search Console (15 clicks, 674 impressions in the last 3 months). Its audit box now links readers to `/industries/restaurants-cafes`. So that page already gets visitors from the blog, and it should be the strongest page in the group.
 
 ## Where these pages are today
 
@@ -51,7 +53,25 @@ No client names, results, reviews or stats. Example ideas must be labelled as id
 
 ---
 
-## 1. Salons & Beauty Studios → `/industries/salons-beauty`
+## 1. Restaurants & Cafes → `/industries/restaurants-cafes`
+- **Technical first step:** this page is still an inline object in `src/data/industries/industries.js` (older format). Move it to its own file in `focus/` with the new fields.
+- **Primary keyword:** restaurant marketing agency in Noida
+- **Secondary keywords:** cafe instagram marketing, restaurant google maps ranking
+- **Problems to cover:**
+  - delivery-app commission dependency
+  - not ranking for "cafe near me" in their sector
+  - inconsistent Instagram
+  - menu not on Google
+- **Industry angle:**
+  - direct orders and table reservations vs aggregators
+  - Google Business Profile: menu, photos, attributes, posts
+  - reels that show the food and the place
+  - local creator collaborations, disclosed properly under ASCI's influencer guidelines
+- **Example ideas:** weekday lunch reels; menu-item posts for "near me" searches; event nights for a cafe.
+- **FAQs:** Zomato/Swiggy vs own website; influencer cost; how many posts a week; Google reviews (never buy them).
+- **Links:** `/blog/instagram-ideas-restaurants-cafes`, `/services/instagram-management`, `/services/local-seo`.
+- **Audit form:** set `focus: true` so the page gets its own audit form. Readers arriving from the Instagram ideas post can then enquire without leaving the page. Today the blog box sends them to `/contact#audit`, because this page has no form.
+## 2. Salons & Beauty Studios → `/industries/salons-beauty`
 - **Primary keyword:** digital marketing for salons in Noida
 - **Secondary keywords:** salon marketing, beauty parlour instagram marketing
 - **Problems to cover:**
@@ -69,7 +89,7 @@ No client names, results, reviews or stats. Example ideas must be labelled as id
 - **Links:** `/services/instagram-management`, `/services/local-seo`, `/blog/get-customers-from-instagram-local-business`.
 - **New blog to pair with it:** "Salon Marketing Ideas That Fill Weekday Slots".
 
-## 2. Wedding Venues & Event Businesses → `/industries/events-weddings`
+## 3. Wedding Venues & Event Businesses → `/industries/events-weddings`
 - **Primary keyword:** wedding venue marketing
 - **Secondary keywords:** banquet hall marketing noida, event planner leads
 - **Problems to cover:**
@@ -86,23 +106,6 @@ No client names, results, reviews or stats. Example ideas must be labelled as id
 - **FAQs:** venue website vs aggregator listings; cost per enquiry; off-season promotion; showing price ranges.
 - **Links:** `/services/meta-ads`, `/services/video-editing`, `/services/website-development`.
 
-## 3. Restaurants & Cafes → `/industries/restaurants-cafes`
-- **Technical first step:** this page is still an inline object in `src/data/industries/industries.js` (older format). Move it to its own file in `focus/` with the new fields.
-- **Primary keyword:** restaurant marketing agency in Noida
-- **Secondary keywords:** cafe instagram marketing, restaurant google maps ranking
-- **Problems to cover:**
-  - delivery-app commission dependency
-  - not ranking for "cafe near me" in their sector
-  - inconsistent Instagram
-  - menu not on Google
-- **Industry angle:**
-  - direct orders and table reservations vs aggregators
-  - Google Business Profile: menu, photos, attributes, posts
-  - reels that show the food and the place
-  - local creator collaborations, disclosed properly under ASCI's influencer guidelines
-- **Example ideas:** weekday lunch reels; menu-item posts for "near me" searches; event nights for a cafe.
-- **FAQs:** Zomato/Swiggy vs own website; influencer cost; how many posts a week; Google reviews (never buy them).
-- **Links:** `/blog/instagram-ideas-restaurants-cafes`, `/services/instagram-management`, `/services/local-seo`.
 
 ## 4. CAs, Consultants & Professional Firms → `/industries/professional-services`
 - **Primary keyword:** digital marketing for CA firms
@@ -143,11 +146,11 @@ No client names, results, reviews or stats. Example ideas must be labelled as id
 
 | # | Page | Why this order | Effort |
 |---|---|---|---|
-| 1 | Salons & Beauty | Close to clinics (same compliance thinking), strong local intent | 1 day |
-| 2 | Restaurants & Cafes | Needs moving out of the old format first; high "near me" intent | 1–1.5 days |
-| 3 | Gyms & Fitness | Clear seasonal funnel, simple compliance angle | 1 day |
-| 4 | Wedding & Events | Seasonal, so finish before the Apr–Jun season content | 1 day |
-| 5 | CA & Professional | Needs a careful ICAI / Bar Council check before writing | 1.5 days |
+| 1 | Restaurants & Cafes | Already gets readers from the top blog post; needs moving out of the old format first | 1–1.5 days |
+| 2 | Salons & Beauty | Close to clinics (same compliance thinking), strong local intent | 1 day |
+| 3 | Wedding & Events | Seasonal, so finish before the Apr–Jun season content | 1 day |
+| 4 | CA & Professional | Needs a careful ICAI / Bar Council check before writing | 1.5 days |
+| 5 | Gyms & Fitness | Clear seasonal funnel, simple compliance angle | 1 day |
 
 **Checklist for each page:**
 - 1,200–1,800 words of copy unique to that page
