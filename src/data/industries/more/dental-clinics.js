@@ -60,6 +60,7 @@ const industry = {
       type: 'links',
       h2: 'Useful reading & related pages',
       links: [
+        { to: '/blog/nmc-advertising-guidelines-doctors-clinics', label: 'NMC advertising guidelines 2026 (and how they compare for dentists)' },
         { to: '/blog/get-more-patients-clinic-online', label: 'How clinics get more patients online' },
         { to: '/blog/google-business-profile-guide', label: 'Google Business Profile guide' },
         { to: '/industries/clinics', label: 'Marketing for clinics & doctors' },

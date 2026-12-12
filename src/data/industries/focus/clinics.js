@@ -65,6 +65,7 @@ const clinics = {
       ],
       after: [
         'Dentists are regulated by the Dental Council of India rather than the NMC; we apply the same careful approach to dental clinics. You approve every medical statement before it is published, and the final responsibility for medical content stays with the registered practitioner. We are a marketing agency, not lawyers — for anything you are unsure about, check the official NMC notification or speak to a legal adviser.',
+        'For a clause-by-clause summary, read our [guide to the NMC advertising guidelines 2026](/blog/nmc-advertising-guidelines-doctors-clinics).',
       ],
     },
     {
@@ -130,6 +131,7 @@ const clinics = {
         { to: '/services/local-seo', label: 'Google Business Profile & local SEO' },
         { to: '/services/meta-ads', label: 'Meta ads management' },
         { to: '/locations/noida/seo', label: 'SEO company in Noida' },
+        { to: '/blog/nmc-advertising-guidelines-doctors-clinics', label: 'NMC advertising guidelines 2026: what you can post' },
         { to: '/blog/get-more-patients-clinic-online', label: 'How to get more patients online' },
         { to: '/blog/google-business-profile-guide', label: 'Google Business Profile guide' },
       ],

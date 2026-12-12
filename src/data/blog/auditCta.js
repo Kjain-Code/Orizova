@@ -15,6 +15,8 @@ const auditCtaPosts = {
   'google-business-profile-guide': null,
   'website-visitors-but-no-enquiries': null,
   'get-more-patients-clinic-online': 'clinics',
+  // industry bridge: NMC guide → clinics page
+  'nmc-advertising-guidelines-doctors-clinics': 'clinics',
   // industry bridge posts (link readers to the matching industry page)
   'real-estate-leads-meta-ads': 'real-estate',
   'ai-video-ads-real-estate-india': 'real-estate',

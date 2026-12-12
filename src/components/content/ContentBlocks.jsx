@@ -90,7 +90,7 @@ const ArticleSteps = ({ steps }) => (
 
 /** Comparison table: { caption, head: [..], rows: [[..], ..], note } */
 const ArticleTable = ({ table }) => (
-  <figure className="cb-table">
+  <figure className={`cb-table${table.even ? ' cb-table--even' : ''}`}>
     {table.caption && <p className="cb-table-title" aria-hidden="true">{table.caption}</p>}
     <p className="cb-table-hint" aria-hidden="true">Swipe to see all columns →</p>
     <div className="cb-table-scroll" tabIndex={0} role="region" aria-label={table.caption || 'Comparison table'}>

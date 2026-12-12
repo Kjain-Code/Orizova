@@ -41,7 +41,7 @@ const industry = {
       h2: 'Responsible aesthetic marketing',
       paras: [
         'Aesthetic and dermatology marketing is closely watched by medical regulators and by Google and Meta. The NMC Guidelines on Ethical Advertising and Public Communication, in force since 6 October 2026, restrict promotional testimonials, before-and-after images, guaranteed outcomes, paid or fake reviews and misleading AI content. Ads cannot promise guaranteed results, use misleading before-and-after images, target body-image insecurities in ways the platforms prohibit, or make claims the doctor would not stand behind.',
-        'We write content and ads that educate and set realistic expectations. We don’t use before-and-after images or patient testimonials to promote the clinic, and all clinical claims are approved by your doctors. See [NMC-compliant clinic marketing](/industries/clinics) for how we work.',
+        'We write content and ads that educate and set realistic expectations. We don’t use before-and-after images or patient testimonials to promote the clinic, and all clinical claims are approved by your doctors. Our [guide to the NMC advertising guidelines 2026](/blog/nmc-advertising-guidelines-doctors-clinics) explains what clinics can and can’t post, and [NMC-compliant clinic marketing](/industries/clinics) shows how we work.',
       ],
     },
     {

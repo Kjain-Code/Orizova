@@ -532,6 +532,8 @@
 .cb-table tbody th { color: var(--ink); font-weight: 700; white-space: nowrap; }
 .cb-table tbody td { color: var(--text-light); }
 .cb-table tbody tr:last-child th, .cb-table tbody tr:last-child td { border-bottom: 0; }
+/* Even columns (both columns hold sentences, e.g. allowed vs not allowed) */
+.cb-table--even tbody th { white-space: normal; width: 50%; }
 .cb-table tbody tr:nth-child(even) { background: #FCFAFF; }
 .cb-table figcaption { margin-top: 10px; font-size: 13px; color: var(--text-light); line-height: 1.6; }
 
@@ -905,3 +907,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .ex-card li svg { flex: 0 0 auto; margin-top: 4px; color: var(--gold-deep); }
 @media (max-width: 960px) { .ex-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .ex-grid { grid-template-columns: 1fr; } }
+
+/* "Industries we specialise in" block on Noida pages */
+.focus-ind .who-help-grid { margin-top: 18px; }

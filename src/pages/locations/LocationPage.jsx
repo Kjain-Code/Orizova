@@ -1,6 +1,7 @@
 import React from 'react';
 import QuickAnswer from '../../components/content/QuickAnswer';
 import AuditCtaBox from '../../components/common/AuditCtaBox';
+import FocusIndustries, { SPECIALIST_CITIES } from '../../components/content/FocusIndustries';
 import sectionAnswers from '../../data/locations/answers';
 import { useParams } from 'react-router-dom';
 import { FiCheckCircle, FiMapPin } from 'react-icons/fi';
@@ -82,6 +83,8 @@ const LocationPage = () => {
           <AuditCtaBox cta="city_audit_box" />
 
           <Blocks blocks={loc.sections || []} />
+
+          {SPECIALIST_CITIES.includes(loc.slug) && <FocusIndustries city={loc.city} />}
 
           <Cards
             tag={`Services in ${loc.city}`}
