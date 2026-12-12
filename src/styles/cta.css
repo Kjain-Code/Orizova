@@ -92,3 +92,6 @@
 }
 /* "Get Free Audit" pill inside the purple services card */
 .svc-card--cta .svc-link { background: var(--cta-grad); color: var(--cta-text); font-weight: 800; min-height: 44px; }
+/* City chips in the side card (industry / service / city pages) */
+.content-section ul.loc-areas li:has(> a) { padding: 0; }
+.content-section ul.loc-areas li > a:only-child { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; margin: 0; }

@@ -7,7 +7,7 @@ import './CtaBand.css';
 
 const CtaBand = ({
   title = "Let's Build Something Great",
-  subtitle = "Tell us about your project and we'll get back to you within 24 hours.",
+  subtitle = "Tell us about your project and we reply on WhatsApp within 24 working hours.",
   buttonText = 'Get Free Audit',
   to = '/contact#audit',
 }) => {

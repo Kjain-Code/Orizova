@@ -50,7 +50,7 @@ const Home = () => {
       </section>
       <CtaBand to="/#audit"
         title="Ready for More Enquiries?"
-        subtitle="Get a free audit of your website and Google listing — the top fixes reach you on WhatsApp within 24 working hours."
+        subtitle="Get a free audit of your website and Google listing — we reply on WhatsApp within 24 working hours."
       />
       </div>
     </PageTransition>

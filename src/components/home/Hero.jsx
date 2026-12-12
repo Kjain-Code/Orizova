@@ -240,7 +240,7 @@ const Hero = () => {
           )}
           <li className="hm-proof-plain">
             <span className="hm-proof-ico hm-proof-ico--ok" aria-hidden="true"><FiCheckCircle /></span>
-            <span>Free audit — reply on WhatsApp within 24 working hours</span>
+            <span>Free audit — we reply on WhatsApp within 24 working hours</span>
           </li>
         </ul>
       </div>

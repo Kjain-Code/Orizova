@@ -31,8 +31,8 @@ const AUDIT_CHECKS = [
 ];
 
 const NEXT_STEPS = [
-  'We review your website and Google listing',
-  'You get the top fixes on WhatsApp within 24 working hours',
+  'We reply on WhatsApp within 24 working hours',
+  'We review your website and Google listing, then send you the top fixes',
   'A fixed quote — only if you want our help',
 ];
 
