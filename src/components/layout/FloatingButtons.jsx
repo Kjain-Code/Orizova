@@ -4,6 +4,7 @@ import { FaWhatsapp, FaInstagram } from 'react-icons/fa';
 import { FiX } from 'react-icons/fi';
 import CONTACT, { whatsappLink, waLink } from '../../data/site/contact';
 import { loadRouteMeta, peekRouteMeta } from '../../data/site/routeMeta';
+import { isAiVideoPath, AI_VIDEO_MESSAGE } from '../../data/site/aiVideo';
 import './FloatingButtons.css';
 
 /* The WhatsApp chat opens with a message that says which page the visitor was
@@ -12,6 +13,7 @@ import './FloatingButtons.css';
    pre-rendered HTML and the browser produce the same link. */
 const GENERIC = /^\/(|services|locations|industries|faq|about|contact|thank-you|privacy-policy|terms)$/;
 const contextualWaLink = (path, h1) => {
+  if (isAiVideoPath(path)) return waLink(AI_VIDEO_MESSAGE);
   if (!h1 || GENERIC.test(path)) return whatsappLink;
   const topic = h1.split(/ — | – /)[0].trim();
   if (path.startsWith('/blog/')) return waLink(`Hi Orizova Digital, I read your guide "${topic}" and have a question about my business.`);
@@ -37,6 +39,7 @@ const FloatingButtons = () => {
     return () => { live = false; };
   }, [path]);
   const chatLink = contextualWaLink(path, meta.path === path ? meta.h1 : (peekRouteMeta(path) || {}).h1);
+  const ai = isAiVideoPath(path);
 
   useEffect(() => {
     let closed = false;
@@ -75,9 +78,11 @@ const FloatingButtons = () => {
             <FiX aria-hidden="true" />
           </button>
           <p className="float-greet-title">Hi there 👋</p>
-          <p className="float-greet-text">Want more enquiries from Google and Instagram? Get a free Website &amp; Google Visibility Audit — just say hi on WhatsApp.</p>
+          <p className="float-greet-text">{ai
+            ? 'Planning an AI video? Tell us what it’s for — we’ll send a free idea and a fixed quote on WhatsApp.'
+            : <>Want more enquiries from Google and Instagram? Get a free Website &amp; Google Visibility Audit — just say hi on WhatsApp.</>}</p>
           <a href={chatLink} target="_blank" rel="noopener noreferrer" className="float-greet-btn" onClick={closeGreet}>
-            <FaWhatsapp aria-hidden="true" /> Get Free Audit on WhatsApp
+            <FaWhatsapp aria-hidden="true" /> {ai ? 'Get AI video quote on WhatsApp' : 'Get Free Audit on WhatsApp'}
           </a>
         </div>
       )}
@@ -87,10 +92,10 @@ const FloatingButtons = () => {
         target="_blank"
         rel="noopener noreferrer"
         className="float-btn float-whatsapp"
-        aria-label="Get a free audit on WhatsApp"
+        aria-label={ai ? 'Get an AI video quote on WhatsApp' : 'Get a free audit on WhatsApp'}
       >
         <FaWhatsapp size={26} />
-        <span className="float-tooltip">Get Free Audit</span>
+        <span className="float-tooltip">{ai ? 'Get AI Video Quote' : 'Get Free Audit'}</span>
       </a>
     </>
   );

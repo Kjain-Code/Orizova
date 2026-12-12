@@ -6,11 +6,13 @@ import { waLink, AUDIT_MESSAGE } from '../../data/site/contact';
 import './AuditForm.css';
 
 /* Compact "Get Free Audit" call-out for blog posts and city pages.
-   `industry` = { slug, name } adds a link to the matching industry page. */
+   `industry` = { slug, name } adds a link to the matching industry page;
+   `auditTo` overrides where the button goes (default: that page's form). */
 const AuditCtaBox = ({
   title = 'Want to know why your website isn’t bringing enquiries?',
   text = 'Get a free Website & Google Visibility Audit. We check your site, Google Maps listing and local search, then send you the top fixes on WhatsApp.',
   industry,
+  auditTo,
   cta = 'audit_box',
 }) => (
   <aside className="audit-box" data-cta={cta}>
@@ -25,7 +27,7 @@ const AuditCtaBox = ({
       </p>
     </div>
     <div className="audit-box-actions">
-      <Link to={industry ? `/industries/${industry.slug}#audit` : '/contact#audit'} className="audit-box-btn">
+      <Link to={auditTo || (industry ? `/industries/${industry.slug}#audit` : '/contact#audit')} className="audit-box-btn">
         Get Free Audit <FiArrowRight aria-hidden="true" />
       </Link>
       <a href={waLink(AUDIT_MESSAGE)} target="_blank" rel="noopener noreferrer" className="audit-box-btn audit-box-btn--ghost">

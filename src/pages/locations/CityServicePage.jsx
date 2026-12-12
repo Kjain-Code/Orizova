@@ -1,6 +1,10 @@
 import React from 'react';
 import QuickAnswer from '../../components/content/QuickAnswer';
 import AuditCtaBox from '../../components/common/AuditCtaBox';
+import AiVideoCtaBox from '../../components/common/AiVideoCtaBox';
+import AiVideoForm from '../../components/common/AiVideoForm';
+import { AI_VIDEO_MESSAGE, AI_VIDEO_CTA, AI_VIDEO_FORM_ID } from '../../data/site/aiVideo';
+import { waLink } from '../../data/site/contact';
 import FocusIndustries, { SPECIALIST_CITIES } from '../../components/content/FocusIndustries';
 import sectionAnswers from '../../data/locations/answers';
 import { Link, useParams } from 'react-router-dom';
@@ -26,6 +30,10 @@ const CityServicePage = () => {
   if (!page || !loc || !svc) return <NotFound />;
 
   const path = `/locations/${city}/${service}`;
+  // AI video pages offer a free AI video idea & quote instead of the website audit.
+  const aiVideo = service === 'ai-video-production';
+  const aiTo = `${path}#${AI_VIDEO_FORM_ID}`;
+  const aiBanner = aiVideo ? { ctaLabel: AI_VIDEO_CTA, auditTo: aiTo, waHref: waLink(AI_VIDEO_MESSAGE) } : {};
   const route = readRouteMeta(path) || {};
   const [h1Main, h1Place] = splitHeading(route.h1 || page.label, / (?=in [A-Z])/);
   const faqs = collectFaqs(page.blocks);
@@ -57,7 +65,7 @@ const CityServicePage = () => {
           faqSchema(faqs),
         ]}
       />
-      <PageBanner crumbs={crumbs} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={loc.areas.slice(0, 5)} />
+      <PageBanner crumbs={crumbs} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={loc.areas.slice(0, 5)} {...aiBanner} />
 
       <section className="loc-section content-section">
         <div className="container">
@@ -66,7 +74,9 @@ const CityServicePage = () => {
               <span className="section-tag">{page.label}</span>
               <h2 className="section-title content-h2">{page.intro.h2}</h2>
               {page.intro.paras.map((p) => <p className="loc-text" key={p.slice(0, 30)}><Inline text={p} /></p>)}
-              <CtaButtons message={`Hi Orizova Digital, I'm looking for ${svc.title.toLowerCase()} in ${loc.city}. Can we discuss?`} />
+              {aiVideo
+                ? <CtaButtons label={AI_VIDEO_CTA} auditTo={aiTo} message={`${AI_VIDEO_MESSAGE} (${loc.city})`} />
+                : <CtaButtons message={`Hi Orizova Digital, I'm looking for ${svc.title.toLowerCase()} in ${loc.city}. Can we discuss?`} />}
             </div>
             <aside className="loc-card">
               <h3>Areas we serve in {loc.city}</h3>
@@ -81,11 +91,13 @@ const CityServicePage = () => {
             </aside>
           </div>
           <QuickAnswer answers={sectionAnswers} path={path} />
-          <AuditCtaBox cta="city_audit_box" />
+          {aiVideo ? <AiVideoCtaBox to={aiTo} cta="city_ai_video_box" /> : <AuditCtaBox cta="city_audit_box" />}
 
           <Blocks blocks={page.blocks} />
 
           {SPECIALIST_CITIES.includes(city) && <FocusIndustries city={loc.city} />}
+
+          {aiVideo && <AiVideoForm source={`city_ai_video_form_${loc.slug}`} title={`Get a free AI video idea & quote — ${loc.city}`} />}
 
           <RelatedGuides path={path} />
 
@@ -106,6 +118,7 @@ const CityServicePage = () => {
       <CtaBand
         title={`${page.label} — let's talk`}
         subtitle="Message us on WhatsApp or send your requirement — we'll reply with a clear plan and fixed quote."
+        {...(aiVideo ? { buttonText: AI_VIDEO_CTA, to: aiTo } : {})}
       />
     </PageTransition>
   );

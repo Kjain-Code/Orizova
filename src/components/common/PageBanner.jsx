@@ -59,7 +59,7 @@ const ProofCard = () => (
   </aside>
 );
 
-const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true, auditTo = '/contact#audit', waHref = whatsappLink }) => {
+const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true, auditTo = '/contact#audit', waHref = whatsappLink, ctaLabel = 'Get Free Audit' }) => {
   const titleWords = String(title || '').split(' ').filter(Boolean).length;
   // A leading/trailing em dash is kept as a plain-text separator so the H1
   // reads "Local SEO Services — Rank on Google Maps", not "...Services Rank...".
@@ -89,7 +89,7 @@ const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, c
           {actions && (
             <div className="pb-actions">
               <Link to={auditTo} className="pb-btn pb-btn--primary" data-cta="page_hero_audit">
-                Get Free Audit <FiArrowRight aria-hidden="true" />
+                {ctaLabel} <FiArrowRight aria-hidden="true" />
               </Link>
               <a href={waHref} target="_blank" rel="noopener noreferrer" className="pb-btn pb-btn--ghost" data-cta="page_hero">
                 <FaWhatsapp aria-hidden="true" /> WhatsApp us
