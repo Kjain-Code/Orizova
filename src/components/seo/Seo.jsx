@@ -1,7 +1,6 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import CONTACT from '../../data/site/contact';
-import facts from '../../data/site/facts';
 import seo from '../../data/site/seo.json';
 import { allServices as services } from '../../data/services/services';
 import { citiesIndex } from '../../data/site/siteIndex';
@@ -46,7 +45,7 @@ const businessSchema = {
   telephone: CONTACT.phoneTel,
   priceRange: '₹₹',
   description:
-    'Digital marketing and website agency based in Noida (Delhi NCR), serving businesses across India: websites, SEO, Google Business Profile, Meta & Google Ads, social media, branding and video.',
+    'Digital marketing and website agency serving Noida, Delhi NCR and businesses across India: websites, SEO, Google Business Profile, Meta & Google Ads, social media, branding and video.',
   areaServed: AREAS_SERVED.map((name) => ({ '@type': name === 'India' ? 'Country' : (name === 'Delhi NCR' ? 'Place' : 'City'), name })),
   knowsAbout: [
     'Website Development', 'Web Design', 'Mobile App Development', 'Search Engine Optimization',
@@ -72,14 +71,7 @@ const businessSchema = {
     })),
   },
   sameAs: CONTACT.sameAs,
-  // Locality only until a public street address exists (see data/site/contact.js).
-  // [ADD streetAddress/postalCode + "geo" only with a real public office that matches the Google Business Profile]
-  address: {
-    '@type': 'PostalAddress',
-    ...Object.fromEntries(Object.entries(CONTACT.address).filter(([, v]) => v)),
-  },
-  ...(facts.founders.length ? { founder: facts.founders.map((name) => ({ '@type': 'Person', name })) } : {}),
-  ...(facts.founded ? { foundingDate: facts.founded } : {}),
+  // {{TODO: add "address" (PostalAddress) + "geo" only if you have a real public office, and "openingHoursSpecification" once hours are confirmed}}
 };
 
 const websiteSchema = {

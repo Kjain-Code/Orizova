@@ -14,12 +14,7 @@ const CONTACT = {
   // and the schema "sameAs" list pick them up automatically.
   xUrl: null, // e.g. 'https://x.com/orizovadigital'
   youtubeUrl: null, // e.g. 'https://www.youtube.com/@orizovadigital'
-  location: 'Noida, Uttar Pradesh (Delhi NCR) — serving businesses across India',
-  // Public address. Only the locality is shown for now.
-  // [ADD full street address + PIN here ONLY if it is public and matches your Google Business Profile]
-  address: { streetAddress: null, addressLocality: 'Noida', addressRegion: 'Uttar Pradesh', postalCode: null, addressCountry: 'IN' },
-  // [ADD Google Business Profile link when ready — then also add it to sameAs below]
-  googleBusinessUrl: null,
+  location: 'Delhi NCR, India — working with clients across India',
   // {{TODO: confirm business hours}} — shown on the contact page only when set.
   hours: null, // e.g. 'Mon–Sat, 10:00 am – 7:00 pm'
   // Every official profile URL goes here (used for schema "sameAs").

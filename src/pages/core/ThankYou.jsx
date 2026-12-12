@@ -34,7 +34,7 @@ const ThankYou = () => {
     // Google Ads: paste the conversion snippet from Google Ads → Goals →
     //      Conversions (it gives you the real send_to value), e.g.:
     //   if (typeof window.gtag === 'function') {
-    //     window.gtag('event', 'conversion', { send_to: '[ADD Google Ads conversion ID/label]' });
+    //     window.gtag('event', 'conversion', { send_to: 'AW-XXXXXXXXX/XXXXXXXX' /* your real conversion ID/label */ });
     //   }
     // ---------------------------------------------------------------------
   }, [fromForm]);

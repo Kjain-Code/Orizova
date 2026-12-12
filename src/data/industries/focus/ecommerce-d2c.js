@@ -85,7 +85,7 @@ const ecommerceD2c = {
             'Problem–solution reel: the everyday problem your product solves, shown in the first two seconds',
             'Catalogue ads for viewers of a collection who didn’t add to cart',
             'Bundle offer for a second purchase, shown only to past buyers',
-            '"Made in Noida" or founder-story ad for brands where origin matters to buyers',
+            'Founder-story or "how it’s made" ad for brands where origin matters to buyers',
           ],
         },
         {
@@ -109,27 +109,11 @@ const ecommerceD2c = {
       ],
     },
     {
-      type: 'proof',
-      h2: 'E-commerce case studies and reviews',
-      caseNote: 'We will add a D2C case study here with real, client-approved numbers — conversion rate, ROAS and cost per purchase — only with the brand’s permission.',
-      reviewNote: 'A review from a D2C founder or e-commerce manager about working with us, published with their permission.',
-    },
-    {
-      type: 'packages',
-      h2: 'Shopify & D2C marketing packages',
-      intro: 'Pick a starting point; after the free audit we send a fixed, written quote.',
-      tiers: [
-        { name: 'Starter', for: 'For new brands launching their store', items: ['Shopify store setup on a fast theme', 'Product upload and optimisation for your launch catalogue', 'Payments, COD and shipping setup', 'Pixel and Conversions API'] },
-        { name: 'Growth', for: 'For brands already selling, ready to scale ads', popular: true, items: ['Store speed and product-page fixes', 'Meta ads incl. catalogue and retargeting', '4–6 new ad creatives a month (incl. AI product reels)', 'Abandoned-cart WhatsApp / email flows', 'Monthly report'] },
-        { name: 'Full Growth', for: 'For brands building their own channel', items: ['Everything in Growth', 'E-commerce SEO and Google Merchant Center', 'Instagram content management', 'Monthly testing roadmap'] },
-      ],
-    },
-    {
       type: 'faq',
       faqs: [
         ['Why choose Shopify for a D2C brand in India?', 'Shopify is quick to launch, reliable, works with Indian payment gateways, COD and shipping partners, and has good Meta and Google integrations. WooCommerce or a custom store can make sense for specific needs. See [Shopify vs WooCommerce vs custom](/blog/shopify-vs-woocommerce-vs-custom-website-india).'],
         ['Can you improve the ROAS of our current Meta ads?', 'Often, yes — but we start with the store and tracking, because a slow product page or a broken pixel limits ROAS more than any targeting change. Then we add catalogue ads, retargeting and a steady flow of new creatives. We don’t promise a specific ROAS figure before seeing your account.'],
-        ['Do you work with brands outside Noida?', 'Yes. We are based in Noida and work with D2C and e-commerce brands across Delhi NCR and India, mostly over calls, video and WhatsApp.'],
+        ['Do you work with brands outside Noida?', 'Yes. We work with D2C and e-commerce brands in Noida, across Delhi NCR and all over India, mostly over calls, video and WhatsApp.'],
         ['Can you migrate our store from WooCommerce or another platform to Shopify?', 'Yes, including products, customers, orders where possible, and 301 redirects so your Google rankings are protected.'],
         ['How do you handle COD orders and returns?', 'We set up COD with clear rules, order-confirmation messages on WhatsApp before dispatch, and partial-prepaid options if you want them, which usually reduces fake COD orders.'],
         ['Are AI product videos allowed in ads?', 'Yes, when they show the real product honestly. We don’t use AI to show features, results or people that mislead buyers, and we follow Meta’s rules on AI-generated content. See our [AI product video service](/services/ai-product-videos).'],

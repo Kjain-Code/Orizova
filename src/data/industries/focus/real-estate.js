@@ -109,22 +109,6 @@ const realEstate = {
       ],
     },
     {
-      type: 'proof',
-      h2: 'Real estate case studies and reviews',
-      caseNote: 'We will add a real estate case study here with real, client-approved numbers — leads, site visits and cost per site visit — and the project name only with permission.',
-      reviewNote: 'A review from a builder, broker or channel partner we have worked with, published with their permission.',
-    },
-    {
-      type: 'packages',
-      h2: 'Real estate marketing packages',
-      intro: 'Choose a starting point. After the free audit we send a fixed, written quote for your project or brokerage.',
-      tiers: [
-        { name: 'Starter', for: 'For brokers and channel partners starting with digital leads', items: ['One project landing page', 'Meta lead campaign setup with qualifying questions', 'WhatsApp auto-reply with brochure', 'Lead sheet with source tracking'] },
-        { name: 'Growth', for: 'For builders and active channel partners', popular: true, items: ['Everything in Starter', 'Meta and Google search ads management', 'CRM connection and site-visit tracking', '2 walkthrough reels a month', 'Weekly lead-quality check, monthly report'] },
-        { name: 'Full Growth', for: 'For project launches and multi-project builders', items: ['Everything in Growth', 'Builder website with a page per project', 'Locality SEO and Google Business Profile', 'Launch campaign plan and creative set', 'Channel partner landing page'] },
-      ],
-    },
-    {
       type: 'faq',
       faqs: [
         ['How do you improve real estate lead quality from Meta ads?', 'By adding friction in the right places: higher-intent lead forms, two or three qualifying questions (budget, configuration, timeline), the price band and locality in the ad itself, instant WhatsApp follow-up, and telling Meta which leads visited the site. You may get fewer leads, but more of them turn into site visits.'],

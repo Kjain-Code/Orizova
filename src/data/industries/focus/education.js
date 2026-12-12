@@ -108,22 +108,6 @@ const education = {
       ],
     },
     {
-      type: 'proof',
-      h2: 'Education case studies and reviews',
-      caseNote: 'We will add a coaching or school case study here with real numbers the client agrees to share — enquiries, demo classes and admissions — and no student data.',
-      reviewNote: 'A review from an institute owner or school administrator about working with us, published with their permission.',
-    },
-    {
-      type: 'packages',
-      h2: 'Coaching & school marketing packages',
-      intro: 'Pick a starting point; we confirm the exact scope and a fixed price after your free audit.',
-      tiers: [
-        { name: 'Starter', for: 'For a single-centre coaching class or tuition', items: ['Google Business Profile setup per centre', 'Demo-class landing page', 'Enquiry routing to WhatsApp', 'Call and form tracking'] },
-        { name: 'Growth', for: 'For institutes planning an admission season', popular: true, items: ['Everything in Starter', 'Meta ads for demo classes and seminars', 'Course pages and SEO for your locality', '8 posts or reels a month', 'Monthly report'] },
-        { name: 'Full Growth', for: 'For multi-centre institutes and schools', items: ['Everything in Growth', 'Google ads for admissions', 'Full website with course, faculty and results pages', 'Season-wise campaign calendar', 'Counsellor follow-up tracking'] },
-      ],
-    },
-    {
       type: 'faq',
       faqs: [
         ['When should a coaching institute start admission marketing?', 'Earlier than most do. Trust-building content and scholarship tests work best two to four months before the main admission window, so that when campaigns start in March or April, parents already know your name.'],

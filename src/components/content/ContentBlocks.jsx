@@ -397,55 +397,6 @@ export const Examples = ({ tag = 'Examples', h2, intro, groups }) => (
   </div>
 );
 
-/** Proof section: visible placeholders until real, client-approved proof exists.
- *  { type: 'proof', h2, caseNote, reviewNote } */
-export const Proof = ({ tag = 'Proof', h2 = 'Results and reviews', caseNote, reviewNote }) => (
-  <div className="loc-block">
-    <SectionHead tag={tag} h2={h2} />
-    <div className="proof-grid">
-      <div className="proof-card">
-        <p className="todo-ph">[ADD REAL CASE STUDY]</p>
-        {caseNote && <p className="loc-text"><Inline text={caseNote} /></p>}
-      </div>
-      <div className="proof-card">
-        <p className="todo-ph">[ADD REAL CLIENT REVIEW]</p>
-        {reviewNote && <p className="loc-text"><Inline text={reviewNote} /></p>}
-      </div>
-    </div>
-    <p className="loc-text">
-      Meanwhile, see real numbers from our own campaigns on the <Link to="/case-studies" className="loc-inline-link">case studies page</Link> and
-      websites we have built in our <Link to="/portfolio" className="loc-inline-link">portfolio</Link>.
-    </p>
-  </div>
-);
-
-/** Package teaser with price placeholders.
- *  { type: 'packages', tag, h2, intro, tiers: [{ name, for, items, popular }], note } */
-export const Packages = ({ tag = 'Packages', h2, intro, tiers, note, auditTo = '#audit' }) => (
-  <div className="loc-block" id="packages">
-    <SectionHead tag={tag} h2={h2} />
-    {intro && <p className="loc-text cb-intro"><Inline text={intro} /></p>}
-    <div className="cb-plans">
-      {tiers.map((t) => (
-        <div key={t.name} className={`cb-plan${t.popular ? ' cb-plan--popular' : ''}`}>
-          <h3 className="cb-plan-name">{t.name}</h3>
-          <p className="cb-plan-price"><span>Starting from</span> <strong className="todo-inline">₹[ADD PRICE]</strong></p>
-          <p className="cb-plan-for">{t.for}</p>
-          <ul>
-            {t.items.map((it) => <li key={it}><FiCheck aria-hidden="true" /> {it}</li>)}
-          </ul>
-          <Link to={auditTo} className={`cb-plan-btn${t.popular ? ' is-primary' : ''}`} data-cta="package_audit">
-            Get Free Audit <FiArrowRight aria-hidden="true" />
-          </Link>
-        </div>
-      ))}
-    </div>
-    <p className="cb-plan-note">
-      {note || 'Ad budgets are paid directly to Meta or Google and are separate from our fee. Every quote is fixed and written before work starts.'}
-    </p>
-  </div>
-);
-
 export const Blocks = ({ blocks }) =>
   blocks.map((b, i) => {
     const key = `${b.type}-${i}`;
@@ -459,8 +410,6 @@ export const Blocks = ({ blocks }) =>
       case 'work': return <RealWork key={key} {...b} />;
       case 'videos': return <VideoSamples key={key} {...b} />;
       case 'examples': return <Examples key={key} {...b} />;
-      case 'proof': return <Proof key={key} {...b} />;
-      case 'packages': return <Packages key={key} {...b} />;
       case 'cta': return <div key={key} className="loc-block"><CtaButtons /></div>;
       default: return null;
     }

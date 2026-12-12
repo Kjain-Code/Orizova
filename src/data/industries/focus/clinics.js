@@ -19,7 +19,7 @@ const clinics = {
     h2: 'Patients in Noida search on their phone before they call',
     paras: [
       'A parent in Sector 62 with a feverish child or someone in Greater Noida West with a toothache: almost all of them open Google Maps first. They compare the three or four clinics shown, check timings and the doctor’s qualifications, and decide in a couple of minutes. The clinic with clear, accurate information usually gets the call.',
-      'Orizova Digital is a Noida-based agency that does digital marketing for doctors and clinics across Delhi NCR. We set up the basics patients look for, keep your Google listing accurate and run careful, rule-following campaigns for the services you want to grow. Since 6 October 2026 that care is not optional: the National Medical Commission’s new advertising guidelines apply to websites, social media, WhatsApp and even AI-generated content.',
+      'Orizova Digital does digital marketing for doctors and clinics in Noida and across Delhi NCR. We set up the basics patients look for, keep your Google listing accurate and run careful, rule-following campaigns for the services you want to grow. Since 6 October 2026 that care is not optional: the National Medical Commission’s new advertising guidelines apply to websites, social media, WhatsApp and even AI-generated content.',
     ],
   },
   blocks: [
@@ -111,23 +111,6 @@ const clinics = {
       ],
     },
     {
-      type: 'proof',
-      h2: 'Clinic case studies and reviews',
-      caseNote: 'We will publish a clinic case study here only with real, client-approved numbers (calls, appointment requests, Google profile views) — and without any patient information.',
-      reviewNote: 'A review from a doctor or clinic owner about working with us (not a patient testimonial), published with their permission.',
-    },
-    {
-      type: 'packages',
-      h2: 'Clinic marketing packages',
-      intro: 'Three ways to start. Every package is quoted in writing after the free audit, so you only pay for what your clinic needs.',
-      tiers: [
-        { name: 'Starter', for: 'For a single-doctor clinic that needs the basics right', items: ['Google Business Profile clean-up and setup', 'Directory listing fixes (Justdial, Practo profile check)', 'Call and WhatsApp click tracking', 'Monthly check of your listing'] },
-        { name: 'Growth', for: 'For clinics ready to grow specific treatments', popular: true, items: ['Everything in Starter', 'New or improved clinic website with treatment pages', 'Local SEO for Noida / your area', '8 educational posts or reels a month', 'Monthly report'] },
-        { name: 'Full Growth', for: 'For multi-doctor clinics and new branches', items: ['Everything in Growth', 'Google search ads and Meta ads management', 'Health camp and new-branch campaigns', 'Quarterly strategy review'] },
-      ],
-      note: 'Prices are placeholders until confirmed. Ad budgets are paid directly to Google or Meta and are separate from our fee.',
-    },
-    {
       type: 'faq',
       faqs: [
         ['Is your clinic marketing NMC compliant?', 'We plan every website, post and ad to follow the NMC Guidelines on Ethical Advertising and Public Communication that came into force on 6 October 2026, as well as Google’s and Meta’s healthcare ad policies. That means no promotional testimonials, no before-and-after images, no guaranteed results and no paid or fake reviews, and you approve all medical content before it goes live. This is our working practice, not legal advice: the guidelines are interpreted by the NMC and state medical councils, so for specific questions please check the official notification or consult a legal adviser.'],
@@ -154,7 +137,7 @@ const clinics = {
   ],
   answer: {
     q: 'How does digital marketing for doctors in Noida work under the 2026 NMC rules?',
-    a: 'Digital marketing for doctors in Noida now has to follow the NMC Guidelines on Ethical Advertising and Public Communication, in force from 6 October 2026. Orizova Digital, a Noida-based agency, focuses on a factual clinic website, an accurate Google Business Profile, helpful educational content and carefully worded ads, with no testimonials, before/after images, guaranteed results or fake reviews.',
+    a: 'Digital marketing for doctors in Noida now has to follow the NMC Guidelines on Ethical Advertising and Public Communication, in force from 6 October 2026. Orizova Digital focuses on a factual clinic website, an accurate Google Business Profile, helpful educational content and carefully worded ads, with no testimonials, before/after images, guaranteed results or fake reviews.',
   },
 };
 

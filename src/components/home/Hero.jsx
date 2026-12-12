@@ -212,7 +212,7 @@ const Hero = () => {
         </p>
 
         <p className="hm-desc">
-          Orizova Digital is a Noida-based digital marketing and website agency for doctors &amp; clinics, real estate, coaching institutes, interior designers and D2C brands. We build fast websites, get you found on Google and Maps, and run Meta &amp; Google Ads tracked to real calls and WhatsApp enquiries.
+          Orizova Digital is a digital marketing and website agency serving Noida and Delhi NCR — for doctors &amp; clinics, real estate, coaching institutes, interior designers and D2C brands. We build fast websites, get you found on Google and Maps, and run Meta &amp; Google Ads tracked to real calls and WhatsApp enquiries.
         </p>
 
         <div className="hm-actions">

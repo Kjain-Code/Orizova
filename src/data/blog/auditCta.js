@@ -1,7 +1,7 @@
 // Blog posts that show a "Get Free Audit" box in the middle of the article.
 // TOP 10: chosen as the posts most likely to get the most search traffic
-// (cost guides and buyer guides). [ADD: swap in your real top 10 from Google
-// Search Console → Performance → Pages, sorted by clicks.]
+// (cost guides and buyer guides). Swap in your real top 10 from Google
+// Search Console → Performance → Pages, sorted by clicks.
 // The value is the focus industry page the box also links to (or null).
 const auditCtaPosts = {
   // top 10

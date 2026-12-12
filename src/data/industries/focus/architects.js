@@ -108,22 +108,6 @@ const architects = {
       ],
     },
     {
-      type: 'proof',
-      h2: 'Interior design case studies and reviews',
-      caseNote: 'We will add a case study here from a design studio with real, client-approved numbers — qualified enquiries, consultations and signed projects. You can already see the Morphic Spaces website we built in our [portfolio](/portfolio/morphic-spaces).',
-      reviewNote: 'A review from an interior designer or architect about working with us, published with their permission.',
-    },
-    {
-      type: 'packages',
-      h2: 'Marketing packages for interior designers & architects',
-      intro: 'Start where it makes sense for your studio; a fixed, written quote follows your free audit.',
-      tiers: [
-        { name: 'Starter', for: 'For new or small studios', items: ['Google Business Profile setup with project photos', 'Qualifying enquiry form + WhatsApp reply', 'Instagram profile clean-up', 'Enquiry tracking'] },
-        { name: 'Growth', for: 'For studios ready for steady enquiries', popular: true, items: ['Everything in Starter', 'Portfolio website (or redesign)', '8 reels or posts a month from your projects', 'Local SEO for your areas', 'Monthly report'] },
-        { name: 'Full Growth', for: 'For established studios and architects', items: ['Everything in Growth', 'Meta ads to homeowners by area and possession time', 'Separate campaigns for kitchens / full homes / commercial', 'Quarterly portfolio and content planning'] },
-      ],
-    },
-    {
       type: 'faq',
       faqs: [
         ['How do interior designers get clients online in Delhi NCR?', 'Mostly through three things working together: a portfolio website that loads fast and shows real projects, an Instagram with reels of your own work, and a Google Business Profile for local searches. Ads to homeowners near possession time speed this up.'],
