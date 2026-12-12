@@ -5,7 +5,12 @@ import { SITE, KEY_PATHS, readRouteMeta } from '../../data/site/routeMeta';
 import { allServices as services } from '../../data/services/services';
 import { citiesIndex } from '../../data/site/siteIndex';
 
-const SITE_URL = (process.env.REACT_APP_SITE_URL || SITE.defaultSiteUrl).replace(/\/$/, '');
+// Always the production domain without www (never *.vercel.app), so previews
+// and mis-set env values can't leak into canonicals or OG URLs.
+const SITE_URL = (() => {
+  const url = String(process.env.REACT_APP_SITE_URL || SITE.defaultSiteUrl).trim().replace(/\/$/, '').replace(/^http:\/\//, 'https://').replace('://www.', '://');
+  return /\.vercel\.app$/i.test(url) || !/^https:\/\//.test(url) ? SITE.defaultSiteUrl.replace(/\/$/, '') : url;
+})();
 const SITE_NAME = SITE.siteName;
 const DEFAULT_IMAGE = `${SITE_URL}/og-image.png`;
 const LOGO = `${SITE_URL}/logo512.png`;
