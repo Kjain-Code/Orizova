@@ -58,3 +58,12 @@
 .contact-audit .audit { margin-top: 0; }
 /* Keep the audit heading above its form on phones (Contact.css moves .contact-form first). */
 @media (max-width: 960px) { .audit .audit-form { order: 0; } }
+
+/* "What happens next" — 3 numbered steps under "What we check" */
+.audit-list + .audit-list-title { margin-top: 22px; }
+.audit-next { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.audit-next li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.audit-next li span {
+  flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--primary); color: #fff; font-size: 13px; font-weight: 800; margin-top: 0;
+}

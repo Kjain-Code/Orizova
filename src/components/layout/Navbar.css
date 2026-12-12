@@ -73,23 +73,7 @@
   background: var(--lavender);
 }
 
-/* CTA */
-.navbar-cta {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: var(--grad-primary);
-  color: #fff;
-  padding: 12px 24px;
-  border-radius: 100px;
-  font-weight: 700;
-  font-size: 14px;
-  white-space: nowrap;
-  transition: .35s;
-  box-shadow: 0 6px 18px rgba(76, 14, 130, .28);
-}
-
-/* Header actions: Call Us + Get Free Audit */
+/* Header action: one CTA — Get Free Audit (calls live in the floating stack) */
 .navbar-actions { display: flex; align-items: center; gap: 8px; }
 .navbar-audit {
   display: inline-flex;
@@ -109,13 +93,6 @@
 @media (min-width: 1141px) and (max-width: 1320px) {
   .navbar-inner { gap: 16px; }
   .nav-link { padding: 10px 10px; }
-  .navbar-cta { padding: 12px 14px; }
-  .navbar-cta-txt { display: none; }
-}
-
-.navbar-cta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 26px rgba(76, 14, 130, .38);
 }
 
 .menu-toggle {
@@ -124,7 +101,11 @@
   border: none;
   color: var(--primary);
   cursor: pointer;
-  padding: 4px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 12px;
+  place-items: center;
 }
 
 /* ===========================
@@ -207,8 +188,7 @@
     box-shadow: 0 4px 20px rgba(76, 14, 130, 0.1);
   }
 
-  .navbar-links,
-  .navbar-cta {
+  .navbar-links {
     display: none;
   }
 
@@ -217,7 +197,7 @@
   .navbar-audit { padding: 9px 14px; font-size: 13px; box-shadow: none; }
 
   .menu-toggle {
-    display: block;
+    display: grid;
   }
 
   .navbar-logo-img {
@@ -266,12 +246,11 @@
   position: absolute;
   top: calc(100% + 14px);
   left: 0; right: 0;
-  background: rgba(255, 255, 255, .97);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(139, 92, 246, .18);
+  /* Fully solid panel: no hero text showing through. */
+  background: #fff;
+  border: 1px solid #E9E1F5;
   border-radius: 26px;
-  box-shadow: 0 30px 80px rgba(36, 24, 50, .18);
+  box-shadow: 0 24px 60px rgba(36, 24, 50, .14), 0 2px 8px rgba(36, 24, 50, .06);
   padding: 26px 26px 0;
   opacity: 0;
   visibility: hidden;

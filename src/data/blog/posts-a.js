@@ -286,93 +286,131 @@ const postsA = [
 
   /* ------------------------------------------------------------------ */
   {
+    // Rewritten 12 Dec 2026 to follow the NMC Guidelines on Ethical Advertising
+    // and Public Communication (in force 6 Oct 2026): no review requests,
+    // testimonials, before/after, guarantees or offers; factual information,
+    // an accurate Google profile, education and patient experience only.
     slug: 'get-more-patients-clinic-online',
-    title: 'How to Get More Patients for Your Clinic Online (Without Breaking Medical Ethics)',
+    title: 'How to Get More Patients for Your Clinic Online — Within the 2026 NMC Rules',
     category: 'Industries',
     date: '2026-10-01',
-    readMins: 8,
-    excerpt: 'A practical plan for clinics and doctors: Google profile, reviews, a patient-friendly website, ethical content and targeted ads.',
+    updated: '2026-12-12',
+    readMins: 9,
+    excerpt: 'An NMC-safe plan for clinics, hospitals and diagnostic centres: factual website information, an accurate Google Business Profile, educational content and a better patient experience — no review requests, testimonials or guarantees.',
     intro: [
-      'Doctors are trained to treat patients, not to market a practice. Yet most new patients today find their clinic online — on Google Maps, through a search for a treatment, or via a recommendation they verify on Google before calling.',
-      'This guide lays out a practical, ethical plan to attract more patients, in the order that usually gives the best return.',
+      'Most patients now find a clinic online: they open Google Maps, search for a symptom or a service, or check a clinic someone mentioned before they call. Since 6 October 2026, how a clinic shows up there is governed by the National Medical Commission’s Guidelines on Ethical Advertising and Public Communication.',
+      'The old playbook — asking every patient for a Google review, posting patient stories and before-and-after photos, running “limited offer” ads — is now risky for a doctor’s registration. The good news is that what still works is simple: make accurate information easy to find, teach people something useful, and make the first visit easy. This guide shows how, step by step.',
     ],
     sections: [
       {
-        h2: '1. Start with your Google Business Profile',
+        h2: 'First, what changed on 6 October 2026',
         paras: [
-          'When someone searches "orthopaedic near me" or "skin clinic in Vaishali", Google shows a map with three clinics before any website. Being one of those three is often the biggest single source of new patients.',
+          'The NMC guidelines cover websites, social media, WhatsApp, search listings, influencers, agencies and AI-generated content. A few points matter most for this guide:',
         ],
         bullets: [
-          'Choose the most specific category for your speciality',
-          'Keep OPD timings, holiday hours and phone number accurate',
-          'Add real photos of the entrance, reception, consultation rooms and doctors',
-          'List your services and treatments',
-          'Add an appointment link or WhatsApp number',
+          'Doctors should not request or share patient reviews or testimonials for professional promotion, and no one may buy, manipulate or publish fake reviews or ratings (Explanation V and cl. 8.1)',
+          'Patient consent does not make a testimonial, patient story, before-and-after image or success claim acceptable (cl. 6.2)',
+          'No “guaranteed cure”, “100% success”, “painless”, “best doctor” or “No.1 specialist” claims (cl. 8.1 iii)',
+          'No discounts, coupons, contests or free procedures used to attract patients (cl. 8.1 x)',
+          'No per-patient or lead-generation fees to agencies or platforms (cl. 8.1 vii and viii), and no AI-generated promotional campaigns (cl. 7.2)',
         ],
-        after: ['Our [Google Business Profile guide](/blog/google-business-profile-guide) covers each step in detail.'],
+        after: [
+          'Factual information — qualifications, registration, services, timings, facilities, fees stated factually — and genuine health education are still allowed. For a clause-by-clause summary, read our [guide to the NMC advertising guidelines 2026](/blog/nmc-advertising-guidelines-doctors-clinics).',
+        ],
       },
       {
-        h2: '2. Make reviews a routine, not an accident',
+        h2: '1. Make your Google Business Profile accurate and complete',
         paras: [
-          'Patients read reviews carefully. Most satisfied patients are happy to leave one — they just need to be asked at the right moment and given an easy link. A QR code at the reception desk and a polite WhatsApp message after the visit work well.',
-          'Reply to every review professionally. Never disclose medical details in a reply, even if the patient did. Never post fake reviews or pay for them.',
+          'When someone searches “orthopaedic near me” or “skin clinic in Vaishali”, Google shows a map with a few clinics before any website. Which clinics appear depends mainly on relevance, distance and how complete and accurate the listing is. You cannot buy a higher position, but you can make sure nothing is missing or wrong.',
         ],
-      },
-      {
-        h2: '3. Build a website patients can actually use',
         bullets: [
-          'Doctor profiles with qualifications and registration details, stated accurately',
-          'A page for each key treatment in plain language — what it is, who it is for, what to expect',
-          'Timings, location, landmark directions and parking information',
-          'An appointment form and WhatsApp button that reach the front desk quickly',
-          'Fast loading on mobile — many patients search while unwell or on the move',
+          'Choose the most specific primary category for the clinic, plus relevant secondary categories',
+          'Keep OPD timings, holiday hours, phone number and address exactly right — wrong timings send patients to a closed door',
+          'List the services and departments the clinic actually offers',
+          'Add real photos of the entrance, reception, waiting area and equipment (no patients, no before/after)',
+          'Add a booking link or WhatsApp number, and accessibility details such as lift or wheelchair access',
+          'Use Google posts for factual updates only: new timings, a new department, a health-awareness camp',
         ],
-        after: ['A clinic website does not need to be complicated, but it must be clear. See [digital marketing for clinics](/industries/clinics).'],
+        after: [
+          'Patients may still leave reviews on their own. You can reply politely and briefly, but never disclose medical details, never offer anything for a review and don’t run review-request campaigns. Our [Google Business Profile guide](/blog/google-business-profile-guide) covers the setup in detail.',
+        ],
       },
       {
-        h2: '4. Share helpful, responsible content',
+        h2: '2. Put factual information on your website',
         paras: [
-          'Short posts and videos that answer common questions build trust long before someone needs you: when to see a doctor for a symptom, how to prepare for a procedure, aftercare tips, myths and facts. Keep content educational, avoid promising outcomes, and have a doctor review medical statements before publishing.',
+          'Your website is where a patient checks whether the clinic offers what they need, whether it is open today and how to get there. Under the NMC guidelines it also has to carry certain details. Clear, factual pages do both jobs:',
         ],
-      },
-      {
-        h2: '5. Use Google Ads for treatments people search for',
-        paras: [
-          'Search ads work well for treatments with clear search demand — dental implants, physiotherapy, skin and hair treatments, diagnostic tests. Each campaign should send people to the matching treatment page, not the homepage. Google has healthcare advertising policies, and some treatments have additional restrictions, so set campaigns up carefully.',
-        ],
-      },
-      {
-        h2: '6. Use Meta for awareness and local events',
-        paras: [
-          'Facebook and Instagram are better for announcing a new branch or specialist, a free screening camp, or a seasonal health message to people living nearby. Keep claims factual, and don’t use before-and-after images or patient testimonials: the NMC advertising guidelines in force since 6 October 2026 restrict both.',
-        ],
-      },
-      {
-        h2: '7. Measure calls and appointments, not just clicks',
-        paras: [
-          'Track calls from your Google profile and website, WhatsApp clicks and form submissions. Ask new patients how they found you. Even a simple monthly tally shows which channels deserve more effort.',
-        ],
-      },
-      {
-        h2: 'Staying within medical advertising rules',
-        paras: [
-          'In India, medical practitioners should follow the National Medical Commission’s professional conduct rules on advertising and publicity, along with consumer protection law and ad-platform policies. In practice: share factual information, avoid guarantees and misleading comparisons, protect patient privacy and get consent before sharing any patient story. When in doubt, choose the more conservative option.',
-        ],
-      },
-      {
-        h2: 'A simple 90-day plan for a clinic',
         bullets: [
-          '**Weeks 1–2:** complete and correct your Google Business Profile, add photos, set up a review QR code and WhatsApp booking.',
-          '**Weeks 3–6:** publish or improve treatment pages on your website; start asking every satisfied patient for a review.',
-          '**Weeks 7–10:** launch a small Google search campaign for one or two key treatments, sending visitors to the matching page.',
-          '**Weeks 11–13:** review calls, bookings and reviews; post helpful content weekly; expand what is working.',
+          'A doctor directory: each doctor’s name, qualifications, registration status and State Medical Register or NMR number, exactly as on their certificates (Explanations III and IV)',
+          'One page per service or department in plain language: what it is, who it suits, what to expect, how many visits it usually takes, risks and aftercare',
+          'Timings, address, landmark directions, parking and accessibility information',
+          'Fees and insurance or TPA information stated factually, if you choose to show them — no “offers”',
+          'An appointment request form and WhatsApp button that reach the front desk quickly',
+          'Fast loading on mobile — many people search while unwell or on the move',
+        ],
+        after: [
+          'Leave out testimonials, star ratings, “patients treated” counters, before-and-after galleries and superlatives. See how we build [clinic websites](/services/clinic-website-development).',
+        ],
+      },
+      {
+        h2: '3. Publish educational content, not promotion',
+        paras: [
+          'Health-awareness content is allowed when it does not promote a doctor’s practice or solicit patients (cl. 5.1). It is also what people actually search for: when to see a doctor for a symptom, how to prepare for a test or procedure, aftercare, myths and facts. Useful articles and short videos in the clinic’s name answer those questions and help Google understand what the clinic does.',
+        ],
+        bullets: [
+          'Write for the patient’s question, not for the clinic — “What happens during a root canal, step by step”, not “Why we are the best dentists”',
+          'Have a doctor check and approve every medical statement before it goes live',
+          'Use diagrams and illustrations instead of patient photos',
+          'Don’t use AI-generated doctors, patients or results; if AI helped draft content, the doctor reviews it and AI-made promotional material carries a clear AI label (cl. 7.2)',
+        ],
+      },
+      {
+        h2: '4. Improve the patient experience — it is what people talk about',
+        paras: [
+          'You may not ask patients to promote you, but patients still talk to family and neighbours. What they remember is the experience: how easy it was to book, how long they waited, whether someone explained the next steps. Small fixes here help every patient and cost little:',
+        ],
+        bullets: [
+          'Answer calls and WhatsApp messages quickly during clinic hours, with clear, factual replies',
+          'Send an appointment confirmation with the address, a map link and what to bring',
+          'Explain fees, waiting times and next steps before the visit, not after',
+          'Make reports and follow-up instructions easy to receive, for example on WhatsApp or email, with patient consent',
+          'Protect patient privacy in every message, photo and post',
+        ],
+      },
+      {
+        h2: '5. If you advertise, announce facts only',
+        paras: [
+          'Ads are allowed only for factual information: a new branch, new timings, a new department or facility, a health-awareness camp. A Google search ad can state that the clinic offers a service and link to the page that explains it; a Meta ad can announce a new branch to people nearby. Keep out claims, offers, discounts, before-and-after images, patient stories and promotion of an individual doctor.',
+          'Google and Meta also have their own healthcare ad policies, and Meta does not allow targeting by health condition. If an agency helps you, agree a fixed fee — never per lead, per patient or based on results.',
+        ],
+      },
+      {
+        h2: '6. Track calls and appointment requests',
+        paras: [
+          'Track calls from your Google profile and website, WhatsApp clicks and appointment forms, and note how new patients say they found the clinic. A simple monthly tally shows whether patients can find and contact you — without asking anyone for a review.',
+        ],
+      },
+      {
+        h2: 'A 90-day plan for a clinic',
+        bullets: [
+          '**Weeks 1–2:** correct and complete your Google Business Profile — category, timings, services, photos, booking link.',
+          '**Weeks 3–6:** add the doctor directory with registration numbers, write one clear page per main service, and remove testimonials, before/after images and superlatives from the website and social profiles.',
+          '**Weeks 7–10:** publish two or three educational articles or short videos a month, each approved by a doctor; fix the booking and reply process.',
+          '**Weeks 11–13:** review calls and appointment requests; if needed, run factual announcement ads for a new branch, timings or a health camp.',
+        ],
+      },
+      {
+        h2: 'Not legal advice',
+        paras: [
+          'This guide is our practical reading of the NMC guidelines as a marketing agency, not legal advice. The guidelines are interpreted by the NMC and State Medical Councils, and dentists are governed by the Dental Council of India. For anything specific, check the official notification on the [NMC website](https://nmc.org.in/circulars-notices-nmc) or speak to a legal adviser. See how we work with [clinics, hospitals and diagnostic centres](/industries/clinics).',
         ],
       },
     ],
     faqs: [
-      ['How quickly can a clinic see more patients from online marketing?', 'Fixing your Google profile and adding a booking option can help within weeks. SEO and reputation grow over months.'],
-      ['Should a small clinic invest in a website?', 'Yes. Even a simple, fast website with treatments, timings and booking improves trust and gives Google more information about you.'],
-      ['Can we share patient testimonials?', 'Only with clear consent, without revealing medical details beyond what the patient agreed to, and without misleading claims.'],
+      ['Can we still ask patients for Google reviews?', 'The NMC guidelines (Explanation V) say doctors should not request or share patient reviews or testimonials for professional promotion, and reviews must never be bought, written or rewarded. So don’t run review-request campaigns or QR-code drives. Patients may still review you on their own; reply politely without disclosing medical details.'],
+      ['Can we share patient testimonials if the patient agrees?', 'No. The guidelines state that consent alone does not make a testimonial, patient story, before-and-after image or success claim permissible (cl. 6.2).'],
+      ['How quickly can a clinic see more enquiries from online work?', 'Fixing your Google profile, timings and booking options can help within weeks, because patients can find and contact you more easily. Educational content and search visibility build over months.'],
+      ['Should a small clinic invest in a website?', 'Yes. A simple, fast website with a doctor directory, services, timings and booking gives patients the facts they need and gives Google more information about the clinic.'],
     ],
   },
 

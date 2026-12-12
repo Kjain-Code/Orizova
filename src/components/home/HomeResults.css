@@ -1,0 +1,39 @@
+/* Home "Real results" — two compact case-study cards. */
+.hr-results { background: #fff; }
+.hr-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px;
+  max-width: 980px; margin: 40px auto 0;
+}
+.hr-card {
+  --acc: var(--gold-text, #A85507);
+  --acc-bg: #FDF1E2;
+  display: flex; flex-direction: column; height: 100%;
+  padding: 28px; border-radius: var(--radius-lg);
+  background: #fff; border: 1px solid #ECE4F7; box-shadow: var(--shadow);
+  color: var(--text); transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.hr-card--purple { --acc: var(--primary); --acc-bg: var(--lavender); }
+.hr-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--acc); }
+.hr-card-top { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.hr-ico {
+  flex: none; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
+  background: var(--acc-bg); color: var(--acc); font-size: 22px;
+}
+.hr-meta { font-size: 13px; font-weight: 700; color: var(--text-light); text-transform: uppercase; letter-spacing: .04em; }
+.hr-big { font-size: clamp(2.4rem, 5vw, 3.2rem); line-height: 1; font-weight: 800; color: var(--acc); }
+.hr-big-label { margin-top: 6px; font-weight: 600; color: var(--ink); }
+.hr-stats {
+  list-style: none; margin: 20px 0 0; padding: 16px 0 0; border-top: 1px solid #EFE9F7;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
+}
+.hr-stats li { display: flex; flex-direction: column; gap: 2px; }
+.hr-stats b { font-size: 1.15rem; color: var(--ink); }
+.hr-stats span { font-size: 12.5px; line-height: 1.35; color: var(--text-light); }
+.hr-period { margin-top: 16px; font-size: 13px; color: var(--text-light); }
+.hr-go { margin-top: auto; padding-top: 18px; display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--acc); min-height: 44px; }
+.hr-all { margin-top: 32px; }
+
+@media (max-width: 760px) {
+  .hr-grid { grid-template-columns: 1fr; gap: 16px; margin-top: 28px; }
+  .hr-card { padding: 22px; }
+}

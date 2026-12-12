@@ -35,6 +35,9 @@ import './components/heroes/PageHeroes.css';
 import './pages/work/CaseStudies.css';
 import './styles/tones.css';
 import './styles/utilities.css';
+import './styles/cta.css';
+import './components/home/HomeResults.css';
+import './components/home/HomeIndustries.css';
 
 // The static SEO tags in each pre-rendered HTML file (marked data-rh) exist for
 // crawlers and link previews. Once React is running, react-helmet-async renders

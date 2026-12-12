@@ -100,9 +100,8 @@ const art = {
       <rect x="62" y="78" width="36" height="4" rx="2" fill="#fff" opacity=".8" />
       <rect x="62" y="86" width="22" height="4" rx="2" fill="#fff" opacity=".6" />
       <g>
-        <rect x="108" y="22" width="36" height="22" rx="11" fill="#FF6B4A" />
+        <rect x="112" y="22" width="26" height="22" rx="11" fill="#FF6B4A" />
         <path d="M120 33c0-3 4-4 5-1 1-3 5-2 5 1 0 3-5 6-5 6s-5-3-5-6z" fill="#fff" />
-        <text x="133" y="37" fontSize="9" fontWeight="800" fill="#fff" fontFamily="Inter, sans-serif">2k</text>
       </g>
       <g>
         <rect x="16" y="60" width="34" height="22" rx="11" fill="#4C0E82" />
@@ -156,7 +155,7 @@ const art = {
       <path d="M22 60l22-16 20 8 24-24" fill="none" stroke="#22C55E" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
       <circle cx="112" cy="54" r="22" fill="#fff" stroke="#241832" strokeWidth="5" />
       <circle cx="112" cy="54" r="14" fill="#FDEEDB" />
-      <text x="102" y="59" fontSize="13" fontWeight="800" fill="#C2650C" fontFamily="Inter, sans-serif">#1</text>
+      <path d="M112 62V47M106 52l6-6 6 6" fill="none" stroke="#C2650C" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M128 70l16 16" stroke="#241832" strokeWidth="8" strokeLinecap="round" />
       <Spark x={140} y={26} /><Spark x={92} y={18} c="#22C55E" s={0.7} />
     </>
@@ -172,9 +171,8 @@ const art = {
       <circle cx="80" cy="46" r="9" fill="#fff" />
       <path d="M76 46l3 3 6-6" fill="none" stroke="#FF6B4A" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
       <g transform="translate(110 76)">
-        <rect width="38" height="18" rx="9" fill="#4C0E82" />
+        <rect width="18" height="18" rx="9" fill="#4C0E82" />
         <path d="M9 5l1.5 3.2 3.5.4-2.6 2.4.7 3.4L9 12.7 5.9 14.4l.7-3.4L4 8.6l3.5-.4z" fill="#F5A623" />
-        <text x="17" y="13" fontSize="8.5" fontWeight="800" fill="#fff" fontFamily="Inter, sans-serif">4.9</text>
       </g>
     </>
   ),

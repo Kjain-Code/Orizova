@@ -264,13 +264,13 @@ const answers = {
     ],
   },
   '/blog/get-more-patients-clinic-online': {
-    q: 'How can a clinic get more patients online?',
-    a: 'Start with a complete Google Business Profile, make asking for reviews a routine, build a simple fast website with treatments, timings and booking, share helpful and responsible content, use Google Ads for treatments people actively search for and Meta for awareness — and measure calls and appointments, not clicks. Always stay within medical advertising rules.',
+    q: 'How can a clinic get more patients online under the 2026 NMC rules?',
+    a: 'Under the NMC guidelines in force from 6 October 2026, a clinic should focus on factual information: an accurate, complete Google Business Profile, a website with a doctor directory (qualifications and registration numbers), clear service pages, timings and booking, doctor-approved educational content and a smooth patient experience. Requesting reviews, testimonials, before-and-after images, guarantees and offers should be avoided.',
     takeaways: [
-      'Google Business Profile fixes and a booking option can help within weeks.',
-      'Reviews should be collected routinely and genuinely.',
-      'Patient testimonials need clear consent and no misleading claims.',
-      'Track calls and appointments as the real result.',
+      'Fix your Google Business Profile: category, timings, services, photos and booking link.',
+      'Show every doctor’s qualifications and registration number on the website.',
+      'Don’t request reviews or share testimonials; consent does not make them allowed.',
+      'Ads only for facts such as a new branch, timings or a health camp, on a fixed fee.',
     ],
   },
   '/blog/real-estate-leads-meta-ads': {

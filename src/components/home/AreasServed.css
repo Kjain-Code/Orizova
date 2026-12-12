@@ -87,3 +87,9 @@
 .area-card--all h3, .area-card--all .area-link { color: #fff; }
 .area-card--all p { color: rgba(255, 255, 255, .82); }
 .area-card--all .ind-ico { background: rgba(255, 255, 255, .16); color: #fff; }
+
+/* Home FAQ as its own section (no city grid above it any more) */
+.home-faq-section .home-faq { margin-top: 0; }
+.home-faq-item { padding: 0; }
+.home-faq-item summary { display: flex; align-items: center; min-height: 56px; padding: 14px 22px; }
+.home-faq-item p { margin: 0; padding: 0 22px 18px; }

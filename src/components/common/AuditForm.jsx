@@ -30,6 +30,12 @@ const AUDIT_CHECKS = [
   'Your Instagram / ads setup, if you run them',
 ];
 
+const NEXT_STEPS = [
+  'We review your website and Google listing',
+  'You get the top fixes on WhatsApp within 24 working hours',
+  'A fixed quote — only if you want our help',
+];
+
 const AuditForm = ({
   industry,
   id = 'audit',
@@ -76,6 +82,10 @@ const AuditForm = ({
         <ul className="audit-list">
           {AUDIT_CHECKS.map((c) => <li key={c}><FiCheckCircle aria-hidden="true" /> {c}</li>)}
         </ul>
+        <p className="audit-list-title">What happens next</p>
+        <ol className="audit-next">
+          {NEXT_STEPS.map((c, i) => <li key={c}><span aria-hidden="true">{i + 1}</span>{c}</li>)}
+        </ol>
       </div>
 
       <form className="contact-form audit-form" onSubmit={onSubmit}>
