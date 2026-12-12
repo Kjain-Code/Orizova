@@ -6,10 +6,10 @@
       "key": "home",
       "path": "/",
       "priority": "1.0",
-      "title": "Web Development & Digital Marketing Agency India | Orizova",
-      "description": "Orizova Digital builds fast websites, apps and online stores and runs SEO, Google Maps, Google Ads, Meta Ads and social media for businesses across India.",
-      "h1": "Website Development & Digital Marketing Agency in India",
-      "lastmod": "2026-11-03"
+      "title": "Digital Marketing Agency in Noida, Delhi NCR | Orizova",
+      "description": "Noida-based digital marketing agency for clinics, real estate, coaching, interior designers & D2C brands. Websites, SEO and Meta ads. Get a free audit.",
+      "h1": "Digital Marketing Agency in Noida, Delhi NCR",
+      "lastmod": "2026-12-12"
     },
     {
       "key": "services",
@@ -1455,37 +1455,37 @@
       "key": "industries",
       "path": "/industries",
       "priority": "0.7",
-      "title": "Digital Marketing by Industry | Orizova Digital",
-      "description": "How Orizova Digital plans websites, SEO and ads for 19 industries — healthcare, real estate, education, D2C, manufacturing, hospitality, salons and more.",
-      "h1": "Digital Marketing by Industry",
-      "lastmod": "2026-10-25"
+      "title": "Industries We Help Grow in Noida & Delhi NCR | Orizova",
+      "description": "Digital marketing for doctors, real estate, coaching institutes, interior designers and D2C brands in Noida & Delhi NCR, plus 14 more industries.",
+      "h1": "Industries We Help Grow in Noida & Delhi NCR",
+      "lastmod": "2026-12-12"
     },
     {
       "key": "industry:clinics",
       "path": "/industries/clinics",
       "priority": "0.8",
-      "title": "Digital Marketing for Clinics & Doctors | Orizova",
-      "description": "Websites, Google Maps, genuine reviews and ethical ads that help clinics, dentists and doctors across India reach more patients.",
-      "h1": "Digital Marketing for Clinics & Doctors in India",
-      "lastmod": "2026-12-08"
+      "title": "Digital Marketing for Doctors in Noida | Orizova Digital",
+      "description": "NMC-compliant digital marketing for doctors and clinics in Noida & Delhi NCR: clinic websites, Google Maps ranking, healthcare SEO and Meta ads.",
+      "h1": "Digital Marketing for Doctors & Clinics in Noida",
+      "lastmod": "2026-12-12"
     },
     {
       "key": "industry:architects",
       "path": "/industries/architects",
       "priority": "0.8",
-      "title": "Website Design for Architects & Interior Designers",
-      "description": "Portfolio-first websites, Instagram and enquiry systems for architects, interior designers and design-build studios across India.",
-      "h1": "Website Design & Marketing for Architects and Interior Designers",
-      "lastmod": "2026-10-24"
+      "title": "Digital Marketing for Interior Designers in Noida | Orizova",
+      "description": "Portfolio websites, Instagram reels, Meta ads and Google Business Profile for interior designers and architects in Noida & Delhi NCR.",
+      "h1": "Digital Marketing for Interior Designers in Noida",
+      "lastmod": "2026-12-12"
     },
     {
       "key": "industry:real-estate",
       "path": "/industries/real-estate",
       "priority": "0.8",
-      "title": "Real Estate Digital Marketing Agency | Orizova",
-      "description": "Project landing pages, Meta lead ads, Google search and WhatsApp follow-up for builders, brokers and channel partners across India.",
-      "h1": "Real Estate Digital Marketing Agency — Leads for Builders & Brokers",
-      "lastmod": "2026-10-24"
+      "title": "Real Estate Digital Marketing Agency in Noida | Orizova",
+      "description": "Real estate lead generation in Noida, Greater Noida & Gurgaon: project landing pages, Meta ads with qualifying forms and WhatsApp follow-up.",
+      "h1": "Real Estate Digital Marketing Agency in Noida",
+      "lastmod": "2026-12-12"
     },
     {
       "key": "industry:restaurants-cafes",
@@ -1554,10 +1554,10 @@
       "key": "industry:ecommerce-d2c",
       "path": "/industries/ecommerce-d2c",
       "priority": "0.8",
-      "title": "E-commerce & D2C Brand Marketing | Orizova Digital",
-      "description": "Shopify and custom stores, tracking, Meta and Google performance marketing, and product SEO for D2C, fashion, beauty and lifestyle brands.",
-      "h1": "Digital Marketing for E-commerce & D2C Brands",
-      "lastmod": "2026-10-25"
+      "title": "Shopify Website Development Agency in Noida | Orizova",
+      "description": "Fast Shopify stores, product page SEO, Meta catalogue ads and AI product reels for D2C and e-commerce brands in Noida, Delhi NCR and India.",
+      "h1": "Shopify Website Development Agency in Noida for D2C Brands",
+      "lastmod": "2026-12-12"
     },
     {
       "key": "industry:retail-showrooms",
@@ -1581,10 +1581,10 @@
       "key": "industry:education",
       "path": "/industries/education",
       "priority": "0.8",
-      "title": "Digital Marketing for Schools, Colleges & Coaching | Orizova",
-      "description": "Admission-focused websites, course SEO, admission campaigns and counsellor follow-up for schools, colleges, coaching institutes and training centres.",
-      "h1": "Digital Marketing for Schools, Colleges & Coaching Institutes",
-      "lastmod": "2026-10-25"
+      "title": "Digital Marketing for Coaching Institutes in Noida | Orizova",
+      "description": "Admission lead generation for coaching institutes and schools in Noida & Delhi: websites, Google and Meta ads, demo-class bookings and parent trust.",
+      "h1": "Digital Marketing for Coaching Institutes in Noida",
+      "lastmod": "2026-12-12"
     },
     {
       "key": "industry:salons-beauty",
@@ -2022,10 +2022,20 @@
       "key": "contact",
       "path": "/contact",
       "priority": "0.8",
-      "title": "Contact Orizova Digital – Free Website & Marketing Consult",
-      "description": "Call or WhatsApp Orizova Digital about websites, SEO, ads or social media — we work with businesses across India. Your first consultation is free.",
-      "h1": "Contact Orizova Digital — Free Consultation",
-      "lastmod": "2026-12-05"
+      "title": "Contact Orizova Digital – Get a Free Website Audit",
+      "description": "Get a free Website & Google Visibility Audit from Orizova Digital, Noida. Call, WhatsApp or send the short form. We work with businesses across India.",
+      "h1": "Contact Orizova Digital — Get a Free Audit",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "key": "thank-you",
+      "path": "/thank-you",
+      "priority": "0.1",
+      "title": "Thank You | Orizova Digital",
+      "description": "Thank you for contacting Orizova Digital. We have your request and will get back to you on WhatsApp or by phone as soon as we can.",
+      "h1": "Thank you — we have your request",
+      "noindex": true,
+      "lastmod": "2026-12-12"
     },
     {
       "key": "privacy",

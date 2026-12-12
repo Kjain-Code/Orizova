@@ -8,7 +8,7 @@ import EmailLink, { EmailText } from '../common/EmailLink';
 import './Footer.css';
 import logo from '../../assets/logo.webp';
 import services from '../../data/services/services';
-import { industriesIndex as industries, citiesIndex } from '../../data/site/siteIndex';
+import { focusIndustries, citiesIndex } from '../../data/site/siteIndex';
 
 const quickLinks = [
   { name: 'About', to: '/about' },
@@ -83,8 +83,8 @@ const Footer = () => {
         <div className="footer-links">
           <h2 className="footer-heading">Industries</h2>
           <ul>
-            {industries.filter((ind) => ind.featured).map((ind) => (
-              <li key={ind.slug}><Link to={`/industries/${ind.slug}`}>{ind.name}</Link></li>
+            {focusIndustries.map((ind) => (
+              <li key={ind.slug}><Link to={`/industries/${ind.slug}`}>{ind.label}</Link></li>
             ))}
             <li><Link to="/industries">All industries</Link></li>
           </ul>

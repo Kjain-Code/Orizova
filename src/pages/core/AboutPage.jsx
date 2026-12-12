@@ -9,9 +9,10 @@ import { ToolsStrip, Reviews } from '../../components/home/TrustSections';
 import CtaBand from '../../components/common/CtaBand';
 import PageTransition from '../../components/layout/PageTransition';
 import { FactSheet } from '../../components/content/ContentBlocks';
+import facts from '../../data/site/facts';
 
-// {{TODO: add founder name(s), founding year, team photos and a short real
-// story here — they are the strongest trust signals on an About page.}}
+// Founder block: name is real (from the owner). The intro text is a visible
+// [ADD …] placeholder until the owner writes it — never invent a bio.
 const AboutPage = () => {
   return (
     <PageTransition>
@@ -38,6 +39,14 @@ const AboutPage = () => {
       <ToolsStrip />
       <section className="ab-facts content-section">
         <div className="container">
+          <div className="loc-block founder">
+            <span className="section-tag">Founder</span>
+            <h2 className="section-title content-h2">Who runs Orizova Digital</h2>
+            <p className="loc-text">
+              Orizova Digital was founded by <strong>{facts.founders.join(', ')}</strong> and is based in {facts.basedIn}.
+            </p>
+            <p className="todo-ph">[ADD 2–3 lines from Kritika: background, why Orizova was started, and what clients can expect when working together]</p>
+          </div>
           <QuickAnswer answers={sectionAnswers} path="/about" />
           <FactSheet />
         </div>
@@ -45,7 +54,6 @@ const AboutPage = () => {
       <CtaBand
         title="Let's Talk About Your Business"
         subtitle="Tell us what you sell and who you want to reach — we'll suggest the smallest set of work that brings enquiries."
-        buttonText="Get a Free Consultation"
       />
     </PageTransition>
   );

@@ -111,7 +111,6 @@ const ServicePage = () => {
       <CtaBand
         title={`Talk to us about ${service.title}`}
         subtitle="Share your goal on WhatsApp or the contact form — we'll reply with a clear plan and a fixed quote."
-        buttonText="Get Free Consultation"
       />
     </PageTransition>
   );

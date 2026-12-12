@@ -2,11 +2,11 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FiArrowRight, FiArrowUpRight, FiArrowDown, FiPhone, FiMail, FiPlay, FiCheck } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
-import CONTACT, { waLink } from '../../data/site/contact';
+import CONTACT, { waLink, AUDIT_MESSAGE } from '../../data/site/contact';
 import EmailLink, { EmailText } from '../common/EmailLink';
 import ServiceIllustration from '../home/ServiceIllustrations';
 import { allServices } from '../../data/services/services';
-import { industriesIndex, industryGroups } from '../../data/site/siteIndex';
+import { industriesIndex, industryGroups, focusIndustries, isFocusIndustry } from '../../data/site/siteIndex';
 import { industryIcons, groupMeta } from '../../data/site/industryIcons';
 import projects from '../../data/work/projects';
 import creativeWork from '../../data/work/creativeWork';
@@ -102,15 +102,16 @@ export const IndustriesHero = () => (
       <div className="ph-ind-top">
         <div>
           <Eyebrow>Industries</Eyebrow>
-          <h1 className="ph-h1 ph-h1--xl">Digital Marketing <em>by Industry</em></h1>
+          <h1 className="ph-h1 ph-h1--xl">Industries We Help Grow <em>in Noida &amp; Delhi NCR</em></h1>
         </div>
-        <p className="ph-lead">Every industry buys differently. Pick yours from {industriesIndex.length} industries to see how we plan websites, SEO and ads around how your customers search and decide.</p>
+        <p className="ph-lead">Every industry buys differently. We focus on {focusIndustries.length} industries in Noida, Greater Noida, Delhi, Ghaziabad and Gurugram — and plan websites, SEO and ads for {industriesIndex.length - focusIndustries.length} more across India.</p>
       </div>
 
       <ol className="ph-ind-index">
         {industryGroups.map((g, i) => {
           const meta = groupMeta[g] || {};
-          const list = industriesIndex.filter((x) => x.group === g);
+          const list = industriesIndex.filter((x) => x.group === g && !isFocusIndustry(x.slug));
+          if (!list.length) return null;
           return (
             <li key={g} style={{ '--gc': meta.color }}>
               <a href={`#${slugify(g)}`}>
@@ -279,16 +280,16 @@ export const ContactHero = () => (
     <div className="container ph-contact-inner">
       <div>
         <Eyebrow>Contact</Eyebrow>
-        <h1 className="ph-h1">Contact Orizova Digital — <em>Free Consultation</em></h1>
+        <h1 className="ph-h1">Contact Orizova Digital — <em>Get a Free Audit</em></h1>
         <p className="ph-lead">Tell us about your business on WhatsApp, a call or the form below — we&apos;ll reply with a clear plan and a fixed quote for your website and marketing.</p>
         <ul className="ph-contact-ticks">
-          <li><FiCheck aria-hidden="true" /> First consultation is free</li>
+          <li><FiCheck aria-hidden="true" /> Free Website &amp; Google Visibility Audit</li>
           <li><FiCheck aria-hidden="true" /> Fixed, written quote before work starts</li>
           <li><FiCheck aria-hidden="true" /> English or Hindi — whatever is easier</li>
         </ul>
       </div>
       <div className="ph-contact-ways">
-        <a href={waLink('Hi Orizova Digital, I would like a free consultation for my business.')} target="_blank" rel="noopener noreferrer" className="ph-way ph-way--wa">
+        <a href={waLink(AUDIT_MESSAGE)} target="_blank" rel="noopener noreferrer" className="ph-way ph-way--wa">
           <span className="ph-way-ico"><FaWhatsapp aria-hidden="true" /></span>
           <span><small>WhatsApp — fastest</small><strong>{CONTACT.phoneDisplay}</strong></span>
           <FiArrowUpRight className="ph-way-go" aria-hidden="true" />

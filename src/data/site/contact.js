@@ -5,7 +5,7 @@ const CONTACT = {
   phoneDisplay: '+91 70608 24503',
   phoneTel: '+917060824503',
   whatsappNumber: '917060824503',
-  whatsappMessage: 'Hi Orizova Digital, I want to discuss a project',
+  whatsappMessage: 'Hi Orizova, I want a free audit for my business',
   email: 'orizovadigital@gmail.com',
   instagramUrl: 'https://www.instagram.com/orizova.digital/',
   linkedinUrl: 'https://www.linkedin.com/company/orizova',
@@ -14,7 +14,12 @@ const CONTACT = {
   // and the schema "sameAs" list pick them up automatically.
   xUrl: null, // e.g. 'https://x.com/orizovadigital'
   youtubeUrl: null, // e.g. 'https://www.youtube.com/@orizovadigital'
-  location: 'Delhi NCR, India — working with clients across India',
+  location: 'Noida, Uttar Pradesh (Delhi NCR) — serving businesses across India',
+  // Public address. Only the locality is shown for now.
+  // [ADD full street address + PIN here ONLY if it is public and matches your Google Business Profile]
+  address: { streetAddress: null, addressLocality: 'Noida', addressRegion: 'Uttar Pradesh', postalCode: null, addressCountry: 'IN' },
+  // [ADD Google Business Profile link when ready — then also add it to sameAs below]
+  googleBusinessUrl: null,
   // {{TODO: confirm business hours}} — shown on the contact page only when set.
   hours: null, // e.g. 'Mon–Sat, 10:00 am – 7:00 pm'
   // Every official profile URL goes here (used for schema "sameAs").
@@ -32,6 +37,9 @@ CONTACT.sameAs = [...CONTACT.sameAs, CONTACT.xUrl, CONTACT.youtubeUrl].filter(Bo
 /** WhatsApp link with a pre-written message (used for service-, city- and
  *  goal-specific "talk to us" buttons so the chat starts with context). */
 export const waLink = (message) => `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(message || CONTACT.whatsappMessage)}`;
+
+/** Default "free audit" WhatsApp message (sticky button, Get Free Audit CTAs). */
+export const AUDIT_MESSAGE = CONTACT.whatsappMessage;
 
 export const whatsappLink = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(CONTACT.whatsappMessage)}`;
 

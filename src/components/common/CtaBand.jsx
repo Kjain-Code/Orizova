@@ -8,7 +8,8 @@ import './CtaBand.css';
 const CtaBand = ({
   title = "Let's Build Something Great",
   subtitle = "Tell us about your project and we'll get back to you within 24 hours.",
-  buttonText = 'Start Your Project',
+  buttonText = 'Get Free Audit',
+  to = '/contact#audit',
 }) => {
   return (
     <section className="cta-band">
@@ -26,7 +27,7 @@ const CtaBand = ({
         >
           <h2>{title}</h2>
           <p>{subtitle}</p>
-          <Link to="/contact" className="btn-gold">
+          <Link to={to} className="btn-gold" data-cta="cta_band_audit">
               {buttonText} <FiArrowRight />
             </Link>
         </m.div>

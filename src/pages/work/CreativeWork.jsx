@@ -31,7 +31,6 @@ const CreativeWork = () => {
       <CtaBand
         title="Want a Reel Like This for Your Brand?"
         subtitle="Tell us your vision and we'll bring it to life — shoot, edit, and animate."
-        buttonText="Start Your Project"
       />
     </PageTransition>
   );

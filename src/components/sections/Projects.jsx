@@ -194,7 +194,7 @@ const Projects = () => {
             >
               <FiMessageCircle aria-hidden="true" /> WhatsApp Us
             </a>
-            <Link to="/contact" className="pf-next-link">Get a free consultation <FiArrowRight aria-hidden="true" /></Link>
+            <Link to="/contact#audit" className="pf-next-link">Get Free Audit <FiArrowRight aria-hidden="true" /></Link>
           </div>
         </m.div>
       </div>

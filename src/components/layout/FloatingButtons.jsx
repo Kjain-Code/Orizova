@@ -11,14 +11,14 @@ import './FloatingButtons.css';
    of "how can we help?". Built from the page H1 in seo.json, so the
    pre-rendered HTML and the browser produce the same link. */
 const H1_BY_PATH = Object.fromEntries(seo.routes.map((r) => [r.path, r.h1]));
-const GENERIC = /^\/(|services|locations|industries|faq|about|contact|privacy-policy|terms)$/;
+const GENERIC = /^\/(|services|locations|industries|faq|about|contact|thank-you|privacy-policy|terms)$/;
 const contextualWaLink = (path) => {
   const h1 = H1_BY_PATH[path];
   if (!h1 || GENERIC.test(path)) return whatsappLink;
   const topic = h1.split(/ — | – /)[0].trim();
   if (path.startsWith('/blog/')) return waLink(`Hi Orizova Digital, I read your guide "${topic}" and have a question about my business.`);
   if (/^\/(portfolio|case-studies|creative-work)/.test(path)) return waLink(`Hi Orizova Digital, I saw your work ("${topic}") and want something similar for my business.`);
-  return waLink(`Hi Orizova Digital, I'm on your "${topic}" page and want to discuss my project.`);
+  return waLink(`Hi Orizova, I'm on your "${topic}" page. I want a free audit for my business.`);
 };
 
 /* Floating contact buttons on every page (Instagram above WhatsApp, bottom
@@ -70,9 +70,9 @@ const FloatingButtons = () => {
             <FiX aria-hidden="true" />
           </button>
           <p className="float-greet-title">Hi there 👋</p>
-          <p className="float-greet-text">Need a website, more enquiries or better Google ranking? Ask us anything — we usually reply within minutes.</p>
+          <p className="float-greet-text">Want more enquiries from Google and Instagram? Get a free Website &amp; Google Visibility Audit — just say hi on WhatsApp.</p>
           <a href={chatLink} target="_blank" rel="noopener noreferrer" className="float-greet-btn" onClick={closeGreet}>
-            <FaWhatsapp aria-hidden="true" /> Chat on WhatsApp
+            <FaWhatsapp aria-hidden="true" /> Get Free Audit on WhatsApp
           </a>
         </div>
       )}
@@ -82,10 +82,10 @@ const FloatingButtons = () => {
         target="_blank"
         rel="noopener noreferrer"
         className="float-btn float-whatsapp"
-        aria-label="Chat with us on WhatsApp"
+        aria-label="Get a free audit on WhatsApp"
       >
         <FaWhatsapp size={26} />
-        <span className="float-tooltip">Chat with us</span>
+        <span className="float-tooltip">Get Free Audit</span>
       </a>
     </>
   );

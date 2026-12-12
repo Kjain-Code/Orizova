@@ -5,7 +5,7 @@ import { FaWhatsapp } from 'react-icons/fa';
 import './Hero.css';
 import services from '../../data/services/services';
 import { industriesIndex } from '../../data/site/siteIndex';
-import { waLink } from '../../data/site/contact';
+import { waLink, AUDIT_MESSAGE } from '../../data/site/contact';
 import projects from '../../data/work/projects';
 import creativeWork from '../../data/work/creativeWork';
 import morphicSm from '../../assets/portfolio/small/morphic-spaces-720.webp';
@@ -21,7 +21,7 @@ import ganeshSm from '../../assets/portfolio/small/ganesh-creation-720.webp';
 const stats = [
   { value: `${services.length}+`, label: 'Services under one roof' },
   { value: `${industriesIndex.length}+`, label: 'Industries we plan for' },
-  { value: 'Free', label: 'First consultation' },
+  { value: 'Free', label: 'Website & Google audit' },
 ];
 
 const bySlug = Object.fromEntries(projects.map((p) => [p.slug, p]));
@@ -202,7 +202,8 @@ const Hero = () => {
       <div className="hm-copy">
         {/* No JS entrance animation on purpose: this block is the Largest
             Contentful Paint, so it must paint on the first frame. */}
-        <h1 className="hm-kicker">Website Development &amp; Digital Marketing Agency in India</h1>
+        <h1 className="hm-kicker">Digital Marketing Agency in Noida, Delhi NCR</h1>
+        <p className="hm-serving">Serving businesses across India</p>
 
         <p className="hm-title">
           Websites, SEO, Ads &amp; Content —{' '}
@@ -211,16 +212,16 @@ const Hero = () => {
         </p>
 
         <p className="hm-desc">
-          Orizova Digital is a web development company and digital marketing agency based in Delhi NCR, working with businesses across India. We build fast, SEO-ready websites, get you ranking on Google, Maps and AI answers like ChatGPT, and run Google &amp; Meta Ads tracked to real calls and WhatsApp enquiries.
+          Orizova Digital is a Noida-based digital marketing and website agency for doctors &amp; clinics, real estate, coaching institutes, interior designers and D2C brands. We build fast websites, get you found on Google and Maps, and run Meta &amp; Google Ads tracked to real calls and WhatsApp enquiries.
         </p>
 
         <div className="hm-actions">
-          <Link to="/contact" className="hm-btn hm-btn--primary">
+          <Link to="/contact#audit" className="hm-btn hm-btn--primary" data-cta="home_hero_audit">
             <span className="hm-btn-shine" aria-hidden="true" />
-            Get Free Consultation <FiArrowRight aria-hidden="true" />
+            Get Free Audit <FiArrowRight aria-hidden="true" />
           </Link>
           <a
-            href={waLink('Hi Orizova Digital, I saw your website. I want more enquiries for my business — can we talk?')}
+            href={waLink(AUDIT_MESSAGE)}
             className="hm-btn hm-btn--ghost" target="_blank" rel="noopener noreferrer" data-cta="home_hero"
           >
             <FaWhatsapp aria-hidden="true" /> WhatsApp Us

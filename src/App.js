@@ -89,6 +89,7 @@ const pageLoaders = {
   CaseStudies: () => import('./pages/work/CaseStudies'),
   AboutPage: () => import('./pages/core/AboutPage'),
   ContactPage: () => import('./pages/core/ContactPage'),
+  ThankYou: () => import('./pages/core/ThankYou'),
   NotFound: () => import('./pages/core/NotFound'),
 };
 const Home = lazyPage(pageLoaders.Home);
@@ -109,6 +110,7 @@ const CreativeWork = lazyPage(pageLoaders.CreativeWork);
 const CaseStudies = lazyPage(pageLoaders.CaseStudies);
 const AboutPage = lazyPage(pageLoaders.AboutPage);
 const ContactPage = lazyPage(pageLoaders.ContactPage);
+const ThankYou = lazyPage(pageLoaders.ThankYou);
 const NotFound = lazyPage(pageLoaders.NotFound);
 
 // ---- Faster clicks: download a page's file before it is needed ----
@@ -136,6 +138,7 @@ const ROUTE_LOADERS = [
   [/^\/case-studies\/?$/, 'CaseStudies'],
   [/^\/about\/?$/, 'AboutPage'],
   [/^\/contact\/?$/, 'ContactPage'],
+  [/^\/thank-you\/?$/, 'ThankYou'],
 ];
 const prefetched = new Set();
 const prefetchPage = (name) => {
@@ -244,6 +247,7 @@ const AnimatedRoutes = () => {
         <Route path="/case-studies" element={<CaseStudies />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/contact" element={<ContactPage />} />
+        <Route path="/thank-you" element={<ThankYou />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </AnimatePresence>

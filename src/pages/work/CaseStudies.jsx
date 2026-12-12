@@ -286,7 +286,6 @@ const CaseStudies = () => {
       <CtaBand
         title="Want Results Like These?"
         subtitle="Tell us what you sell and where. We'll plan the ads, make the creatives and report every enquiry — honestly."
-        buttonText="Get Free Consultation"
       />
     </PageTransition>
   );

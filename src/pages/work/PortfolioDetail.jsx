@@ -131,7 +131,7 @@ const PortfolioDetail = () => {
           </Link>
         </div>
       </section>
-      <CtaBand title="Let's build yours next" subtitle="Tell us about your business and we'll suggest the right website." buttonText="Start Your Project" />
+      <CtaBand title="Let's build yours next" subtitle="Tell us about your business and we'll suggest the right website." />
     </PageTransition>
   );
 };

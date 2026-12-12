@@ -13,9 +13,11 @@ const facts = {
   name: 'Orizova Digital',
   alsoKnownAs: ['Orizova'],
   type: 'Website development and digital marketing agency',
-  basedIn: 'Delhi NCR, India',
-  founded: null, // {{TODO: founding year, e.g. '2024'}}
-  founders: [], // {{TODO: founder name(s), e.g. ['Name Surname']}}
+  basedIn: 'Noida, Uttar Pradesh (Delhi NCR), India',
+  founded: null, // [ADD founding year, e.g. '2024'] — row stays hidden until set
+  founders: ['Kritika Jain'],
+  // GST: left out for now. [ADD GST number here and on the Contact/About page once you want it shown]
+  gst: null,
   serves: [
     'Businesses across India (remote, over calls, video and WhatsApp)',
     'Delhi NCR: Delhi, Noida, Greater Noida, Ghaziabad, Indirapuram, Gurugram, Faridabad',

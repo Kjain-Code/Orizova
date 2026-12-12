@@ -115,3 +115,8 @@
   cursor: pointer;
   text-decoration: underline;
 }
+
+/* Shown only when an enquiry could not be sent (never a fake "thank you"). */
+.form-error { margin: 0; padding: 12px 14px; border-radius: 12px; background: #FEF2F2; border: 1px solid #FECACA; color: #991B1B; font-size: 14px; line-height: 1.55; }
+.form-error strong { display: block; margin-bottom: 2px; }
+.form-error .content-link { color: #7F1D1D; font-weight: 700; }

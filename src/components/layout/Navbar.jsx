@@ -7,7 +7,7 @@ import {
 import { FaWhatsapp } from 'react-icons/fa';
 import CONTACT, { whatsappLink } from '../../data/site/contact';
 import services, { allServices } from '../../data/services/services';
-import { industriesIndex } from '../../data/site/siteIndex';
+import { industriesIndex, focusIndustries } from '../../data/site/siteIndex';
 import { tone, toneStyle } from '../../utils/tone';
 import './Navbar.css';
 import logo from '../../assets/logo.webp';
@@ -118,8 +118,8 @@ const Navbar = () => {
                   <div className="mega-side">
                     <p className="mega-head mega-head--light">By industry</p>
                     <ul className="mega-ind">
-                      {industriesIndex.filter((i) => i.featured).map((i) => (
-                        <li key={i.slug}><Link to={`/industries/${i.slug}`} onClick={() => setMegaOpen(false)}>{i.name} <FiArrowRight aria-hidden="true" /></Link></li>
+                      {focusIndustries.map((i) => (
+                        <li key={i.slug}><Link to={`/industries/${i.slug}`} onClick={() => setMegaOpen(false)}>{i.label} <FiArrowRight aria-hidden="true" /></Link></li>
                       ))}
                       <li><Link to="/industries" onClick={() => setMegaOpen(false)}>All {industriesIndex.length} industries <FiArrowRight aria-hidden="true" /></Link></li>
                     </ul>
@@ -149,10 +149,15 @@ const Navbar = () => {
           ))}
         </ul>
 
-        <a href={`tel:${CONTACT.phoneTel}`} className="navbar-cta">
-          <FiPhone size={16} />
-          Call Us
-        </a>
+        <div className="navbar-actions">
+          <a href={`tel:${CONTACT.phoneTel}`} className="navbar-cta" aria-label={`Call us on ${CONTACT.phoneDisplay}`}>
+            <FiPhone size={16} aria-hidden="true" />
+            <span className="navbar-cta-txt">Call Us</span>
+          </a>
+          <Link to="/contact#audit" className="navbar-audit" data-cta="navbar_audit">
+            Get Free Audit
+          </Link>
+        </div>
 
         <button
           className="menu-toggle"
@@ -201,6 +206,9 @@ const Navbar = () => {
             {link.name}
           </NavLink>
         ))}
+        <Link to="/contact#audit" className="mobile-cta mobile-cta--audit" onClick={() => setMenuOpen(false)} data-cta="navbar_audit">
+          Get Free Audit <FiArrowRight size={16} aria-hidden="true" />
+        </Link>
         <a href={`tel:${CONTACT.phoneTel}`} className="mobile-cta">
           <FiPhone size={16} /> {CONTACT.phoneDisplay}
         </a>
