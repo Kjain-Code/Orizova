@@ -36,7 +36,7 @@ const hub = {
   ],
   faqs: [
     ['Do you work with businesses in Lucknow?', 'Yes. Our team is based in Delhi NCR and works with Lucknow businesses over calls, video meetings and WhatsApp. Projects are planned in clear milestones, so you always know what is happening.'],
-    ['Can you help a Lucknow clinic get more patients from Google?', 'Yes. We set up the clinic’s Google Business Profile, build treatment pages, start a genuine review routine and run search ads for the treatments you want to grow — within medical advertising rules. See [digital marketing for clinics](/industries/clinics).'],
+    ['Can you help a Lucknow clinic get found on Google?', 'Yes. We set up an accurate Google Business Profile for the clinic, build factual treatment information pages and, if you want, run factual announcement ads — within the NMC advertising guidelines, on a fixed monthly fee. See [digital marketing for clinics](/industries/clinics).'],
     ['When should a coaching institute in Lucknow start ads for admissions?', 'Usually a few weeks before board and entrance results, so your landing page, lead form and follow-up process are ready when parents and students start searching.'],
     ['Can you build an online store for a Chikankari business?', 'Yes — product catalogue with fabric, size and colour options, Indian payment gateways, shipping across India and order notifications on WhatsApp or email. See [e-commerce solutions](/services/ecommerce-solutions).'],
     ['Do you write content in Hindi?', 'Yes, where your customers prefer it. Many Lucknow businesses do well with English pages plus Hindi headings, FAQs or ad copy.'],

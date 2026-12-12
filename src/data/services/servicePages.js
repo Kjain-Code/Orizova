@@ -467,7 +467,7 @@ const servicePages = {
         h2: 'Meta campaigns we run',
         items: [
           { title: 'Instant lead forms', desc: 'Forms inside Facebook/Instagram with custom questions (budget, location, timeline) to filter casual clicks.' },
-          { title: 'Click-to-WhatsApp ads', desc: 'People start a WhatsApp chat with you directly — great for clinics, cafes, retail and services.' },
+          { title: 'Click-to-WhatsApp ads', desc: 'People start a WhatsApp chat with you directly — great for cafes, salons, retail and local services.' },
           { title: 'Website conversion campaigns', desc: 'Traffic to a landing page optimised for calls, form fills or purchases.' },
           { title: 'Retargeting', desc: 'Reminding website visitors, video viewers and profile engagers to come back.' },
           { title: 'Awareness for launches', desc: 'Reach and video campaigns for new outlets, projects or products in a defined area.' },
@@ -642,7 +642,7 @@ const servicePages = {
           ['How soon will Google Ads bring enquiries?', 'Ads can show the same day they are approved. The first few weeks are for learning which keywords convert, after which cost per lead usually becomes more stable.'],
           ['Can you fix my existing account?', 'Yes. We start with an audit of search terms, tracking and structure, then fix the biggest leaks first.'],
           ['Do I need a new website to run Google Ads?', 'Not always, but a fast, focused landing page normally lowers cost per lead. We can build one for each main service.'],
-          ['Is Google Ads useful for clinics and doctors?', 'Yes, within Google’s healthcare policies. Treatment-specific campaigns with clear landing pages work well for many clinics — see [digital marketing for clinics](/industries/clinics).'],
+          ['Can clinics use Google Ads?', 'Clinics can run factual search ads — a service the clinic offers, timings, a new branch — within Google’s healthcare policy and the NMC advertising guidelines. No claims, offers or promotion of individual doctors, and we charge a fixed fee, never per lead or per patient. See [NMC-compliant clinic marketing](/industries/clinics).'],
         ],
       },
     ],

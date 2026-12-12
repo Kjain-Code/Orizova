@@ -1,12 +1,15 @@
 // /industries/skin-hair-clinics — original copy, no invented results.
+// Follows the NMC guidelines (6 Oct 2026): the clinic as an institution,
+// factual and educational information only, no lead campaigns or retargeting
+// of health interests, no testimonials or before/after, fixed monthly fees.
 const industry = {
   slug: 'skin-hair-clinics',
-  banner: 'Treatment pages, consultation-focused campaigns and Instagram content for dermatology, hair transplant, laser and aesthetic clinics — within medical advertising rules.',
+  banner: 'Clear treatment information, accurate Google listings, educational content and factual announcement ads for dermatology, hair and aesthetic clinics — within medical advertising rules.',
   intro: {
-    h2: 'High-consideration treatments need trust before the first call',
+    h2: 'High-consideration treatments need clear, honest information',
     paras: [
-      'Someone considering a hair transplant, laser hair removal, acne-scar treatment or an anti-ageing procedure usually researches for weeks. They watch videos, compare clinics, read reviews, look for the doctor’s qualifications and try to understand cost and recovery. Most of this happens on Instagram, YouTube and Google before they ever contact you.',
-      'Orizova Digital helps skin, hair and aesthetic clinics show up during that research and turn it into consultations: clear treatment pages, doctor-led content, Google search ads for specific treatments, Meta campaigns with qualifying questions, and fast follow-up — with every claim kept accurate and compliant.',
+      'Someone considering a hair transplant, laser hair removal, acne-scar treatment or an anti-ageing procedure usually researches for weeks. They want to understand the procedure, the number of sessions, recovery, risks, the clinic’s facilities, the doctors’ qualifications and the fees. Most of this happens on Google, YouTube and Instagram before they contact a clinic.',
+      'Orizova Digital helps skin, hair and aesthetic clinics give accurate answers during that research: clear treatment pages, educational content in the clinic’s name, an accurate Google profile for every branch, factual announcement ads and quick replies to enquiries — about the clinic as an institution, with every statement kept accurate and approved by your doctors.',
     ],
   },
   blocks: [
@@ -15,24 +18,24 @@ const industry = {
       tag: 'What we do',
       h2: 'Marketing services for skin, hair & aesthetic clinics',
       items: [
-        { title: 'Treatment-led website', desc: 'A page for each treatment: who it suits, process, sessions, recovery, risks and FAQs.', to: '/services/clinic-website-development' },
-        { title: 'Google Ads by treatment', desc: 'Search campaigns for hair transplant, laser, PRP, chemical peels and more.', to: '/services/google-ads' },
-        { title: 'Meta lead campaigns', desc: 'Consultation forms that ask about concern, area and timeline to qualify leads.', to: '/services/meta-ads' },
-        { title: 'Doctor-led reels', desc: 'Scripts and edits for reels where your doctors explain treatments and myths.', to: '/services/video-editing' },
-        { title: 'Multi-branch local SEO', desc: 'A Google profile and page for every clinic location.', to: '/services/local-seo' },
-        { title: 'WhatsApp follow-up', desc: 'Quick replies and reminders so consultation leads do not go cold.' },
+        { title: 'Treatment information website', desc: 'A page for each treatment: who it suits, process, sessions, recovery, risks and FAQs, plus a directory of the clinic’s doctors.', to: '/services/clinic-website-development' },
+        { title: 'Factual search ads', desc: 'Google search ads stating that the clinic offers a treatment, linked to its information page. No claims, offers or doctor promotion.', to: '/services/google-ads' },
+        { title: 'Announcement ads', desc: 'Meta ads for factual news: a new branch, new timings, a new facility or a skin-awareness camp.', to: '/services/meta-ads' },
+        { title: 'Educational videos', desc: 'Scripts and edits for short videos that explain treatments, aftercare and common myths, published in the clinic’s name.', to: '/services/video-editing' },
+        { title: 'Multi-branch local SEO', desc: 'An accurate Google profile and page for every clinic location.', to: '/services/local-seo' },
+        { title: 'Patient experience', desc: 'Quick, accurate WhatsApp replies to enquiries, directions and appointment reminders.' },
       ],
     },
     {
       type: 'prose',
-      tag: 'Lead quality',
-      h2: 'Getting consultations, not just cheap leads',
+      tag: 'What patients need',
+      h2: 'Answer the questions patients actually ask',
       bullets: [
-        'Ask the right questions in the form — concern, treatment of interest, preferred branch and timing',
-        'Send ads to the relevant treatment page, not the homepage',
-        'Reply within minutes during clinic hours; most leads go cold quickly',
-        'Track which campaigns produce consultations and treatments, not only form fills',
-        'Retarget people who watched your treatment videos or visited treatment pages',
+        'Explain each treatment honestly: who it suits, who it doesn’t, sessions, downtime and risks',
+        'State fees factually if you choose to show them — no discounts or "limited offer" pricing',
+        'Show the clinic, its equipment and its hygiene standards with real photos',
+        'List each doctor’s qualifications and registration number accurately, as a directory',
+        'Reply to enquiries within clinic hours with clear, factual answers',
       ],
     },
     {
@@ -40,19 +43,19 @@ const industry = {
       tag: 'Compliance',
       h2: 'Responsible aesthetic marketing',
       paras: [
-        'Aesthetic and dermatology marketing is closely watched by medical regulators and by Google and Meta. The NMC Guidelines on Ethical Advertising and Public Communication, in force since 6 October 2026, restrict promotional testimonials, before-and-after images, guaranteed outcomes, paid or fake reviews and misleading AI content. Ads cannot promise guaranteed results, use misleading before-and-after images, target body-image insecurities in ways the platforms prohibit, or make claims the doctor would not stand behind.',
-        'We write content and ads that educate and set realistic expectations. We don’t use before-and-after images or patient testimonials to promote the clinic, and all clinical claims are approved by your doctors. Our [guide to the NMC advertising guidelines 2026](/blog/nmc-advertising-guidelines-doctors-clinics) explains what clinics can and can’t post, and [NMC-compliant clinic marketing](/industries/clinics) shows how we work.',
+        'Aesthetic and dermatology marketing is closely watched by medical regulators and by Google and Meta. The NMC Guidelines on Ethical Advertising and Public Communication, in force since 6 October 2026, prohibit promotional testimonials, before-and-after images, guaranteed outcomes, unrealistic expectations, paid or fake reviews, inducements such as discounts, and misleading AI content. Platforms also restrict targeting based on health and body image.',
+        'We write content and ads that inform and set realistic expectations, about the clinic as an institution. We don’t use before-and-after images, patient testimonials or lead-generation campaigns, we don’t retarget people based on health interests, and all clinical statements are approved by your doctors. We charge a fixed monthly fee — never per lead, per consultation or based on results. Our [guide to the NMC advertising guidelines 2026](/blog/nmc-advertising-guidelines-doctors-clinics) explains what clinics can and can’t post, and [NMC-compliant clinic marketing](/industries/clinics) shows how we work. This is our working practice, not legal advice.',
       ],
     },
     {
       type: 'process',
       h2: 'How we work with aesthetic clinics',
       steps: [
-        { title: 'Treatment & margin review', desc: 'Which treatments matter most to your business.' },
-        { title: 'Pages & tracking', desc: 'Treatment pages, forms and consultation tracking.' },
-        { title: 'Content', desc: 'Doctor-led reels and educational posts.' },
-        { title: 'Campaigns', desc: 'Google and Meta ads per treatment and branch.' },
-        { title: 'Optimise', desc: 'Monthly review of cost per consultation and treatment.' },
+        { title: 'Information review', desc: 'Which treatments and details patients ask about most.' },
+        { title: 'Pages & tracking', desc: 'Treatment pages, enquiry forms and call tracking.' },
+        { title: 'Content', desc: 'Educational videos and posts, approved by your doctors.' },
+        { title: 'Announcements', desc: 'Factual Google and Meta ads per branch.' },
+        { title: 'Monthly report', desc: 'Calls, enquiries and profile views, on a fixed monthly fee.' },
       ],
     },
     {
@@ -60,25 +63,25 @@ const industry = {
       tag: 'Official guidance',
       h2: 'Platform advertising rules',
       paras: [
-        'Aesthetic campaigns are reviewed under Google’s [healthcare and medicines policy](https://support.google.com/adspolicy/answer/176031) and Meta’s [Advertising Standards](https://transparency.meta.com/policies/ad-standards/), which restrict certain claims, images and targeting. We plan creatives and copy within both.',
+        'Aesthetic ads are reviewed under Google’s [healthcare and medicines policy](https://support.google.com/adspolicy/answer/176031) and Meta’s [Advertising Standards](https://transparency.meta.com/policies/ad-standards/), which restrict certain claims, images and targeting. We plan copy and creatives within both.',
       ],
     },
     {
       type: 'faq',
       faqs: [
-        ['Google Ads or Meta Ads for a skin clinic?', 'Google captures people already searching for a treatment; Meta reaches people who may be considering it and works well with educational video. Most clinics use both, with different budgets per treatment.'],
-        ['How do we stop getting low-quality leads?', 'Qualifying questions in the form, treatment-specific landing pages, and optimising campaigns for consultations rather than raw leads.'],
-        ['Can our doctors appear in videos?', 'Yes, and it usually builds the most trust. We can provide scripts and edit footage shot on a phone.'],
-        ['Do you work with multi-city clinic chains?', 'Yes — separate profiles, pages and campaigns per branch, with shared brand content.'],
+        ['What kind of ads can a skin clinic run?', 'Factual ones: Google search ads stating that the clinic offers a treatment, linked to an honest information page, and Meta ads announcing a new branch, timings or facility. No result claims, offers, before/after images or doctor promotion.'],
+        ['Can our doctors appear in videos?', 'Health-education content is allowed when it does not promote personal practice or solicit patients (NMC cl. 5.1). We keep such videos strictly educational and in the clinic’s name. For your specific case, check with your State Medical Council.'],
+        ['How do you charge skin and hair clinics?', 'A fixed monthly fee agreed in writing — never per lead, per consultation, per patient or based on results. Any ad budget is paid directly to Google or Meta.'],
+        ['Do you work with multi-city clinic chains?', 'Yes — an accurate profile and page per branch, with shared educational content.'],
         ['Can you show before-and-after results?', 'No. Under the NMC advertising guidelines in force since 6 October 2026, before-and-after images should not be used to promote a clinic, and Google and Meta restrict them too. We use educational content instead. This is our working practice, not legal advice.'],
       ],
     },
   ],
   answer: {
     q: 'How should skin, hair and aesthetic clinics market themselves?',
-    a: 'Skin, hair and aesthetic clinics grow best with treatment-specific website pages, Google search ads for treatments people already look for, Meta lead campaigns with qualifying questions, doctor-led educational reels and fast WhatsApp follow-up — measured on consultations, not cheap leads. Orizova Digital runs this for dermatology, hair transplant, laser and aesthetic clinics within medical advertising rules.',
+    a: 'Under the NMC guidelines in force from 6 October 2026, skin, hair and aesthetic clinics should focus on factual information: honest treatment pages with risks and recovery, an accurate Google profile per branch, educational content in the clinic’s name and factual announcement ads — without testimonials, before/after images, offers or result claims. Orizova Digital works this way on a fixed monthly fee.',
   },
-  meta: { title: 'Marketing for Skin, Hair & Aesthetic Clinics | Orizova', description: 'Treatment pages, Google and Meta campaigns, doctor-led reels and qualified consultation leads for dermatology, hair transplant and aesthetic clinics.', h1: 'Digital Marketing for Skin, Hair & Aesthetic Clinics' },
+  meta: { title: 'Marketing for Skin, Hair & Aesthetic Clinics | Orizova', description: 'Honest treatment pages, accurate Google listings, educational videos and factual announcement ads for dermatology, hair and aesthetic clinics.', h1: 'Digital Marketing for Skin, Hair & Aesthetic Clinics' },
 };
 
 export default industry;
