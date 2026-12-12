@@ -1,5 +1,6 @@
 import React from 'react';
 import QuickAnswer from '../../components/content/QuickAnswer';
+import AuditCtaBox from '../../components/common/AuditCtaBox';
 import sectionAnswers from '../../data/locations/answers';
 import { useParams } from 'react-router-dom';
 import { FiCheckCircle, FiMapPin } from 'react-icons/fi';
@@ -77,6 +78,7 @@ const LocationPage = () => {
             </aside>
           </div>
           <QuickAnswer answers={sectionAnswers} path={path} />
+          <AuditCtaBox cta="city_audit_box" />
 
           <Blocks blocks={loc.sections || []} />
 
@@ -117,7 +119,6 @@ const LocationPage = () => {
       <CtaBand
         title={`Grow Your ${loc.city} Business Online`}
         subtitle="Tell us about your business — we'll suggest the right website and marketing plan, free."
-        buttonText="Get Free Consultation"
       />
     </PageTransition>
   );

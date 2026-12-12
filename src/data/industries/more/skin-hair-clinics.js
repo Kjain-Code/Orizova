@@ -40,8 +40,8 @@ const industry = {
       tag: 'Compliance',
       h2: 'Responsible aesthetic marketing',
       paras: [
-        'Aesthetic and dermatology marketing is closely watched by medical regulators and by Google and Meta. Ads cannot promise guaranteed results, use misleading before-and-after images, target body-image insecurities in ways the platforms prohibit, or make claims the doctor would not stand behind.',
-        'We write content and ads that educate and set realistic expectations. Before-and-after images are used only with consent and where rules allow, and all clinical claims are approved by your doctors.',
+        'Aesthetic and dermatology marketing is closely watched by medical regulators and by Google and Meta. The NMC Guidelines on Ethical Advertising and Public Communication, in force since 6 October 2026, restrict promotional testimonials, before-and-after images, guaranteed outcomes, paid or fake reviews and misleading AI content. Ads cannot promise guaranteed results, use misleading before-and-after images, target body-image insecurities in ways the platforms prohibit, or make claims the doctor would not stand behind.',
+        'We write content and ads that educate and set realistic expectations. We don’t use before-and-after images or patient testimonials to promote the clinic, and all clinical claims are approved by your doctors. See [NMC-compliant clinic marketing](/industries/clinics) for how we work.',
       ],
     },
     {
@@ -70,7 +70,7 @@ const industry = {
         ['How do we stop getting low-quality leads?', 'Qualifying questions in the form, treatment-specific landing pages, and optimising campaigns for consultations rather than raw leads.'],
         ['Can our doctors appear in videos?', 'Yes, and it usually builds the most trust. We can provide scripts and edit footage shot on a phone.'],
         ['Do you work with multi-city clinic chains?', 'Yes — separate profiles, pages and campaigns per branch, with shared brand content.'],
-        ['Can you show before-and-after results?', 'Only with consent and where medical rules and platform policies allow, without exaggerated claims.'],
+        ['Can you show before-and-after results?', 'No. Under the NMC advertising guidelines in force since 6 October 2026, before-and-after images should not be used to promote a clinic, and Google and Meta restrict them too. We use educational content instead. This is our working practice, not legal advice.'],
       ],
     },
   ],

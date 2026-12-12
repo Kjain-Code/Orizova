@@ -15,19 +15,19 @@ export const industryGroups = [
 ];
 
 export const industriesIndex = [
-  { slug: 'clinics', group: 'Healthcare', featured: true, name: 'Clinics & Doctors', short: 'Websites, Google Maps visibility and patient-friendly marketing for clinics, dermatologists, physiotherapists, hospitals and diagnostic centres.' },
+  { slug: 'clinics', group: 'Healthcare', featured: true, name: 'Doctors & Clinics', short: 'NMC-compliant websites, Google Maps visibility and careful ads for doctors, dentists, dermatologists, physiotherapists and diagnostic centres.' },
   { slug: 'dental-clinics', group: 'Healthcare', featured: true, name: 'Dental Clinics', short: 'Treatment pages, Google Maps ranking, genuine reviews and Google Ads for implants, aligners, root canals and family dentistry.' },
   { slug: 'skin-hair-clinics', group: 'Healthcare', name: 'Skin, Hair & Aesthetic Clinics', short: 'Compliant marketing for dermatology, hair transplant, laser and aesthetic clinics — treatment pages, consultations and qualified leads.' },
   { slug: 'real-estate', group: 'Property, design & home', featured: true, name: 'Real Estate', short: 'Project landing pages, Meta lead ads, Google search and WhatsApp follow-up for builders, brokers and channel partners.' },
-  { slug: 'architects', group: 'Property, design & home', featured: true, name: 'Architects & Interior Designers', short: 'Portfolio-led websites, Instagram and local SEO for architects, interior designers and design-build studios.' },
+  { slug: 'architects', group: 'Property, design & home', featured: true, name: 'Interior Designers & Architects', short: 'Portfolio-led websites, Instagram and local SEO for architects, interior designers and design-build studios.' },
   { slug: 'home-services', group: 'Property, design & home', name: 'Home Services', short: 'Leads for packers and movers, AC and appliance repair, pest control, cleaning, modular kitchens and other home services.' },
   { slug: 'restaurants-cafes', group: 'Food, hospitality & events', featured: true, name: 'Restaurants & Cafes', short: 'Google Maps, reviews, Instagram reels and local ads for restaurants, cafes, bakeries and cloud kitchens.' },
   { slug: 'hotels-travel', group: 'Food, hospitality & events', name: 'Hotels, Homestays & Travel', short: 'Direct-booking websites, Google hotel visibility and campaigns for hotels, homestays, resorts, tour operators and travel agents.' },
   { slug: 'events-weddings', group: 'Food, hospitality & events', name: 'Wedding & Event Businesses', short: 'Websites, Instagram and enquiry campaigns for banquet halls, wedding planners, photographers, decorators and caterers.' },
-  { slug: 'ecommerce-d2c', group: 'Retail, e-commerce & manufacturing', featured: true, name: 'E-commerce & D2C Brands', short: 'Shopify and custom stores, product SEO and performance marketing for D2C, fashion, beauty, food and lifestyle brands.' },
+  { slug: 'ecommerce-d2c', group: 'Retail, e-commerce & manufacturing', featured: true, name: 'D2C & E-commerce Brands', short: 'Fast Shopify stores, product page SEO, Meta catalogue ads and AI product reels for D2C fashion, beauty, food and lifestyle brands.' },
   { slug: 'retail-showrooms', group: 'Retail, e-commerce & manufacturing', name: 'Retailers, Showrooms & Dealers', short: 'Store-visit marketing for jewellers, furniture, electronics, fashion and auto showrooms, dealers and distributors.' },
   { slug: 'manufacturers-exporters', group: 'Retail, e-commerce & manufacturing', featured: true, name: 'Manufacturers & Exporters', short: 'Catalogue websites, product SEO and B2B lead generation for manufacturers, exporters, traders and industrial suppliers.' },
-  { slug: 'education', group: 'Education', featured: true, name: 'Schools, Colleges & Coaching', short: 'Admission-focused websites, course SEO and enquiry campaigns for schools, colleges, coaching institutes and training centres.' },
+  { slug: 'education', group: 'Education', featured: true, name: 'Coaching Institutes & Schools', short: 'Admission-focused websites, demo-class campaigns and course SEO for coaching institutes, schools, skill academies and online courses.' },
   { slug: 'salons-beauty', group: 'Beauty & wellness', name: 'Salons & Beauty Studios', short: 'Bookings from Google Maps and Instagram for salons, nail studios, makeup artists, spas and beauty academies.' },
   { slug: 'fitness-wellness', group: 'Beauty & wellness', name: 'Gyms, Fitness & Wellness', short: 'Membership and trial-class marketing for gyms, yoga and fitness studios, dietitians and wellness coaches.' },
   { slug: 'finance-loan-agents', group: 'Finance, professional & tech', name: 'Finance & Loan Agents', short: 'Trust-first websites, compliant lead generation and WhatsApp follow-up for loan agents, DSAs, insurance and financial advisors.' },
@@ -35,6 +35,17 @@ export const industriesIndex = [
   { slug: 'immigration-consultants', group: 'Finance, professional & tech', name: 'Immigration & Study-Abroad Consultants', short: 'Policy-compliant ads, qualifying lead forms and trust-building websites for visa, immigration, study-abroad and IELTS/PTE businesses.' },
   { slug: 'startups-saas', group: 'Finance, professional & tech', name: 'Startups, SaaS & IT Companies', short: 'Positioning-led websites, product pages, SEO and demand generation for startups, SaaS products and IT service companies.' },
 ];
+
+// The 5 focus industries (Noida / Delhi NCR landing pages). Order = display order
+// in the home "Who we help" strip, the /industries hub, the navbar and footer.
+export const focusIndustries = [
+  { slug: 'clinics', label: 'Doctors & Clinics', line: 'More patient calls and bookings — within NMC rules' },
+  { slug: 'real-estate', label: 'Real Estate', line: 'Site-visit leads for builders, brokers and channel partners' },
+  { slug: 'education', label: 'Coaching & Education', line: 'Demo-class bookings and admission enquiries' },
+  { slug: 'architects', label: 'Interior Designers & Architects', line: 'Portfolio websites and qualified project leads' },
+  { slug: 'ecommerce-d2c', label: 'D2C & E-commerce', line: 'Fast Shopify stores and profitable Meta ads' },
+];
+export const isFocusIndustry = (slug) => focusIndustries.some((f) => f.slug === slug);
 
 export const cityServicesIndex = [
   { city: 'ghaziabad', service: 'website-development', label: 'Website development company in Ghaziabad' },
@@ -156,23 +167,23 @@ export const cityServicesIndex = [
 // Which industries to link from each main service page ("Industries we do
 // this for"), so services, industries and cities are all cross-linked.
 export const serviceIndustries = {
-  'website-development': ['clinics', 'dental-clinics', 'real-estate', 'architects', 'education', 'hotels-travel', 'manufacturers-exporters', 'startups-saas', 'professional-services'],
+  'website-development': ['clinics', 'real-estate', 'architects', 'education', 'dental-clinics', 'hotels-travel', 'manufacturers-exporters', 'startups-saas', 'professional-services'],
   'clinic-website-development': ['clinics', 'dental-clinics', 'skin-hair-clinics'],
   'ecommerce-solutions': ['ecommerce-d2c', 'retail-showrooms', 'manufacturers-exporters'],
-  'app-development': ['startups-saas', 'ecommerce-d2c', 'education', 'fitness-wellness', 'restaurants-cafes'],
+  'app-development': ['ecommerce-d2c', 'education', 'startups-saas', 'fitness-wellness', 'restaurants-cafes'],
   'digital-marketing': ['clinics', 'real-estate', 'education', 'ecommerce-d2c', 'immigration-consultants', 'finance-loan-agents', 'restaurants-cafes', 'skin-hair-clinics'],
-  'social-media-marketing': ['restaurants-cafes', 'salons-beauty', 'fitness-wellness', 'events-weddings', 'ecommerce-d2c', 'architects', 'skin-hair-clinics'],
-  'meta-ads': ['real-estate', 'education', 'immigration-consultants', 'skin-hair-clinics', 'ecommerce-d2c', 'finance-loan-agents', 'salons-beauty', 'events-weddings'],
-  'google-ads': ['dental-clinics', 'clinics', 'home-services', 'manufacturers-exporters', 'education', 'immigration-consultants', 'startups-saas', 'skin-hair-clinics'],
-  seo: ['manufacturers-exporters', 'startups-saas', 'ecommerce-d2c', 'clinics', 'education', 'hotels-travel', 'professional-services'],
-  'local-seo': ['clinics', 'dental-clinics', 'restaurants-cafes', 'salons-beauty', 'home-services', 'retail-showrooms', 'fitness-wellness'],
-  'ai-search-optimization': ['clinics', 'dental-clinics', 'professional-services', 'immigration-consultants', 'education', 'startups-saas', 'ecommerce-d2c', 'manufacturers-exporters'],
-  'video-editing': ['restaurants-cafes', 'events-weddings', 'real-estate', 'skin-hair-clinics', 'salons-beauty', 'retail-showrooms', 'ecommerce-d2c'],
-  'branding-designing': ['startups-saas', 'ecommerce-d2c', 'restaurants-cafes', 'architects', 'salons-beauty', 'professional-services'],
-  'ai-video-production': ['ecommerce-d2c', 'retail-showrooms', 'skin-hair-clinics', 'education', 'real-estate', 'hotels-travel', 'startups-saas', 'restaurants-cafes', 'salons-beauty', 'fitness-wellness'],
-  'ai-ugc-videos': ['ecommerce-d2c', 'skin-hair-clinics', 'salons-beauty', 'fitness-wellness', 'education', 'startups-saas'],
+  'social-media-marketing': ['ecommerce-d2c', 'architects', 'restaurants-cafes', 'salons-beauty', 'fitness-wellness', 'events-weddings', 'skin-hair-clinics'],
+  'meta-ads': ['real-estate', 'clinics', 'education', 'architects', 'ecommerce-d2c', 'immigration-consultants', 'skin-hair-clinics', 'finance-loan-agents', 'salons-beauty', 'events-weddings'],
+  'google-ads': ['clinics', 'education', 'dental-clinics', 'home-services', 'manufacturers-exporters', 'immigration-consultants', 'startups-saas', 'skin-hair-clinics'],
+  seo: ['ecommerce-d2c', 'clinics', 'education', 'manufacturers-exporters', 'startups-saas', 'hotels-travel', 'professional-services'],
+  'local-seo': ['clinics', 'architects', 'dental-clinics', 'restaurants-cafes', 'salons-beauty', 'home-services', 'retail-showrooms', 'fitness-wellness'],
+  'ai-search-optimization': ['clinics', 'education', 'ecommerce-d2c', 'dental-clinics', 'professional-services', 'immigration-consultants', 'startups-saas', 'manufacturers-exporters'],
+  'video-editing': ['real-estate', 'ecommerce-d2c', 'restaurants-cafes', 'events-weddings', 'skin-hair-clinics', 'salons-beauty', 'retail-showrooms'],
+  'branding-designing': ['ecommerce-d2c', 'architects', 'startups-saas', 'restaurants-cafes', 'salons-beauty', 'professional-services'],
+  'ai-video-production': ['ecommerce-d2c', 'education', 'real-estate', 'retail-showrooms', 'skin-hair-clinics', 'hotels-travel', 'startups-saas', 'restaurants-cafes', 'salons-beauty', 'fitness-wellness'],
+  'ai-ugc-videos': ['ecommerce-d2c', 'education', 'skin-hair-clinics', 'salons-beauty', 'fitness-wellness', 'startups-saas'],
   'ai-product-videos': ['ecommerce-d2c', 'retail-showrooms', 'manufacturers-exporters', 'restaurants-cafes', 'salons-beauty'],
-  'ai-avatar-videos': ['education', 'clinics', 'professional-services', 'immigration-consultants', 'finance-loan-agents', 'startups-saas', 'real-estate'],
+  'ai-avatar-videos': ['education', 'clinics', 'real-estate', 'professional-services', 'immigration-consultants', 'finance-loan-agents', 'startups-saas'],
 };
 
 export const cityZones = ['Delhi NCR', 'Uttar Pradesh', 'Punjab, Haryana & Chandigarh Tricity', 'Rajasthan & Uttarakhand', 'South & West India'];

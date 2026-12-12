@@ -77,7 +77,7 @@ const postsH = [
       {
         h2: 'Stay within medical advertising rules',
         paras: [
-          'A clinic website is also advertising. The National Medical Commission’s conduct rules, the Drugs and Magic Remedies Act, consumer protection law and Google’s and Meta’s healthcare policies all apply. Avoid guaranteed results, “best doctor” claims, misleading before-and-after photos and fake testimonials. Factual, clear information builds more trust — and keeps your registration and ad accounts safe.',
+          'A clinic website is also advertising. The National Medical Commission’s Guidelines on Ethical Advertising and Public Communication (in force since 6 October 2026), the Drugs and Magic Remedies Act, consumer protection law and Google’s and Meta’s healthcare policies all apply. Avoid guaranteed results, “best doctor” claims, before-and-after photos, promotional patient testimonials and fake or paid reviews. Factual, clear information builds more trust — and keeps your registration and ad accounts safe.',
         ],
       },
       {

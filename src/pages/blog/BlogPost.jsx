@@ -10,6 +10,9 @@ import { CtaButtons, Faqs, Prose, Inline, faqSchema } from '../../components/con
 import posts, { AUTHOR } from '../../data/blog';
 import BlogCards, { formatDate } from '../../components/common/BlogCards';
 import NotFound from '../core/NotFound';
+import AuditCtaBox from '../../components/common/AuditCtaBox';
+import auditCtaPosts from '../../data/blog/auditCta';
+import { focusIndustries } from '../../data/site/siteIndex';
 
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
@@ -22,6 +25,9 @@ const BlogPost = () => {
   // Freshness signal for search and AI engines: last meaningful update.
   const modified = post.updated || (routesByPath[path] || {}).lastmod || post.date;
   const crumbs = [{ name: 'Blog', path: '/blog' }, { name: post.title, path }];
+  const hasAudit = Object.prototype.hasOwnProperty.call(auditCtaPosts, post.slug);
+  const auditFocus = hasAudit && auditCtaPosts[post.slug] ? focusIndustries.find((f) => f.slug === auditCtaPosts[post.slug]) : null;
+  const auditAfter = Math.max(0, Math.floor(post.sections.length / 2) - 1);
   const related = posts.filter((p) => p.slug !== post.slug && p.category === post.category)
     .concat(posts.filter((p) => p.slug !== post.slug && p.category !== post.category))
     .slice(0, 3);
@@ -75,10 +81,18 @@ const BlogPost = () => {
               </ol>
             </nav>
 
-            {post.sections.map((s) => (
-              <div id={slugify(s.h2)} key={s.h2}>
-                <Prose {...s} variant="article" />
-              </div>
+            {post.sections.map((s, i) => (
+              <React.Fragment key={s.h2}>
+                <div id={slugify(s.h2)}>
+                  <Prose {...s} variant="article" />
+                </div>
+                {hasAudit && i === auditAfter && (
+                  <AuditCtaBox
+                    cta="blog_audit_box"
+                    industry={auditFocus ? { slug: auditFocus.slug, name: auditFocus.label } : null}
+                  />
+                )}
+              </React.Fragment>
             ))}
 
             {post.faqs && post.faqs.length > 0 && <Faqs faqs={post.faqs} h2="Quick answers" />}
@@ -97,7 +111,7 @@ const BlogPost = () => {
           </div>
         </div>
       </section>
-      <CtaBand title="Ready to grow online?" subtitle="Websites, SEO and ads for businesses across India." buttonText="Get Free Consultation" />
+      <CtaBand title="Ready to grow online?" subtitle="Websites, SEO and ads for businesses across India." />
     </PageTransition>
   );
 };

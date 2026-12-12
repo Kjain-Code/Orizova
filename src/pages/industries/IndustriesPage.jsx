@@ -9,11 +9,14 @@ import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
 import Seo, { SITE_URL } from '../../components/seo/Seo';
 import { LinkChips } from '../../components/content/ContentBlocks';
-import { guideIndex, industryGroups } from '../../data/site/siteIndex';
+import { guideIndex, industryGroups, focusIndustries, isFocusIndustry } from '../../data/site/siteIndex';
 import { industryIcons, groupMeta } from '../../data/site/industryIcons';
 import { waLink } from '../../data/site/contact';
 import industries from '../../data/industries/industries';
 import { tone, toneStyle } from '../../utils/tone';
+
+const others = industries.filter((i) => !isFocusIndustry(i.slug));
+const bySlug = Object.fromEntries(industries.map((i) => [i.slug, i]));
 
 const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
@@ -31,11 +34,11 @@ const IndustriesPage = () => (
       schema={[{
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
-        name: 'Industries we serve',
+        name: 'Industries we help grow in Noida & Delhi NCR',
         url: `${SITE_URL}/industries`,
         mainEntity: {
           '@type': 'ItemList',
-          itemListElement: industries.map((i, idx) => ({
+          itemListElement: [...focusIndustries.map((f) => bySlug[f.slug]).filter(Boolean), ...others].map((i, idx) => ({
             '@type': 'ListItem', position: idx + 1, name: i.name, url: `${SITE_URL}/industries/${i.slug}`,
           })),
         },
@@ -44,12 +47,49 @@ const IndustriesPage = () => (
     <IndustriesHero />
     <section className="loc-section content-section ip">
       <div className="container">
+        {/* The 5 focus industries — big cards */}
+        <section className="ip-focus" aria-labelledby="ip-focus-h">
+          <div className="text-center">
+            <span className="section-tag">Our focus</span>
+            <h2 className="section-title" id="ip-focus-h">Five Industries <span>We Know Inside Out</span></h2>
+            <p className="section-subtitle">Dedicated pages with the problems we see, what we do, example campaigns, packages and a free audit for each.</p>
+          </div>
+          <div className="ip-focus-grid">
+            {focusIndustries.map((f) => {
+              const ind = bySlug[f.slug] || {};
+              const [Icon, c] = industryIcons[f.slug] || [];
+              return (
+                <Link key={f.slug} to={`/industries/${f.slug}`} className={`ip-focus-card ${tone(c)}`} style={toneStyle(c)}>
+                  <span className="ip-card-ico" aria-hidden="true">{Icon && <Icon />}</span>
+                  <h3>{f.label}</h3>
+                  <p className="ip-focus-line">{f.line}</p>
+                  <p>{ind.short}</p>
+                  <span className="ip-card-link">See the plan &amp; get a free audit <FiArrowRight aria-hidden="true" /></span>
+                </Link>
+              );
+            })}
+            <Link to="/contact#audit" className="ip-focus-card ip-focus-card--audit">
+              <span className="ip-card-ico" aria-hidden="true"><FiTarget /></span>
+              <h3>Get a free audit</h3>
+              <p className="ip-focus-line">Free Website &amp; Google Visibility Audit</p>
+              <p>We check your website, Google Maps listing and local search, then send you the top fixes on WhatsApp.</p>
+              <span className="ip-card-link">Get Free Audit <FiArrowRight aria-hidden="true" /></span>
+            </Link>
+          </div>
+        </section>
+
+        <div className="text-center ip-others-head">
+          <span className="section-tag">More industries</span>
+          <h2 className="section-title">Other Industries <span>We Work With</span></h2>
+        </div>
+
         {/* Jump navigation */}
         <nav className="ip-jump" aria-label="Industry groups">
           {industryGroups.map((g) => {
             const meta = groupMeta[g] || {};
             const Icon = meta.icon;
-            const count = industries.filter((i) => i.group === g).length;
+            const count = others.filter((i) => i.group === g).length;
+            if (!count) return null;
             return (
               <a key={g} href={`#${slugify(g)}`} className={`ip-jump-chip ${tone(meta.color)}`} style={toneStyle(meta.color)}>
                 {Icon && <Icon aria-hidden="true" />} {g} <span className="ip-count">{count}</span>
@@ -59,7 +99,7 @@ const IndustriesPage = () => (
         </nav>
 
         {industryGroups.map((g) => {
-          const list = industries.filter((i) => i.group === g);
+          const list = others.filter((i) => i.group === g);
           if (!list.length) return null;
           const meta = groupMeta[g] || {};
           const GIcon = meta.icon;
@@ -145,7 +185,7 @@ const IndustriesPage = () => (
         </div>
       </div>
     </section>
-    <CtaBand title="Let's plan your growth" subtitle="A short call is enough to suggest the right first steps for your business." buttonText="Get Free Consultation" />
+    <CtaBand title="Let's plan your growth" subtitle="A short call is enough to suggest the right first steps for your business." />
   </PageTransition>
 );
 

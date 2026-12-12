@@ -1,5 +1,6 @@
 import React from 'react';
 import QuickAnswer from '../../components/content/QuickAnswer';
+import AuditCtaBox from '../../components/common/AuditCtaBox';
 import sectionAnswers from '../../data/locations/answers';
 import { Link, useParams } from 'react-router-dom';
 import { FiMapPin } from 'react-icons/fi';
@@ -78,6 +79,7 @@ const CityServicePage = () => {
             </aside>
           </div>
           <QuickAnswer answers={sectionAnswers} path={path} />
+          <AuditCtaBox cta="city_audit_box" />
 
           <Blocks blocks={page.blocks} />
 
@@ -100,7 +102,6 @@ const CityServicePage = () => {
       <CtaBand
         title={`${page.label} — let's talk`}
         subtitle="Message us on WhatsApp or send your requirement — we'll reply with a clear plan and fixed quote."
-        buttonText="Get Free Consultation"
       />
     </PageTransition>
   );

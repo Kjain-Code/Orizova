@@ -5,13 +5,15 @@ import { FiCheckCircle } from 'react-icons/fi';
 import PageBanner, { splitHeading } from '../../components/common/PageBanner';
 import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
+import AuditForm from '../../components/common/AuditForm';
 import Seo, { routesByPath } from '../../components/seo/Seo';
 import {
   Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema,
 } from '../../components/content/ContentBlocks';
 import industries from '../../data/industries/industries';
 import { Link, useParams } from 'react-router-dom';
-import { citiesIndex as locations } from '../../data/site/siteIndex';
+import { citiesIndex as locations, focusIndustries } from '../../data/site/siteIndex';
+import { waLink } from '../../data/site/contact';
 import NotFound from '../core/NotFound';
 
 // Hero chips are decorative: keep them short so they don't overlap.
@@ -20,6 +22,11 @@ const shortChip = (t) => {
   return base.length > 24 ? base.split(' ').slice(0, 2).join(' ') : base;
 };
 
+// Focus (Noida / Delhi NCR) industry pages: the cities named in schema and
+// linked in the side card.
+const NCR_SLUGS = ['noida', 'greater-noida', 'delhi', 'ghaziabad', 'indirapuram', 'gurugram', 'faridabad'];
+const NCR_AREAS = ['Noida', 'Greater Noida', 'Delhi', 'Ghaziabad', 'Gurugram', 'Faridabad'];
+
 const IndustryPage = () => {
   const { slug } = useParams();
   const ind = industries.find((i) => i.slug === slug);
@@ -27,10 +34,14 @@ const IndustryPage = () => {
 
   const path = `/industries/${ind.slug}`;
   const route = routesByPath[path] || {};
-  const [h1Main, h1Place] = splitHeading(route.h1 || ind.name, / (?=for [A-Z]|— )/);
+  const focus = !!ind.focus;
+  const [h1Main, h1Place] = splitHeading(route.h1 || ind.name, / (?=for [A-Z]|in [A-Z]|— )/);
   const faqs = collectFaqs(ind.blocks);
   const crumbs = [{ name: 'Industries', path: '/industries' }, { name: ind.name, path }];
-  const serviceCards = ind.blocks.find((b) => b.type === 'cards');
+  const serviceCards = ind.blocks.find((b) => b.type === 'cards' && b.role === 'services') || ind.blocks.find((b) => b.type === 'cards');
+  const waHref = waLink(ind.waMessage || `Hi Orizova Digital, I run a business in ${ind.name}. I'd like a plan for my website and marketing.`);
+  const auditTo = focus ? `${path}#audit` : '/contact#audit';
+  const sideCities = focus ? locations.filter((l) => NCR_SLUGS.includes(l.slug)) : locations.slice(0, 9);
 
   return (
     <PageTransition>
@@ -42,13 +53,19 @@ const IndustryPage = () => {
             name: route.h1 || ind.name,
             description: route.description,
             path,
-            serviceType: `Digital marketing for ${ind.name}`,
-            areaServed: { '@type': 'Country', name: 'India' },
+            serviceType: ind.serviceType || `Digital marketing for ${ind.name}`,
+            areaServed: focus
+              ? [...NCR_AREAS.map((name) => ({ '@type': 'City', name })), { '@type': 'Place', name: 'Delhi NCR' }, { '@type': 'Country', name: 'India' }]
+              : { '@type': 'Country', name: 'India' },
           }),
-          faqSchema(faqs),
+          ...(faqs.length ? [faqSchema(faqs)] : []),
         ]}
       />
-      <PageBanner crumbs={crumbs} title={h1Main} highlight={h1Place} subtitle={ind.banner} chips={(serviceCards ? serviceCards.items : []).map((it) => shortChip(it.title)).slice(0, 5)} />
+      <PageBanner
+        crumbs={crumbs} title={h1Main} highlight={h1Place} subtitle={ind.banner}
+        chips={(serviceCards ? serviceCards.items : []).map((it) => shortChip(it.title)).slice(0, 5)}
+        auditTo={auditTo} waHref={waHref}
+      />
 
       <section className="loc-section content-section">
         <div className="container">
@@ -57,7 +74,7 @@ const IndustryPage = () => {
               <span className="section-tag">{ind.name}</span>
               <h2 className="section-title content-h2">{ind.intro.h2}</h2>
               {ind.intro.paras.map((p) => <p className="loc-text" key={p.slice(0, 30)}><Inline text={p} /></p>)}
-              <CtaButtons message={`Hi Orizova Digital, I run a business in ${ind.name}. I'd like a plan for my website and marketing.`} />
+              <CtaButtons auditTo={auditTo} message={ind.waMessage || `Hi Orizova Digital, I run a business in ${ind.name}. I'd like a plan for my website and marketing.`} />
             </div>
             <aside className="loc-card">
               <h3>We help with</h3>
@@ -66,10 +83,10 @@ const IndustryPage = () => {
                   <li key={it.title}><FiCheckCircle size={14} aria-hidden="true" /> {it.title}</li>
                 ))}
               </ul>
-              <h3 className="mt-24">Working across India</h3>
+              <h3 className="mt-24">{focus ? 'Across Delhi NCR' : 'Working across India'}</h3>
               <ul className="loc-areas">
-                {locations.slice(0, 9).map((l) => <li key={l.slug}><Link to={`/locations/${l.slug}`}>{l.city}</Link></li>)}
-                <li><Link to="/locations">+ {locations.length - 9} more cities</Link></li>
+                {sideCities.map((l) => <li key={l.slug}><Link to={`/locations/${l.slug}`}>{l.city}</Link></li>)}
+                <li><Link to="/locations">+ {locations.length - sideCities.length} more cities</Link></li>
               </ul>
             </aside>
           </div>
@@ -79,17 +96,28 @@ const IndustryPage = () => {
 
           <RelatedGuides path={path} />
 
+          {focus && (
+            <AuditForm
+              industry={ind.auditIndustry}
+              source={`industry_audit_${ind.slug}`}
+              title={ind.auditTitle || 'Get your Free Website & Google Visibility Audit'}
+              intro={ind.auditIntro}
+            />
+          )}
+
           <LinkChips
-            h2="Other industries we work with"
-            links={industries.filter((i) => i.slug !== ind.slug).map((i) => ({ to: `/industries/${i.slug}`, label: i.name }))}
+            h2={focus ? 'Other industries we focus on' : 'Other industries we work with'}
+            links={(focus
+              ? focusIndustries.filter((f) => f.slug !== ind.slug).map((f) => ({ to: `/industries/${f.slug}`, label: f.label }))
+              : industries.filter((i) => i.slug !== ind.slug).map((i) => ({ to: `/industries/${i.slug}`, label: i.name })))}
           />
         </div>
       </section>
 
       <CtaBand
-        title={`${ind.name}: let's grow your business online`}
-        subtitle="Tell us about your practice or business — we'll suggest the right first steps, free."
-        buttonText="Get Free Consultation"
+        title={ind.ctaTitle || `${ind.name}: let's grow your business online`}
+        subtitle={ind.ctaSubtitle || 'Tell us about your practice or business — we’ll send you a free audit with the first fixes.'}
+        to={auditTo}
       />
     </PageTransition>
   );
