@@ -45,12 +45,16 @@ const businessSchema = {
   telephone: CONTACT.phoneTel,
   priceRange: '₹₹',
   description:
-    'Digital marketing and website agency serving Noida, Delhi NCR and businesses across India: websites, SEO, Google Business Profile, Meta & Google Ads, social media, branding and video.',
-  areaServed: AREAS_SERVED.map((name) => ({ '@type': name === 'India' ? 'Country' : (name === 'Delhi NCR' ? 'Place' : 'City'), name })),
+    'Orizova Digital is a website development, digital marketing and AI video agency based in Noida, India, serving businesses across India and clients worldwide.',
+  areaServed: [
+    ...AREAS_SERVED.map((name) => ({ '@type': name === 'India' ? 'Country' : (name === 'Delhi NCR' ? 'Place' : 'City'), name })),
+    { '@type': 'Place', name: 'Worldwide' },
+  ],
   knowsAbout: [
     'Website Development', 'Web Design', 'Mobile App Development', 'Search Engine Optimization',
     'Local SEO', 'Digital Marketing', 'Performance Marketing', 'Meta Ads', 'Google Ads',
     'Social Media Marketing', 'Branding', 'E-commerce Development',
+    'AI Video Production', 'AI UGC Ads', 'AI Avatar Videos', 'White-label Web Development',
   ],
   contactPoint: {
     '@type': 'ContactPoint',

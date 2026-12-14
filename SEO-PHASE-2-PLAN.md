@@ -73,3 +73,7 @@ no ₹ on these pages. Footer: "Work with us from abroad" + "White-label for age
 - Service schema `offers` only where a real price exists: AI video pages in India → from ₹1,299 INR.
 - All new pages in seo.json (→ sitemap, route meta), llms.txt groups, nav/footer where relevant.
 - New main description in facts.js / llms.txt / Organization schema.
+
+## Status (2026-12-14)
+
+All Phase 2 items shipped: industry sections, restaurants focus upgrade, /ai-video-samples, 4 blogs, 15 priority city hubs, global pages (/global, /white-label-agency-partner, /ai-video-ads-dubai-real-estate), Organization areaServed India + Worldwide, new main description in facts and llms.txt. Not yet done: the thin city x service pages (list in the summary).

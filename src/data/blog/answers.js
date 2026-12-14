@@ -5,6 +5,22 @@
 // Section: blog posts (with takeaways).
 
 const answers = {
+  '/blog/ai-ugc-vs-human-ugc-cost-india': {
+    q: 'Is AI UGC cheaper than a human UGC creator in India?',
+    a: 'Usually, yes — especially for extra versions. Typical market ranges in India in 2026 are about ₹2,000–₹15,000+ per human UGC creator video and ₹3,000–₹15,000 per AI UGC ad from freelancers or small agencies; Orizova Digital’s AI UGC ads start from ₹1,299 per ad. Use AI UGC to test hooks and angles quickly, and real creators for testimonials and trust-heavy products.',
+  },
+  '/blog/click-to-whatsapp-ads-india': {
+    q: 'What are click-to-WhatsApp ads and what do they cost in India?',
+    a: 'Click-to-WhatsApp ads are Facebook and Instagram ads whose button opens a WhatsApp chat with your business. You pay Meta for the ads, and it reports a cost per conversation started, which varies by city, audience and creative. In one real Orizova Digital campaign for villa plots in Hyderabad, it averaged about ₹67 per conversation, with 39 WhatsApp enquiries in six days.',
+  },
+  '/blog/real-estate-lead-generation-india': {
+    q: 'How do builders and brokers generate real estate leads in India?',
+    a: 'The reliable system has five parts: a landing page for each project with price, floor plans and RERA details; Meta and Google ads that filter by locality, configuration and price; an instant WhatsApp reply and a human follow-up within minutes; a CRM that records which leads visited; and feeding those outcomes back to the ad platforms so they optimise for site visits.',
+  },
+  '/blog/instagram-ideas-for-clinics': {
+    q: 'What can clinics post on Instagram under the NMC guidelines?',
+    a: 'Clinics can post educational and factual content: explanations of conditions and procedures, preparation and aftercare, myth-vs-fact posts, timings and booking information, hygiene and equipment explainers, and short reels of their own doctors sharing general health information. Testimonials, before/after photos, discounts as inducements, superlatives and AI-generated promotional campaigns should be avoided under the NMC guidelines in force since 6 October 2026.',
+  },
   '/blog/nmc-advertising-guidelines-doctors-clinics': {
     q: 'What do the NMC advertising guidelines 2026 allow doctors and clinics to post?',
     a: 'The NMC Guidelines on Ethical Advertising and Public Communication, in force from 6 October 2026, allow doctors and clinics to share factual, verifiable information (name, qualifications, registration number, services, facilities, timings, location and fees) and non-promotional health education. They prohibit promotional testimonials and reviews, before-and-after photos, guarantees and superiority claims, fake or paid engagement, inducements and AI-generated promotional campaigns. This is a summary, not legal advice.',
@@ -28,8 +44,8 @@ const answers = {
     ],
   },
   '/blog/ai-video-ads-real-estate-india': {
-    q: "Can AI video be used for real-estate ads in India?",
-    a: "Yes. Builders, developers and plot sellers in India use AI presenter ads, project walkthroughs made from renders and photos, and location explainers on Instagram and Facebook. They work best combined with real site footage, kept accurate to the brochure with artist’s impressions labelled, and showing the project’s RERA registration details. Orizova Digital makes AI real-estate video ads for projects across India.",
+    q: "How do real estate developers use AI videos?",
+    a: "Builders, developers and plot sellers in India use AI presenter ads, project walkthroughs made from renders and photos, and location explainers on Instagram and Facebook. They work best combined with real site footage, kept accurate to the brochure with artist’s impressions labelled, and showing the project’s RERA registration details. Orizova Digital makes AI real-estate video ads for projects across India, from ₹1,299 per ad.",
     takeaways: [
       "AI suits under-construction projects and many languages.",
       "Combine AI ads with real site footage for trust.",

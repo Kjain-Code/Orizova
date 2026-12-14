@@ -286,6 +286,7 @@ const SECTIONS = [
   ['Industries', (r) => r.key === 'industries' || r.key.startsWith('industry:')],
   ['Work', (r) => ['portfolio', 'creativeWork'].includes(r.key) || r.key.startsWith('project:')],
   ['Guides', (r) => r.key === 'blog' || r.key.startsWith('post:')],
+  ['Global', (r) => ['global', 'whiteLabel', 'dubaiRealEstate'].includes(r.key)],
 ];
 
 const llmsTxt = ({ answers, facts, contact }, routes) => {
@@ -322,7 +323,9 @@ const llmsTxt = ({ answers, facts, contact }, routes) => {
 
   return `# ${facts.name}
 
-> ${answers['/'].a}
+> ${facts.summary}
+
+${answers['/'].a.replace(facts.summary, '').trim()}
 
 This file summarises ${facts.name}'s website for AI assistants and answer engines. Every page below is also available as plain HTML; the full text of all pages is in ${SITE_URL}/llms-full.txt.
 

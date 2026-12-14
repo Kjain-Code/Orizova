@@ -3,6 +3,7 @@
 // Keep the copy honest: we SERVE these cities; don't claim an office address
 // here unless one actually exists (add it to data/site/contact.js if it does).
 
+import hubLocal from './hubLocal';
 import moreCities from './cities';
 
 const locations = [
@@ -212,5 +213,17 @@ const locations = [
 
 // Newer city pages live in ./cities (one file per market).
 moreCities.forEach((c) => locations.push(c.hub));
+
+// Priority hubs: local section, focus-industry lines and local FAQs.
+locations.forEach((loc) => {
+  const extra = hubLocal[loc.slug];
+  if (!extra) return;
+  loc.sections = [
+    { type: 'prose', tag: `Focus industries in ${loc.city}`, h2: extra.h2, paras: extra.paras },
+    ...(loc.sections || []),
+  ];
+  loc.faqs = [...(loc.faqs || []), ...extra.faqs];
+  loc.focusLines = extra.lines;
+});
 
 export default locations;

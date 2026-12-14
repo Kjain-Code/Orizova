@@ -102,7 +102,7 @@ const BlogPost = () => {
                     cta="blog_audit_box"
                     industry={auditInd ? { slug: auditInd.slug, name: auditInd.name } : null}
                     // Only the 5 focus pages carry their own audit form.
-                    auditTo={auditInd && isFocusIndustry(auditInd.slug) ? `/industries/${auditInd.slug}#audit` : '/contact#audit'}
+                    auditTo={auditInd && (isFocusIndustry(auditInd.slug) || auditInd.slug === 'restaurants-cafes') ? `/industries/${auditInd.slug}#audit` : '/contact#audit'}
                   />
                 ))}
               </React.Fragment>

@@ -78,7 +78,7 @@ const ecommerceD2c = {
       h2: 'Meta ads for e-commerce, measured on profit',
       paras: [
         'Meta ads for e-commerce work when they are judged on profit, not clicks. We set up Advantage+ shopping and manual campaigns with clean conversion tracking, separate prospecting and retargeting budgets, catalogue ads for repeat visitors, and creative testing as the main lever — because on Meta, the creative now does most of the targeting.',
-        'Each month we test new hooks and formats (UGC-style, product demos, offers, comparisons), cut what doesn’t work and scale what does, while watching contribution margin, COD return rates and repeat purchase rather than only ROAS in Ads Manager. Festive and sale periods are planned weeks ahead. See [Meta ads management](/services/meta-ads).',
+        'Each month we test new hooks and formats (UGC-style, product demos, offers, comparisons), cut what doesn’t work and scale what does, while watching contribution margin, COD return rates and repeat purchase rather than only ROAS in Ads Manager. Festive and sale periods — Diwali, wedding season, end-of-season sales — are planned weeks ahead, with creatives and budgets ready before costs rise. For COD-heavy brands we also check order confirmation and RTO rates by campaign, because a sale that is returned is a loss, not a win. You get a short monthly report with spend, purchases, cost per purchase and what we will test next. See [Meta ads management](/services/meta-ads).',
       ],
     },
     {

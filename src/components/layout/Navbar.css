@@ -361,3 +361,8 @@
 
 /* Mobile menu: Get Free Audit above the phone button */
 .mobile-cta--audit { background: var(--gold); color: #2A0A4A; margin-bottom: 0; }
+
+/* "Global" sits in the desktop bar only where there is room for it. */
+@media (max-width: 1320px) {
+  .navbar-links .nav-wide { display: none; }
+}

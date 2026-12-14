@@ -12,8 +12,10 @@ import CONTACT from './contact';
 const facts = {
   name: 'Orizova Digital',
   alsoKnownAs: ['Orizova'],
-  type: 'Website development and digital marketing agency',
-  basedIn: 'Delhi NCR, India',
+  // Main description — keep identical on the website, Google profile and social bios.
+  summary: 'Orizova Digital is a website development, digital marketing and AI video agency based in Noida, India, serving businesses across India and clients worldwide.',
+  type: 'Website development, digital marketing and AI video agency',
+  basedIn: 'Noida (Delhi NCR), India',
   founded: null, // {{TODO: founding year, e.g. '2024'}}
   founders: [], // {{TODO: founder name(s), e.g. ['Name Surname']}}
   serves: [
@@ -22,12 +24,14 @@ const facts = {
     'Uttar Pradesh: Lucknow, Meerut, Agra, Kanpur, Varanasi',
     'Chandigarh Tricity & Punjab: Chandigarh, Mohali, Panchkula, Ludhiana',
     'Jaipur, Dehradun, Hyderabad, Pune, Bengaluru, Mumbai, Ahmedabad, Chennai',
+    'Clients worldwide (remote): United States, United Kingdom, UAE, Australia, Canada',
   ],
   services: [
     'Website development', 'E-commerce stores (Shopify, WooCommerce, custom)', 'Mobile app development (Android, iOS, React Native, Flutter)',
     'SEO', 'Local SEO & Google Business Profile', 'AI search optimization (AEO / GEO)', 'Google Ads', 'Meta (Facebook & Instagram) Ads', 'Social media marketing',
     'Branding & logo design', 'Video editing (reels, ads, brand films)',
-    'AI video production (AI UGC ads, AI product videos, AI avatar videos)',
+    'AI video production (AI UGC ads, AI product videos, AI avatar videos, AI real estate video ads) — from ₹1,299 per ad in India',
+    'White-label AI video and web development for agencies',
   ],
   industries: [
     'Clinics & doctors', 'Dental clinics', 'Skin, hair & aesthetic clinics', 'Real estate', 'Architects & interior designers',

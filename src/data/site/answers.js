@@ -5,9 +5,25 @@
 // Section: home, hubs & company pages.
 
 const answers = {
+  '/ai-video-samples': {
+    q: 'Where can I see examples of Orizova’s AI video ads?',
+    a: 'This page shows real AI video ads made by Orizova Digital, grouped by industry: real estate villa and plot ads from Hyderabad, AI presenter ads for services, and product and festive ads. Orizova’s AI video ads start from ₹1,299 per ad, in Hindi and English, with a fixed quote before work starts.',
+  },
+  '/global': {
+    q: 'Does Orizova Digital work with clients outside India?',
+    a: 'Yes. Orizova Digital, based in Noida, India, makes AI UGC video ads and AI avatar videos and builds websites and Shopify stores for brands and agencies in the US, UK, UAE, Australia and Canada. Work runs remotely over email, WhatsApp and Zoom with working-hour overlap; pricing is on request in USD.',
+  },
+  '/white-label-agency-partner': {
+    q: 'What does a white-label agency partner do?',
+    a: 'A white-label partner produces work that your agency sells under its own brand. Orizova Digital delivers white-label AI UGC ads, AI avatar videos, websites and Shopify development for agencies in the US, UK, UAE and Australia — under NDA, with no client contact and realistic turnaround times. Pricing is on request in USD.',
+  },
+  '/ai-video-ads-dubai-real-estate': {
+    q: 'Can AI video ads be used for Dubai real estate?',
+    a: 'AI video ads work for Dubai real estate when they are honest. Orizova Digital makes English AI presenter ads and clearly labelled AI property walkthroughs for brokers and developers in Dubai and the UAE, with space for the advertising permit details the broker provides. Drafts usually arrive in 3–5 working days; pricing is on request in USD.',
+  },
   '/': {
     q: 'What is Orizova Digital?',
-    a: 'Orizova Digital is a website development and digital marketing agency based in Delhi NCR. It builds fast, mobile-first websites, online stores and apps, and grows businesses with SEO, local SEO, AI search optimization, Google Ads, Meta (Facebook & Instagram) Ads, social media, branding, video editing and AI video production — for businesses across India, from Delhi NCR, Lucknow and Chandigarh to Jaipur, Hyderabad, Pune, Bengaluru and Mumbai.',
+    a: 'Orizova Digital is a website development, digital marketing and AI video agency based in Noida, India, serving businesses across India and clients worldwide. It builds fast, mobile-first websites, online stores and apps, and grows businesses with SEO, local SEO, AI search optimization, Google Ads, Meta (Facebook & Instagram) Ads, social media, branding, video editing and AI video production — for businesses across India, from Delhi NCR, Lucknow and Chandigarh to Jaipur, Hyderabad, Pune, Bengaluru and Mumbai.',
   },
   '/services': {
     q: 'What services does Orizova Digital offer?',

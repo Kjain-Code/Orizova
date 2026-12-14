@@ -113,7 +113,7 @@ const clinics = {
       h2: 'Dental clinics: what changes in digital marketing',
       paras: [
         'Dentists follow the Dental Council of India’s ethics regulations rather than the NMC rules, but the principles are similar: factual information, no testimonials or before/after promotion, and no claims of superiority. What does change is how patients search. Dental searches are often treatment-led — “root canal cost”, “clear aligners”, “dental implant near me” — and many patients compare two or three clinics before booking.',
-        'That makes treatment pages, clear information about the process and aftercare, and a strong Google Business Profile the core of dental marketing. Equipment, sterilisation and EMI or insurance information help patients decide without any promotional claims. We cover this in detail on [digital marketing for dental clinics](/industries/dental-clinics).',
+        'That makes treatment pages, clear information about the process and aftercare, and a strong Google Business Profile the core of dental marketing. Equipment, sterilisation and EMI or insurance information help patients decide without any promotional claims. Short educational reels in the clinic’s name — how a root canal is done, how to care for aligners — answer common worries without discounts, patient stories or “painless guaranteed” language. We cover this in detail on [digital marketing for dental clinics](/industries/dental-clinics).',
       ],
     },
     {

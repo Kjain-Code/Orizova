@@ -29,8 +29,21 @@ const WHAT_YOU_GET = [
   'An honest answer if a regular shoot would suit you better',
 ];
 
-const AiVideoForm = ({ id = AI_VIDEO_FORM_ID, source = 'ai_video_quote_form', title = 'Get a free AI video idea & quote' }) => {
-  const [form, setForm] = useState({ name: '', business: '', purpose: '', whatsapp: '' });
+export const COUNTRIES = ['United States', 'United Kingdom', 'United Arab Emirates', 'Australia', 'Canada', 'India', 'Other'];
+const GLOBAL_WHAT_YOU_GET = [
+  'A reply within one working day, by email or WhatsApp',
+  'A short plan for your video, website or partnership',
+  'Pricing on request in USD — a fixed, written quote',
+  'An NDA before you share client details, if you need one',
+];
+const GLOBAL_PURPOSES = ['AI UGC video ads', 'AI avatar / spokesperson videos', 'Real estate video ads', 'Website or Shopify store', 'White-label work for my agency', 'Other'];
+
+/* `global`: the version for clients outside India (/global and partner pages):
+   adds Country and Email, accepts any international phone number. */
+const AiVideoForm = ({ id = AI_VIDEO_FORM_ID, source = 'ai_video_quote_form', title = 'Get a free AI video idea & quote', global = false, intro }) => {
+  const [form, setForm] = useState(global
+    ? { name: '', business: '', country: '', email: '', purpose: '', whatsapp: '' }
+    : { name: '', business: '', purpose: '', whatsapp: '' });
   const [status, setStatus] = useState('idle'); // idle | sending | error
   const navigate = useNavigate();
   const fid = (n) => `${id}-${n}`;
@@ -41,15 +54,16 @@ const AiVideoForm = ({ id = AI_VIDEO_FORM_ID, source = 'ai_video_quote_form', ti
     `Name: ${form.name || '-'}`,
     `Business: ${form.business || '-'}`,
     form.purpose && `Video for: ${form.purpose}`,
+    form.country && `Country: ${form.country}`,
   ].filter(Boolean).join('\n'));
 
   const onSubmit = async (e) => {
     e.preventDefault();
     if (e.currentTarget.elements.botcheck && e.currentTarget.elements.botcheck.checked) { navigate('/thank-you'); return; }
     setStatus('sending');
-    const subject = `AI Video quote request: ${form.business || form.name}${form.purpose ? ` — ${form.purpose}` : ''}`;
+    const subject = `${global ? 'Global enquiry' : 'AI Video quote request'}: ${form.business || form.name}${form.country ? ` (${form.country})` : ''}${form.purpose ? ` — ${form.purpose}` : ''}`;
     try {
-      await submitLead({ subject, fields: { form: 'AI Video idea & quote', ...form } });
+      await submitLead({ subject, fields: { form: global ? 'Global enquiry' : 'AI Video idea & quote', ...form } });
       trackFormLead({ ...form, service: 'AI Video' }, source);
       navigate('/thank-you', { state: { name: form.name, source } });
     } catch (err) {
@@ -62,10 +76,10 @@ const AiVideoForm = ({ id = AI_VIDEO_FORM_ID, source = 'ai_video_quote_form', ti
       <div className="audit-copy">
         <span className="audit-kicker">Free idea · No obligation</span>
         <h2 className="audit-title" id={`${id}-h`}>{title}</h2>
-        <p className="audit-intro">Tell us what the video is for. We reply on WhatsApp with an idea for your video and a fixed quote — free, with no obligation.</p>
+        <p className="audit-intro">{intro || 'Tell us what the video is for. We reply on WhatsApp with an idea for your video and a fixed quote — free, with no obligation.'}</p>
         <p className="audit-list-title">What you get</p>
         <ul className="audit-list">
-          {WHAT_YOU_GET.map((c) => <li key={c}><FiCheckCircle aria-hidden="true" /> {c}</li>)}
+          {(global ? GLOBAL_WHAT_YOU_GET : WHAT_YOU_GET).map((c) => <li key={c}><FiCheckCircle aria-hidden="true" /> {c}</li>)}
         </ul>
       </div>
 
@@ -76,20 +90,37 @@ const AiVideoForm = ({ id = AI_VIDEO_FORM_ID, source = 'ai_video_quote_form', ti
             <input id={fid('name')} name="name" type="text" autoComplete="name" required value={form.name} onChange={onChange} placeholder="Full name" />
           </div>
           <div className="form-group">
-            <label htmlFor={fid('business')}>Business name *</label>
+            <label htmlFor={fid('business')}>{global ? 'Company *' : 'Business name *'}</label>
             <input id={fid('business')} name="business" type="text" autoComplete="organization" required value={form.business} onChange={onChange} placeholder="e.g. your brand or project" />
           </div>
         </div>
+        {global && (
+          <div className="form-row">
+            <div className="form-group">
+              <label htmlFor={fid('country')}>Country *</label>
+              <select id={fid('country')} name="country" required value={form.country} onChange={onChange}>
+                <option value="">Choose one</option>
+                {COUNTRIES.map((x) => <option key={x}>{x}</option>)}
+              </select>
+            </div>
+            <div className="form-group">
+              <label htmlFor={fid('email')}>Work email *</label>
+              <input id={fid('email')} name="email" type="email" autoComplete="email" required value={form.email} onChange={onChange} placeholder="you@company.com" />
+            </div>
+          </div>
+        )}
         <div className="form-group">
-          <label htmlFor={fid('purpose')}>What is the video for? *</label>
+          <label htmlFor={fid('purpose')}>{global ? 'What do you need? *' : 'What is the video for? *'}</label>
           <select id={fid('purpose')} name="purpose" required value={form.purpose} onChange={onChange}>
             <option value="">Choose one</option>
-            {AI_VIDEO_PURPOSES.map((x) => <option key={x}>{x}</option>)}
+            {(global ? GLOBAL_PURPOSES : AI_VIDEO_PURPOSES).map((x) => <option key={x}>{x}</option>)}
           </select>
         </div>
         <div className="form-group">
-          <label htmlFor={fid('whatsapp')}>WhatsApp number *</label>
-          <input id={fid('whatsapp')} name="whatsapp" type="tel" autoComplete="tel" inputMode="tel" required pattern="[0-9+\s\-]{10,16}" title="A 10-digit mobile number, with or without +91" value={form.whatsapp} onChange={onChange} placeholder="+91 XXXXX XXXXX" />
+          <label htmlFor={fid('whatsapp')}>{global ? 'WhatsApp or phone (with country code)' : 'WhatsApp number *'}</label>
+          {global
+            ? <input id={fid('whatsapp')} name="whatsapp" type="tel" autoComplete="tel" inputMode="tel" pattern="[0-9+\s\-()]{7,20}" title="Phone number with country code, e.g. +1 555 123 4567" value={form.whatsapp} onChange={onChange} placeholder="+1 555 123 4567" />
+            : <input id={fid('whatsapp')} name="whatsapp" type="tel" autoComplete="tel" inputMode="tel" required pattern="[0-9+\s\-]{10,16}" title="A 10-digit mobile number, with or without +91" value={form.whatsapp} onChange={onChange} placeholder="+91 XXXXX XXXXX" />}
         </div>
         <input type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hp-field" />
         <button type="submit" className="btn-primary submit-btn" disabled={status === 'sending'}>

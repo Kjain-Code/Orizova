@@ -86,7 +86,7 @@ const architects = {
       h2: 'Instagram marketing for interior designers',
       paras: [
         'For many homeowners, Instagram is where they first discover an interior designer. What works is not a feed of finished renders but real progress: before-and-after reels of your own projects (with the client’s permission), site-visit clips, material choices explained in 30 seconds, and walkthroughs of completed homes.',
-        'Our Instagram marketing for interior designers combines a monthly content plan built around your current projects, reels edited from footage your team shoots on site, a highlight structure that answers common questions (process, timelines, pricing approach), and small boosts for your best reels targeted to the localities and budgets you serve. Every profile visit should lead somewhere — WhatsApp or a short enquiry form — not just a follow. See [Instagram management](/services/instagram-management).',
+        'Our Instagram marketing for interior designers combines a monthly content plan built around your current projects, reels edited from footage your team shoots on site, a highlight structure that answers common questions (process, timelines, pricing approach), and small boosts for your best reels targeted to the localities and budgets you serve. Every profile visit should lead somewhere — WhatsApp or a short enquiry form — not just a follow. We track which reels bring enquiries, not just likes. See [Instagram management](/services/instagram-management).',
       ],
     },
     {

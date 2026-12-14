@@ -105,7 +105,7 @@ const realEstate = {
       h2: 'AI video for real estate: faster creatives, honestly labelled',
       paras: [
         'Project ads tire quickly, and every new tower, offer or language traditionally needs another shoot. AI video lets us make presenter ads and walkthrough-style visualisations in days, in Hindi and English, so you can keep creatives fresh and test several hooks at once. We have made real AI ads for villa and plot projects in Hyderabad — a luxury villa ad, an AI villa walkthrough and a presenter ad for villa plots.',
-        'The rules stay strict: visualisations are labelled as such and never shown as finished construction, the AI presenter is never presented as a buyer, and the RERA number appears on screen. AI video ads start from ₹1,299 per ad. See [AI video ads for real estate](/services/ai-video-ads-real-estate).',
+        'The rules stay strict: visualisations are labelled as such and never shown as finished construction, the AI presenter is never presented as a buyer, and the RERA number appears on screen. AI video ads start from ₹1,299 per ad, and real site footage still matters for trust once construction is visible. See [AI video ads for real estate](/services/ai-video-ads-real-estate).',
       ],
     },
     {
