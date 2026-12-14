@@ -70,16 +70,24 @@
 :root { --section-y: 96px; }
 @media (max-width: 768px) { :root { --section-y: 64px; } }
 .home-page > section:not(.hm-hero):not(.cta-band) { padding-top: var(--section-y); padding-bottom: var(--section-y); }
-.home-page > .hr-results { background: var(--paper); }
+/* light (paper) and tinted (lilac / cream) alternate, in page order */
+.home-page > .hs-intro { background: var(--paper); }
 .home-page > .tr-problems { background: var(--lilac); }
-.home-page > .services-section { background: var(--cream); }
-.home-page > .hi-section { background: var(--paper); }
+.home-page > .services-section { background: var(--paper); }
+.home-page > .hi-section { background: var(--lilac); }
+.home-page > .gp { background: var(--paper); }
 .home-page > .hs-process { background: var(--lilac); }
-.home-page > .whyus-section { background: var(--paper); }
-.home-page > .projects-section { background: var(--lilac); }
+.home-page > .hs-track { background: var(--paper); }
+.home-page > .whyus-section { background: var(--lilac); }
+.home-page > .projects-section { background: var(--paper); }
+.home-page > .tk-strip { background: var(--lilac); }
 .home-page > .home-faq-section { background: var(--paper); }
 .home-page > .areas-section--cream { background: var(--cream); }
 .home-page > .home-audit { background: var(--paper); }
+/* cards keep contrast against their new section colour */
+.home-page > .whyus-section .whyus-card { background: var(--paper); border-color: #ECE4F7; height: 100%; }
+/* the toolkit is a compact strip, not a full section */
+.home-page > section.tk-strip:not(.hm-hero):not(.cta-band) { padding-top: calc(var(--section-y) * .6); padding-bottom: calc(var(--section-y) * .6); }
 
 /* ---------- Tap targets (44px minimum on phones) ---------- */
 .pb-proof-link, .csx-service { min-height: 44px; }

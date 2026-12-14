@@ -148,7 +148,7 @@ const answers = {
   },
   '/blog/ai-video-production-cost-india': {
     q: 'How much do AI videos cost in India?',
-    a: 'In 2026 a finished AI UGC or AI presenter ad in India typically costs about ₹3,000–₹15,000 from a freelancer or small agency and ₹20,000–₹50,000 from a larger agency. The cost depends on the type of video, how many videos and versions you need, languages, stock presenter vs custom digital twin, and editing depth. Per version, AI is usually much cheaper than a shoot because extra hooks, sizes and languages are fast to make.',
+    a: 'Orizova Digital’s AI video ads start from ₹1,299 per ad. For comparison, typical 2026 market ranges in India are about ₹3,000–₹15,000 per finished AI UGC or AI presenter ad from a freelancer or small agency and ₹20,000–₹50,000 from a larger agency. The cost depends on the type of video, how many videos and versions you need, languages, stock presenter vs custom digital twin, and editing depth. Per version, AI is usually much cheaper than a shoot because extra hooks, sizes and languages are fast to make.',
     takeaways: [
       'Scripting and editing are most of the value, not the AI tool.',
       'Versions, languages and custom avatars raise the price.',

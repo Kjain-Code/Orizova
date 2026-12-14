@@ -50,7 +50,7 @@ export const ProblemsWeFix = () => (
 );
 
 /* ---------- Tools & platforms we work with (text only, no logos) ---------- */
-const toolGroups = [
+export const toolGroups = [
   { title: 'Websites & stores', items: ['React', 'WordPress', 'Shopify', 'WooCommerce', 'Razorpay', 'Vercel'] },
   { title: 'Apps', items: ['React Native', 'Flutter', 'Android', 'iOS'] },
   { title: 'Search & tracking', items: ['Google Search Console', 'Google Analytics 4', 'Google Business Profile', 'Schema.org'] },

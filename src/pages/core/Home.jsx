@@ -1,7 +1,6 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import Seo from '../../components/seo/Seo';
 import Hero from '../../components/home/Hero';
-import HomeResults from '../../components/home/HomeResults';
 import Services from '../../components/home/Services';
 import WhyUs from '../../components/home/WhyUs';
 import FeaturedWork from '../../components/home/FeaturedWork';
@@ -13,9 +12,20 @@ import { ProblemsWeFix } from '../../components/home/TrustSections';
 import PageTransition from '../../components/layout/PageTransition';
 import AuditForm from '../../components/common/AuditForm';
 
-/* Home page, conversion-first: proof → problems → services → industries →
-   process → why us → work → FAQ → guides → audit form → closing CTA.
-   Cities are linked from the footer and /locations; the blog from the nav. */
+/* Below-the-fold sections load as separate chunks so the hero's JavaScript
+   stays small. The pre-rendered HTML already contains them (the prerender
+   waits for lazy parts), and their CSS ships in the main stylesheet, so
+   nothing shifts while the chunk downloads. */
+const loadGrowth = () => import('../../components/home/HomeGrowth');
+const IntroSplit = lazy(() => loadGrowth().then((mod) => ({ default: mod.IntroSplit })));
+const TrackingSplit = lazy(() => loadGrowth().then((mod) => ({ default: mod.TrackingSplit })));
+const ToolkitStrip = lazy(() => loadGrowth().then((mod) => ({ default: mod.ToolkitStrip })));
+const GoalPicker = lazy(() => import('../../components/common/GoalPicker'));
+
+/* Home page order: hero → growth partner → problems → services →
+   industries → goal picker → process → measurement → why us → work →
+   toolkit → FAQ → guides → audit form → closing CTA.
+   Cities are linked from the footer and /locations. */
 const Home = () => {
   return (
     <PageTransition>
@@ -34,13 +44,16 @@ const Home = () => {
 
       <div className="home-page">
       <Hero />
-      <HomeResults />
+      <Suspense fallback={null}><IntroSplit /></Suspense>
       <ProblemsWeFix />
       <Services />
       <HomeIndustries />
+      <Suspense fallback={null}><GoalPicker id="goal-picker" /></Suspense>
       <HowWeWork />
+      <Suspense fallback={null}><TrackingSplit /></Suspense>
       <WhyUs />
       <FeaturedWork />
+      <Suspense fallback={null}><ToolkitStrip /></Suspense>
       <HomeFaq />
       <LatestPosts />
       <section className="home-audit">
