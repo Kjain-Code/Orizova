@@ -110,7 +110,7 @@ const aiVideoPages = {
           'Level of editing: captions, motion graphics, music and sound design',
           'One-off project or a monthly creative package',
         ],
-        after: ['We share a fixed, written quote after a short call — see [how we work](/about).'],
+        after: ['**Orizova’s AI video ads start from ₹1,299 per ad.** We share a fixed, written quote after a short call — see [how we work](/about) and [what AI videos cost in India](/blog/ai-video-production-cost-india).'],
       },
       {
         type: 'links',
@@ -149,6 +149,7 @@ const aiVideoPages = {
           ['Which languages can you make videos in?', 'English and Hindi most often, and other Indian languages on request, with matching captions.'],
           ['Will the video be labelled as AI?', 'Where rules or platforms require it, yes — we will tell you when, and add a clear note such as “Video created using AI”.'],
           ['How long does it take?', 'Usually a few days from approved script to first draft, depending on the number of videos and versions.'],
+          ['How much do your AI video ads cost?', 'Orizova’s AI video ads start from ₹1,299 per ad. The final price depends on the type of video, number of versions, languages and editing, and you get a fixed, written quote before work starts.'],
         ],
       },
     ],
@@ -416,6 +417,7 @@ const aiVideoPages = {
           'Editing: B-roll, screen recordings, graphics',
           'One-off series or ongoing monthly videos',
         ],
+        after: ['**Orizova’s AI video ads start from ₹1,299 per ad.** Longer avatar explainers, extra languages or a custom digital twin cost more — you get a fixed, written quote before work starts.'],
       },
       {
         type: 'faq',
@@ -424,6 +426,7 @@ const aiVideoPages = {
           ['Can you make an AI avatar of me?', 'Yes, with your written consent. We use a short recording of you to create a digital twin, and you approve how it is used.'],
           ['Can my avatar speak Hindi and other languages?', 'Yes. One script can be produced in Hindi, English and other Indian languages with lip-sync and captions.'],
           ['Do AI avatar videos look real?', 'Modern avatars look natural for most talking-head videos. Where they look realistic, we add an AI note if platforms or rules require it.'],
+          ['How much does an AI avatar video cost?', 'Orizova’s AI video ads start from ₹1,299 per ad. Longer avatar explainers, extra languages or a custom digital twin cost more, and you get a fixed, written quote before work starts.'],
           ['Is it legal to use AI avatars in India?', 'Yes, when used honestly and with consent. Realistic AI content should be labelled, and avatars must not mislead viewers or impersonate real people.'],
         ],
       },

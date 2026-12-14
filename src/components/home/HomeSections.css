@@ -133,7 +133,8 @@
   .hs-glance-value { font-size: 40px; }
   .hs-glance-label { font-size: 15px; }
   .hs-glance-desc { display: none; }
-  .hs-report-pill { font-size: 12px; padding: 8px 10px; }
-  .hs-report-pill--b { bottom: -16px; }
+  /* pills sit under the chart on phones so they never overlap */
+  .hs-report { padding-bottom: 0; }
+  .hs-report-pill { position: static; display: inline-flex; font-size: 12px; padding: 8px 10px; margin: 12px 6px 0 0; }
   .hs-lead { font-size: 15.5px; }
 }
