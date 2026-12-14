@@ -67,6 +67,8 @@ const Navbar = () => {
     { name: 'Creative Work', to: '/creative-work' },
     { name: 'Blog', to: '/blog' },
     { name: 'About', to: '/about' },
+    // `wide`: shown in the desktop bar only on wide screens (no room at 1141–1320px); always in the mobile menu.
+    { name: 'Global', to: '/global', wide: true },
     { name: 'Contact', to: '/contact' },
   ];
 
@@ -150,7 +152,7 @@ const Navbar = () => {
               </div>
             </li>
           ) : (
-            <li key={link.name}>
+            <li key={link.name} className={link.wide ? 'nav-wide' : undefined}>
               <NavLink
                 to={link.to}
                 end={link.to === '/'}

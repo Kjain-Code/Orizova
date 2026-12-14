@@ -1,6 +1,6 @@
 // Long-form copy for the AI video service pages (added 9 Nov 2026):
 //   /services/ai-video-production   (pillar)
-//   /services/ai-ugc-videos          /services/ai-product-videos
+//   /services/ai-ugc-ads          /services/ai-product-videos
 //   /services/ai-avatar-videos
 // Same rules as servicePages.js: original writing, no invented numbers,
 // prices, clients or results. Platform and legal rules are dated and linked.
@@ -25,6 +25,7 @@ const RULES_BLOCK = {
 const aiVideoPages = {
   /* ------------------------------------------------------------------ */
   'ai-video-production': {
+    priceFrom: 1299,
     banner: 'AI UGC-style ads, product videos, AI avatar videos, reels and multilingual versions — scripted around your product, produced with the latest AI video tools and finished by human editors. No studio, no shoot day.',
     intro: {
       h2: 'Video content at the speed ads and reels now need',
@@ -39,7 +40,7 @@ const aiVideoPages = {
         tag: 'What we make',
         h2: 'AI videos we produce',
         items: [
-          { title: 'AI UGC video ads', desc: 'Creator-style talking-head ads with AI presenters — many hooks and angles for ad testing.', to: '/services/ai-ugc-videos' },
+          { title: 'AI UGC video ads', desc: 'Creator-style talking-head ads with AI presenters — many hooks and angles for ad testing.', to: '/services/ai-ugc-ads' },
           { title: 'AI product videos', desc: 'Studio-style product shots, lifestyle scenes and launch ads made from your product photos.', to: '/services/ai-product-videos' },
           { title: 'AI avatar & spokesperson videos', desc: 'A stock AI presenter, or a consent-based digital twin of you, explaining your service in many languages.', to: '/services/ai-avatar-videos' },
           { title: 'AI reels & short-form content', desc: 'Scroll-stopping reels, trend formats and visual stories for Instagram and YouTube Shorts.' },
@@ -156,27 +157,44 @@ const aiVideoPages = {
   },
 
   /* ------------------------------------------------------------------ */
-  'ai-ugc-videos': {
-    banner: 'UGC-style video ads made with AI presenters — the “real person talking to camera” format that works on Instagram and Meta ads, scripted around your product and produced in many hooks, lengths and languages.',
+  'ai-ugc-ads': {
+    priceFrom: 1299,
+    banner: 'AI UGC video ads in Hindi and English — the “real person talking to camera” format that works on Instagram, Facebook and YouTube, scripted around your product and produced in several hooks and sizes. From ₹1,299 per ad.',
     intro: {
-      h2: 'The ad format people stop for — without hiring creators for every test',
+      h2: 'The ad format people stop for — without booking a creator for every test',
       paras: [
-        'User-generated-content (UGC) style ads look like a real person recommending a product on their phone, not a polished commercial. That is why they blend into Instagram and Facebook feeds and often hold attention better. The catch: testing ten hooks with real creators means ten shoots.',
-        'AI UGC ads solve the testing problem. We write scripts from your product’s real benefits and customer questions, produce them with realistic AI presenters, and give you many versions — different hooks, angles, lengths and languages — so your [Meta Ads](/services/meta-ads) can find what works quickly. For the full range of AI videos, see [AI video production](/services/ai-video-production).',
+        'User-generated-content (UGC) style ads look like a real person recommending something on their phone, not a polished commercial. That is why they blend into Instagram Reels and Facebook feeds and often hold attention longer than a brand film. The problem is testing: trying ten opening lines with human creators means ten shoots, ten invoices and weeks of waiting.',
+        'AI UGC ads remove that bottleneck. We write scripts from your product’s real benefits and the questions your customers actually ask, produce them with realistic AI presenters, and deliver several versions — different hooks, lengths, languages and sizes — so your [Meta Ads](/services/meta-ads) can find the winning angle in days. **Orizova’s AI UGC ads start from ₹1,299 per ad**, in Hindi, English or both. For every other kind of AI video, see [AI video production](/services/ai-video-production).',
       ],
     },
     blocks: [
+      {
+        type: 'prose',
+        tag: 'Price',
+        h2: 'What an AI UGC ad costs at Orizova',
+        paras: [
+          '**AI UGC ads start from ₹1,299 per ad.** That starting price covers a short, scripted ad with an AI presenter, voice, captions and one aspect ratio. The final quote depends on what you add — more hooks, longer runtimes, extra languages, product scenes or a monthly batch — and you get it in writing before any work starts.',
+          'For context, our [AI video cost guide](/blog/ai-video-production-cost-india) lists typical market ranges in India, and [AI UGC vs human UGC creators](/blog/ai-ugc-vs-human-ugc-cost-india) compares the two side by side.',
+        ],
+        bullets: [
+          'Number of scripts, and hook versions per script',
+          'Length (15, 30 or 45 seconds) and aspect ratios (9:16, 1:1, 4:5, 16:9)',
+          'Languages: Hindi, English or Hinglish versions with matching captions',
+          'Editing depth: product B-roll, motion text, music and sound design',
+          'One-off batch, or a monthly testing package with fresh hooks every cycle',
+        ],
+      },
       {
         type: 'cards',
         tag: 'Formats',
         h2: 'AI UGC ad formats we make',
         items: [
-          { title: 'Problem → solution', desc: 'The presenter names a problem your customer has, then shows how the product fixes it.' },
-          { title: 'Product walkthrough', desc: 'Unboxing-style or “here’s how I use it” demos built around your product visuals.' },
-          { title: 'Top reasons / listicle', desc: '“3 reasons I switched to…” — quick, scannable and easy to test.' },
-          { title: 'Offer & urgency', desc: 'Launches, sales and festive offers with a clear call to action.' },
-          { title: 'Objection handling', desc: 'Price, quality or “does it really work?” answered in a natural, honest way.' },
-          { title: 'Language & regional versions', desc: 'The same ad in Hindi, English or a regional language, with captions.' },
+          { title: 'Problem → solution', desc: 'The presenter names a problem your customer has, then shows how the product fixes it — the most reliable opener for cold audiences.' },
+          { title: 'Product walkthrough', desc: 'Unboxing-style or “here’s how I use it” demos built around your real product photos and footage.' },
+          { title: 'Top reasons / listicle', desc: '“3 reasons I switched to…” — quick, scannable and easy to test against other angles.' },
+          { title: 'Offer & urgency', desc: 'Launches, sales, festive offers and limited slots, with one clear call to action.' },
+          { title: 'Objection handling', desc: 'Price, quality, delivery or “does it really work?” answered in a natural, honest way.' },
+          { title: 'Hindi, English & Hinglish', desc: 'The same script in the language your buyers scroll in, with captions burned in for silent viewing.' },
         ],
       },
       {
@@ -184,29 +202,44 @@ const aiVideoPages = {
         kind: 'ugc',
         tag: 'Samples',
         h2: 'AI UGC ads we have produced',
+        intro: 'Real AI ads we made for property projects in Hyderabad. More examples, grouped by industry, are on our [AI video samples](/ai-video-samples) page.',
+      },
+      {
+        type: 'cards',
+        tag: 'By industry',
+        h2: 'AI UGC ads by industry: what we usually make',
+        intro: 'The format stays the same; the script, presenter, language and proof change with the buyer.',
+        items: [
+          { title: 'D2C & e-commerce brands', desc: 'Problem-solution and “why I switched” ads for skincare, food, home and fashion products, with real product shots cut in and versions for each offer.', to: '/industries/ecommerce-d2c', cta: 'D2C brands' },
+          { title: 'Real estate projects', desc: 'A presenter introducing the project, location, configurations and price band, followed by real or clearly labelled visualised scenes — with the RERA number on screen.', to: '/services/ai-video-ads-real-estate', cta: 'Real estate' },
+          { title: 'Coaching & education', desc: 'Course explainers, batch-start announcements and “what you will learn” ads in Hindi and English, ready before the admission season starts.', to: '/industries/education', cta: 'Coaching' },
+          { title: 'Local services & retail', desc: 'Short ads for showrooms, salons, gyms and home services announcing offers, new arrivals or a new branch to people nearby.' },
+          { title: 'Apps & online services', desc: 'Feature walkthroughs and “how it works” ads that explain the product in under 30 seconds.' },
+          { title: 'Clinics (information only)', desc: 'General health-awareness explainers with an AI presenter who is never shown as a doctor and gives no medical advice, testimonials or claims — in line with the NMC 2026 rules.', to: '/industries/clinics', cta: 'Clinics' },
+        ],
       },
       {
         type: 'prose',
         tag: 'Testing',
-        h2: 'Built for ad testing, not just one video',
+        h2: 'Built for ad testing, not one video',
         paras: [
-          'The value of AI UGC is speed of learning. A typical batch has one core script and several opening hooks, so you can see which angle earns the most watch time, clicks and enquiries. The winners get new versions; the losers are replaced. When a message clearly works, it is worth remaking with real customers or creators too.',
+          'The real value of AI UGC is how quickly you learn. A typical batch has one core script and several opening hooks, so you can see which angle earns the most watch time, clicks and enquiries. Winners get new versions; losers are replaced. When a message clearly works, it is often worth remaking with real customers or creators as well — AI finds the message, people add the proof.',
         ],
         bullets: [
-          '3–5 different hooks for each script, so the first seconds can be tested',
-          'Versions in 9:16 for Reels and Stories, 1:1 and 4:5 for feeds',
+          '3–5 different hooks for each script, so the first three seconds can be tested',
+          '9:16 for Reels and Stories, 1:1 and 4:5 for feeds, 16:9 for YouTube',
           'Captions burned in, because most people watch without sound',
-          'Clear call to action that matches your landing page or WhatsApp',
+          'A call to action that matches your landing page, lead form or [click-to-WhatsApp ad](/blog/click-to-whatsapp-ads-india)',
         ],
       },
       {
         type: 'process',
-        h2: 'From brief to live ads',
+        h2: 'From brief to live ads in a few days',
         steps: [
-          { title: 'Product brief', desc: 'Benefits, proof, customer questions, offer and target audience.' },
-          { title: 'Scripts & hooks', desc: 'Written in natural, spoken language — you approve before production.' },
-          { title: 'AI presenters', desc: 'Presenters chosen to suit your audience; scenes and product shots added.' },
-          { title: 'Edit', desc: 'Captions, B-roll, music and pacing tuned for each platform.' },
+          { title: 'Product brief', desc: 'Benefits, proof, customer questions, offer and audience — a short form or a 20-minute call.' },
+          { title: 'Scripts & hooks', desc: 'Written in natural spoken Hindi or English; you approve every line before production.' },
+          { title: 'AI presenters', desc: 'Presenters chosen to suit your buyers; product scenes and screen text added.' },
+          { title: 'Edit & sizes', desc: 'Captions, B-roll, music and pacing tuned for each platform and aspect ratio.' },
           { title: 'Launch & learn', desc: 'Run as ads, compare results, and make the next batch from what worked.' },
         ],
       },
@@ -215,33 +248,37 @@ const aiVideoPages = {
         tag: 'Where it fits',
         h2: 'When AI UGC works best — and when it doesn’t',
         bullets: [
-          'Great for: D2C and e-commerce products, apps, offers, impulse and everyday purchases, and testing new markets or languages',
-          'Great for: refreshing ads quickly when results start to drop',
+          'Great for: D2C and e-commerce products, apps, offers, everyday purchases, and testing new markets or languages',
+          'Great for: refreshing ads quickly when results start to drop (creative fatigue)',
           'Use real people instead for: testimonials and reviews, before/after results, and anything medical or financial where trust is everything',
-          'Never: presenting an AI person as a real customer or an expert giving professional advice',
+          'Never: presenting an AI person as a real customer, or as a doctor or expert giving professional advice',
         ],
       },
       RULES_BLOCK,
       {
-        type: 'prose',
-        tag: 'Pricing',
-        h2: 'What affects the cost of AI UGC ads?',
-        bullets: [
-          'Number of scripts and hook versions per batch',
-          'Video length and number of aspect ratios',
-          'Languages and voiceovers',
-          'Editing depth: B-roll, product shots, motion text',
-          'One-off batch or a monthly testing package',
+        type: 'faq',
+        faqs: [
+          ['How much do AI UGC ads cost?', 'Orizova’s AI UGC ads start from ₹1,299 per ad. The final price depends on the number of hooks, length, languages, sizes and editing, and you get a fixed, written quote before work starts.'],
+          ['What is an AI UGC ad?', 'A video ad in the style of user-generated content — a person talking to camera about a product — where the presenter and some scenes are created with AI instead of being filmed with a real creator.'],
+          ['Can the AI presenter speak Hindi?', 'Yes. We produce Hindi, English and Hinglish versions with matching captions, and other Indian languages on request.'],
+          ['Are AI UGC ads allowed on Meta and Instagram?', 'Yes. Meta may add an “AI info” label, and in India realistic AI content should be labelled. The ad must not mislead — no fake reviews, fake customers or false claims.'],
+          ['How many versions should I test?', 'Usually three to five hooks per script, so you can compare openings. We plan the number with you based on your ad budget.'],
+          ['How long does a batch take?', 'Usually a few working days from approved script to first drafts, depending on the number of versions and languages.'],
+          ['Do AI UGC ads replace real creators?', 'Not completely. They are best for fast testing and volume; for trust-heavy categories, real customer videos still matter.'],
         ],
       },
       {
-        type: 'faq',
-        faqs: [
-          ['What is an AI UGC video?', 'A video ad in the style of user-generated content — a person talking to camera about a product — where the presenter and some scenes are created with AI instead of filmed with a real creator.'],
-          ['Are AI UGC ads allowed on Meta and Instagram?', 'Yes. Meta may add an “AI info” label, and in India realistic AI content should be labelled. The ad must not mislead — no fake reviews or false claims.'],
-          ['Can the AI presenter speak Hindi?', 'Yes. We produce Hindi, English and other Indian-language versions with matching captions.'],
-          ['How many versions should I test?', 'Start with a few hooks per script so you can compare. We plan the number with you based on your ad budget.'],
-          ['Do AI UGC ads replace real creators?', 'Not completely. They are best for fast testing and volume; for trust-heavy categories, real customer videos still matter.'],
+        type: 'links',
+        h2: 'Related services and guides',
+        links: [
+          { to: '/ai-video-samples', label: 'AI video samples by industry' },
+          { to: '/services/ai-video-ads-real-estate', label: 'AI video ads for real estate' },
+          { to: '/services/ai-avatar-videos', label: 'AI avatar videos' },
+          { to: '/services/meta-ads', label: 'Meta ads management' },
+          { to: '/blog/ai-ugc-video-ads-guide', label: 'AI UGC video ads: a guide' },
+          { to: '/blog/ai-ugc-vs-human-ugc-cost-india', label: 'AI UGC vs human UGC: cost' },
+          { to: '/locations/delhi/ai-video-production', label: 'AI video production in Delhi' },
+          { to: '/locations/noida/ai-video-production', label: 'AI video production in Noida' },
         ],
       },
     ],
@@ -337,6 +374,7 @@ const aiVideoPages = {
 
   /* ------------------------------------------------------------------ */
   'ai-avatar-videos': {
+    priceFrom: 1299,
     banner: 'Presenter videos with an AI avatar — a ready-made AI presenter, or a digital twin of you created with your consent — for explainers, FAQs, training, announcements and multilingual marketing.',
     intro: {
       h2: 'A presenter on camera, every time you need one',

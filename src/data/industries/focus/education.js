@@ -63,6 +63,33 @@ const education = {
       ],
     },
     {
+      type: 'prose',
+      tag: 'Websites',
+      h2: 'Coaching institute website: built for parents and students',
+      paras: [
+        'A coaching institute website is read by two people: the student, who wants to know about batches, faculty and results, and the parent, who decides on fees, safety and track record. Most institute sites serve neither — a banner of toppers, a phone number and a PDF prospectus.',
+        'We build coaching institute websites with a page per course and batch (start dates, timings, duration, mode, fee structure if you publish it), faculty profiles with real qualifications, a demo-class booking form, branch pages with maps, and a results section that shows only verifiable results with the student’s consent. Pages are fast on mobile data and set up to rank for searches like “JEE coaching in Noida” or “CA Foundation classes near me”. Enquiries arrive on WhatsApp with the course they came from. See [website development](/services/website-development).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Admissions',
+      h2: 'Admission leads from Facebook ads, season after season',
+      paras: [
+        'Admission lead generation with Facebook and Instagram ads works when it follows the academic calendar: awareness and demo-class campaigns before results, lead campaigns as results come out, and retargeting while families compare institutes. Starting after results is usually too late.',
+        'We run admission campaigns with short lead forms that ask the class or exam, the preferred branch and whether it is the student or a parent filling the form, so counsellors can prioritise. Creatives show the course, batch start date and real facilities; we avoid “guaranteed selection” or rank claims, which mislead families and break Meta’s policies. Leads reach counsellors on WhatsApp within minutes, and we report cost per demo class and per admission, not just cost per lead. See [Meta ads management](/services/meta-ads).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Schools',
+      h2: 'School website design that parents can use',
+      paras: [
+        'Parents visit a school website at a few clear moments — admissions, fee deadlines, events and urgent notices — and almost always on a phone. School website design should make those moments easy: an admissions page with the process, eligibility and dates; a notices section the office can update in minutes; transport routes; the academic calendar; and contact details for each department.',
+        'We also add the information a CBSE or state-board school is expected to publish, such as mandatory public disclosures, in a format that is easy to keep up to date, along with a gallery of real school photos rather than stock images. The result is a site that answers parents’ questions without a phone call and shows up when families search for schools in your area. See [website development](/services/website-development).',
+      ],
+    },
+    {
       type: 'process',
       tag: 'How it works',
       h2: 'How we work with institutes: four steps',

@@ -10,7 +10,7 @@ import { tone, toneStyle } from '../../utils/tone';
 export const SPECIALIST_CITIES = ['noida'];
 
 /** "Industries we specialise in" — links a city page to the 5 focus industry pages. */
-const FocusIndustries = ({ city }) => (
+const FocusIndustries = ({ city, lines = {} }) => (
   <div className="loc-block focus-ind">
     <SectionHead tag={`Specialists in ${city}`} h2="Industries we specialise in" />
     <p className="loc-text">
@@ -24,7 +24,7 @@ const FocusIndustries = ({ city }) => (
             <Link to={`/industries/${f.slug}`} className="who-help-card">
               {Icon && <span className={`ind-ico ${tone(c)}`} style={toneStyle(c)} aria-hidden="true"><Icon /></span>}
               <strong>{f.label}</strong>
-              <span>{f.line}</span>
+              <span>{lines[f.slug] || f.line}</span>
               <span className="who-help-go">See how <FiArrowRight aria-hidden="true" /></span>
             </Link>
           </li>

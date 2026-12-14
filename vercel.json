@@ -21,6 +21,11 @@
       "source": "/blog/business-website-kaise-banwaye",
       "destination": "/blog/how-to-get-a-business-website-india",
       "permanent": true
+    },
+    {
+      "source": "/services/ai-ugc-videos",
+      "destination": "/services/ai-ugc-ads",
+      "permanent": true
     }
   ],
   "headers": [

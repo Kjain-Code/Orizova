@@ -3,72 +3,11 @@
 import { industryMeta, industriesIndex } from '../site/siteIndex';
 import moreIndustries from './more';
 import focusIndustryPages from './focus';
+import restaurants from './restaurants';
 
 const industries = [
   /* ------------------------------------------------------------------ */
-  {
-    ...industryMeta['restaurants-cafes'],
-    banner: 'Google Maps visibility, reviews, Instagram reels, websites and local ads for restaurants, cafes, bakeries and cloud kitchens across India.',
-    intro: {
-      h2: 'Get discovered, get visited, get talked about',
-      paras: [
-        'Food businesses are chosen fast. Someone searches "cafe near me" or scrolls past a reel, looks at photos and ratings for a few seconds, and decides where to go tonight. If your Google profile has old photos, wrong timings or unanswered reviews — or your Instagram has not been updated in months — they pick somewhere else.',
-        'We help restaurants and cafes keep their digital storefront fresh: an accurate and attractive Google profile, steady reviews, reels that show the food and the vibe, and ads that reach people within a short drive of your outlet.',
-      ],
-    },
-    blocks: [
-      {
-        type: 'cards',
-        tag: 'What we do',
-        h2: 'Marketing services for food businesses',
-        items: [
-          { title: 'Google Maps & reviews', desc: 'Menu, photos, timings, reservation link and replies to every review.', to: '/services/local-seo' },
-          { title: 'Instagram & reels', desc: 'Food close-ups, kitchen moments, events and behind-the-scenes content.', to: '/services/social-media-marketing' },
-          { title: 'Reel editing', desc: 'Fast-cut reels from footage your team shoots during service.', to: '/services/video-editing' },
-          { title: 'Local Meta ads', desc: 'Ads for launches, weekend offers and events within a few kilometres.', to: '/services/meta-ads' },
-          { title: 'Restaurant website', desc: 'Menu, reservations, private dining, delivery links and directions.', to: '/services/website-development' },
-          { title: 'Branding', desc: 'Logo, menu design, packaging and signage artwork.', to: '/services/branding-designing' },
-        ],
-      },
-      {
-        type: 'prose',
-        tag: 'Restaurants',
-        h2: 'For restaurants and family dining',
-        paras: [
-          'Restaurants depend on repeat customers and occasions — birthdays, family dinners, office parties. Your Google profile and website should make it easy to see the menu, check prices, book a table or enquire about group bookings. Reviews mentioning specific dishes help you appear for searches like "best biryani near me".',
-        ],
-      },
-      {
-        type: 'prose',
-        tag: 'Cafes',
-        h2: 'For cafes, bakeries and dessert places',
-        paras: [
-          'Cafes compete on experience as much as food. Instagram reels of the space, latte art, new menu drops, live music nights and community events give people a reason to visit — and to tag you. A consistent visual identity across cups, packaging and posts makes the cafe memorable. Our [Instagram ideas for cafes and restaurants](/blog/instagram-ideas-restaurants-cafes) has practical content ideas.',
-        ],
-      },
-      {
-        type: 'process',
-        h2: 'How we work with restaurants and cafes',
-        steps: [
-          { title: 'Audit', desc: 'Google profile, delivery app listings, Instagram and reviews.' },
-          { title: 'Fix the basics', desc: 'Correct info, fresh photos, menu and reservation links.' },
-          { title: 'Content routine', desc: 'Monthly reels and posts planned around your calendar.' },
-          { title: 'Local ads', desc: 'Short, targeted campaigns for launches and events.' },
-          { title: 'Review & improve', desc: 'Reviews, footfall signals and what content worked.' },
-        ],
-      },
-      {
-        type: 'faq',
-        faqs: [
-          ['How can my restaurant rank higher on Google Maps?', 'Keep your profile complete and accurate, add fresh photos, collect genuine reviews regularly and reply to them, and make sure your website matches the same name, address and phone.'],
-          ['Do restaurants need a website if they are on Zomato and Swiggy?', 'Delivery apps cover ordering, but your own website helps with reservations, private events, catering enquiries and Google search — without commission.'],
-          ['How often should a cafe post on Instagram?', 'Consistency beats volume. A few good reels and posts each week, plus stories during service, is a realistic routine for most cafes.'],
-          ['Do you shoot food content?', 'We guide your team on what to shoot and edit the footage; professional shoots can be arranged separately.'],
-          ['Can ads bring walk-ins?', 'Yes. Local Meta ads around your outlet work well for launches, offers and events, especially combined with a strong Google profile.'],
-        ],
-      },
-    ],
-  },
+  { ...industryMeta['restaurants-cafes'], ...restaurants },
 
   /* ------------------------------------------------------------------ */
   {

@@ -101,15 +101,15 @@ const postsG = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'ai-video-ads-real-estate-india',
-    title: 'AI Video Ads for Real Estate in India: Walkthroughs, Presenter Ads and the Rules (2026)',
+    title: 'How Real Estate Developers Use AI Videos: Formats, Examples and the Rules (2026)',
     category: 'AI Video',
     date: '2026-12-05',
     readMins: 9,
     chips: ['AI Video', 'Real Estate', '9 min read', 'India'],
-    excerpt: 'How builders, developers and plot sellers use AI presenter ads and project walkthroughs on Instagram and Facebook — what to show, how to stay honest and RERA-compliant, and how to turn views into site visits.',
+    excerpt: 'A practical guide to how builders, developers and plot sellers in India use AI videos in their marketing — the formats, what to show, how to stay honest and RERA-compliant, and how to turn views into site visits.',
     intro: [
       'Real estate sells on trust and visuals. Buyers want to see the project, the location and the people behind it before they call. Shooting a fresh video for every project, offer and language is slow and expensive — which is why more developers and plot sellers in India now use AI-made video ads alongside real site footage.',
-      'This guide explains the formats that work, what an AI real-estate ad should and should not show, the compliance points to keep in mind, and how to connect the ad to enquiries that turn into site visits.',
+      'This guide explains how real estate developers use AI videos today: the formats that work, what an AI property video should and should not show, the compliance points to keep in mind, and how to connect a video to enquiries that turn into site visits. If you want us to make them for your project, see our [AI video ads for real estate](/services/ai-video-ads-real-estate) service — from ₹1,299 per ad.',
     ],
     sections: [
       {
@@ -122,7 +122,7 @@ const postsG = [
           '**Multiple hooks for testing** — the same ad opening with price, location or lifestyle, to learn what your buyers respond to.',
         ],
         after: [
-          'You can see AI presenter and walkthrough ads we made for real-estate projects in our [creative work gallery](/creative-work).',
+          'You can see AI presenter and walkthrough ads we made for real-estate projects in Hyderabad on our [AI video samples](/ai-video-samples) page, and how we produce them on [AI video ads for real estate](/services/ai-video-ads-real-estate).',
         ],
       },
       {

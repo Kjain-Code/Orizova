@@ -18,6 +18,9 @@ const quickLinks = [
   { name: 'Blog', to: '/blog' },
   { name: 'FAQ', to: '/faq' },
   { name: 'Contact', to: '/contact' },
+  { name: 'Work with us from abroad', to: '/global' },
+  { name: 'White-label for agencies', to: '/white-label-agency-partner' },
+  { name: 'AI video samples', to: '/ai-video-samples' },
 ];
 
 const Footer = () => {

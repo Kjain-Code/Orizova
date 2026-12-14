@@ -295,7 +295,7 @@ const postsB = [
     excerpt: 'Practical reel and post ideas for restaurants, cafes, bakeries and cloud kitchens — plus how to plan, shoot on a phone and turn views into visits.',
     intro: [
       'Most food businesses know they should post on Instagram. The hard part is knowing what to post every week without repeating the same plate photo. The goal is not just likes — it is to make someone nearby think "let’s go there this weekend".',
-      'Here are 30 ideas grouped by purpose, followed by a simple routine you can follow with a phone and fifteen minutes a day.',
+      'Here are 30 ideas grouped by purpose, followed by a simple routine you can follow with a phone and fifteen minutes a day. If you would rather have it handled, see our [restaurant digital marketing](/industries/restaurants-cafes) service — Google Maps, reviews, reels and local ads in one plan.',
     ],
     sections: [
       {

@@ -8,6 +8,11 @@
 // (10 / 942), ai-video-production-cost-india (6 / 2,032). Re-check every few
 // months in Search Console → Performance → Pages.
 const auditCtaPosts = {
+  // SEO phase 2 posts
+  'ai-ugc-vs-human-ugc-cost-india': 'ai-video',
+  'click-to-whatsapp-ads-india': null,
+  'real-estate-lead-generation-india': 'real-estate',
+  'instagram-ideas-for-clinics': 'clinics',
   // real top posts
   'instagram-ideas-restaurants-cafes': 'restaurants-cafes',
   'meta-ads-cost-india': null,

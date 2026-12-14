@@ -36,12 +36,14 @@ const IndustryPage = () => {
   const path = `/industries/${ind.slug}`;
   const route = readRouteMeta(path) || {};
   const focus = !!ind.focus;
+  // Focus pages and a few upgraded pan-India pages carry the audit form.
+  const withAudit = focus || !!ind.auditForm;
   const [h1Main, h1Place] = splitHeading(route.h1 || ind.name, / (?=for [A-Z]|in [A-Z]|— )/);
   const faqs = collectFaqs(ind.blocks);
   const crumbs = [{ name: 'Industries', path: '/industries' }, { name: ind.name, path }];
   const serviceCards = ind.blocks.find((b) => b.type === 'cards' && b.role === 'services') || ind.blocks.find((b) => b.type === 'cards');
   const waHref = waLink(ind.waMessage || `Hi Orizova Digital, I run a business in ${ind.name}. I'd like a plan for my website and marketing.`);
-  const auditTo = focus ? `${path}#audit` : '/contact#audit';
+  const auditTo = withAudit ? `${path}#audit` : '/contact#audit';
   const sideCities = focus ? locations.filter((l) => NCR_SLUGS.includes(l.slug)) : locations.slice(0, 9);
 
   return (
@@ -97,7 +99,7 @@ const IndustryPage = () => {
 
           <RelatedGuides path={path} />
 
-          {focus && (
+          {withAudit && (
             <AuditForm
               industry={ind.auditIndustry}
               source={`industry_audit_${ind.slug}`}

@@ -64,6 +64,33 @@ const ecommerceD2c = {
       ],
     },
     {
+      type: 'prose',
+      tag: 'Shopify',
+      h2: 'Shopify store development for D2C brands',
+      paras: [
+        'Shopify store development is where most D2C growth problems start or end. A store that loads slowly on mobile, hides shipping costs or has a long checkout loses the customers your ads paid for. We build Shopify stores around speed and conversion: a lightweight theme, product pages with clear benefits, real photos and video, size or variant guides, reviews from real customers only, and visible delivery, COD and return information.',
+        'We set up UPI, cards and COD with Shopify Payments or Indian gateways such as Razorpay, shipping integrations, abandoned-cart WhatsApp or email flows, and the Meta Pixel with the Conversions API plus Google Analytics 4 so ad platforms see real purchases. You own the store, the data and all apps. See [e-commerce development](/services/ecommerce-solutions).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Meta ads',
+      h2: 'Meta ads for e-commerce, measured on profit',
+      paras: [
+        'Meta ads for e-commerce work when they are judged on profit, not clicks. We set up Advantage+ shopping and manual campaigns with clean conversion tracking, separate prospecting and retargeting budgets, catalogue ads for repeat visitors, and creative testing as the main lever — because on Meta, the creative now does most of the targeting.',
+        'Each month we test new hooks and formats (UGC-style, product demos, offers, comparisons), cut what doesn’t work and scale what does, while watching contribution margin, COD return rates and repeat purchase rather than only ROAS in Ads Manager. Festive and sale periods — Diwali, wedding season, end-of-season sales — are planned weeks ahead, with creatives and budgets ready before costs rise. For COD-heavy brands we also check order confirmation and RTO rates by campaign, because a sale that is returned is a loss, not a win. You get a short monthly report with spend, purchases, cost per purchase and what we will test next. See [Meta ads management](/services/meta-ads).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'AI UGC',
+      h2: 'AI UGC ads for D2C brands',
+      paras: [
+        'D2C brands need a steady supply of new ad creatives, and booking human creators for every test is slow. AI UGC ads let us produce creator-style “talking to camera” ads with AI presenters in days — several hooks per script, in Hindi, English or Hinglish, sized for Reels, Stories and feeds — so you can find winning angles faster and refresh ads before they fatigue.',
+        'Scripts come from your product’s real benefits and customer questions, and real product shots are cut in. We never present an AI person as a real customer or show fake reviews. When an angle clearly wins, it is often worth remaking with real customers too. AI UGC ads start from ₹1,299 per ad — see [AI UGC ads](/services/ai-ugc-ads).',
+      ],
+    },
+    {
       type: 'process',
       tag: 'How it works',
       h2: 'How we work with D2C brands: four steps',

@@ -9,7 +9,7 @@
       "title": "Digital Marketing Agency in Noida, Delhi NCR | Orizova",
       "description": "Digital marketing agency serving Noida & Delhi NCR: clinics, real estate, coaching, interior designers & D2C brands. Websites, SEO, Meta ads. Free audit.",
       "h1": "Digital Marketing Agency in Noida, Delhi NCR",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "services",
@@ -36,7 +36,16 @@
       "title": "Clinic & Doctor Website Development in India | Orizova",
       "description": "Factual websites for clinics, dentists and diagnostic labs: doctor directory, service pages, appointment requests, WhatsApp and Maps. See typical costs.",
       "h1": "Website Development for Doctors & Clinics — Websites That Bring Appointments",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
+    },
+    {
+      "key": "service:real-estate-website-development",
+      "path": "/services/real-estate-website-development",
+      "priority": "0.8",
+      "title": "Real Estate Website Development | Orizova Digital",
+      "description": "Builder websites and project landing pages with price bands, floor plans, RERA details and lead capture to WhatsApp & CRM. Fixed, written quotes.",
+      "h1": "Real Estate Website Development",
+      "lastmod": "2026-12-14"
     },
     {
       "key": "service:ecommerce-solutions",
@@ -156,13 +165,22 @@
       "lastmod": "2026-12-14"
     },
     {
-      "key": "service:ai-ugc-videos",
-      "path": "/services/ai-ugc-videos",
+      "key": "service:ai-ugc-ads",
+      "path": "/services/ai-ugc-ads",
       "priority": "0.8",
-      "title": "AI UGC Video Ads for Brands in India | Orizova",
-      "description": "AI UGC video ads for Meta and Instagram: creator-style videos with AI presenters, many hooks and languages per script, made for fast ad testing.",
-      "h1": "AI UGC Video Ads — Creator-Style Ads Made with AI",
-      "lastmod": "2026-11-09"
+      "title": "AI UGC Ads in Hindi & English – From ₹1,299 | Orizova",
+      "description": "AI UGC video ads in Hindi and English from ₹1,299 per ad: scripted hooks, AI presenters and sizes for Instagram, Facebook and YouTube. Use cases by industry.",
+      "h1": "AI UGC Ads in Hindi & English",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "key": "service:ai-video-ads-real-estate",
+      "path": "/services/ai-video-ads-real-estate",
+      "priority": "0.8",
+      "title": "AI Video Ads for Real Estate – From ₹1,299 | Orizova",
+      "description": "AI presenter ads and labelled AI property walkthroughs for builders, plots and villas, in Hindi & English with RERA on screen. From ₹1,299 per ad.",
+      "h1": "AI Video Ads for Real Estate",
+      "lastmod": "2026-12-14"
     },
     {
       "key": "service:ai-product-videos",
@@ -216,7 +234,7 @@
       "title": "Digital Marketing Agency in Ghaziabad | Orizova",
       "description": "Websites, SEO, Google Maps and Meta/Google Ads for Ghaziabad businesses in Indirapuram, Vaishali, Vasundhara, Raj Nagar Extension and Sahibabad.",
       "h1": "Digital Marketing Agency in Ghaziabad",
-      "lastmod": "2026-10-24"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "city:noida",
@@ -225,7 +243,7 @@
       "title": "Digital Marketing Agency in Noida | Orizova Digital",
       "description": "Websites, apps, SEO and performance marketing for startups and local businesses in Noida, Greater Noida and Greater Noida West. Free consultation.",
       "h1": "Digital Marketing Agency in Noida",
-      "lastmod": "2026-10-24"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "city:delhi",
@@ -234,7 +252,7 @@
       "title": "Digital Marketing Agency in Delhi | Orizova Digital",
       "description": "Web design, SEO, Google Maps and Meta/Google Ads for Delhi shops, clinics, restaurants and professionals — hyper-local campaigns that bring enquiries.",
       "h1": "Digital Marketing Agency in Delhi",
-      "lastmod": "2026-10-24"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "city:chandigarh",
@@ -243,7 +261,7 @@
       "title": "Digital Marketing Agency in Chandigarh | Orizova",
       "description": "Websites, SEO and lead-generation ads for businesses in Chandigarh, Mohali, Panchkula and Zirakpur — premium design and qualified enquiries.",
       "h1": "Digital Marketing Agency in Chandigarh",
-      "lastmod": "2026-10-24"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:ghaziabad/website-development",
@@ -351,7 +369,7 @@
       "title": "Digital Marketing Agency in Varanasi | Orizova Digital",
       "description": "Websites, Google Maps visibility and lead generation for Varanasi hotels, homestays, Banarasi silk sellers, coaching institutes, clinics and travel businesses.",
       "h1": "Digital Marketing Agency in Varanasi",
-      "lastmod": "2026-10-24"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:varanasi/website-development",
@@ -369,7 +387,7 @@
       "title": "Digital Marketing Agency in Lucknow | Orizova Digital",
       "description": "Websites, SEO, Google & Meta Ads for Lucknow businesses — clinics in Gomti Nagar, coaching in Aliganj, Chikankari brands and builders on Shaheed Path.",
       "h1": "Digital Marketing Agency in Lucknow",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:lucknow/website-development",
@@ -423,7 +441,7 @@
       "title": "Digital Marketing Agency in Gurugram | Orizova",
       "description": "Websites, SEO and performance marketing for Gurugram startups, D2C brands, real-estate developers, clinics and restaurants — tracked to leads.",
       "h1": "Digital Marketing Agency in Gurugram",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:gurugram/website-development",
@@ -486,7 +504,7 @@
       "title": "Digital Marketing Agency in Greater Noida | Orizova",
       "description": "Websites, Google Maps and ads for Greater Noida & Greater Noida West colleges, schools, clinics, restaurants, builders and industrial units.",
       "h1": "Digital Marketing Agency in Greater Noida",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:greater-noida/website-development",
@@ -513,7 +531,7 @@
       "title": "Digital Marketing Agency in Meerut | Orizova Digital",
       "description": "Websites, SEO and ads for Meerut sports goods makers, jewellers, hospitals, schools and showrooms — reach buyers in Meerut and across India.",
       "h1": "Digital Marketing Agency in Meerut",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:meerut/website-development",
@@ -540,7 +558,7 @@
       "title": "Digital Marketing Agency in Mohali | Orizova Digital",
       "description": "Websites, SEO and lead generation for Mohali immigration & IELTS consultants, IT companies, hospitals, builders and restaurants — focused on lead quality.",
       "h1": "Digital Marketing Agency in Mohali",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:mohali/website-development",
@@ -594,7 +612,7 @@
       "title": "Digital Marketing Agency in Jaipur | Orizova Digital",
       "description": "Websites, SEO and ads for Jaipur hotels, jewellers, handicraft exporters, wedding venues, coaching institutes and local businesses.",
       "h1": "Digital Marketing Agency in Jaipur",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:jaipur/website-development",
@@ -621,7 +639,7 @@
       "title": "Digital Marketing Agency in Agra | Orizova Digital",
       "description": "Websites, SEO and ads for Agra hotels, tour operators, footwear and marble-craft businesses, clinics and schools — direct bookings and enquiries.",
       "h1": "Digital Marketing Agency in Agra",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:agra/website-development",
@@ -648,7 +666,7 @@
       "title": "Digital Marketing Agency in Kanpur | Orizova Digital",
       "description": "Websites, SEO and ads for Kanpur leather and textile exporters, engineering units, coaching institutes in Kakadeo, hospitals and traders.",
       "h1": "Digital Marketing Agency in Kanpur",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:kanpur/website-development",
@@ -675,7 +693,7 @@
       "title": "Digital Marketing Agency in Dehradun | Orizova",
       "description": "Websites, SEO and ads for Dehradun schools, coaching institutes, hotels, homestays, clinics, cafes and real estate — reach locals and visitors.",
       "h1": "Digital Marketing Agency in Dehradun",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:dehradun/website-development",
@@ -729,7 +747,7 @@
       "title": "Digital Marketing Agency in Hyderabad | Orizova",
       "description": "Websites, SEO, Google & Meta Ads for Hyderabad SaaS and IT companies, hospitals, real-estate developers, restaurants and training institutes.",
       "h1": "Digital Marketing Agency in Hyderabad",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "cityservice:hyderabad/website-development",
@@ -1467,7 +1485,7 @@
       "title": "Digital Marketing for Doctors in Noida | Orizova Digital",
       "description": "NMC-compliant marketing for clinics in Noida & Delhi NCR: factual websites, accurate Google Maps listings, educational content and announcement ads.",
       "h1": "Digital Marketing for Doctors & Clinics in Noida",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:architects",
@@ -1476,7 +1494,7 @@
       "title": "Digital Marketing for Interior Designers in Noida | Orizova",
       "description": "Portfolio websites, Instagram reels, Meta ads and Google Business Profile for interior designers and architects in Noida & Delhi NCR.",
       "h1": "Digital Marketing for Interior Designers in Noida",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:real-estate",
@@ -1485,16 +1503,16 @@
       "title": "Real Estate Digital Marketing Agency in Noida | Orizova",
       "description": "Real estate lead generation in Noida, Greater Noida & Gurgaon: project landing pages, Meta ads with qualifying forms and WhatsApp follow-up.",
       "h1": "Real Estate Digital Marketing Agency in Noida",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:restaurants-cafes",
       "path": "/industries/restaurants-cafes",
       "priority": "0.8",
-      "title": "Restaurant & Cafe Digital Marketing Agency | Orizova",
-      "description": "Google Maps, reviews, Instagram reels, websites and local ads for restaurants, cafes, bakeries and cloud kitchens across India.",
-      "h1": "Digital Marketing for Restaurants & Cafes",
-      "lastmod": "2026-10-24"
+      "title": "Restaurant Digital Marketing Agency in India | Orizova",
+      "description": "Restaurant & cafe digital marketing: Google Maps, genuine reviews, Instagram reels, websites and local Meta ads that bring footfall and direct orders. Free audit.",
+      "h1": "Restaurant Digital Marketing Agency",
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:finance-loan-agents",
@@ -1557,7 +1575,7 @@
       "title": "Shopify Website Development Agency in Noida | Orizova",
       "description": "Fast Shopify stores, product page SEO, Meta catalogue ads and AI product reels for D2C and e-commerce brands in Noida, Delhi NCR and India.",
       "h1": "Shopify Website Development Agency in Noida for D2C Brands",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:retail-showrooms",
@@ -1584,7 +1602,7 @@
       "title": "Digital Marketing for Coaching Institutes in Noida | Orizova",
       "description": "Admission lead generation for coaching institutes and schools in Noida & Delhi: websites, Google and Meta ads, demo-class bookings and parent trust.",
       "h1": "Digital Marketing for Coaching Institutes in Noida",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:salons-beauty",
@@ -1639,6 +1657,42 @@
       "description": "Practical guides for business owners in India: website, SEO, Meta Ads, Google Ads and social media costs, WhatsApp marketing, AI video and B2B leads.",
       "h1": "Practical Guides on Websites, SEO & Digital Marketing",
       "lastmod": "2026-12-12"
+    },
+    {
+      "key": "post:ai-ugc-vs-human-ugc-cost-india",
+      "path": "/blog/ai-ugc-vs-human-ugc-cost-india",
+      "priority": "0.7",
+      "title": "AI UGC vs Human UGC Creator Cost in India (2026)",
+      "description": "AI UGC ads vs human UGC creator videos in India: typical market price ranges, speed, trust and testing, and when each one is worth it. Ours from ₹1,299.",
+      "h1": "AI UGC vs Human UGC Creator: Cost Comparison India 2026",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "key": "post:click-to-whatsapp-ads-india",
+      "path": "/blog/click-to-whatsapp-ads-india",
+      "priority": "0.7",
+      "title": "Click-to-WhatsApp Ads in India: Cost & Setup (2026)",
+      "description": "How click-to-WhatsApp ads on Facebook & Instagram work, cost per conversation in India with a real campaign example, setup steps and common mistakes.",
+      "h1": "Click-to-WhatsApp Ads in India: How They Work and What They Cost",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "key": "post:real-estate-lead-generation-india",
+      "path": "/blog/real-estate-lead-generation-india",
+      "priority": "0.7",
+      "title": "Real Estate Lead Generation in India: Complete Guide",
+      "description": "Real estate lead generation for builders and brokers in India: landing pages, Meta & Google ads, 5-minute WhatsApp follow-up, CRM tracking and RERA rules.",
+      "h1": "Real Estate Lead Generation in India: Meta Ads, Landing Pages and WhatsApp Follow-up",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "key": "post:instagram-ideas-for-clinics",
+      "path": "/blog/instagram-ideas-for-clinics",
+      "priority": "0.7",
+      "title": "30 Instagram Post Ideas for Clinics (NMC-Safe, 2026)",
+      "description": "30 educational Instagram post and reel ideas for doctors, clinics, dentists and labs that stay within the NMC advertising guidelines in force since Oct 2026.",
+      "h1": "30 Instagram Post & Reel Ideas for Clinics (NMC-Safe)",
+      "lastmod": "2026-12-14"
     },
     {
       "key": "post:nmc-advertising-guidelines-doctors-clinics",
@@ -1872,7 +1926,7 @@
       "title": "30 Instagram Post & Reel Ideas for Restaurants & Cafes",
       "description": "30 ready-to-shoot reel and post ideas for restaurants, cafes, bakeries and cloud kitchens, plus 5 phone-shooting rules and a weekly posting plan.",
       "h1": "30 Instagram Content Ideas for Restaurants and Cafes",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "post:architect-portfolio-website-tips",
@@ -1914,10 +1968,10 @@
       "key": "post:ai-video-ads-real-estate-india",
       "path": "/blog/ai-video-ads-real-estate-india",
       "priority": "0.7",
-      "title": "AI Video Ads for Real Estate in India (2026)",
-      "description": "AI presenter ads and project walkthroughs for builders and plot sellers: formats that work, RERA and honesty rules, and turning views into site visits.",
-      "h1": "AI Video Ads for Real Estate in India: Walkthroughs, Presenter Ads and the Rules",
-      "lastmod": "2026-12-05"
+      "title": "How Real Estate Developers Use AI Videos (2026 Guide)",
+      "description": "How builders and plot sellers in India use AI videos: presenter ads, walkthroughs, location explainers, RERA and AI-label rules, and turning views into visits.",
+      "h1": "How Real Estate Developers Use AI Videos: Formats, Examples and the Rules",
+      "lastmod": "2026-12-14"
     },
     {
       "key": "post:website-development-cost-india",
@@ -2019,13 +2073,49 @@
       "lastmod": "2026-12-08"
     },
     {
+      "priority": "0.8",
+      "lastmod": "2026-12-14",
+      "key": "aiVideoSamples",
+      "path": "/ai-video-samples",
+      "title": "AI Video Samples by Industry – Real AI Ads | Orizova",
+      "description": "Watch real AI video ads by Orizova: real estate villa & plot ads, AI presenter ads and product ads, grouped by industry. AI video ads from ₹1,299 per ad.",
+      "h1": "AI Video Samples by Industry"
+    },
+    {
       "key": "about",
       "path": "/about",
       "priority": "0.6",
       "title": "About Orizova Digital – Digital Agency in India",
       "description": "Orizova Digital is a web development and digital marketing agency based in Delhi NCR, helping businesses across India get found and chosen online.",
       "h1": "About Orizova Digital — Web Development & Digital Marketing Agency",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-14"
+    },
+    {
+      "priority": "0.8",
+      "lastmod": "2026-12-14",
+      "key": "global",
+      "path": "/global",
+      "title": "AI Video Ads & Web Development for Global Brands | Orizova",
+      "description": "AI UGC video ads, AI avatar videos, websites and Shopify stores for brands in the US, UK, UAE, Australia and Canada. Remote team in India; pricing in USD.",
+      "h1": "AI Video Ads & Web Development for Global Brands"
+    },
+    {
+      "priority": "0.8",
+      "lastmod": "2026-12-14",
+      "key": "whiteLabel",
+      "path": "/white-label-agency-partner",
+      "title": "White-Label AI UGC Ads & Web Development Partner | Orizova",
+      "description": "White-label AI UGC ads, AI avatar videos, websites and Shopify development for agencies in the US, UK, UAE & Australia. NDA-friendly, your branding.",
+      "h1": "White-Label Partner for Agencies — AI Video & Web Development"
+    },
+    {
+      "priority": "0.8",
+      "lastmod": "2026-12-14",
+      "key": "dubaiRealEstate",
+      "path": "/ai-video-ads-dubai-real-estate",
+      "title": "AI Video Ads for Dubai Real Estate | Orizova Digital",
+      "description": "AI presenter ads and labelled AI property walkthroughs for Dubai & UAE brokers and developers, in English, with space for permit details. Pricing in USD.",
+      "h1": "AI Video Ads for Dubai Real Estate"
     },
     {
       "key": "contact",

@@ -91,6 +91,7 @@ const pageLoaders = {
   AboutPage: () => import('./pages/core/AboutPage'),
   ContactPage: () => import('./pages/core/ContactPage'),
   ThankYou: () => import('./pages/core/ThankYou'),
+  LandingPage: () => import('./pages/core/LandingPage'),
   NotFound: () => import('./pages/core/NotFound'),
 };
 const Home = lazyPage(pageLoaders.Home);
@@ -113,6 +114,9 @@ const AboutPage = lazyPage(pageLoaders.AboutPage);
 const ContactPage = lazyPage(pageLoaders.ContactPage);
 const ThankYou = lazyPage(pageLoaders.ThankYou);
 const NotFound = lazyPage(pageLoaders.NotFound);
+const LandingPage = lazyPage(pageLoaders.LandingPage);
+// Top-level landing pages (data/site/landingPages.js).
+export const LANDING_SLUGS = ['ai-video-samples', 'global', 'white-label-agency-partner', 'ai-video-ads-dubai-real-estate'];
 
 // ---- Faster clicks: download a page's file before it is needed ----
 // When the pointer moves over (or a finger touches) an internal link, start
@@ -140,6 +144,7 @@ const ROUTE_LOADERS = [
   [/^\/about\/?$/, 'AboutPage'],
   [/^\/contact\/?$/, 'ContactPage'],
   [/^\/thank-you\/?$/, 'ThankYou'],
+  [/^\/(ai-video-samples|global|white-label-agency-partner|ai-video-ads-dubai-real-estate)\/?$/, 'LandingPage'],
 ];
 const prefetched = new Set();
 const prefetchPage = (name) => {
@@ -250,6 +255,7 @@ const AnimatedRoutes = () => {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/thank-you" element={<ThankYou />} />
+        {LANDING_SLUGS.map((s) => <Route key={s} path={`/${s}`} element={<LandingPage slug={s} />} />)}
         <Route path="*" element={<NotFound />} />
       </Routes>
     </AnimatePresence>

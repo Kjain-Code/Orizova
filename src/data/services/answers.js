@@ -69,9 +69,17 @@ const answers = {
     q: 'What is AI video production and what does Orizova Digital make?',
     a: 'AI video production means making marketing videos with AI tools — AI presenters, AI-generated scenes and product shots, AI voices and dubbing — guided by a human script and finished by human editors. Orizova Digital produces AI UGC-style ads, AI product videos, AI avatar and spokesperson videos, AI reels and multilingual versions in Hindi, English and other languages for brands across India, sized for Instagram, YouTube and Meta ads, and labelled as AI where rules require.',
   },
-  '/services/ai-ugc-videos': {
-    q: 'What are AI UGC video ads?',
-    a: 'AI UGC video ads are creator-style “person talking to camera” ads made with realistic AI presenters instead of hired creators. Orizova Digital scripts them from your product’s real benefits and produces several hooks, lengths and languages per script, so Meta and Instagram ads can test what works quickly. They are best for testing and volume; real customer videos are still better for testimonials and trust-heavy categories.',
+  '/services/ai-ugc-ads': {
+    q: 'What are AI UGC ads, and how much do they cost?',
+    a: 'AI UGC ads are creator-style “person talking to camera” video ads made with realistic AI presenters instead of hired creators. Orizova Digital makes them in Hindi and English, from ₹1,299 per ad, scripted from your product’s real benefits with several hooks and sizes so Meta and Instagram ads can find what works quickly.',
+  },
+  '/services/real-estate-website-development': {
+    q: 'What does real estate website development include?',
+    a: 'Real estate website development covers builder websites, one landing page per project and broker sites, each showing location, configurations, price band, floor plans and the RERA registration details. Orizova Digital builds them mobile-first and connects every enquiry to WhatsApp and your CRM within minutes, with a fixed, written quote.',
+  },
+  '/services/ai-video-ads-real-estate': {
+    q: 'What are AI video ads for real estate?',
+    a: 'AI video ads for real estate are property ads made with AI presenters and clearly labelled AI walkthroughs instead of a shoot — for project launches, plots, villas and apartments. Orizova Digital makes them in Hindi and English from ₹1,299 per ad, with the RERA number on screen, and has made real ones for villa and plot projects in Hyderabad.',
   },
   '/services/ai-product-videos': {
     q: 'Can AI make product videos from photos?',

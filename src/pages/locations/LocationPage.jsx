@@ -84,7 +84,7 @@ const LocationPage = () => {
 
           <Blocks blocks={loc.sections || []} />
 
-          {SPECIALIST_CITIES.includes(loc.slug) && <FocusIndustries city={loc.city} />}
+          {(SPECIALIST_CITIES.includes(loc.slug) || loc.focusLines) && <FocusIndustries city={loc.city} lines={loc.focusLines} />}
 
           <Cards
             tag={`Services in ${loc.city}`}
