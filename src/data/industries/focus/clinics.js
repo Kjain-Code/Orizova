@@ -75,6 +75,48 @@ const clinics = {
       ],
     },
     {
+      type: 'prose',
+      tag: 'Clinic websites',
+      h2: 'Clinic website design that answers patients first',
+      paras: [
+        'A clinic website is usually opened by someone who already has a problem and wants three answers: do you treat it, when are you open, and how do I book. Good clinic website design puts those first — services and departments, OPD timings for each doctor, the map, and a one-tap call or WhatsApp button — and moves the clinic’s history further down.',
+        'We build each treatment as its own plain-language page (what it is, who it is for, what to expect, how to prepare), so the site can be found for searches like “physiotherapy in Sector 50” instead of only your clinic name. Pages stay factual: no testimonials, no before/after photos, no success rates and no “best clinic” claims, in line with the NMC guidelines in force since 6 October 2026. See [clinic website development](/services/clinic-website-development) for what is included and how we quote.',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Doctor websites',
+      h2: 'Website for doctors: one profile page per doctor',
+      paras: [
+        'For a single doctor or a small practice, the website is really the doctor’s professional profile. Patients and referring doctors look for the same facts: qualifications, medical council registration number, specialities, where and when the doctor consults, and languages spoken. A clear, fast page with those facts — and a real photograph — earns more trust than a long biography.',
+        'We give every doctor their own page with Physician schema markup, so Google and AI assistants read the details correctly, and we link it to the right branch and booking form. What we leave out matters just as much: patient reviews or testimonials on the page, comparative claims and promotional offers, which the NMC rules restrict. A doctor website can be live in two to three weeks once details and photos are ready — see [websites for doctors and clinics](/services/clinic-website-development).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Google Maps',
+      h2: 'Google Business Profile for clinics',
+      paras: [
+        'Most patients find a clinic in the Google Maps “near me” results, so the Google Business Profile often matters more than the website. A complete profile — correct primary category, every department as a service, OPD hours including holidays, real photos of the clinic and an appointment link — is what makes you appear for searches like “ENT doctor near me” in Noida or Indirapuram.',
+      ],
+      bullets: [
+        'One profile per branch, with the branch’s own phone number and hours',
+        'Separate practitioner profiles only where Google’s guidelines allow them',
+        'Factual posts about timings, new facilities or health camps — no offers or claims',
+        'Polite, factual replies to reviews; never asking for reviews in exchange for anything',
+        'Name, address and phone kept identical on the website, Practo-style directories and Maps',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Dental clinics',
+      h2: 'Dental clinics: what changes in digital marketing',
+      paras: [
+        'Dentists follow the Dental Council of India’s ethics regulations rather than the NMC rules, but the principles are similar: factual information, no testimonials or before/after promotion, and no claims of superiority. What does change is how patients search. Dental searches are often treatment-led — “root canal cost”, “clear aligners”, “dental implant near me” — and many patients compare two or three clinics before booking.',
+        'That makes treatment pages, clear information about the process and aftercare, and a strong Google Business Profile the core of dental marketing. Equipment, sterilisation and EMI or insurance information help patients decide without any promotional claims. We cover this in detail on [digital marketing for dental clinics](/industries/dental-clinics).',
+      ],
+    },
+    {
       type: 'process',
       tag: 'How it works',
       h2: 'How we work with clinics: four steps',

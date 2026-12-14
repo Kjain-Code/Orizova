@@ -91,6 +91,34 @@ const clinicWebsitePage = {
           { title: 'Launch & handover', desc: 'Domain and hosting in your name, a walkthrough for your staff, and optional local SEO and factual announcement ads.' },
         ],
       },
+      {
+        type: 'prose',
+        tag: 'Doctor profiles',
+        h2: 'Doctor profile pages: what to show, and what to leave out',
+        paras: [
+          'For most patients, the doctor is the reason they choose a clinic, so every doctor gets a proper profile page instead of a line on the “About” page. Written well, these pages also rank for searches such as “orthopaedic doctor in Indirapuram” or “gynaecologist near Sector 62”, and they are where Google and AI assistants look for facts about your practice.',
+        ],
+        bullets: [
+          'Full name, qualifications, and NMC or State Medical Council registration number',
+          'Specialities and the treatments the doctor actually performs at your clinic',
+          'OPD days and timings at each branch, with a booking link for that doctor',
+          'Languages spoken and a short, factual professional summary',
+          'A real, recent photograph — no stock photos or AI-generated portraits',
+          'Left out on purpose: patient testimonials, “best doctor” claims, success rates and before/after images, which the NMC guidelines restrict',
+        ],
+        after: [
+          'Each profile carries Physician schema markup, so search engines and AI answers read the details correctly. See [digital marketing for doctors](/industries/clinics) for how this fits into the rest of your online presence.',
+        ],
+      },
+      {
+        type: 'prose',
+        tag: 'Patient data',
+        h2: 'Speed, accessibility and patient data',
+        paras: [
+          'A clinic website is often opened by someone who is unwell, elderly or anxious, on a basic phone. We keep pages light so they open quickly on mobile data, use large text and clear contrast, and make the phone number and WhatsApp button reachable with one thumb.',
+          'Appointment forms collect only what the front desk needs — name, phone, preferred doctor and time — and never ask for medical history on an open web form. Forms are sent over HTTPS, data stays in tools you control, and we add a clear privacy notice in line with India’s Digital Personal Data Protection Act, 2023. Reports and prescriptions belong in your clinic software or lab portal, not on the marketing website.',
+        ],
+      },
       { type: 'work' },
       {
         type: 'prose',
@@ -112,6 +140,22 @@ const clinicWebsitePage = {
           ['Can I show before-and-after photos?', 'We don’t put before-and-after photos on clinic websites. The NMC advertising guidelines in force since 6 October 2026 restrict them, and so do Google’s and Meta’s healthcare policies. This is our working practice, not legal advice — check the official NMC notification for your case.'],
           ['Do you work with clinics outside Delhi NCR?', 'Yes. Orizova Digital builds clinic websites for doctors across India and works remotely over calls, WhatsApp and video meetings.'],
           ['Who owns the website and domain?', 'You do. The domain, hosting and website files are in the clinic’s or doctor’s name, and all logins are handed over.'],
+          ['What should a doctor’s profile page include?', 'Full name, qualifications, medical council registration number, specialities, OPD timings, languages and a real photograph. Testimonials, success rates and “best doctor” claims are left out because the NMC guidelines restrict them.'],
+          ['Is patient data safe on a clinic website?', 'Appointment forms collect only basic contact details, are sent over HTTPS and go to tools you control, with a privacy notice in line with the DPDP Act, 2023. Medical records and reports are not stored on the marketing website.'],
+        ],
+      },
+      {
+        type: 'links',
+        h2: 'Related pages for clinics',
+        links: [
+          { to: '/industries/clinics', label: 'Digital marketing for doctors' },
+          { to: '/industries/dental-clinics', label: 'Dental clinic marketing' },
+          { to: '/industries/skin-hair-clinics', label: 'Skin & hair clinic marketing' },
+          { to: '/services/local-seo', label: 'Google Business Profile & local SEO' },
+          { to: '/blog/doctor-clinic-website-cost-india', label: 'Clinic website cost in India' },
+          { to: '/blog/nmc-advertising-guidelines-doctors-clinics', label: 'NMC advertising guidelines 2026' },
+          { to: '/blog/instagram-ideas-for-clinics', label: 'Instagram ideas for clinics' },
+          { to: '/locations/noida/website-development', label: 'Website development in Noida' },
         ],
       },
     ],

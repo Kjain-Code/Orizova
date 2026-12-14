@@ -250,12 +250,12 @@ const allServices = [
   },
   {
     id: 14,
-    slug: "ai-ugc-videos",
+    slug: "ai-ugc-ads",
     parent: "ai-video-production",
     group: "Create",
     icon: "FiUsers",
-    title: "AI UGC Video Ads",
-    shortDesc: "Creator-style video ads made with AI — many hooks, ready to test.",
+    title: "AI UGC Ads",
+    shortDesc: "Creator-style AI video ads in Hindi & English — from ₹1,299 per ad.",
     fullDesc: "UGC-style video ads made with AI presenters and AI-generated scenes — scripted from your product's real benefits, produced in multiple hooks, lengths and languages, and edited for Meta, Instagram and YouTube ads.",
     color: "#DB2777",
     subServices: [
@@ -357,6 +357,46 @@ const allServices = [
     ],
   },
 ];
+
+// Phase 2 (Dec 2026): industry-specific sub-services.
+allServices.push(
+  {
+    id: 20,
+    slug: "real-estate-website-development",
+    parent: "website-development",
+    group: "Build",
+    icon: "FiHome",
+    title: "Real Estate Website Development",
+    shortDesc: "Builder websites and project landing pages with RERA details and lead capture.",
+    fullDesc: "Builder and developer websites, single-project landing pages and broker sites — with configurations, price bands, floor plans, RERA registration details, location maps and lead capture that goes straight to WhatsApp and your CRM.",
+    color: "#C2650C",
+    subServices: [
+      "Builder & developer websites",
+      "Project landing pages for ads",
+      "RERA details on every page",
+      "Floor plans, price bands & location maps",
+      "Lead capture to WhatsApp & CRM",
+    ],
+  },
+  {
+    id: 21,
+    slug: "ai-video-ads-real-estate",
+    parent: "ai-video-production",
+    group: "Create",
+    icon: "FiVideo",
+    title: "AI Video Ads for Real Estate",
+    shortDesc: "AI property walkthroughs and AI presenter ads for projects — from ₹1,299 per ad.",
+    fullDesc: "AI-made video ads for builders, developers, plot sellers and brokers: AI presenter (UGC-style) project ads, clearly labelled AI property walkthroughs and visualisations, and versions in Hindi and English for Instagram, Facebook and YouTube.",
+    color: "#7C3AED",
+    subServices: [
+      "AI presenter project ads",
+      "AI property walkthrough videos",
+      "Plot & villa launch ads",
+      "Hindi & English versions",
+      "RERA number & AI label on screen",
+    ],
+  },
+);
 
 /** Top-level services only (nav, home grid, footer, counts). */
 const services = allServices.filter((s) => !s.parent);

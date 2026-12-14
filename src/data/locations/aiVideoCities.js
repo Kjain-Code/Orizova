@@ -29,7 +29,7 @@ const pages = [
         items: [
           { title: 'Festive & sale ads', desc: 'Diwali, wedding-season and end-of-season offers turned into short ads in days, not weeks.' },
           { title: 'Product videos for traders', desc: 'Catalogue photos of garments, electronics, home goods and jewellery turned into product reels and WhatsApp-ready videos.', to: '/services/ai-product-videos' },
-          { title: 'UGC ads for D2C brands', desc: 'Creator-style ads with AI presenters for South and West Delhi fashion, beauty and lifestyle labels.', to: '/services/ai-ugc-videos' },
+          { title: 'UGC ads for D2C brands', desc: 'Creator-style ads with AI presenters for South and West Delhi fashion, beauty and lifestyle labels.', to: '/services/ai-ugc-ads' },
           { title: 'Coaching & course explainers', desc: 'Batch details, results process and FAQs explained by an AI presenter in Hindi and English.', to: '/industries/education' },
           { title: 'Clinic awareness videos', desc: 'Treatment explainers and clinic introductions — real doctor footage for advice, AI only for visuals and versions.', to: '/industries/clinics' },
           { title: 'Real-estate project teasers', desc: 'Walk-through style teasers and offer videos from renders and brochures, labelled as AI where needed.', to: '/industries/real-estate' },
@@ -105,7 +105,7 @@ const pages = [
           { title: 'App & SaaS explainers', desc: 'A presenter or animated walkthrough explaining what your software does in under a minute.', to: '/industries/startups-saas' },
           { title: 'Edtech course promos', desc: 'Course launches, batch announcements and FAQs in Hindi and English.', to: '/industries/education' },
           { title: 'Export catalogue videos', desc: 'Product videos for garments, handicrafts and components — English versions for overseas buyers and trade fairs.', to: '/industries/manufacturers-exporters' },
-          { title: 'D2C UGC ads', desc: 'Creator-style ads for skincare, apparel and home brands, with many hooks to test.', to: '/services/ai-ugc-videos' },
+          { title: 'D2C UGC ads', desc: 'Creator-style ads for skincare, apparel and home brands, with many hooks to test.', to: '/services/ai-ugc-ads' },
           { title: 'Founder & hiring videos', desc: 'Short founder messages and employer-brand videos for LinkedIn using a consent-based avatar.', to: '/services/ai-avatar-videos' },
           { title: 'Residential project videos', desc: 'Offer and project-update videos for Noida Extension and Greater Noida launches.', to: '/industries/real-estate' },
         ],
@@ -178,7 +178,7 @@ const pages = [
         tag: 'Popular in Gurugram',
         h2: 'AI videos Gurugram brands use',
         items: [
-          { title: 'D2C performance creatives', desc: 'UGC-style and product ads in batches for weekly testing on Meta and YouTube.', to: '/services/ai-ugc-videos' },
+          { title: 'D2C performance creatives', desc: 'UGC-style and product ads in batches for weekly testing on Meta and YouTube.', to: '/services/ai-ugc-ads' },
           { title: 'Premium product films', desc: 'Studio-style product videos for skincare, wellness, home and gadget brands.', to: '/services/ai-product-videos' },
           { title: 'Real-estate launch teasers', desc: 'Lifestyle and amenity teasers from renders for premium projects — clearly marked as artist’s impressions.', to: '/industries/real-estate' },
           { title: 'Aesthetic clinic content', desc: 'Treatment explainers and FAQs where AI supports visuals, while advice stays with your real doctors.', to: '/industries/skin-hair-clinics' },
@@ -252,7 +252,7 @@ const pages = [
         tag: 'Popular in Mumbai',
         h2: 'AI videos Mumbai brands use',
         items: [
-          { title: 'Fashion & beauty UGC ads', desc: 'Try-on style and “my routine” ads with AI presenters, many hooks per product.', to: '/services/ai-ugc-videos' },
+          { title: 'Fashion & beauty UGC ads', desc: 'Try-on style and “my routine” ads with AI presenters, many hooks per product.', to: '/services/ai-ugc-ads' },
           { title: 'Lifestyle product videos', desc: 'Products placed in aspirational scenes for Instagram and marketplaces.', to: '/services/ai-product-videos' },
           { title: 'Marathi & Hindi versions', desc: 'One campaign in English, Hindi and Marathi for Thane, Navi Mumbai and Pune audiences.' },
           { title: 'Real-estate offer videos', desc: 'Offer, possession and amenity videos for projects across the western suburbs, Thane and Navi Mumbai.', to: '/industries/real-estate' },
@@ -329,7 +329,7 @@ const pages = [
         h2: 'AI videos Bengaluru teams order',
         items: [
           { title: 'Feature launch videos', desc: 'Short videos for each release — what is new, why it matters, how to use it.', to: '/industries/startups-saas' },
-          { title: 'App install & UGC ads', desc: 'Creator-style ads with AI presenters and real app footage, in many hooks.', to: '/services/ai-ugc-videos' },
+          { title: 'App install & UGC ads', desc: 'Creator-style ads with AI presenters and real app footage, in many hooks.', to: '/services/ai-ugc-ads' },
           { title: 'Product explainers', desc: 'One-minute overviews for websites, sales decks and investor updates.' },
           { title: 'Consumer product videos', desc: 'D2C and hardware products shown in clean, lifestyle and in-use scenes.', to: '/services/ai-product-videos' },
           { title: 'Kannada, Hindi & English versions', desc: 'One script produced for users across Karnataka and the rest of India.' },
@@ -407,7 +407,7 @@ const pages = [
           { title: 'Boutique & fashion reels', desc: 'Suits, lehengas and occasion wear shown on AI models from your product photos — labelled where needed.', to: '/services/ai-product-videos' },
           { title: 'Clinic explainers', desc: 'Treatment and procedure explainers where AI supports visuals and your doctors give the advice.', to: '/industries/skin-hair-clinics' },
           { title: 'Punjabi & Hindi versions', desc: 'One script in Punjabi, Hindi and English for Tricity, Punjab and NRI audiences.' },
-          { title: 'UGC-style ads', desc: 'Creator-style ads with AI presenters for local brands running Meta campaigns.', to: '/services/ai-ugc-videos' },
+          { title: 'UGC-style ads', desc: 'Creator-style ads with AI presenters for local brands running Meta campaigns.', to: '/services/ai-ugc-ads' },
         ],
       },
       { type: 'videos', tag: 'Our AI work', h2: 'AI videos we have made' },

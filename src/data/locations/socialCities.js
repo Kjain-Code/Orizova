@@ -551,7 +551,7 @@ const pages = [
     ],
     faqs: [
       ['Do you work with Bengaluru startups remotely?', 'Yes — fully remote on Slack/WhatsApp, calls and shared folders.'],
-      ['Can you make UGC-style videos for our D2C brand?', 'Yes — including [AI UGC video ads](/services/ai-ugc-videos).'],
+      ['Can you make UGC-style videos for our D2C brand?', 'Yes — including [AI UGC video ads](/services/ai-ugc-ads).'],
     ],
   }),
 

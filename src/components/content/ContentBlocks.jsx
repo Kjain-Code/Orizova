@@ -14,6 +14,7 @@ import { EmailText } from '../common/EmailLink';
 import creativeWork from '../../data/work/creativeWork';
 import { VideoGrid } from '../sections/CreativeWorkSections';
 import socialPlans, { formatINR } from '../../data/services/socialPricing';
+import { AI_VIDEO_PRICE_FROM } from '../../data/site/aiVideo';
 import '../../pages/locations/LocationPage.css';
 import './ContentPage.css';
 import Inline from './Inline';
@@ -347,10 +348,12 @@ export const RealWork = ({ h2 = 'Websites we have built' }) => (
  *  `kind` narrows to one type (ugc | product | avatar | reel | explainer);
  *  if there are none of that kind yet, all AI videos are shown; if there are
  *  no AI videos at all, visitors are invited to ask for samples on WhatsApp. */
-export const VideoSamples = ({ tag = 'Our AI videos', h2 = 'AI videos we have made', intro, kind, all = false }) => {
+export const VideoSamples = ({ tag = 'Our AI videos', h2 = 'AI videos we have made', intro, kind, ids, all = false }) => {
   // `all`: any real video (reels, brand films, AI) — used by social media pages.
+  // `ids`: show exactly these creativeWork entries, in this order.
   const ai = all ? creativeWork.filter((v) => v.video) : creativeWork.filter((v) => v.category === 'AI Videos');
-  const ofKind = kind ? ai.filter((v) => v.kind === kind) : ai;
+  const picked = ids ? ids.map((id) => creativeWork.find((v) => v.id === id)).filter(Boolean) : null;
+  const ofKind = picked || (kind ? ai.filter((v) => v.kind === kind) : ai);
   const list = (ofKind.length ? ofKind : ai).slice(0, 8);
   return (
     <div className="loc-block">
@@ -469,5 +472,21 @@ export const socialOffers = (path) => ({
 });
 
 export const hasPricing = (blocks) => blocks.some((b) => b.type === 'pricing');
+
+/** Offer schema for AI video pages in India: a real starting price only. */
+export const aiVideoOffers = (path) => ({
+  '@type': 'OfferCatalog',
+  name: 'AI video ads',
+  itemListElement: [{
+    '@type': 'Offer',
+    name: 'AI video ad',
+    description: `AI video ads from ₹${AI_VIDEO_PRICE_FROM.toLocaleString('en-IN')} per ad; final price depends on versions, languages and editing.`,
+    url: `${SITE_URL}${path}`,
+    priceCurrency: 'INR',
+    price: AI_VIDEO_PRICE_FROM,
+    priceSpecification: { '@type': 'PriceSpecification', minPrice: AI_VIDEO_PRICE_FROM, priceCurrency: 'INR' },
+    areaServed: { '@type': 'Country', name: 'India' },
+  }],
+});
 
 export const collectFaqs = (blocks) => blocks.filter((b) => b.type === 'faq').flatMap((b) => b.faqs);

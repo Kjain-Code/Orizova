@@ -63,6 +63,33 @@ const architects = {
       ],
     },
     {
+      type: 'prose',
+      tag: 'Websites',
+      h2: 'Interior designer website: show the work, qualify the lead',
+      paras: [
+        'Clients hire an interior designer whose work they can picture in their own home, so an interior designer website is mostly a portfolio — but it also has to filter enquiries. A site full of beautiful photos and a “Contact us” form brings many people asking for “a quote for a 2 BHK” with no budget or timeline in mind.',
+        'We build interior designer websites with projects organised by type (apartments, villas, offices, retail), each with real photographs, the scope, location and timeline, plus a clear explanation of your process and what clients can expect at each stage. The enquiry form asks for project type, size, location and budget range, so you can prioritise serious clients. Images are compressed so the site stays fast on mobile. See [website development](/services/website-development).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Portfolios',
+      h2: 'Portfolio website for architects',
+      paras: [
+        'A portfolio website for architects has a different job from a decorator’s site: it needs to show thinking as well as finished images. The best architecture portfolios present each project as a short story — the site, the brief, the constraints, the idea and the outcome — with drawings, models and photographs.',
+        'We built exactly this kind of site for [Morphic Spaces](/portfolio/morphic-spaces), a spatial design studio in the Chandigarh Tricity: an image-led, editorial layout that still loads quickly on a phone. For your studio we plan project pages that can rank for searches such as “residential architect in Noida”, a practice page with the team and approach, and a simple way to update projects without a developer. Our [architect portfolio website tips](/blog/architect-portfolio-website-tips) explain what to include.',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Instagram',
+      h2: 'Instagram marketing for interior designers',
+      paras: [
+        'For many homeowners, Instagram is where they first discover an interior designer. What works is not a feed of finished renders but real progress: before-and-after reels of your own projects (with the client’s permission), site-visit clips, material choices explained in 30 seconds, and walkthroughs of completed homes.',
+        'Our Instagram marketing for interior designers combines a monthly content plan built around your current projects, reels edited from footage your team shoots on site, a highlight structure that answers common questions (process, timelines, pricing approach), and small boosts for your best reels targeted to the localities and budgets you serve. Every profile visit should lead somewhere — WhatsApp or a short enquiry form — not just a follow. See [Instagram management](/services/instagram-management).',
+      ],
+    },
+    {
       type: 'process',
       tag: 'How it works',
       h2: 'How we work with design studios: four steps',

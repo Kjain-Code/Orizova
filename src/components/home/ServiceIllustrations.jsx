@@ -212,7 +212,7 @@ const art = {
       <Spark x={18} y={22} c="#8B5CF6" s={0.7} />
     </>
   ),
-  'ai-ugc-videos': (
+  'ai-ugc-ads': (
     <>
       <Blob fill="#FCE7F3" />
       <rect x="54" y="14" width="52" height="96" rx="10" fill="#241832" />
@@ -288,9 +288,11 @@ const art = {
   ),
 };
 
+const ALIAS = { 'real-estate-website-development': 'website-development', 'ai-video-ads-real-estate': 'ai-video-production' };
+
 const ServiceIllustration = ({ slug }) => (
   <svg viewBox="0 0 160 120" width="160" height="120" aria-hidden="true" focusable="false" className="svc-art">
-    {art[slug] || art['digital-marketing']}
+    {art[slug] || art[ALIAS[slug]] || art['digital-marketing']}
   </svg>
 );
 

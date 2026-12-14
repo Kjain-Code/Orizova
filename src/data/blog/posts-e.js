@@ -87,7 +87,7 @@ const postsE = [
       {
         h2: 'Need AI UGC ads for your brand?',
         paras: [
-          'Orizova Digital makes [AI UGC video ads](/services/ai-ugc-videos) and other [AI videos](/services/ai-video-production) for brands across India — scripted from your product’s real benefits, produced in Hindi, English and regional languages, edited by our team and, if you like, tested in your [Meta Ads](/services/meta-ads). We will tell you honestly when a real shoot would serve you better. [Talk to us](/contact).',
+          'Orizova Digital makes [AI UGC video ads](/services/ai-ugc-ads) and other [AI videos](/services/ai-video-production) for brands across India — scripted from your product’s real benefits, produced in Hindi, English and regional languages, edited by our team and, if you like, tested in your [Meta Ads](/services/meta-ads). We will tell you honestly when a real shoot would serve you better. [Talk to us](/contact).',
         ],
       },
     ],
@@ -198,7 +198,7 @@ const postsE = [
         h2: 'How to get an accurate quote',
         paras: [
           'Send three things: what the videos are for (ads, website, marketplace, training), roughly how many you need per month, and two or three examples of videos you like. With that, an agency can quote a fixed price instead of a range.',
-          'At Orizova Digital, AI video ads start from ₹1,299 per ad, and we send a written, fixed quote after a short call — for [AI UGC ads](/services/ai-ugc-videos), [AI product videos](/services/ai-product-videos), [AI avatar videos](/services/ai-avatar-videos) or a monthly [AI video](/services/ai-video-production) package. [Ask for a quote](/contact).',
+          'At Orizova Digital, AI video ads start from ₹1,299 per ad, and we send a written, fixed quote after a short call — for [AI UGC ads](/services/ai-ugc-ads), [AI product videos](/services/ai-product-videos), [AI avatar videos](/services/ai-avatar-videos) or a monthly [AI video](/services/ai-video-production) package. [Ask for a quote](/contact).',
         ],
       },
     ],

@@ -46,7 +46,7 @@ const GOALS = [
   {
     id: 'aivideo', ask: 'AI videos for ads and social media', label: 'AI video ads', emoji: '🎬',
     plan: 'Scripts built on your product’s real benefits, then AI UGC-style ads and product videos in several hooks and languages — edited and sized for Meta, Instagram and YouTube.',
-    services: ['ai-video-production', 'ai-ugc-videos', 'meta-ads'],
+    services: ['ai-video-production', 'ai-ugc-ads', 'meta-ads'],
   },
   {
     id: 'app', ask: 'a mobile app', label: 'A mobile app', emoji: '📲',

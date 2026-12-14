@@ -36,7 +36,16 @@
       "title": "Clinic & Doctor Website Development in India | Orizova",
       "description": "Factual websites for clinics, dentists and diagnostic labs: doctor directory, service pages, appointment requests, WhatsApp and Maps. See typical costs.",
       "h1": "Website Development for Doctors & Clinics — Websites That Bring Appointments",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
+    },
+    {
+      "key": "service:real-estate-website-development",
+      "path": "/services/real-estate-website-development",
+      "priority": "0.8",
+      "title": "Real Estate Website Development | Orizova Digital",
+      "description": "Builder websites and project landing pages with price bands, floor plans, RERA details and lead capture to WhatsApp & CRM. Fixed, written quotes.",
+      "h1": "Real Estate Website Development",
+      "lastmod": "2026-12-14"
     },
     {
       "key": "service:ecommerce-solutions",
@@ -156,13 +165,22 @@
       "lastmod": "2026-12-14"
     },
     {
-      "key": "service:ai-ugc-videos",
-      "path": "/services/ai-ugc-videos",
+      "key": "service:ai-ugc-ads",
+      "path": "/services/ai-ugc-ads",
       "priority": "0.8",
-      "title": "AI UGC Video Ads for Brands in India | Orizova",
-      "description": "AI UGC video ads for Meta and Instagram: creator-style videos with AI presenters, many hooks and languages per script, made for fast ad testing.",
-      "h1": "AI UGC Video Ads — Creator-Style Ads Made with AI",
-      "lastmod": "2026-11-09"
+      "title": "AI UGC Ads in Hindi & English – From ₹1,299 | Orizova",
+      "description": "AI UGC video ads in Hindi and English from ₹1,299 per ad: scripted hooks, AI presenters and sizes for Instagram, Facebook and YouTube. Use cases by industry.",
+      "h1": "AI UGC Ads in Hindi & English",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "key": "service:ai-video-ads-real-estate",
+      "path": "/services/ai-video-ads-real-estate",
+      "priority": "0.8",
+      "title": "AI Video Ads for Real Estate – From ₹1,299 | Orizova",
+      "description": "AI presenter ads and labelled AI property walkthroughs for builders, plots and villas, in Hindi & English with RERA on screen. From ₹1,299 per ad.",
+      "h1": "AI Video Ads for Real Estate",
+      "lastmod": "2026-12-14"
     },
     {
       "key": "service:ai-product-videos",
@@ -1467,7 +1485,7 @@
       "title": "Digital Marketing for Doctors in Noida | Orizova Digital",
       "description": "NMC-compliant marketing for clinics in Noida & Delhi NCR: factual websites, accurate Google Maps listings, educational content and announcement ads.",
       "h1": "Digital Marketing for Doctors & Clinics in Noida",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:architects",
@@ -1476,7 +1494,7 @@
       "title": "Digital Marketing for Interior Designers in Noida | Orizova",
       "description": "Portfolio websites, Instagram reels, Meta ads and Google Business Profile for interior designers and architects in Noida & Delhi NCR.",
       "h1": "Digital Marketing for Interior Designers in Noida",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:real-estate",
@@ -1485,7 +1503,7 @@
       "title": "Real Estate Digital Marketing Agency in Noida | Orizova",
       "description": "Real estate lead generation in Noida, Greater Noida & Gurgaon: project landing pages, Meta ads with qualifying forms and WhatsApp follow-up.",
       "h1": "Real Estate Digital Marketing Agency in Noida",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:restaurants-cafes",
@@ -1557,7 +1575,7 @@
       "title": "Shopify Website Development Agency in Noida | Orizova",
       "description": "Fast Shopify stores, product page SEO, Meta catalogue ads and AI product reels for D2C and e-commerce brands in Noida, Delhi NCR and India.",
       "h1": "Shopify Website Development Agency in Noida for D2C Brands",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:retail-showrooms",
@@ -1584,7 +1602,7 @@
       "title": "Digital Marketing for Coaching Institutes in Noida | Orizova",
       "description": "Admission lead generation for coaching institutes and schools in Noida & Delhi: websites, Google and Meta ads, demo-class bookings and parent trust.",
       "h1": "Digital Marketing for Coaching Institutes in Noida",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-14"
     },
     {
       "key": "industry:salons-beauty",

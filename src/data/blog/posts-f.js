@@ -208,7 +208,7 @@ const postsF = [
       {
         h2: 'Want Meta ads that bring real customers?',
         paras: [
-          'Orizova Digital runs [Meta Ads](/services/meta-ads) for real estate, education, local services and brands across India — with lead-quality filters, tracking, creatives (including [AI video ads](/services/ai-ugc-videos)) and plain monthly reports. The ad account stays in your name. [Talk to us](/contact) for a free review of your current ads or a launch plan.',
+          'Orizova Digital runs [Meta Ads](/services/meta-ads) for real estate, education, local services and brands across India — with lead-quality filters, tracking, creatives (including [AI video ads](/services/ai-ugc-ads)) and plain monthly reports. The ad account stays in your name. [Talk to us](/contact) for a free review of your current ads or a launch plan.',
         ],
       },
     ],

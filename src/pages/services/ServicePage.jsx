@@ -9,7 +9,7 @@ import CtaBand from '../../components/common/CtaBand';
 import Seo from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
 import {
-  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, hasPricing,
+  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, hasPricing, aiVideoOffers,
 } from '../../components/content/ContentBlocks';
 import { allServices as services } from '../../data/services/services';
 import servicePages from '../../data/services/servicePages';
@@ -57,6 +57,7 @@ const ServicePage = () => {
             description: route.description || service.fullDesc,
             path,
             ...(hasPricing(page.blocks) ? { offers: socialOffers(path) } : {}),
+            ...(page.priceFrom ? { offers: aiVideoOffers(path) } : {}),
             serviceType: service.title,
             areaServed: { '@type': 'Country', name: 'India' },
           }),

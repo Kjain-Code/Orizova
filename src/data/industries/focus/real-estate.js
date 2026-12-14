@@ -64,6 +64,51 @@ const realEstate = {
       ],
     },
     {
+      type: 'prose',
+      tag: 'Websites',
+      h2: 'Real estate website design that sells site visits',
+      paras: [
+        'Real estate website design is less about looks and more about answering a buyer’s questions in the order they ask them: where is it, what can I buy, what does it cost, can I trust the builder, and how do I see it. Builder websites often bury those answers under a slider, a brochure download and a contact page — and ad traffic leaves.',
+        'We design builder and broker websites with one page per project, the price band and configurations visible without scrolling, honest location information, construction updates with dated photos, and the RERA registration number and website on every project page. Enquiries go straight to WhatsApp and your CRM with the campaign that produced them. Details, process and pricing are on [real estate website development](/services/real-estate-website-development).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Landing pages',
+      h2: 'Real estate project landing page: one project, one action',
+      paras: [
+        'Ads should never send buyers to your home page. A real estate project landing page focuses on one project and one action — booking a site visit — and removes everything else. It opens with the project name, locality, configurations and starting price, then floor plans with an enquiry button on each configuration, location advantages with real travel times, amenities, possession status and the RERA block.',
+        'The form stays short (name, phone, configuration, budget range) and the thank-you step offers site-visit slots and the brochure on WhatsApp. Because each launch has its own page, Meta and Google can optimise for the right buyers, and you can see which project and creative produced the visits. We build these as part of [real estate website development](/services/real-estate-website-development).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'Meta ads',
+      h2: 'Facebook ads for real estate leads that actually pick up',
+      paras: [
+        'Facebook and Instagram can deliver real estate leads within hours — the challenge is quality. Instant forms with no questions bring cheap leads that never answer the phone. We set up Facebook ads for real estate leads with “higher intent” forms, two or three qualifying questions (budget, configuration, timeline), the price band and locality in the ad itself, and lookalike audiences built from people who actually visited.',
+        'Ads run in Hindi and English for NCR projects, with separate ad sets for end-users, investors and NRIs where the project suits them, and the RERA number in every creative. Most importantly, leads are followed up within minutes. More detail on [Meta ads management](/services/meta-ads) and in our guide to [better real estate leads from Facebook ads](/blog/real-estate-leads-meta-ads).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'WhatsApp',
+      h2: 'Click-to-WhatsApp ads for real estate',
+      paras: [
+        'Click-to-WhatsApp ads skip the form: the buyer taps the ad and a WhatsApp chat opens with your team, with a pre-filled first message. For property, where buyers have many questions before they visit, a conversation often qualifies them faster than a form, and you get a real number that is active on WhatsApp.',
+        'This is the format behind our real result: for a villa-plots project in Hyderabad, click-to-WhatsApp ads on Facebook and Instagram brought 39 WhatsApp enquiries in 6 days (see the [case study](/case-studies)). It works best with an instant auto-reply carrying the brochure and location pin, a quick reply from a real person, and clear price and location in the creative. Costs and setup are explained in [click-to-WhatsApp ads in India](/blog/click-to-whatsapp-ads-india).',
+      ],
+    },
+    {
+      type: 'prose',
+      tag: 'AI video',
+      h2: 'AI video for real estate: faster creatives, honestly labelled',
+      paras: [
+        'Project ads tire quickly, and every new tower, offer or language traditionally needs another shoot. AI video lets us make presenter ads and walkthrough-style visualisations in days, in Hindi and English, so you can keep creatives fresh and test several hooks at once. We have made real AI ads for villa and plot projects in Hyderabad — a luxury villa ad, an AI villa walkthrough and a presenter ad for villa plots.',
+        'The rules stay strict: visualisations are labelled as such and never shown as finished construction, the AI presenter is never presented as a buyer, and the RERA number appears on screen. AI video ads start from ₹1,299 per ad. See [AI video ads for real estate](/services/ai-video-ads-real-estate).',
+      ],
+    },
+    {
       type: 'process',
       tag: 'How it works',
       h2: 'How we run a real estate campaign: four steps',
