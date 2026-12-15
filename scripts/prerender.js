@@ -108,6 +108,19 @@ const buildSsrBundle = async () => {
   Object.entries(manifest).forEach(([key, url]) => {
     if (key.startsWith('static/media/')) mediaByName[key.replace('static/media/', '')] = url;
   });
+  // The manifest is keyed by file name only, so two sources with the same name
+  // (e.g. posters/x.webp and posters/sm/x.webp) collide. Match by content too:
+  // "<name>.<ext>|<md5>" -> hashed URL of the built file with those bytes.
+  const crypto = require('crypto');
+  const md5 = (file) => crypto.createHash('md5').update(fs.readFileSync(file)).digest('hex');
+  const mediaByContent = {};
+  const mediaDir = path.join(BUILD, 'static', 'media');
+  if (fs.existsSync(mediaDir)) {
+    fs.readdirSync(mediaDir).forEach((f) => {
+      const m = f.match(/^(.*)\.[a-f0-9]{8,}\.([a-z0-9]+)$/i);
+      if (m) mediaByContent[`${m[1]}.${m[2]}|${md5(path.join(mediaDir, f))}`] = `/static/media/${f}`;
+    });
+  }
 
   const mediaPlugin = {
     name: 'cra-media',
@@ -118,7 +131,7 @@ const buildSsrBundle = async () => {
       }));
       build.onLoad({ filter: /.*/, namespace: 'cra-media' }, (args) => {
         const base = path.basename(args.path);
-        let url = mediaByName[base];
+        let url = mediaByContent[`${base}|${md5(args.path)}`] || mediaByName[base];
         if (!url) {
           // Small images are inlined by CRA as data URLs.
           const buf = fs.readFileSync(args.path);
