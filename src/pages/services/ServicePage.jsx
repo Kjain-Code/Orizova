@@ -9,7 +9,7 @@ import CtaBand from '../../components/common/CtaBand';
 import Seo from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
 import {
-  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, hasPricing, aiVideoOffers,
+  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, hasPricing, aiVideoOffers, videoObjectSchema, videoIdsInBlocks,
 } from '../../components/content/ContentBlocks';
 import { allServices as services } from '../../data/services/services';
 import servicePages from '../../data/services/servicePages';
@@ -62,6 +62,7 @@ const ServicePage = () => {
             areaServed: { '@type': 'Country', name: 'India' },
           }),
           ...(faqs.length ? [faqSchema(faqs)] : []),
+          ...videoObjectSchema(videoIdsInBlocks(page.blocks)),
         ]}
       />
       <PageBanner crumbs={[{ name: 'Services', path: '/services' }, { name: service.title, path }]} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={service.subServices.map((x) => x.split(/[(/]/)[0].trim()).slice(0, 5)} {...(aiVideo ? { ctaLabel: AI_VIDEO_CTA, auditTo: aiTo, waHref: waLink(AI_VIDEO_MESSAGE) } : {})} />

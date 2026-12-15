@@ -6,12 +6,17 @@ import { CreativeHero } from '../../components/heroes/PageHeroes';
 import CreativeWorkSections from '../../components/sections/CreativeWorkSections';
 import CtaBand from '../../components/common/CtaBand';
 import PageTransition from '../../components/layout/PageTransition';
-import { Prose } from '../../components/content/ContentBlocks';
+import { Prose, videoObjectSchema } from '../../components/content/ContentBlocks';
+import creativeWork from '../../data/work/creativeWork';
+
+// VideoObject schema for gallery videos that carry full metadata (description,
+// duration, uploadDate) in creativeWork.js.
+const videoSchema = videoObjectSchema(creativeWork.filter((v) => v.description).map((v) => v.id));
 
 const CreativeWork = () => {
   return (
     <PageTransition>
-      <Seo speakable page="creativeWork" breadcrumbs={[{ name: 'Creative Work', path: '/creative-work' }]} />
+      <Seo speakable page="creativeWork" breadcrumbs={[{ name: 'Creative Work', path: '/creative-work' }]} schema={videoSchema} />
 
       <CreativeHero />
       <section className="loc-section content-section pad-b-0">

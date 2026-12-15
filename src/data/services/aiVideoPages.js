@@ -199,10 +199,10 @@ const aiVideoPages = {
       },
       {
         type: 'videos',
-        kind: 'ugc',
+        ids: [22, 23, 13, 15, 12],
         tag: 'Samples',
         h2: 'AI UGC ads we have produced',
-        intro: 'Real AI ads we made for property projects in Hyderabad. More examples, grouped by industry, are on our [AI video samples](/ai-video-samples) page.',
+        intro: 'Real AI ads we have made: two UGC-style presenter reels for our own brand (why a new website needs SEO, and Google Ads vs Meta Ads) and ads for property projects in Hyderabad. More examples, grouped by industry, are on our [AI video samples](/ai-video-samples) page.',
       },
       {
         type: 'cards',
@@ -399,9 +399,10 @@ const aiVideoPages = {
       },
       {
         type: 'videos',
-        kind: 'avatar',
+        ids: [22, 23, 14, 18, 19],
         tag: 'Samples',
         h2: 'AI avatar videos we have made',
+        intro: 'AI presenter videos we made for our own brand, Orizova Digital, on SEO, Google Ads vs Meta Ads, social media and Meta ads. Tap any video to watch it with sound.',
       },
       {
         type: 'prose',

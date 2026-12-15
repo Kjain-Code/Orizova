@@ -476,6 +476,13 @@ const servicePages = {
         ],
       },
       {
+        type: 'videos',
+        ids: [23],
+        tag: 'Short video',
+        h2: 'Google Ads vs Meta Ads: search vs scroll',
+        intro: 'Google Ads catch people who are searching; Meta Ads reach people while they scroll. A short AI presenter reel we made for our own brand. Tap to watch it with sound, or read the full [Meta Ads vs Google Ads comparison](/blog/meta-ads-vs-google-ads).',
+      },
+      {
         type: 'prose',
         tag: 'Lead quality',
         h2: 'How we improve the quality of Meta leads',
@@ -593,6 +600,13 @@ const servicePages = {
         ],
       },
       {
+        type: 'videos',
+        ids: [23],
+        tag: 'Short video',
+        h2: 'Google Ads vs Meta Ads: search vs scroll',
+        intro: 'Google Ads catch people who are searching; Meta Ads reach people while they scroll. A short AI presenter reel we made for our own brand. Tap to watch it with sound, or read the full [Meta Ads vs Google Ads comparison](/blog/meta-ads-vs-google-ads).',
+      },
+      {
         type: 'prose',
         tag: 'Setup',
         h2: 'What a well-built Google Ads account includes',
@@ -672,6 +686,13 @@ const servicePages = {
           { title: 'Local SEO', desc: 'Google Business Profile, reviews and citations.', to: '/services/local-seo' },
           { title: 'Off-page SEO', desc: 'Genuine mentions, listings and links from relevant websites — no spam networks.' },
         ],
+      },
+      {
+        type: 'videos',
+        ids: [22],
+        tag: 'Short video',
+        h2: 'Why a new website needs SEO',
+        intro: 'A short AI presenter reel we made for our own brand: why a brand-new website will not get Google traffic on its own, and what technical SEO and keyword research fix. Tap to watch it with sound. We also make videos like this for clients, see [AI UGC ads](/services/ai-ugc-ads).',
       },
       {
         type: 'process',

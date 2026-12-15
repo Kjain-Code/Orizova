@@ -434,6 +434,31 @@ export const FactSheet = ({ h2 = 'Orizova Digital at a glance' }) => (
 );
 
 /* ---------- schema helpers ---------- */
+// Upload dates of older videos = when each was first published on this site
+// (git history). Newer entries carry their own `uploadDate` in creativeWork.js.
+const VIDEO_DATES = { 11: '2026-10-02', 12: '2026-11-21', 13: '2026-11-21', 14: '2026-12-02', 15: '2026-12-02', 18: '2026-12-08', 19: '2026-12-08', 20: '2026-12-08' };
+const absUrl = (u) => (/^https?:/.test(u) ? u : `${SITE_URL}${u && u.startsWith('/') ? '' : '/'}${u}`);
+
+/** VideoObject schema for creativeWork entries (by id). */
+export const videoObjectSchema = (ids) => [...new Set(ids)]
+  .map((id) => creativeWork.find((v) => v.id === id))
+  .filter((v) => v && v.video)
+  .map((v) => ({
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: `${v.title} — ${v.client}`,
+    description: v.description || `${v.title}: an AI video ad made by Orizova Digital for ${v.client}.`,
+    thumbnailUrl: [absUrl(v.poster)],
+    contentUrl: absUrl(v.video),
+    uploadDate: v.uploadDate || VIDEO_DATES[v.id] || '2026-12-14',
+    ...(v.duration ? { duration: v.duration } : {}),
+    publisher: { '@id': `${SITE_URL}/#organization` },
+  }));
+
+/** creativeWork ids shown by 'videos' blocks that list explicit `ids`. */
+export const videoIdsInBlocks = (blocks = []) => blocks.flatMap((b) => (b.type === 'videos' && b.ids ? b.ids : []));
+
+
 export const faqSchema = (faqs) => ({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',

@@ -19,15 +19,15 @@ export const SAMPLE_GROUPS = [
   },
   {
     id: 'services',
-    h2: 'Agencies & services: AI presenter ads',
-    intro: 'AI presenter (avatar) ads we made for our own brand, Orizova Digital — explaining a service, social media management and Meta ads in under a minute. The same format works for consultants, coaching institutes, apps and B2B services. See [AI avatar videos](/services/ai-avatar-videos) and [AI UGC ads](/services/ai-ugc-ads).',
-    ids: [14, 18, 19],
+    h2: 'AI UGC presenter videos',
+    intro: 'AI presenter reels we made for our own brand, Orizova Digital: why a new website needs SEO, Google Ads vs Meta Ads, social media management and Meta ads, each explained in under a minute. The same format works for consultants, coaching institutes, apps and B2B services. See [AI UGC ads](/services/ai-ugc-ads) and [AI avatar videos](/services/ai-avatar-videos).',
+    ids: [22, 23, 14, 18, 19],
   },
   {
     id: 'festive',
-    h2: 'Products, gifting & festive storytelling',
-    intro: 'A product ad for festive gift hampers and a short AI story film for the Christmas season — useful for D2C brands, retailers and seasonal campaigns. See [AI product videos](/services/ai-product-videos).',
-    ids: [11, 20],
+    h2: 'AI story films & festive ads',
+    intro: 'Short AI story films for the Christmas season, including a concept ad that ends on a Shikhar pack (a sample, not a client project), plus a product ad for festive gift hampers. Useful for D2C brands, retailers and seasonal campaigns. See [AI product videos](/services/ai-product-videos).',
+    ids: [21, 20, 11],
   },
 ];
 
