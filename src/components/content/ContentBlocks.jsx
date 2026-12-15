@@ -354,7 +354,8 @@ export const VideoSamples = ({ tag = 'Our AI videos', h2 = 'AI videos we have ma
   const ai = all ? creativeWork.filter((v) => v.video) : creativeWork.filter((v) => v.category === 'AI Videos');
   const picked = ids ? ids.map((id) => creativeWork.find((v) => v.id === id)).filter(Boolean) : null;
   const ofKind = picked || (kind ? ai.filter((v) => v.kind === kind) : ai);
-  const list = (ofKind.length ? ofKind : ai).slice(0, 8);
+  // Up to 12 videos per section (all 11 AI videos fit on the AI video and city pages).
+  const list = (ofKind.length ? ofKind : ai).slice(0, 12);
   return (
     <div className="loc-block">
       <SectionHead tag={tag} h2={h2} />
