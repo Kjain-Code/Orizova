@@ -78,7 +78,7 @@ import pAiChristmasSm from '../../assets/videos-web/posters/sm/ai-christmas-stor
 // pages show their own kind first) and the city AI video pages. Example:
 //   import aiSkincare from '../../assets/videos-web/ai-skincare-ugc.mp4';
 //   import pAiSkincare from '../../assets/videos-web/posters/ai-skincare-ugc.webp';
-//   { id: 12, title: 'Skincare UGC Ad', client: 'D2C skincare brand', category: 'AI Videos', kind: 'ugc', video: aiSkincare, poster: pAiSkincare },
+//   { id: 12, title: 'Skincare UGC Ad', alt: 'AI UGC video ad for a D2C skincare brand', client: 'D2C skincare brand', category: 'AI Videos', kind: 'ugc', video: aiSkincare, poster: pAiSkincare },
 // Keep files web-sized: 720p H.264 MP4 (~3–8 MB) + a 360×640 WebP poster,
 // plus a 240×427 copy in posters/sm/ (add it as `posterSm`) for phones.
 //
@@ -87,29 +87,39 @@ import pAiChristmasSm from '../../assets/videos-web/posters/sm/ai-christmas-stor
 // with `image` instead of `video` + `poster`, category "Ad Posters". A
 // "Ad Posters" filter button appears on /creative-work by itself. Example:
 //   import cPlotOffer from '../../assets/creatives/plot-offer-hyderabad.webp';
-//   { id: 14, title: 'Plot Offer Poster', client: 'Villa plots, Hyderabad', category: 'Ad Posters', image: cPlotOffer },
+//   { id: 14, title: 'Plot Offer Poster', alt: 'Plot offer ad poster for a villa plot project in Hyderabad', client: 'Villa plots, Hyderabad', category: 'Ad Posters', image: cPlotOffer },
+// `alt` is REQUIRED on every entry: a short, natural description of what the
+// video/poster shows (under ~125 characters), e.g. "AI villa walkthrough video
+// ad for a Hyderabad real estate project". The build/tests fail without it.
+//
 // Any shape works (1:1, 4:5, 9:16) — it is shown whole, never cropped.
 const creativeWork = [
-  { id: 12, title: "AI Presenter Plot Ad", client: "Villa plots, Shadnagar", category: "AI Videos", kind: "ugc", video: aiPlots, poster: pAiPlots, posterSm: pAiPlotsSm },
-  { id: 13, title: "AI Luxury Villa Ad", client: "Villa project, Hyderabad", category: "AI Videos", kind: "ugc", video: aiVilla, poster: pAiVilla, posterSm: pAiVillaSm },
-  { id: 14, title: "AI Presenter Agency Ad", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiOrizova, poster: pAiOrizova, posterSm: pAiOrizovaSm },
-  { id: 18, title: "AI Presenter Social Media Ad", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiSocialPresenter, poster: pAiSocialPresenter, posterSm: pAiSocialPresenterSm },
-  { id: 19, title: "AI Presenter Meta Ads Explainer", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiMetaPresenter, poster: pAiMetaPresenter, posterSm: pAiMetaPresenterSm },
-  { id: 20, title: "AI Christmas Story Film", client: "Festive storytelling reel", category: "AI Videos", kind: "reel", video: aiChristmas, poster: pAiChristmas, posterSm: pAiChristmasSm },
-  { id: 15, title: "AI Villa Walkthrough Ad", client: "Villa project, Taramatipet (Hyderabad)", category: "AI Videos", kind: "ugc", video: aiVillaWalk, poster: pAiVillaWalk, posterSm: pAiVillaWalkSm },
-  { id: 11, title: "AI Gift Hamper Ad", client: "Festive gift hampers", category: "AI Videos", kind: "product", video: hamper, poster: pHamper, posterSm: pHamperSm },
-  { id: 1, title: "Shopping Mall Brand Film", client: "Pehnawa Shopping Mall", category: "Brand Films & Ads", video: pehnawaReelEdit, poster: pPehnawa, posterSm: pPehnawaSm },
-  { id: 16, title: "Wedding Planner Brand Film", client: "Wedding planner", category: "Brand Films & Ads", video: weddingFilm, poster: pWeddingFilm, posterSm: pWeddingFilmSm },
-  { id: 17, title: "Royal Wedding Décor Reel", client: "Wedding planner", category: "Brand Films & Ads", video: weddingDecor, poster: pWeddingDecor, posterSm: pWeddingDecorSm },
-  { id: 2, title: "Diagnostic Lab Promo", client: "Diagnostic lab", category: "Brand Films & Ads", video: drPathLab, poster: pDrPath, posterSm: pDrPathSm },
-  { id: 10, title: "Magazine-Style Ad", client: "Ad creative", category: "Brand Films & Ads", video: magzine, poster: pMag, posterSm: pMagSm },
-  { id: 3, title: "Paint Dealer Reel", client: "Ravi Traders", category: "Reels & Social", video: raviTraderReel3, poster: pRavi, posterSm: pRaviSm },
-  { id: 7, title: "Paint Finish Product Reel", client: "Paint dealer", category: "Reels & Social", video: video0727, poster: p0727, posterSm: p0727Sm },
-  { id: 4, title: "Cinematic Car Reel", client: "Automobile", category: "Reels & Social", video: carEditing, poster: pCar, posterSm: pCarSm },
-  { id: 9, title: "Showroom Walkthrough Reel", client: "Retail showroom", category: "Reels & Social", video: reel2, poster: pReel2, posterSm: pReel2Sm },
-  { id: 5, title: "Doctor Explainer Video", client: "Healthcare", category: "Informative & Typography", video: reel1, poster: pReel1, posterSm: pReel1Sm },
-  { id: 8, title: "Kinetic Typography Reel", client: "Educational content", category: "Informative & Typography", video: typography, poster: pTypo, posterSm: pTypoSm },
-  { id: 6, title: "Animated Typography Reel", client: "Educational content", category: "Informative & Typography", video: typography2, poster: pTypo2, posterSm: pTypo2Sm },
+  { id: 12, title: "AI Presenter Plot Ad", alt: "AI presenter video ad for a villa plot project in Shadnagar, Hyderabad", client: "Villa plots, Shadnagar", category: "AI Videos", kind: "ugc", video: aiPlots, poster: pAiPlots, posterSm: pAiPlotsSm },
+  { id: 13, title: "AI Luxury Villa Ad", alt: "AI UGC-style video ad for a luxury villa project in Hyderabad", client: "Villa project, Hyderabad", category: "AI Videos", kind: "ugc", video: aiVilla, poster: pAiVilla, posterSm: pAiVillaSm },
+  { id: 14, title: "AI Presenter Agency Ad", alt: "AI avatar presenter video ad for Orizova Digital's web and marketing services", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiOrizova, poster: pAiOrizova, posterSm: pAiOrizovaSm },
+  { id: 18, title: "AI Presenter Social Media Ad", alt: "AI presenter video ad about social media management by Orizova Digital", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiSocialPresenter, poster: pAiSocialPresenter, posterSm: pAiSocialPresenterSm },
+  { id: 19, title: "AI Presenter Meta Ads Explainer", alt: "AI presenter explainer video about Meta ads by Orizova Digital", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "avatar", video: aiMetaPresenter, poster: pAiMetaPresenter, posterSm: pAiMetaPresenterSm },
+  { id: 20, title: "AI Christmas Story Film", alt: "AI-generated Christmas story film reel", client: "Festive storytelling reel", category: "AI Videos", kind: "reel", video: aiChristmas, poster: pAiChristmas, posterSm: pAiChristmasSm },
+  { id: 15, title: "AI Villa Walkthrough Ad", alt: "AI villa walkthrough video ad for a real estate project in Taramatipet, Hyderabad", client: "Villa project, Taramatipet (Hyderabad)", category: "AI Videos", kind: "ugc", video: aiVillaWalk, poster: pAiVillaWalk, posterSm: pAiVillaWalkSm },
+  { id: 11, title: "AI Gift Hamper Ad", alt: "AI product video ad for festive gift hampers", client: "Festive gift hampers", category: "AI Videos", kind: "product", video: hamper, poster: pHamper, posterSm: pHamperSm },
+  { id: 1, title: "Shopping Mall Brand Film", alt: "Brand film reel for Pehnawa Shopping Mall", client: "Pehnawa Shopping Mall", category: "Brand Films & Ads", video: pehnawaReelEdit, poster: pPehnawa, posterSm: pPehnawaSm },
+  { id: 16, title: "Wedding Planner Brand Film", alt: "Brand film video for a wedding planner", client: "Wedding planner", category: "Brand Films & Ads", video: weddingFilm, poster: pWeddingFilm, posterSm: pWeddingFilmSm },
+  { id: 17, title: "Royal Wedding Décor Reel", alt: "Instagram reel of royal wedding décor for a wedding planner brand", client: "Wedding planner", category: "Brand Films & Ads", video: weddingDecor, poster: pWeddingDecor, posterSm: pWeddingDecorSm },
+  { id: 2, title: "Diagnostic Lab Promo", alt: "Promo video for a diagnostic lab", client: "Diagnostic lab", category: "Brand Films & Ads", video: drPathLab, poster: pDrPath, posterSm: pDrPathSm },
+  { id: 10, title: "Magazine-Style Ad", alt: "Magazine-style video ad creative", client: "Ad creative", category: "Brand Films & Ads", video: magzine, poster: pMag, posterSm: pMagSm },
+  { id: 3, title: "Paint Dealer Reel", alt: "Instagram reel for Ravi Traders, a paint dealer", client: "Ravi Traders", category: "Reels & Social", video: raviTraderReel3, poster: pRavi, posterSm: pRaviSm },
+  { id: 7, title: "Paint Finish Product Reel", alt: "Product reel showing paint finishes for a paint dealer", client: "Paint dealer", category: "Reels & Social", video: video0727, poster: p0727, posterSm: p0727Sm },
+  { id: 4, title: "Cinematic Car Reel", alt: "Cinematic car reel for an automobile brand", client: "Automobile", category: "Reels & Social", video: carEditing, poster: pCar, posterSm: pCarSm },
+  { id: 9, title: "Showroom Walkthrough Reel", alt: "Walkthrough reel of a retail showroom", client: "Retail showroom", category: "Reels & Social", video: reel2, poster: pReel2, posterSm: pReel2Sm },
+  { id: 5, title: "Doctor Explainer Video", alt: "Doctor explainer video for a healthcare brand", client: "Healthcare", category: "Informative & Typography", video: reel1, poster: pReel1, posterSm: pReel1Sm },
+  { id: 8, title: "Kinetic Typography Reel", alt: "Kinetic typography reel for educational content", client: "Educational content", category: "Informative & Typography", video: typography, poster: pTypo, posterSm: pTypoSm },
+  { id: 6, title: "Animated Typography Reel", alt: "Animated typography reel for educational content", client: "Educational content", category: "Informative & Typography", video: typography2, poster: pTypo2, posterSm: pTypo2Sm },
 ];
+
+// Alt text is required (images without it are flagged by Bing/Google and screen readers).
+const missingAlt = creativeWork.filter((c) => typeof c.alt !== 'string' || !c.alt.trim());
+if (missingAlt.length && process.env.NODE_ENV !== 'production') {
+  throw new Error(`creativeWork: add an \`alt\` to entries ${missingAlt.map((c) => c.id).join(', ')}`);
+}
 
 export default creativeWork;

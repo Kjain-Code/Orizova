@@ -62,7 +62,7 @@ const VideoCard = ({ item, index, onOpen, plain = false, hidden = false }) => {
         src={isImage ? item.image : item.poster}
         srcSet={!isImage && item.posterSm ? `${item.posterSm} 240w, ${item.poster} 360w` : undefined}
         sizes={!isImage && item.posterSm ? '(max-width: 760px) 138px, 210px' : undefined}
-        alt="" width="360" height="640" loading="lazy" decoding="async"
+        alt={item.alt} width="360" height="640" loading="lazy" decoding="async"
       />
       {!isImage && <video ref={ref} className="cw-preview" src={item.video} muted loop playsInline preload="none" aria-hidden="true" tabIndex={-1} />}
       <span className="cw-badge">{item.category}</span>
@@ -98,8 +98,8 @@ const VideoModal = ({ open, onClose }) => {
           </button>
         </div>
         {open.video
-          ? <video key={open.id} src={open.video} poster={open.poster} controls autoPlay playsInline className="cw-modal-video" />
-          : <img key={open.id} src={open.image} alt={`${open.title} — ${open.client}`} className="cw-modal-video cw-modal-image" />}
+          ? <video key={open.id} src={open.video} poster={open.poster} aria-label={open.alt} controls autoPlay playsInline className="cw-modal-video" />
+          : <img key={open.id} src={open.image} alt={open.alt} className="cw-modal-video cw-modal-image" />}
       </div>
     </div>,
     document.body,
