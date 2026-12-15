@@ -44,6 +44,13 @@ import aiChristmas from '../../assets/videos-web/ai-christmas-story-film.mp4';
 import pAiSocialPresenter from '../../assets/videos-web/posters/ai-social-media-presenter.webp';
 import pAiMetaPresenter from '../../assets/videos-web/posters/ai-meta-ads-presenter.webp';
 import pAiChristmas from '../../assets/videos-web/posters/ai-christmas-story-film.webp';
+// Added 15 Dec 2026 — AI Christmas story concept ad (Shikhar) and 2 AI UGC presenter reels for our own brand (SEO, Google vs Meta ads).
+import aiShikhar from '../../assets/videos-web/ai-shikhar-christmas-story-ad.mp4';
+import aiSeoPresenter from '../../assets/videos-web/ai-orizova-seo-presenter.mp4';
+import aiGoogleMeta from '../../assets/videos-web/ai-orizova-google-vs-meta-ads.mp4';
+import pAiShikhar from '../../assets/videos-web/posters/ai-shikhar-christmas-story-ad.webp';
+import pAiSeoPresenter from '../../assets/videos-web/posters/ai-orizova-seo-presenter.webp';
+import pAiGoogleMeta from '../../assets/videos-web/posters/ai-orizova-google-vs-meta-ads.webp';
 
 // Small (240×427) posters for phones — used via srcSet in the gallery cards.
 import pPehnawaSm from '../../assets/videos-web/posters/sm/pehnawa-brand-film.webp';
@@ -66,6 +73,9 @@ import pWeddingDecorSm from '../../assets/videos-web/posters/sm/royal-wedding-de
 import pAiSocialPresenterSm from '../../assets/videos-web/posters/sm/ai-social-media-presenter.webp';
 import pAiMetaPresenterSm from '../../assets/videos-web/posters/sm/ai-meta-ads-presenter.webp';
 import pAiChristmasSm from '../../assets/videos-web/posters/sm/ai-christmas-story-film.webp';
+import pAiShikharSm from '../../assets/videos-web/posters/sm/ai-shikhar-christmas-story-ad.webp';
+import pAiSeoPresenterSm from '../../assets/videos-web/posters/sm/ai-orizova-seo-presenter.webp';
+import pAiGoogleMetaSm from '../../assets/videos-web/posters/sm/ai-orizova-google-vs-meta-ads.webp';
 
 // Only real, local videos from src/assets/videos/ — nothing here links out to Instagram.
 
@@ -92,6 +102,9 @@ import pAiChristmasSm from '../../assets/videos-web/posters/sm/ai-christmas-stor
 // video/poster shows (under ~125 characters), e.g. "AI villa walkthrough video
 // ad for a Hyderabad real estate project". The build/tests fail without it.
 //
+// Optional, for VideoObject schema: `description` (one or two sentences),
+// `duration` (ISO 8601, e.g. 'PT26S') and `uploadDate` ('YYYY-MM-DD').
+//
 // Any shape works (1:1, 4:5, 9:16) — it is shown whole, never cropped.
 const creativeWork = [
   { id: 12, title: "AI Presenter Plot Ad", alt: "AI presenter video ad for a villa plot project in Shadnagar, Hyderabad", client: "Villa plots, Shadnagar", category: "AI Videos", kind: "ugc", video: aiPlots, poster: pAiPlots, posterSm: pAiPlotsSm },
@@ -102,6 +115,9 @@ const creativeWork = [
   { id: 20, title: "AI Christmas Story Film", alt: "AI-generated Christmas story film reel", client: "Festive storytelling reel", category: "AI Videos", kind: "reel", video: aiChristmas, poster: pAiChristmas, posterSm: pAiChristmasSm },
   { id: 15, title: "AI Villa Walkthrough Ad", alt: "AI villa walkthrough video ad for a real estate project in Taramatipet, Hyderabad", client: "Villa project, Taramatipet (Hyderabad)", category: "AI Videos", kind: "ugc", video: aiVillaWalk, poster: pAiVillaWalk, posterSm: pAiVillaWalkSm },
   { id: 11, title: "AI Gift Hamper Ad", alt: "AI product video ad for festive gift hampers", client: "Festive gift hampers", category: "AI Videos", kind: "product", video: hamper, poster: pHamper, posterSm: pHamperSm },
+  { id: 21, title: "AI Christmas Market Story Ad", alt: "AI story-style Christmas ad: an old man sells Santa caps at a Christmas market, ending on a Shikhar pack", client: "Concept ad · AI story film", category: "AI Videos", kind: "reel", description: "A 26-second AI story-style Christmas ad. An old man sells Santa caps at a busy Christmas market, people gather around him, and the film ends on a pack of Shikhar. A concept ad made by Orizova Digital to show festive AI storytelling, not a client project.", duration: "PT26S", uploadDate: "2026-12-15", video: aiShikhar, poster: pAiShikhar, posterSm: pAiShikharSm },
+  { id: 22, title: "AI Presenter SEO Reel", alt: "AI UGC presenter reel explaining why a new website needs SEO: technical SEO and keywords", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "ugc", description: "A 25-second AI UGC-style presenter reel for Orizova Digital explaining why a new website needs SEO, covering technical SEO and keyword research.", duration: "PT25S", uploadDate: "2026-12-15", video: aiSeoPresenter, poster: pAiSeoPresenter, posterSm: pAiSeoPresenterSm },
+  { id: 23, title: "AI Presenter Google vs Meta Ads Reel", alt: "AI UGC presenter reel comparing Google Ads (search) and Meta Ads (scroll)", client: "Orizova Digital (our own brand)", category: "AI Videos", kind: "ugc", description: "A 32-second AI UGC-style presenter reel for Orizova Digital on the difference between Google Ads and Meta Ads: Google Ads = Search, Meta Ads = Scroll.", duration: "PT32S", uploadDate: "2026-12-15", video: aiGoogleMeta, poster: pAiGoogleMeta, posterSm: pAiGoogleMetaSm },
   { id: 1, title: "Shopping Mall Brand Film", alt: "Brand film reel for Pehnawa Shopping Mall", client: "Pehnawa Shopping Mall", category: "Brand Films & Ads", video: pehnawaReelEdit, poster: pPehnawa, posterSm: pPehnawaSm },
   { id: 16, title: "Wedding Planner Brand Film", alt: "Brand film video for a wedding planner", client: "Wedding planner", category: "Brand Films & Ads", video: weddingFilm, poster: pWeddingFilm, posterSm: pWeddingFilmSm },
   { id: 17, title: "Royal Wedding Décor Reel", alt: "Instagram reel of royal wedding décor for a wedding planner brand", client: "Wedding planner", category: "Brand Films & Ads", video: weddingDecor, poster: pWeddingDecor, posterSm: pWeddingDecorSm },

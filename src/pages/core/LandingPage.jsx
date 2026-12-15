@@ -2,39 +2,20 @@ import React from 'react';
 import PageBanner, { splitHeading } from '../../components/common/PageBanner';
 import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
-import Seo, { SITE_URL } from '../../components/seo/Seo';
+import Seo from '../../components/seo/Seo';
 import QuickAnswer from '../../components/content/QuickAnswer';
 import {
-  Blocks, CtaButtons, Inline, VideoSamples, collectFaqs, faqSchema, serviceSchema, aiVideoOffers,
+  Blocks, CtaButtons, Inline, VideoSamples, collectFaqs, faqSchema, serviceSchema, aiVideoOffers, videoObjectSchema, videoIdsInBlocks,
 } from '../../components/content/ContentBlocks';
 import AiVideoForm from '../../components/common/AiVideoForm';
 import { readRouteMeta } from '../../data/site/routeMeta';
 import siteAnswers from '../../data/site/answers';
 import landingPages, { GLOBAL_AREAS, SAMPLE_GROUPS } from '../../data/site/landingPages';
-import creativeWork from '../../data/work/creativeWork';
 import { AI_VIDEO_CTA, AI_VIDEO_FORM_ID, AI_VIDEO_MESSAGE } from '../../data/site/aiVideo';
 import { waLink } from '../../data/site/contact';
 import NotFound from './NotFound';
 
 const GLOBAL_MESSAGE = 'Hi Orizova, I am contacting you from outside India about a project.';
-
-// Upload dates = when each video was first published on this site (git history).
-const VIDEO_DATES = { 11: '2026-10-02', 12: '2026-11-21', 13: '2026-11-21', 14: '2026-12-02', 15: '2026-12-02', 18: '2026-12-08', 19: '2026-12-08', 20: '2026-12-08' };
-const abs = (u) => (/^https?:/.test(u) ? u : `${SITE_URL}${u && u.startsWith('/') ? '' : '/'}${u}`);
-
-const videoObjects = (ids) => ids
-  .map((id) => creativeWork.find((v) => v.id === id))
-  .filter((v) => v && v.video)
-  .map((v) => ({
-    '@context': 'https://schema.org',
-    '@type': 'VideoObject',
-    name: `${v.title} — ${v.client}`,
-    description: `${v.title}: an AI video ad made by Orizova Digital for ${v.client}.`,
-    thumbnailUrl: [abs(v.poster)],
-    contentUrl: abs(v.video),
-    uploadDate: VIDEO_DATES[v.id] || '2026-12-14',
-    publisher: { '@id': `${SITE_URL}/#organization` },
-  }));
 
 const LandingPage = ({ slug }) => {
   const page = landingPages[slug];
@@ -67,7 +48,7 @@ const LandingPage = ({ slug }) => {
             ...(page.aiVideo ? { offers: aiVideoOffers(path) } : {}),
           }),
           ...(faqs.length ? [faqSchema(faqs)] : []),
-          ...videoObjects(sampleIds),
+          ...videoObjectSchema([...sampleIds, ...videoIdsInBlocks(page.blocks)]),
         ]}
       />
       <PageBanner
