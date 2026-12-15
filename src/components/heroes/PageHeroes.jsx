@@ -180,7 +180,7 @@ export const CaseStudiesHero = () => (
             <span className="ph-cs-what">{cs.kind === 'seo' ? cs.big.label : `WhatsApp enquiries in ${cs.days} days`}</span>
             <span className="ph-cs-meta">{cs.industry} · {cs.city} · {cs.period}</span>
             {cs.proof && cs.proof[0] && (
-              <span className="ph-cs-shot" aria-hidden="true"><img src={cs.proof[0].small || cs.proof[0].image} alt="" width={cs.proof[0].w} height={cs.proof[0].h} decoding="async" fetchPriority={idx === 0 ? 'high' : undefined} /></span>
+              <span className="ph-cs-shot" aria-hidden="true"><img src={cs.proof[0].small || cs.proof[0].image} alt={cs.proof[0].alt || cs.proof[0].caption} width={cs.proof[0].w} height={cs.proof[0].h} decoding="async" fetchPriority={idx === 0 ? 'high' : undefined} /></span>
             )}
             <span className="ph-cs-go">See the proof <FiArrowDown aria-hidden="true" /></span>
           </a>
@@ -206,7 +206,7 @@ export const CreativeHero = () => {
       <div className="ph-cw-reel" aria-hidden="true">
         {reels.map((r, i) => (
           <span key={r.id} className={`ph-cw-frame${i === center ? ' is-center' : ''}`} style={{ '--d': `${Math.abs(i - center)}` }}>
-            <img src={r.poster} alt="" width="360" height="640" loading={i === center ? 'eager' : 'lazy'} decoding="async" />
+            <img src={r.poster} alt={r.alt} width="360" height="640" loading={i === center ? 'eager' : 'lazy'} decoding="async" />
             <small>{r.title}</small>
           </span>
         ))}

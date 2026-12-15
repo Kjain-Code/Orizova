@@ -154,7 +154,7 @@ const Showreel = () => {
               aria-hidden={k !== i} tabIndex={k === i ? 0 : -1}
               aria-label={`${s.project.title} — website case study`}
             >
-              {(k === 0 || warm) && <img src={s.project.image} srcSet={srcSetOf(s)} sizes={HERO_SIZES} alt="" width="1000" height="423" loading={k === 0 ? 'eager' : 'lazy'} fetchPriority={k === 0 ? 'high' : undefined} decoding="async" style={{ objectPosition: s.focus }} />}
+              {(k === 0 || warm) && <img src={s.project.image} srcSet={srcSetOf(s)} sizes={HERO_SIZES} alt={`${s.project.title} website designed and developed by Orizova Digital`} width="1000" height="423" loading={k === 0 ? 'eager' : 'lazy'} fetchPriority={k === 0 ? 'high' : undefined} decoding="async" style={{ objectPosition: s.focus }} />}
             </Link>
           ))}
         </div>
@@ -250,7 +250,7 @@ const Hero = () => {
 
         {reel && (
           <Link to="/creative-work" className="hm-phone" aria-label={`Watch our reels and ad videos — ${reel.title}`}>
-            <img src={reel.poster} alt="" width="180" height="320" loading="eager" decoding="async" />
+            <img src={reel.poster} alt={reel.alt} width="180" height="320" loading="eager" decoding="async" />
             {playReel && reel.video && (
               <video className="hm-phone-video" src={reel.video} poster={reel.poster} muted loop autoPlay playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
             )}

@@ -42,6 +42,8 @@
 //               phone numbers and faces first. Import at the top of this file:
 //               import adsShot from '../../assets/case-studies/hyd-plots-ads-manager.webp';
 //               proof: [{ image: adsShot, caption: 'Meta Ads Manager — 18–23 Nov 2026' }]
+//               `caption` is REQUIRED: it is also the screenshot's alt text
+//               (add `alt` too if you want a different description).
 //   proofNote   optional line under the screenshots, e.g. what was blurred
 import hydAdsManager from '../../assets/case-studies/hyd-plots-ads-manager.webp';
 import orizovaGsc from '../../assets/case-studies/orizova-search-console-3-months.webp';
@@ -154,6 +156,12 @@ export const withStats = (cs) => {
     ],
   };
 };
+
+// Every proof screenshot needs a caption (it doubles as alt text).
+const noAlt = caseStudies.flatMap((cs) => (cs.proof || []).filter((p) => !(p.alt || p.caption || '').trim()).map(() => cs.slug));
+if (noAlt.length && process.env.NODE_ENV !== 'production') {
+  throw new Error(`caseStudies: add a \`caption\` to the proof screenshots of ${noAlt.join(', ')}`);
+}
 
 export const caseStudiesWithStats = caseStudies.map(withStats);
 
