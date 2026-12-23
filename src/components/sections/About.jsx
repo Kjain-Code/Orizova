@@ -182,9 +182,11 @@ export const AboutWho = () => (
           const meta = groupMeta[g] || {};
           const Icon = meta.icon;
           const list = industriesIndex.filter((x) => x.group === g);
+          // One-industry groups (Education) have no section on /industries.
+          const to = list.length === 1 ? `/industries/${list[0].slug}` : `/industries#${slugify(g)}`;
           return (
             <m.div key={g} {...fadeUp} transition={{ ...fadeUp.transition, delay: (i % 4) * 0.06 }}>
-              <Link to={`/industries#${slugify(g)}`} className={`ab-who-card ${tone(meta.color)}`} style={toneStyle(meta.color)}>
+              <Link to={to} className={`ab-who-card ${tone(meta.color)}`} style={toneStyle(meta.color)}>
                 <span className="ab-who-head">
                   {Icon && <span className="ab-who-icon"><Icon /></span>}
                   <strong>{g}</strong>
