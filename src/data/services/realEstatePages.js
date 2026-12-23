@@ -236,6 +236,7 @@ const realEstatePages = {
           { to: '/services/real-estate-website-development', label: 'Real estate website development' },
           { to: '/services/ai-ugc-ads', label: 'AI UGC ads' },
           { to: '/ai-video-samples', label: 'AI video samples' },
+          { to: '/ai-video-ads-dubai-real-estate', label: 'AI video ads for Dubai real estate' },
           { to: '/blog/ai-video-ads-real-estate-india', label: 'AI videos in real estate marketing' },
           { to: '/blog/real-estate-lead-generation-india', label: 'Real estate lead generation in India' },
           { to: '/locations/hyderabad/ai-video-production', label: 'AI video production in Hyderabad' },

@@ -385,7 +385,7 @@ const postsJ = [
         h2: 'A realistic posting routine',
         paras: [
           'Two or three posts a week is enough for most clinics: one education post, one practical or behind-the-scenes post, and one short doctor reel when possible. Batch-record reels once a month, keep captions in the language your patients speak (often Hindi and English), and save key information — timings, location, how to book — in story highlights.',
-          'Instagram works best alongside a complete Google Business Profile and a clear website. See [digital marketing for doctors](/industries/clinics), [clinic website development](/services/clinic-website-development) and [how clinics get found online](/blog/get-more-patients-clinic-online).',
+          'If nobody in the clinic has time to post, our [Instagram management](/services/instagram-management) covers planning, design and posting within these rules. Instagram works best alongside a complete Google Business Profile and a clear website. See [digital marketing for doctors](/industries/clinics), [clinic website development](/services/clinic-website-development) and [how clinics get found online](/blog/get-more-patients-clinic-online).',
         ],
       },
     ],
