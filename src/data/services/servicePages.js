@@ -337,6 +337,15 @@ const servicePages = {
       },
       {
         type: 'prose',
+        tag: 'Real result',
+        h2: 'What this looks like in practice',
+        paras: [
+          '**39 WhatsApp enquiries in 6 days for a villa-plot project in Hyderabad.** We ran click-to-WhatsApp ads on Facebook and Instagram from 18 to 23 November 2026, with the price and location in the creative so unsuitable buyers scrolled past. The Ads Manager screenshot and the cost per enquiry are on our [case studies page](/case-studies).',
+          'One campaign is not a promise. Property, clinics and retail behave differently, and so do cities. It does show the method: one clear offer, one easy way to reply, and results counted as enquiries rather than likes.',
+        ],
+      },
+      {
+        type: 'prose',
         tag: 'Pricing',
         h2: 'What affects the cost of digital marketing?',
         paras: ['There are two parts: your ad budget (paid directly to Meta or Google) and our management fee. What changes our fee:'],
@@ -354,7 +363,7 @@ const servicePages = {
           ['How soon will I see results?', 'Paid ads can bring enquiries within days of launch, but the first few weeks are a learning period. SEO builds over months. We set expectations for each channel in the plan.'],
           ['Do you guarantee leads or rankings?', 'No honest agency can guarantee rankings or a fixed number of leads, because platforms and competitors change. We commit to transparent work, clear tracking and steady optimisation.'],
           ['Who owns the ad accounts and pages?', 'You do. We work inside your Meta Business account and Google Ads account with partner access.'],
-          ['Can you work with my in-house team?', 'Yes. We can handle ads and strategy while your team creates content, or the other way round.'],
+          ['Can you work with my in-house team?', 'Yes. We can handle ads and strategy while your team creates content, or the other way round. If you are an agency yourself, see our [white-label partnership](/white-label-agency-partner).'],
         ],
       },
     ],
@@ -708,6 +717,15 @@ const servicePages = {
       },
       {
         type: 'prose',
+        tag: 'Our own proof',
+        h2: 'What our SEO did for our own website',
+        paras: [
+          '**Our own site went from almost no Google visibility in September 2026 to more than 200 impressions a day by mid-November.** Over those three months Search Console recorded 4,030 impressions and 90 clicks, at an average position of 30.5. The screenshot is on our [case studies page](/case-studies).',
+          'Those are early-stage numbers, and we show them as they are. Impressions come first, then better positions, then clicks. The work behind them was the same as we do for clients: fast pre-rendered pages, one clear topic per page, structured data and guides that answer real questions.',
+        ],
+      },
+      {
+        type: 'prose',
         tag: 'Honest SEO',
         h2: 'What we will not do',
         bullets: [
@@ -736,6 +754,8 @@ const servicePages = {
           { to: '/locations/noida/seo', label: 'SEO company in Noida' },
           { to: '/locations/delhi/seo', label: 'SEO company in Delhi' },
           { to: '/locations/chandigarh/seo', label: 'SEO company in Chandigarh' },
+          { to: '/locations/lucknow/seo', label: 'SEO company in Lucknow' },
+          { to: '/locations/hyderabad/seo', label: 'SEO company in Hyderabad' },
         ],
       },
       {

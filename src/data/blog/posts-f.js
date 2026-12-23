@@ -403,6 +403,16 @@ const postsF = [
         ],
       },
       {
+        h2: 'WhatsApp advertising in India: three different things',
+        paras: ['People use “WhatsApp advertising” for three separate options. They are bought and billed in different ways:'],
+        bullets: [
+          '**Click-to-WhatsApp ads** — Facebook and Instagram ads that open a chat with you. You pay for them like any other Meta ad. See our [click-to-WhatsApp ads guide](/blog/click-to-whatsapp-ads-india).',
+          '**Marketing messages** — approved templates sent through the WhatsApp Business Platform to people who opted in. Meta charges per delivered message.',
+          '**Broadcast lists and Status** — free in the WhatsApp Business app, but broadcasts only reach people who have saved your number.',
+        ],
+        after: ['For new customers, start with click-to-WhatsApp ads. For people who already know you, use messages and broadcasts.'],
+      },
+      {
         h2: 'Connect WhatsApp to your ads and website',
         paras: [
           'WhatsApp works best as the end of a journey, not on its own. A Meta ad with a “Send message” button opens a chat directly, often with more interested people than an instant form. A website with a WhatsApp button and a pre-filled message (“Hi, I want the price for…”) turns visitors into conversations. And a CRM or shared inbox makes sure no chat is missed.',

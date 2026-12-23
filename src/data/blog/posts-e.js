@@ -117,8 +117,8 @@ const postsE = [
       {
         h2: 'Quick answer: what AI videos cost in India (2026)',
         paras: [
-          '**Orizova’s price:** we don’t sell a one-size package. You get a fixed, written quote for your exact brief before any work starts.',
-          'For comparison, the table below shows **typical market ranges** in India — these are not Orizova’s prices.',
+          '**A finished AI presenter or UGC-style ad typically costs about ₹3,000–₹15,000 from a freelancer or small agency in India, and ₹20,000–₹50,000 from a larger agency.** Doing it yourself starts with a tool subscription and your own time.',
+          'These are **typical market ranges**, not Orizova’s prices. We send a fixed, written quote for your exact brief before any work starts.',
         ],
         table: {
           caption: 'Typical market ranges for AI video in India, 2026 (per finished video, before GST) — not Orizova’s prices',
@@ -165,6 +165,31 @@ const postsE = [
             ['Languages', 'One language', 'Hindi, English and regional versions'],
             ['Presenter', 'Stock AI presenter or none', 'Consent-based digital twin of a real person'],
             ['Editing depth', 'Captions and music', 'Motion graphics, sound design, brand animation'],
+          ],
+        },
+      },
+      {
+        h2: 'AI animation, cartoon and character videos: what changes',
+        paras: [
+          'Animated and character-led videos are priced differently from presenter ads, because the hard part is keeping the same character, clothes and style in every scene. Ask how the seller handles these points before you compare quotes:',
+        ],
+        bullets: [
+          '**Character consistency** — a recurring mascot or cartoon character needs a reference sheet and more rejected takes than a one-off clip',
+          '**Number of scenes** — a 30-second story with eight scenes takes far more work than one talking character',
+          '**Lip-sync and voice** — dialogue between two characters costs more than a voice-over on top',
+          '**Text-to-video or image-to-video** — starting from approved images gives more control, but adds a design step',
+          '**Rights** — confirm that you can use the character commercially and that it does not copy a known cartoon or film style',
+        ],
+      },
+      {
+        h2: 'Freelancer, agency or do it yourself?',
+        table: {
+          caption: 'Which option suits a small business',
+          head: ['Option', 'Choose it when', 'Check first'],
+          rows: [
+            ['Do it yourself', 'You need simple social clips and have a few hours a week to learn the tool', 'Whether the plan allows commercial use and removes the watermark'],
+            ['Freelancer or AI video editor', 'You have a clear script and need one or two videos', 'Finished samples, number of revisions and who owns the project files'],
+            ['Agency', 'You need scripts, several versions, languages and ads that run every month', 'What is included in the quote and who checks claims and AI labels'],
           ],
         },
       },

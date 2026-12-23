@@ -143,7 +143,7 @@ const projects = [
     brief: 'We needed our own website to prove what we sell: fast, clear pages that rank on Google, show up in AI answers and turn visitors into WhatsApp and call enquiries — for businesses across India, not just one city.',
     built: [
       'A React site pre-rendered to plain HTML at build time, so every page loads instantly and is fully readable by Google and AI crawlers',
-      'Dedicated pages for 12 services, 19 industries and 22+ cities, each with original content, FAQs and answer-first summaries',
+      'Dedicated pages for 22 services, 19 industries and 24 cities, each with original content, FAQs and answer-first summaries',
       'Schema markup (Organization, Service, FAQ, Breadcrumb), XML sitemap, IndexNow and llms.txt',
       'WhatsApp, call and form enquiries on every page, with pre-filled messages so the conversation starts with context',
       'Original SVG illustrations instead of heavy images, keeping pages light on mobile data',
