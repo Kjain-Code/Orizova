@@ -1024,6 +1024,7 @@ const pages = [
       paras: [
         'Hyderabad’s economy spans software and SaaS companies in HITEC City and Gachibowli, a major pharma and life-sciences industry, large hospitals, real-estate growth in Kokapet, Tellapur and beyond, and a food and retail scene from biryani houses to pearl and bangle markets near Charminar. Each needs video in a different language and style.',
         'We produce AI explainers, launch videos, project teasers and Reels in English, Telugu and Hindi — scripted for your audience and finished by our editors. See [AI video production](/services/ai-video-production) for the full service.',
+        'We have already made AI video ads for Hyderabad property projects: a presenter ad for villa plots in Shadnagar, a luxury villa ad and a villa walkthrough in Taramatipet. You can watch all three on this page.',
       ],
     },
     blocks: [
@@ -1069,12 +1070,15 @@ const pages = [
           { to: '/locations/hyderabad', label: 'Digital marketing in Hyderabad' },
           { to: '/locations/hyderabad/website-development', label: 'Website development in Hyderabad' },
           { to: '/locations/hyderabad/seo', label: 'SEO in Hyderabad' },
+          { to: '/locations/hyderabad/meta-ads', label: 'Meta ads in Hyderabad' },
+          { to: '/blog/ai-video-production-cost-india', label: 'What AI video costs in India' },
           { to: '/locations/bengaluru/ai-video-production', label: 'AI video production in Bengaluru' },
         ],
       },
       {
         type: 'faq',
         faqs: [
+          ['Have you made AI video ads for Hyderabad businesses?', 'Yes — for villa-plot and villa projects in and around Hyderabad. The videos are on this page and in our [creative work](/creative-work).'],
           ['Can you make AI videos in Telugu?', 'Yes — Telugu, Hindi and English versions with matching captions.'],
           ['Can pharma and healthcare companies use AI video?', 'Yes for corporate, process and awareness content, with every medical claim reviewed by your team. Patient testimonials should be real.'],
           ['Do you work with Hyderabad companies remotely?', 'Yes, over calls, video meetings and shared drives.'],
@@ -1253,7 +1257,7 @@ const answers = {
   '/locations/ludhiana/ai-video-production': A('Who makes AI catalogue videos for Ludhiana businesses?', 'Orizova Digital makes AI videos for Ludhiana knitwear and hosiery brands, cycle and auto-parts makers, wholesalers, boutiques and immigration consultants — season catalogues on AI models, product videos with specifications, dealer ads and Punjabi reels.'),
   '/locations/jaipur/ai-video-production': A('Who makes AI videos for Jaipur jewellers and hotels?', 'Orizova Digital makes AI videos for Jaipur jewellers, block-print and handicraft brands, heritage hotels, wedding venues and coaching institutes — product showcases checked against the real pieces, hotel videos from real photos, in English and Hindi.'),
   '/locations/dehradun/ai-video-production': A('Who makes AI admission and hotel videos in Dehradun?', 'Orizova Digital makes AI videos for Dehradun schools and boarding schools, exam-coaching institutes, hotels and homestays, clinics and property projects — admission and stay videos from real photos, in Hindi and English, with no result guarantees.'),
-  '/locations/hyderabad/ai-video-production': A('Who makes AI explainer videos in Hyderabad?', 'Orizova Digital makes AI videos for Hyderabad SaaS and IT companies, pharma and healthcare, real-estate developers, restaurants and retail — explainers with real UI and AI presenters, launch teasers and Reels in English, Telugu and Hindi.'),
+  '/locations/hyderabad/ai-video-production': A('Who offers AI video production in Hyderabad?', 'Orizova Digital makes AI video ads, explainers and Reels for Hyderabad businesses in English, Telugu and Hindi, working remotely from Delhi NCR. We have made AI ads for villa and plot projects in Shadnagar and Taramatipet, and also work for SaaS and IT companies, pharma, restaurants and retail. You get a script to approve, then a finished, captioned video.'),
   '/locations/pune/ai-video-production': A('Who makes AI videos for Pune companies?', 'Orizova Digital makes AI videos for Pune IT and SaaS companies, auto and engineering manufacturers, institutes, real-estate projects and D2C brands — explainers, product and capability videos, admission promos and UGC-style ads in English, Marathi and Hindi.'),
   '/locations/varanasi/seo': A('Which SEO company helps Varanasi businesses rank on Google?', 'Orizova Digital does SEO and Google Maps work for Varanasi hotels, guest houses, Banarasi saree sellers, coaching institutes and hospitals — Business Profile optimisation, landmark and service pages, genuine reviews, technical fixes and monthly reports on calls and enquiries.'),
 };

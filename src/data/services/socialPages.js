@@ -202,6 +202,7 @@ const socialPages = {
       {
         type: 'faq',
         faqs: [
+          ['What does Instagram management mean for a business?', 'Someone plans, creates and posts your reels, posts and stories, keeps the profile up to date, replies to comments and DMs, and reports what worked each month — so you approve content instead of making it.'],
           ['How much does Instagram management cost?', 'It depends on how many reels, posts and stories you need. Plans range from 4 reels, 4 posts and 8 stories a month to 12 reels, 12 posts and 20–24 stories, each with a fixed quote. Each plan covers Instagram and Facebook together.'],
           ['How many reels should a business post?', 'One to three reels a week, posted consistently, works well for most local businesses. Our plans include 4, 8 or 12 reels a month.'],
           ['Can you grow my followers?', 'Yes — with real people, through reels, local hashtags, collaborations and optional ads. We never buy followers, and we focus on followers who can become customers, not just a bigger number.'],

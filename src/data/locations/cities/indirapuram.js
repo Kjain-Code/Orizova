@@ -148,6 +148,19 @@ const pages = [
         ],
       },
       {
+        type: 'prose',
+        tag: 'Check it yourself',
+        h2: 'A ten-minute SEO check for your Indirapuram business',
+        paras: ['Do this on your phone before you pay any SEO company, including us:'],
+        steps: [
+          { title: 'Search your service, not your name', text: 'Try "dentist Shakti Khand" or "salon near me" from your shop, then from a friend’s home in another Khand. Note where you appear each time.' },
+          { title: 'Open your Google profile', text: 'Is the main category exact? Are today’s timings right? Were the last photo and review added this month or last year?' },
+          { title: 'Compare the top three', text: 'Look at their number of reviews, how recent they are, their photos and the services they list. That gap is your to-do list.' },
+          { title: 'Tap your own website link', text: 'It should open quickly, name your Khand or nearest landmark, and let people call or WhatsApp without scrolling.' },
+        ],
+        after: ['Want us to do this for you? [Ask for the free audit](/contact#audit) and we will send the top fixes on WhatsApp.'],
+      },
+      {
         type: 'cards',
         tag: 'Industries',
         h2: 'Indirapuram businesses we often help',
@@ -161,6 +174,8 @@ const pages = [
       {
         type: 'faq',
         faqs: [
+          ['What does an SEO company do for an Indirapuram business?', 'It improves your Google Business Profile, builds a steady flow of genuine reviews, fixes your website and adds pages for your services and area, then tracks calls and Maps rankings every month.'],
+          ['Is my business too small for SEO?', 'Not if customers search for what you do. A single clinic or salon usually needs a strong Google profile, reviews and a few good pages — not a large monthly programme. Our [SEO cost guide](/blog/seo-cost-india) explains what to pay for.'],
           ['How soon will I see results in Google Maps?', 'Profile fixes and a regular review routine often show movement within weeks. Strong, stable rankings build over a few months.'],
           ['Can I buy reviews to rank faster?', 'No — fake reviews break Google’s policies and can get your profile suspended. We help you collect genuine reviews consistently, which works better over time.'],
           ['My shop is in a society complex. Can I still rank?', 'Yes, as long as customers visit you at that address and it is set up correctly on Google. Home-based service businesses can use a service-area profile instead.'],
@@ -181,15 +196,15 @@ const answers = {
     a: 'Orizova Digital builds focused, fast websites for Indirapuram clinics, dental practices, salons, coaching centres, restaurants, gyms and home-service businesses. Each site shows services, timings, location with a landmark and one-tap WhatsApp or call booking on the first screen, and is set up for Google so it supports Maps rankings in Indirapuram, Vasundhara and Vaishali.',
   },
   '/locations/indirapuram/seo': {
-    q: 'How can an Indirapuram business rank in Google Maps?',
-    a: 'An Indirapuram business ranks in Google Maps by completing its Google Business Profile with the right categories, services, photos and timings, collecting genuine reviews regularly, and having website pages that mention its Khand and nearby areas. Orizova Digital does this local SEO work and tracks map rankings across the neighbourhood every month.',
+    q: 'Which SEO company works with Indirapuram businesses?',
+    a: 'Orizova Digital is a Delhi NCR SEO company that helps Indirapuram clinics, salons, coaching centres, restaurants and shops appear on Google Search and Maps. We improve your Google Business Profile, build a genuine review routine, fix your website and track rankings across the Khands every month. We do not guarantee positions or buy reviews.',
   },
 };
 
 const meta = {
   '/locations/indirapuram': { title: 'Digital Marketing Agency in Indirapuram | Orizova', description: 'Websites, Google Maps ranking, reviews and local ads for Indirapuram clinics, salons, coaching centres, restaurants and gyms in Niti, Shakti & Ahinsa Khand.', h1: 'Digital Marketing Agency in Indirapuram' },
   '/locations/indirapuram/website-development': { title: 'Website Development in Indirapuram, Ghaziabad | Orizova', description: 'Fast websites for Indirapuram clinics, salons, coaching centres, restaurants and gyms — with WhatsApp booking, landmarks and Google setup. Fixed quote.', h1: 'Website Development Company in Indirapuram' },
-  '/locations/indirapuram/seo': { title: 'SEO Company in Indirapuram – Rank in Google Maps', description: 'Local SEO for Indirapuram: Google Business Profile, genuine reviews, locality pages and map-ranking tracking across every Khand. Win "near me" searches.', h1: 'SEO Company in Indirapuram' },
+  '/locations/indirapuram/seo': { title: 'SEO Company in Indirapuram, Ghaziabad – Local SEO & Maps', description: 'Local SEO for Indirapuram clinics, salons, coaching centres and shops: Google profile, genuine reviews and Khand-wise tracking. Get a free audit first.', h1: 'SEO Company in Indirapuram' },
 };
 
 const city = { hub, pages, answers, meta };
