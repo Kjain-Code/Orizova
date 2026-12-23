@@ -152,11 +152,11 @@ const pages = [
         tag: 'Check it yourself',
         h2: 'A ten-minute SEO check for your Indirapuram business',
         paras: ['Do this on your phone before you pay any SEO company, including us:'],
-        steps: [
-          { title: 'Search your service, not your name', text: 'Try "dentist Shakti Khand" or "salon near me" from your shop, then from a friend’s home in another Khand. Note where you appear each time.' },
-          { title: 'Open your Google profile', text: 'Is the main category exact? Are today’s timings right? Were the last photo and review added this month or last year?' },
-          { title: 'Compare the top three', text: 'Look at their number of reviews, how recent they are, their photos and the services they list. That gap is your to-do list.' },
-          { title: 'Tap your own website link', text: 'It should open quickly, name your Khand or nearest landmark, and let people call or WhatsApp without scrolling.' },
+        bullets: [
+          '**Search your service, not your name.** Try "dentist Shakti Khand" or "salon near me" from your shop, then from a friend’s home in another Khand. Note where you appear each time.',
+          '**Open your Google profile.** Is the main category exact? Are today’s timings right? Were the last photo and review added this month or last year?',
+          '**Compare the top three.** Look at their number of reviews, how recent they are, their photos and the services they list. That gap is your to-do list.',
+          '**Tap your own website link.** It should open quickly, name your Khand or nearest landmark, and let people call or WhatsApp without scrolling.',
         ],
         after: ['Want us to do this for you? [Ask for the free audit](/contact#audit) and we will send the top fixes on WhatsApp.'],
       },
