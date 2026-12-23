@@ -6,9 +6,9 @@ import { FaXTwitter } from 'react-icons/fa6';
 import CONTACT, { whatsappLink } from '../../data/site/contact';
 import EmailLink, { EmailText } from '../common/EmailLink';
 import './Footer.css';
-import logo from '../../assets/logo.webp';
+import logo from '../../assets/logo-small.webp';
 import services from '../../data/services/services';
-import { focusIndustries, citiesIndex } from '../../data/site/siteIndex';
+import { focusIndustries, citiesIndex } from '../../data/site/navIndex';
 
 const quickLinks = [
   { name: 'About', to: '/about' },

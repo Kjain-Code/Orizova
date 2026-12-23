@@ -7,7 +7,8 @@ import {
 } from 'react-icons/fi';
 import './About.css';
 import services from '../../data/services/services';
-import { industriesIndex, industryGroups, citiesIndex } from '../../data/site/siteIndex';
+import { industriesIndex, industryGroups } from '../../data/site/industriesIndex';
+import { citiesIndex } from '../../data/site/navIndex';
 import { groupMeta } from '../../data/site/industryIcons';
 import { waLink } from '../../data/site/contact';
 import { tone, toneStyle } from '../../utils/tone';

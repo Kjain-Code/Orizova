@@ -96,14 +96,6 @@
 .ph-pf-item--lead .ph-pf-cap { left: 20px; right: auto; bottom: 20px; padding: 12px 18px; }
 .ph-pf-item--lead .ph-pf-cap strong { font-size: 18px; }
 .ph-pf-more { grid-column: 1 / -1; margin: 4px 0 0; font-size: 14px; font-weight: 600; color: var(--text-light); }
-.ph-pf-item--small { background: #fff; border-radius: 18px; }
-.ph-pf-img { display: block; overflow: hidden; border-bottom: 1px solid #F0E9F8; }
-.ph-pf-item--small img { height: auto; aspect-ratio: 16 / 9; }
-.ph-pf-sub { display: flex; align-items: center; gap: 4px 10px; flex-wrap: wrap; padding: 12px 14px; color: var(--ink); }
-.ph-pf-sub strong { font-size: 14.5px; }
-.ph-pf-sub small { flex-basis: 100%; order: 3; font-size: 12px; color: var(--text-light); }
-.ph-pf-sub svg { margin-left: auto; color: var(--primary); transition: transform .25s ease; }
-.ph-pf-item--small:hover .ph-pf-sub svg { transform: translate(3px, -3px); }
 
 /* ---------- CASE STUDIES: evidence first ---------- */
 .ph-cs { background: linear-gradient(180deg, #F6F0FF 0%, var(--cream) 100%); padding-bottom: 70px; }

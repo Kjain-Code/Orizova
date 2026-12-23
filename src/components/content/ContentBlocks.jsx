@@ -8,7 +8,7 @@ import { FaWhatsapp } from 'react-icons/fa';
 import CONTACT, { whatsappLink, waLink } from '../../data/site/contact';
 import projects from '../../data/work/projects';
 import { SITE_URL } from '../seo/Seo';
-import { guidesFor } from '../../data/site/siteIndex';
+import { guidesFor } from '../../data/site/guideIndex';
 import { factRows } from '../../data/site/facts';
 import { EmailText } from '../common/EmailLink';
 import creativeWork from '../../data/work/creativeWork';

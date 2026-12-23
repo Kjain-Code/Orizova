@@ -22,7 +22,9 @@ const ScrollProgress = () => {
         window.requestAnimationFrame(update);
       }
     };
-    update();
+    // No measuring on mount: the bar starts at 0 in CSS, and reading the page
+    // height while it is still being built forces an extra layout. If the browser
+    // restores an old scroll position it fires a scroll event anyway.
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
     return () => {

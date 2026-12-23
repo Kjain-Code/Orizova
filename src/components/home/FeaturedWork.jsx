@@ -22,10 +22,10 @@ const FeaturedWork = () => {
         >
           <span className="section-tag">Our Work</span>
           <h2 className="section-title">
-            Live Websites <span>We Have Built<SquiggleUnderline className="title-squiggle" /></span>
+            Websites <span>We Have Built<SquiggleUnderline className="title-squiggle" /></span>
           </h2>
           <p className="section-subtitle">
-            Real, live projects — open them, click around and judge the work for yourself.
+            Real projects we designed and built — open the live sites, or read <Link to="/services/website-development">how each website was made</Link>.
           </p>
         </m.div>
 
@@ -79,7 +79,7 @@ const FeaturedWork = () => {
                     {project.linkLabel || "Visit Website"} <FiExternalLink />
                   </a>
                 ) : (
-                  <Link to="/portfolio" className="project-btn">
+                  <Link to={`/portfolio/${project.slug}`} className="project-btn">
                     View Project <FiExternalLink />
                   </Link>
                 )}

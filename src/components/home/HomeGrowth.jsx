@@ -121,7 +121,7 @@ export const IntroSplit = () => (
           A Digital Marketing Agency That Builds <span>Real Enquiries</span>
         </h2>
         <p className="hs-lead">
-          We build fast websites that convert, then bring the right people to them with SEO, Google Ads, Meta Ads and social media — and we measure everything in calls, WhatsApp chats and leads, not likes. Based in Delhi NCR, working with businesses across India.
+          We build <Link to="/services/website-development">fast websites that convert</Link>, <Link to="/services/ecommerce-solutions">online stores</Link> and <Link to="/services/app-development">mobile apps</Link>, then bring the right people to them with SEO, Google Ads, Meta Ads and social media — and we measure everything in calls, WhatsApp chats and leads, not likes. Based in Delhi NCR, working with businesses across India.
         </p>
         <ul className="hs-checks">
           {introPoints.map((p) => (

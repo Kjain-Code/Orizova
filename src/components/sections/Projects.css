@@ -20,14 +20,6 @@
    FILTERS
 ================================ */
 
-.project-filters{
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:12px;
-    margin:50px 0;
-}
-
 .filter-btn{
     padding:10px 22px;
     border:none;
@@ -237,29 +229,6 @@
 /* ===============================
    TAGS
 ================================ */
-
-.project-tags{
-    display:flex;
-    flex-wrap:wrap;
-    gap:8px;
-    margin-bottom:18px;
-}
-
-.project-tag{
-    padding:6px 12px;
-    border-radius:30px;
-    background:var(--cream);
-    border:1px solid var(--lavender);
-    font-size:12px;
-    transition:.3s;
-}
-
-.project-tag:hover{
-    background:var(--primary);
-    color:#fff;
-    border-color: var(--primary);
-    transform:translateY(-2px);
-}
 
 /* ===============================
    RESULT

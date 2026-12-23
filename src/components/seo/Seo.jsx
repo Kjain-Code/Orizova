@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import CONTACT from '../../data/site/contact';
 import { SITE, KEY_PATHS, readRouteMeta } from '../../data/site/routeMeta';
 import { allServices as services } from '../../data/services/services';
-import { citiesIndex } from '../../data/site/siteIndex';
+import { citiesIndex } from '../../data/site/navIndex';
 
 // Always the production domain without www (never *.vercel.app), so previews
 // and mis-set env values can't leak into canonicals or OG URLs.
