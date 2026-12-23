@@ -29,6 +29,7 @@ const page = (city, name, d) => ({
   blocks: [
     { type: 'cards', tag: `Popular in ${name}`, h2: `Social media we manage for ${name} businesses`, items: d.cards },
     { type: 'prose', tag: `${name} specifics`, h2: `What works on Instagram in ${name}`, bullets: d.local },
+    { type: 'examples', tag: 'Post ideas', h2: `Instagram ideas for ${name} businesses`, groups: d.ideas },
     { type: 'pricing', compact: true, tag: 'Plans', h2: `Social media management packages in ${name}`, context: `social media management in ${name}` },
     ...(AREAS[city] && AREAS[city].length ? [{
       type: 'prose',
@@ -74,6 +75,24 @@ const pages = [
       '**Festival planning** around Diwali, Karva Chauth, wedding season and New Year',
       '**Collaborations** with Delhi food and lifestyle creators when it fits your budget',
     ],
+    ideas: [
+      {
+        title: 'A café in Hauz Khas or Champa Gali',
+        items: [
+          'A “table for two, what to order” reel, filmed at the time college students actually visit',
+          'A winter-afternoon seating reel in December and January, when outdoor tables are the whole reason to come',
+          'A story poll on Thursday — live music or quiz night? — that doubles as a weekend reminder',
+        ],
+      },
+      {
+        title: 'A boutique in Lajpat Nagar or Shahpur Jat',
+        items: [
+          'One lehenga styled for three functions: haldi, sangeet and reception',
+          'A trial-room reel answering the most common question: how long does alteration take?',
+          'A “how to reach us from the metro gate” reel, pinned to the top of the profile',
+        ],
+      },
+    ],
     faqs: [
       ['Can you visit our Delhi outlet to shoot?', 'Yes. Our team is in Delhi NCR, so on-location shoots can be arranged as an extra. Most months we edit clips you record on your phone.'],
       ['Do you work with small Delhi businesses?', 'Yes — our Brand Presence plan is designed for small shops, clinics and cafés.'],
@@ -98,6 +117,24 @@ const pages = [
       '**Weekend and festival offers** timed for residential sectors',
       '**LinkedIn** for Sector 62–63 startups and IT firms',
       '**Quick DM replies** — Noida customers expect fast answers on prices and slots',
+    ],
+    ideas: [
+      {
+        title: 'A salon in Sector 50 or Sector 76',
+        items: [
+          'A Friday story showing the open slots for Saturday and Sunday, with a WhatsApp button',
+          'A reel on what a keratin treatment involves, how long it takes and who should skip it',
+          'A “five-minute walk from the metro” route reel for new residents',
+        ],
+      },
+      {
+        title: 'A startup in Sector 62',
+        items: [
+          'A founder post on LinkedIn about one product decision and why it was made',
+          'A carousel explaining the problem your product solves, without naming a single feature',
+          'A hiring post that shows the actual team and desk, not a stock photo',
+        ],
+      },
     ],
     faqs: [
       ['Are you near Noida?', 'Yes, our team is in Delhi NCR, so we can meet or shoot in Noida when needed.'],
@@ -124,6 +161,24 @@ const pages = [
       '**Facebook** alongside Instagram for parents and older residents',
       '**Admission-season content** for schools and coaching institutes',
     ],
+    ideas: [
+      {
+        title: 'A gym in Greater Noida West',
+        items: [
+          'A 6 am and a 9 pm walkthrough, so office-goers can see how crowded it really is',
+          'A trainer answering “can I start after a long gap?” in 30 seconds',
+          'A “new to the society?” reel with trial-session details for families who have just moved in',
+        ],
+      },
+      {
+        title: 'A play school near Gaur City',
+        items: [
+          'A day-in-the-classroom reel that shows activities and safety, with parents’ permission for any child’s face',
+          'A carousel of the documents parents need for nursery admission',
+          'A Facebook post for grandparents and parents with pick-up timings and transport routes',
+        ],
+      },
+    ],
     faqs: [
       ['Do you work with small shops in Greater Noida West?', 'Yes — the Brand Presence plan suits single-outlet businesses.'],
       ['Can you shoot at my gym or salon?', 'Yes, on-location shoots in Greater Noida can be arranged as an extra.'],
@@ -148,6 +203,24 @@ const pages = [
       '**Area tags** — Raj Nagar, Vaishali, Kavi Nagar, RDC, Crossings Republik',
       '**Festival calendar** — Navratri, Diwali, Karva Chauth and wedding season',
       '**WhatsApp handover** so DM enquiries reach your counter quickly',
+    ],
+    ideas: [
+      {
+        title: 'A showroom on RDC or in Turab Nagar',
+        items: [
+          'A Hindi reel: “shaadi ki shopping ek hi jagah” — three looks in one visit',
+          'A stock-arrival video filmed while the boxes are being opened',
+          'A parking and entry-gate reel, because that is the question every caller asks',
+        ],
+      },
+      {
+        title: 'A coaching centre in Raj Nagar',
+        items: [
+          'A teacher solving one board-exam question in 60 seconds',
+          'A “batch timings and fees process” carousel before each new session',
+          'A parent-meeting clip that explains how progress is shared at home',
+        ],
+      },
     ],
     faqs: [
       ['Can you make reels in Hindi?', 'Yes — Hindi, English or Hinglish, whatever your customers prefer.'],
@@ -174,6 +247,24 @@ const pages = [
       '**Shipra Mall and Habitat Centre area** tags for discovery',
       '**Fast replies** to price and slot questions',
     ],
+    ideas: [
+      {
+        title: 'A home baker or bakery',
+        items: [
+          'A cake being finished, with the order deadline for weekend birthdays in the caption',
+          'A “flavours available this week” story every Monday',
+          'A delivery-area post naming the khands you cover',
+        ],
+      },
+      {
+        title: 'A dental clinic in Shakti Khand',
+        items: [
+          'A dentist explaining when a tooth really needs a root canal',
+          'A “first visit for your child” reel that shows the room and the steps',
+          'Clinic timings and Sunday availability saved as a highlight',
+        ],
+      },
+    ],
     faqs: [
       ['Do you work in Indirapuram?', 'Yes. Our team is in Delhi NCR and can visit for shoots when needed.'],
       ['I only have a small shop. Is it worth it?', 'Yes — local businesses gain most from being seen regularly. Start with the Brand Presence plan (4 reels, 4 posts and 8 stories a month).'],
@@ -198,6 +289,24 @@ const pages = [
       '**LinkedIn** for Cyber City and Udyog Vihar companies and consultants',
       '**Area tags** — Golf Course Road, Sohna Road, DLF, Sector 29',
       '**English-first captions** with crisp, professional tone',
+    ],
+    ideas: [
+      {
+        title: 'A restaurant in Sector 29 or on Golf Course Road',
+        items: [
+          'A quiet weekday-lunch reel aimed at office teams, with group-booking details',
+          'The chef plating one signature dish, with no text on screen except its name',
+          'A private-dining walkthrough for birthdays and team dinners',
+        ],
+      },
+      {
+        title: 'An interior studio',
+        items: [
+          'One apartment told in three carousels: plan, materials, finished room',
+          'A “what we changed and why” reel from a site visit',
+          'A LinkedIn post for developers and corporate clients on a completed workspace',
+        ],
+      },
     ],
     faqs: [
       ['Can you manage LinkedIn for my Gurugram company?', 'Yes — see [LinkedIn management](/services/linkedin-management); it can be added to an Instagram and Facebook plan.'],
@@ -224,6 +333,24 @@ const pages = [
       '**Facebook** alongside Instagram for families and older customers',
       '**LinkedIn and catalogue posts** for industrial businesses',
     ],
+    ideas: [
+      {
+        title: 'A manufacturer in an industrial sector',
+        items: [
+          'A 30-second machine-to-finished-part reel',
+          'A carousel of materials, tolerances and minimum order quantity',
+          'A LinkedIn post on how a sample request works, from drawing to dispatch',
+        ],
+      },
+      {
+        title: 'A family showroom in NIT or Sector 15',
+        items: [
+          'The second generation introducing the shop and what has changed',
+          'A Hindi reel comparing two products customers often confuse',
+          'A festival-week story with extended timings',
+        ],
+      },
+    ],
     faqs: [
       ['Do you manage social media for factories?', 'Yes — product, process and capability posts on LinkedIn, Facebook and Instagram for B2B buyers.'],
       ['Can you post in Hindi?', 'Yes, Hindi, English or Hinglish.'],
@@ -248,6 +375,24 @@ const pages = [
       '**Festive calendar** — Eid, Diwali, wedding season, Lucknow Mahotsav',
       '**Hindi and Hinglish** captions with local warmth',
       '**Craft storytelling** for chikankari and food businesses',
+    ],
+    ideas: [
+      {
+        title: 'A chikankari store in Aminabad or Hazratganj',
+        items: [
+          'Hand work and machine work side by side, and how to tell the difference',
+          'A close-up reel naming the stitches — phanda, murri, bakhiya — on one kurta',
+          'A washing and care guide that customers will save',
+        ],
+      },
+      {
+        title: 'A sweet shop or restaurant',
+        items: [
+          'Kebabs or makkhan malai being made early in the morning',
+          'A festive-box reel before Eid and Diwali with the last date for orders',
+          'A “what to order if it’s your first visit” carousel',
+        ],
+      },
     ],
     faqs: [
       ['Do you work remotely with Lucknow businesses?', 'Yes — social media management works fully on WhatsApp and calls; shoots can be arranged.'],
@@ -274,6 +419,24 @@ const pages = [
       '**Market tags** — Abu Lane, Begum Bridge, Sadar, Shastri Nagar',
       '**Wedding and festival** campaigns',
     ],
+    ideas: [
+      {
+        title: 'A sports-goods maker',
+        items: [
+          'A cricket bat from willow cleft to final finish',
+          'A carousel on choosing bat weight for a school player',
+          'A dealer-facing reel: packing, dispatch and how to ask for the catalogue',
+        ],
+      },
+      {
+        title: 'A jeweller in Abu Lane or Sadar',
+        items: [
+          'How to read a BIS hallmark, filmed on a real piece',
+          'Three bridal sets at different weights, shown on a mannequin',
+          'A story on appointment slots during the wedding season',
+        ],
+      },
+    ],
     faqs: [
       ['Can social media help a Meerut manufacturer?', 'Yes — product reels and LinkedIn posts help dealers and buyers across India discover your range.'],
       ['Do you need to visit Meerut?', 'Not usually — you send clips and photos and we create everything. Shoots can be arranged.'],
@@ -298,6 +461,24 @@ const pages = [
       '**Taj-view and landmark tags** for discovery by travellers',
       '**Review and booking highlights** for hotels',
       '**Process reels** that show real craftsmanship',
+    ],
+    ideas: [
+      {
+        title: 'A hotel or homestay near the Taj',
+        items: [
+          'A sunrise-view reel that states honestly which rooms have the view',
+          'A carousel on the best time to reach the Taj, with the reminder that it is closed on Fridays',
+          'A one-day itinerary guests can save: Taj, Agra Fort, Mehtab Bagh',
+        ],
+      },
+      {
+        title: 'A marble-inlay or footwear business',
+        items: [
+          'A craftsman setting one stone, start to finish',
+          'How a marble table is packed for shipping',
+          'A size-and-fit reel for the footwear range, with wholesale contact details',
+        ],
+      },
     ],
     faqs: [
       ['Can you help my Agra hotel get bookings from Instagram?', 'Yes — room tours, reviews and booking highlights, plus [Meta ads](/locations/agra/meta-ads) to reach travellers planning a trip.'],
@@ -324,6 +505,24 @@ const pages = [
       '**LinkedIn** for exporters and B2B firms',
       '**Admission-season planning** for Kakadeo coaching',
     ],
+    ideas: [
+      {
+        title: 'A leather-goods business',
+        items: [
+          'How to tell full-grain leather from split leather',
+          'A belt or saddle being hand-finished',
+          'A LinkedIn post for buyers on sampling time and export packing',
+        ],
+      },
+      {
+        title: 'A coaching institute in Kakadeo',
+        items: [
+          'A teacher’s tip for one difficult chapter',
+          'A hostel, library and class-timing walkthrough for outstation students',
+          'A carousel for parents on how to compare two institutes',
+        ],
+      },
+    ],
     faqs: [
       ['Do you manage LinkedIn for Kanpur exporters?', 'Yes — see [LinkedIn management](/services/linkedin-management).'],
       ['Is the smallest plan enough to start?', 'Yes, the Brand Presence plan gives a consistent weekly presence on Instagram and Facebook.'],
@@ -348,6 +547,24 @@ const pages = [
       '**Ghat and landmark tags** — Dashashwamedh, Assi, Kashi Vishwanath',
       '**Seasonal planning** — Dev Deepawali, festivals and peak travel months',
       '**WhatsApp handover** for bookings and saree orders',
+    ],
+    ideas: [
+      {
+        title: 'A guest house near Assi or Dashashwamedh',
+        items: [
+          'The walk from the nearest road to your door, so guests with luggage know what to expect',
+          'A “where to stand for the evening aarti” reel',
+          'A Dev Deepawali booking reminder posted weeks ahead',
+        ],
+      },
+      {
+        title: 'A Banarasi saree seller',
+        items: [
+          'Handloom and powerloom compared on the reverse side of the fabric',
+          'One saree on the loom, with the time it takes',
+          'A video-call shopping reel for buyers outside the city',
+        ],
+      },
     ],
     faqs: [
       ['Can Instagram bring bookings to my Varanasi guest house?', 'Yes — reels, reviews and booking highlights help, and [Meta ads](/locations/varanasi/meta-ads) reach travellers planning a trip.'],
@@ -374,6 +591,24 @@ const pages = [
       '**Punjabi, Hindi or English** captions by audience',
       '**Tricity reach** with Mohali and Panchkula',
     ],
+    ideas: [
+      {
+        title: 'A café in Sector 7 or 26',
+        items: [
+          'A “table by the window” morning reel for remote workers',
+          'A seasonal-menu carousel designed as a clean grid',
+          'A Sunday brunch story with live waiting time',
+        ],
+      },
+      {
+        title: 'An IELTS or study-visa consultant',
+        items: [
+          'A band-score myth explained in one minute',
+          'A document checklist for the next intake, with the date it was last checked',
+          'A Q&A on refusals that explains reasons without promising approval',
+        ],
+      },
+    ],
     faqs: [
       ['Do you work with immigration consultants in Chandigarh?', 'Yes — with honest content only: no guaranteed-visa claims, real updates and FAQs.'],
       ['Can you cover Mohali and Panchkula too?', 'Yes, we tag and target the whole tricity.'],
@@ -398,6 +633,24 @@ const pages = [
       '**Phase and sector tags** — Phase 7, Sector 70, Airport Road, Aerocity',
       '**Punjabi and English** content where it fits',
       '**Tricity audience** with Chandigarh and Panchkula',
+    ],
+    ideas: [
+      {
+        title: 'An IT company near Airport Road',
+        items: [
+          'A “day of a developer here” reel for hiring',
+          'A LinkedIn carousel on one problem the team solved, with client names left out',
+          'An office walkthrough for candidates coming from other cities',
+        ],
+      },
+      {
+        title: 'A gym or café in the Phase markets',
+        items: [
+          'A trainer’s form-correction clip on one common exercise',
+          'A late-evening menu reel for people leaving the office',
+          'A match-day story during the cricket season at the Mohali and Mullanpur stadiums',
+        ],
+      },
     ],
     faqs: [
       ['Can you manage LinkedIn hiring posts for my IT company?', 'Yes — company page, culture and hiring posts, plus founder content.'],
@@ -424,6 +677,24 @@ const pages = [
       '**Review-led content** for trust',
       '**Tricity reach** with Chandigarh and Mohali',
     ],
+    ideas: [
+      {
+        title: 'A clinic or dental practice',
+        items: [
+          'A doctor explaining what to bring to a first appointment',
+          'A seasonal-health carousel for allergy and dengue months',
+          'Timings, parking and wheelchair access saved as a highlight',
+        ],
+      },
+      {
+        title: 'A school, tuition centre or hobby class',
+        items: [
+          'A teacher introducing next month’s activity',
+          'An admission-steps carousel for parents moving within the Tricity',
+          'A Sunday reel for families stopping in Panchkula on the way to Kasauli or Morni Hills',
+        ],
+      },
+    ],
     faqs: [
       ['Is social media worth it for a small Panchkula clinic?', 'Yes — patients check pages before booking. Start with the Brand Presence plan (4 reels, 4 posts and 8 stories a month).'],
       ['Can you shoot in Panchkula?', 'On-location shoots can be arranged as an extra.'],
@@ -448,6 +719,24 @@ const pages = [
       '**Punjabi, Hindi and English** captions',
       '**Area tags** — Sarabha Nagar, Model Town, Ferozepur Road',
       '**LinkedIn** for exporters and industrial firms',
+    ],
+    ideas: [
+      {
+        title: 'A knitwear or hosiery brand',
+        items: [
+          'Yarn to finished sweater in 30 seconds',
+          'A pre-winter wholesale reel in August and September, when retailers are buying',
+          'A carousel on fabric weight, sizes per box and how to get the catalogue',
+        ],
+      },
+      {
+        title: 'A showroom on Ferozepur Road or in Sarabha Nagar',
+        items: [
+          'A Punjabi reel with the owner choosing three wedding looks',
+          'An NRI-season story in December with appointment and video-call options',
+          'A “what’s new this week” rack walkthrough',
+        ],
+      },
     ],
     faqs: [
       ['Can Instagram bring wholesale enquiries?', 'Yes — catalogue posts, reels and DM-to-WhatsApp handover work well for garment brands.'],
@@ -474,6 +763,24 @@ const pages = [
       '**Wedding-season** content calendar',
       '**Craft storytelling** for handmade brands',
     ],
+    ideas: [
+      {
+        title: 'A block-print or jewellery brand',
+        items: [
+          'A printer in Sanganer or Bagru placing the block, layer by layer',
+          'Kundan and polki explained on two real pieces',
+          'A how-we-ship carousel for buyers in other countries',
+        ],
+      },
+      {
+        title: 'A heritage hotel or wedding venue',
+        items: [
+          'The same courtyard by day, at dusk and set for a mehendi',
+          'A guest-capacity and room-count carousel, because planners ask that first',
+          'A short reel on the best months for an outdoor function',
+        ],
+      },
+    ],
     faqs: [
       ['Can you help my Jaipur brand sell online through Instagram?', 'Yes — collection reels, catalogue posts and DM-to-WhatsApp orders, with ads when you need reach.'],
       ['Do you manage wedding venue pages?', 'Yes — venue tours, decor reels and enquiry handling.'],
@@ -498,6 +805,24 @@ const pages = [
       '**Season planning** for tourist months and admissions',
       '**Parent-friendly** content for schools',
       '**Booking highlights** for homestays',
+    ],
+    ideas: [
+      {
+        title: 'A homestay on the Mussoorie side',
+        items: [
+          'The view from the room this morning, not from last season',
+          'A road, parking and weather update before long weekends',
+          'A “three quiet places within 30 minutes” carousel',
+        ],
+      },
+      {
+        title: 'A boarding school or coaching institute',
+        items: [
+          'A house or hostel routine from wake-up to lights-out',
+          'A carousel for out-of-town parents on admission tests and visit days',
+          'A teacher explaining how first-time boarders settle in',
+        ],
+      },
     ],
     faqs: [
       ['Can Instagram bring bookings for my Dehradun homestay?', 'Yes — room tours, reviews and booking highlights, plus ads in peak season.'],
@@ -524,6 +849,24 @@ const pages = [
       '**AI video reels** for property projects without a shoot every week',
       '**LinkedIn** for Hitech City companies',
     ],
+    ideas: [
+      {
+        title: 'A villa-plot or apartment project',
+        items: [
+          'A drive from the nearest ORR exit to the site gate, timed on screen',
+          'A carousel on what to check: layout approval, RERA number and title documents',
+          'An AI presenter reel in Telugu and one in English with the same script',
+        ],
+      },
+      {
+        title: 'A restaurant or cloud kitchen',
+        items: [
+          'The dum being opened on a fresh handi of biryani',
+          'A haleem-season reel during Ramzan with pre-order timings',
+          'An Irani chai and Osmania biscuit reel for the evening crowd',
+        ],
+      },
+    ],
     faqs: [
       ['Do you work with Hyderabad real-estate projects?', 'Yes — we already make real-estate ads and AI videos for Hyderabad-area villa-plot projects. See our [case studies](/case-studies).'],
       ['Can you post in Telugu?', 'Yes, Telugu-friendly captions can be added where your audience prefers it.'],
@@ -548,6 +891,24 @@ const pages = [
       '**LinkedIn** for founders and B2B companies',
       '**AI and UGC-style videos** for D2C launches',
       '**English-first**, crisp tone',
+    ],
+    ideas: [
+      {
+        title: 'A D2C brand',
+        items: [
+          'A customer question answered by the founder on camera',
+          'Three openings for the same product reel, so you learn which one holds attention',
+          'A packing-and-dispatch reel that shows what arrives at the door',
+        ],
+      },
+      {
+        title: 'A café or fitness studio in Indiranagar or HSR',
+        items: [
+          'A “good for laptops?” reel: plug points, noise and Wi-Fi',
+          'A rainy-evening offer kept ready to post when the weather turns',
+          'A 7 am class reel for people trying to beat the traffic',
+        ],
+      },
     ],
     faqs: [
       ['Do you work with Bengaluru startups remotely?', 'Yes — fully remote on Slack/WhatsApp, calls and shared folders.'],
@@ -574,6 +935,24 @@ const pages = [
       '**Student-season planning** for colleges and coaching',
       '**LinkedIn** for IT services and startups',
     ],
+    ideas: [
+      {
+        title: 'A café in Koregaon Park, Baner or Kothrud',
+        items: [
+          'A group-of-four order reel priced for students',
+          'A monsoon reel with hot snacks and seating that stays dry',
+          'A caption in Marathi and English for the same post, to see which gets more saves',
+        ],
+      },
+      {
+        title: 'A coaching class or college',
+        items: [
+          'A faculty member explaining one exam change',
+          'A hostel and PG area guide for students arriving in June and July',
+          'A placement-process carousel that explains the steps instead of making promises',
+        ],
+      },
+    ],
     faqs: [
       ['Can you post in Marathi?', 'Yes, Marathi-friendly captions can be added where it suits your audience.'],
       ['Do you work remotely with Pune businesses?', 'Yes, fully remote; shoots can be arranged.'],
@@ -598,6 +977,24 @@ const pages = [
       '**Premium edit style** for a demanding audience',
       '**Personal-brand content** for founders, doctors and consultants',
       '**English and Hindi** captions',
+    ],
+    ideas: [
+      {
+        title: 'A restaurant in Bandra or Lower Parel',
+        items: [
+          'A “ready in 15 minutes” lunch reel for office crowds',
+          'A monsoon-evening reel filmed at the window tables',
+          'A Ganeshotsav special menu with the dates it is available',
+        ],
+      },
+      {
+        title: 'A property consultant or salon in the suburbs',
+        items: [
+          'A flat walkthrough that states carpet area and distance to the station',
+          'A carousel on the costs beyond the flat price: stamp duty, registration and parking',
+          'A salon reel on appointments that fit before the 9 am local',
+        ],
+      },
     ],
     faqs: [
       ['Do you work remotely with Mumbai businesses?', 'Yes — fully remote on WhatsApp, calls and shared folders.'],
