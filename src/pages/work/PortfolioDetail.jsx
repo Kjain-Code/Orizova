@@ -38,7 +38,7 @@ const PortfolioDetail = () => {
           name: `${p.title} website`,
           description: p.desc,
           url: `${SITE_URL}${path}`,
-          sameAs: p.link,
+          ...(p.link ? { sameAs: p.link } : {}),
           creator: { '@id': `${SITE_URL}/#organization` },
           genre: p.category,
         }]}
@@ -63,9 +63,11 @@ const PortfolioDetail = () => {
               <ul className="loc-areas">
                 {(p.scope || p.tags).map((t) => <li key={t}>{t}</li>)}
               </ul>
-              <a href={p.link} target="_blank" rel="noopener noreferrer" className="btn-primary mt-20">
-                Visit live site <FiExternalLink aria-hidden="true" />
-              </a>
+              {p.link && (
+                <a href={p.link} target="_blank" rel="noopener noreferrer" className="btn-primary mt-20">
+                  Visit live site <FiExternalLink aria-hidden="true" />
+                </a>
+              )}
             </aside>
           </div>
           <QuickAnswer answers={sectionAnswers} path={path} />

@@ -240,7 +240,7 @@ const postsC = [
       {
         h2: 'Red flags',
         bullets: [
-          '**14. Guarantees of #1 rankings or a fixed number of leads.** Google states that no one can guarantee a #1 ranking ([Google’s advice on hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-an-seo)).',
+          '**14. Guarantees of #1 rankings or a fixed number of leads.** Google states that no one can guarantee a #1 ranking ([Google’s advice on hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)).',
           '**15. Vague answers about ownership or reporting.** If an agency avoids these questions now, it will not get easier later.',
         ],
         paras: [

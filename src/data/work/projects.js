@@ -53,7 +53,9 @@ const projects = [
     tags: ["Real Estate", "FinTech", "Dashboard UI"],
     color: "#8B5CF6",
     image: wipoImg,
-    link: "https://wipogroupinllc.com/",
+    // https://wipogroupinllc.com/ did not load on 23 Dec 2026. Put the link
+    // back here once the client site is online again.
+    link: null,
     result: "Live Investment Platform",
     scope: ['UI design', 'Development', 'Dashboard UI', 'Responsive'],
     brief: 'WIPO Group needed an investment portal that makes fractional real-estate ownership feel simple and trustworthy for users who are new to the idea.',
