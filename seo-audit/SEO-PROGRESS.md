@@ -21,7 +21,7 @@ Report: seo-audit/orizovadigital.co.in-audit/FULL-AUDIT-REPORT.md and ACTION-PLA
 
 ## Needs Kritika
 **Decide**
-1. Own prices (social plans and the AI video starting price) are removed everywhere because of the "never show prices" rule. They were added earlier on purpose, so please confirm. The numbers are still in `src/data/services/socialPricing.js` for internal use.
+1. Own prices (social plans and the AI video starting price) are removed everywhere because of the "never show prices" rule. They were added earlier on purpose, so please confirm. The old numbers are saved only on this computer, in the audit folder.
 2. Every market price range now links its source. Most sources are other agencies' or tool companies' pages, because no independent price survey was found. Are you comfortable linking to them? The case study ad spend is also kept.
 3. Home and /locations/noida both target "digital marketing agency in Noida". Suggestion: let the Noida page own it and use Delhi NCR / India wording on the home page. Not changed, because the home wording was chosen on 12 Dec.
 4. Digital Marketing lists "Influencer Marketing" and "Email Marketing". Are these really offered? If not, remove them from `src/data/services/services.js`.
@@ -37,7 +37,7 @@ Report: seo-audit/orizovadigital.co.in-audit/FULL-AUDIT-REPORT.md and ACTION-PLA
 12. Profiles on GoodFirms, DesignRush, Semrush, IndiaMART, Bing Places. Add a Bing Webmaster key if you want backlink data.
 
 **Privacy**
-14. The GitHub repo is public. `src/data/services/socialPricing.js` still holds the old plan prices, and code notes are visible to anyone. Make the repo private, or say if the file should be cleaned.
+14. The GitHub repo is public, so code notes and older versions (which contain the old plan prices) can be read by anyone. Consider making it private.
 
 **Optional**
 13. White text on the bright green WhatsApp buttons (greeting popup and the home goal picker) has low contrast (1.98:1). The contact page already uses a darker green, #15803D. Not changed, because it is a design choice.

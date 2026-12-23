@@ -1,8 +1,8 @@
-// Social media management plans — Orizova Digital's own price list
+// Social media management plans — Orizova Digital's plans
 // (given by Kritika, 24 Nov 2026). Plan names and items are shown on
 // /services/social-media-marketing, the Instagram / Facebook pages and the city
-// pages. The `price` values are for reference only: prices must NEVER be shown
-// on the site or in schema (owner rule, 23 Dec 2026).
+// pages. Prices must NEVER be added here: this file ships
+// in the site JavaScript, so anyone could read them (owner rule, 23 Dec 2026).
 //
 // Monthly management fee only. Paid ads (Meta Ads) are a separate service and
 // the ad budget is paid to Meta directly.
@@ -12,7 +12,6 @@ const socialPlans = [
     id: 'essential',
     tier: 'Essential',
     name: 'Brand Presence',
-    price: 6000,
     platforms: 'Instagram + Facebook',
     bestFor: 'Small businesses that need an active, professional page every week',
     items: [
@@ -29,7 +28,6 @@ const socialPlans = [
     id: 'popular',
     tier: 'Most Popular',
     name: 'Brand Accelerator',
-    price: 10000,
     popular: true,
     platforms: 'Instagram + Facebook',
     bestFor: 'Growing brands that want more reels, strategy and replies handled',
@@ -49,7 +47,6 @@ const socialPlans = [
     id: 'premium',
     tier: 'Premium',
     name: 'Brand Domination',
-    price: 14000,
     platforms: null, // not fixed in the price list — confirmed per client
     bestFor: 'Brands that want to lead their category and turn followers into enquiries',
     items: [

@@ -332,7 +332,7 @@ Kritika felt the ranges were too high. All ₹ tables/FAQs/quick answers now sho
 
 ## 23 Dec 2026 — Full SEO audit and fixes (branch seo-full-fix, not deployed)
 Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Checklist and owner questions: seo-audit/SEO-PROGRESS.md.
-- **Prices:** Orizova's own prices removed from pages, titles, FAQs, llms files and schema (owner rule). Market ranges and case study ad spend kept. socialPricing.js keeps the numbers for internal use only.
+- **Prices:** Orizova's own prices removed from pages, titles, FAQs, llms files and schema (owner rule). Market ranges and case study ad spend kept. The price field is also removed from socialPricing.js, because that file ships in the site JavaScript.
 - **Schema:** ProfessionalService → Organization (no address is shown), priceRange and Offer prices removed, dates carry the India time zone, real video lengths.
 - **Links:** /about link to a missing section fixed, old Google guide URL fixed, dead WIPO link removed (PortfolioDetail now handles projects without a link), more links to weak pages.
 - **Titles and copy:** cut-off Meta ads city descriptions repaired, broken question on 22 social city pages fixed (socialCities.js NAMES), new titles for the social cost, video editing and WhatsApp guides, softer AI search claims.

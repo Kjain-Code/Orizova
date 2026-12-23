@@ -2,7 +2,7 @@
 // had no supporting article — video editing charges, AI video ads for real
 // estate, website cost across India, and getting customers from Instagram.
 // Original writing — no invented statistics, clients, results or prices.
-// The only prices quoted are Orizova Digital's own (socialPricing.js).
+// Market prices need a linked source. Never quote Orizova Digital's own prices.
 
 import socialPlans from '../services/socialPricing';
 
