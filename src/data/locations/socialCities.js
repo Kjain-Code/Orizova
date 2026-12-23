@@ -606,7 +606,7 @@ const pages = [
   }),
 ];
 
-const NAMES = Object.fromEntries(pages.map((p) => [p.city, p.label.replace('Social media management in ', '')]));
+const NAMES = Object.fromEntries(pages.map((p) => [p.city, p.label.replace('Social media marketing agency in ', '')]));
 
 const answers = Object.fromEntries(pages.map((p) => [
   `/locations/${p.city}/${SERVICE}`,

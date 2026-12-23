@@ -22,7 +22,7 @@ const servicePages = {
       {
         type: 'cards',
         tag: 'What we build',
-        h2: 'Types of websites we develop',
+        h2: 'Website design and development: what we build',
         items: [
           { title: 'Business & service websites', desc: 'Multi-page sites for clinics, consultants, showrooms, coaching centres and service companies — with a page for every service you want to rank for.' },
           { title: 'Landing pages for ads', desc: 'Single-offer pages built for Google Ads and Meta campaigns, with one clear action and fast load times so your ad budget is not wasted.' },
@@ -303,7 +303,7 @@ const servicePages = {
       {
         type: 'cards',
         tag: 'Channels',
-        h2: 'Our digital marketing services',
+        h2: 'What our digital marketing company handles for you',
         items: [
           { title: 'Meta Ads (Facebook & Instagram)', desc: 'Lead forms, WhatsApp ads and retargeting.', to: '/services/meta-ads' },
           { title: 'Google Ads', desc: 'Search, Maps, Performance Max and YouTube.', to: '/services/google-ads' },
@@ -677,7 +677,7 @@ const servicePages = {
       {
         type: 'cards',
         tag: 'What is included',
-        h2: 'Our SEO services',
+        h2: 'What our SEO agency does for you',
         items: [
           { title: 'Technical SEO', desc: 'Crawlability, speed, mobile usability, indexing, sitemaps, redirects and structured data.' },
           { title: 'On-page SEO', desc: 'Titles, descriptions, headings, internal links and content improvements page by page.' },
@@ -763,7 +763,7 @@ const servicePages = {
   'ai-search-optimization': {
     banner: 'More people now ask Google’s AI Overviews, ChatGPT and Gemini “which clinic / agency / builder should I choose?”. We make sure your business is one the answer can find, trust and name.',
     intro: {
-      h2: 'Be the business AI answers recommend',
+      h2: 'Be a business AI answers can find and trust',
       paras: [
         'Search is changing. Instead of ten blue links, many people now read an AI-written answer first — in Google’s AI Overviews and AI Mode, in ChatGPT search, in Gemini or in Perplexity. Those answers name a few businesses and link to a few pages. If your website is unclear, your details are inconsistent or nobody else on the web mentions you, you are simply left out.',
         'AI search optimization — also called AEO (answer engine optimization) or GEO (generative engine optimization) — is the work of making your business easy for these tools to understand, trust and cite. At Orizova Digital we treat it as an extension of good [SEO](/services/seo) and [local SEO](/services/local-seo), not a replacement: the same strong, crawlable, genuinely useful pages are what AI systems read.',
