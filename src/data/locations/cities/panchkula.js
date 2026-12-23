@@ -127,6 +127,23 @@ const pages = [
         ],
       },
       {
+        type: 'prose',
+        tag: 'What to fix first',
+        h2: 'What Panchkula customers search, and what has to be ready',
+        table: {
+          caption: 'Examples by type of business',
+          head: ['Business', 'A typical search', 'What decides who gets the call'],
+          rows: [
+            ['Clinic or dentist', '"dentist sector 11 panchkula"', 'Correct speciality category, OPD timings and recent reviews'],
+            ['Play school or school', '"play school near MDC"', 'Admission page, fees process, photos of real classrooms'],
+            ['Banquet hall', '"banquet hall panchkula capacity 300"', 'Capacity, parking, menu options and event photos on the website'],
+            ['Home services', '"ac repair panchkula"', 'Service-area profile, fast call answering and a page per service'],
+            ['Industrial Area unit', 'Product name plus "manufacturer"', 'Product pages with specifications; Maps matters less'],
+          ],
+        },
+        after: ['We start with the row that matches you, not with a fixed package. [Ask for a free audit](/contact#audit) and we will tell you which part is holding you back.'],
+      },
+      {
         type: 'cards',
         tag: 'Industries',
         h2: 'Panchkula businesses we often help',
@@ -141,6 +158,7 @@ const pages = [
       {
         type: 'faq',
         faqs: [
+          ['What should I ask an SEO company in Panchkula before hiring?', 'Ask what they will change in the first month, whether your Google profile and website stay in your name, how they get reviews, and which numbers they will report. Avoid anyone who promises a number one position.'],
           ['How soon will rankings improve?', 'Profile fixes and reviews often show movement within weeks; stable top positions take a few months.'],
           ['I serve customers at home — can I still rank?', 'Yes, with a service-area profile that hides your home address and lists the areas you serve.'],
           ['Do you guarantee rankings?', 'No. We guarantee consistent work and honest reporting.'],
@@ -161,15 +179,15 @@ const answers = {
     a: 'Orizova Digital builds clear, fast websites for Panchkula clinics, schools, banquet halls, real-estate firms, salons and local businesses. Each site shows services, sector location, timings, real photos and genuine reviews, with appointment, admission or date-enquiry forms and one-tap call and WhatsApp.',
   },
   '/locations/panchkula/seo': {
-    q: 'How can a Panchkula business rank higher on Google Maps?',
-    a: 'A Panchkula business ranks higher on Google Maps by completing and verifying its Google Business Profile, collecting genuine reviews regularly, posting updates and having website pages that mention its sector and services. Orizova Digital does this local SEO work monthly and tracks map rankings across Panchkula sectors.',
+    q: 'Which SEO company works with Panchkula businesses?',
+    a: 'Orizova Digital is an SEO company working with Panchkula clinics, schools, banquet halls and service businesses, remotely from Delhi NCR. We improve your Google Business Profile, set up a genuine review routine, build pages for your services and sector, and report calls, direction requests and rankings each month. No ranking guarantees or bought reviews.',
   },
 };
 
 const meta = {
   '/locations/panchkula': { title: 'Digital Marketing Agency in Panchkula | Orizova', description: 'Websites, Google Maps ranking and local ads for Panchkula clinics, schools, banquet halls, builders, salons and home services across every sector.', h1: 'Digital Marketing Agency in Panchkula' },
   '/locations/panchkula/website-development': { title: 'Website Development Company in Panchkula | Orizova', description: 'Clear, fast websites for Panchkula clinics, schools, banquet halls, builders and local businesses — real photos, reviews, WhatsApp and SEO setup.', h1: 'Website Development Company in Panchkula' },
-  '/locations/panchkula/seo': { title: 'SEO Company in Panchkula – Local SEO & Google Maps', description: 'Sector-level Google Maps ranking, review routines and local SEO for Panchkula clinics, schools, venues and service businesses. Monthly reporting.', h1: 'SEO Company in Panchkula' },
+  '/locations/panchkula/seo': { title: 'SEO Company in Panchkula – Local SEO & Google Maps', description: 'SEO for Panchkula clinics, schools, banquet halls and home services: sector-level Google Maps work, genuine reviews and monthly reports. Free audit first.', h1: 'SEO Company in Panchkula' },
 };
 
 const city = { hub, pages, answers, meta };

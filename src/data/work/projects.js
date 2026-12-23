@@ -53,8 +53,10 @@ const projects = [
     tags: ["Real Estate", "FinTech", "Dashboard UI"],
     color: "#8B5CF6",
     image: wipoImg,
-    link: "https://wipogroupinllc.com/",
-    result: "Live Investment Platform",
+    // https://wipogroupinllc.com/ did not load on 23 Dec 2026. Put the link
+    // back here once the client site is online again.
+    link: null,
+    result: "Investment Portal Website",
     scope: ['UI design', 'Development', 'Dashboard UI', 'Responsive'],
     brief: 'WIPO Group needed an investment portal that makes fractional real-estate ownership feel simple and trustworthy for users who are new to the idea.',
     built: [
@@ -141,7 +143,7 @@ const projects = [
     brief: 'We needed our own website to prove what we sell: fast, clear pages that rank on Google, show up in AI answers and turn visitors into WhatsApp and call enquiries — for businesses across India, not just one city.',
     built: [
       'A React site pre-rendered to plain HTML at build time, so every page loads instantly and is fully readable by Google and AI crawlers',
-      'Dedicated pages for 12 services, 19 industries and 22+ cities, each with original content, FAQs and answer-first summaries',
+      'Dedicated pages for 22 services, 19 industries and 24 cities, each with original content, FAQs and answer-first summaries',
       'Schema markup (Organization, Service, FAQ, Breadcrumb), XML sitemap, IndexNow and llms.txt',
       'WhatsApp, call and form enquiries on every page, with pre-filled messages so the conversation starts with context',
       'Original SVG illustrations instead of heavy images, keeping pages light on mobile data',

@@ -1,7 +1,7 @@
-// SEO phase 2 (Dec 2026): local depth for the 15 priority city hubs.
+// SEO phase 2 (Dec 2026): local depth for the city hubs.
 // Each entry adds (1) a local prose section on how our 5 focus industries
-// play out in that city, (2) city-specific lines on the "Industries we
-// specialise in" cards, and (3) three local FAQs. Merged in locations.js.
+// play out in that city, (2) optional city-specific lines on the
+// "Industries we specialise in" cards, and (3) local FAQs. Merged in locations.js.
 // Facts only: well-known local geography; the only client facts used are the
 // Hyderabad villa-plots campaign and Morphic Spaces (Chandigarh Tricity).
 
@@ -22,7 +22,7 @@ const hubLocal = {
     faqs: [
       ['Can we meet you in person in Noida?', 'Yes. Our team is based in Noida, so in-person meetings are easy to arrange for Noida and Greater Noida businesses; most day-to-day work happens on WhatsApp and calls.'],
       ['Which Noida sectors do you cover for local SEO?', 'All of them. We set up Google Business Profiles and location pages for businesses from Sector 18 and Sector 62 to the Noida Expressway sectors and Greater Noida West.'],
-      ['Do you make AI video ads for Noida real estate projects?', 'Yes — AI presenter ads and labelled walkthroughs, from ₹1,299 per ad. See [AI video ads for real estate](/services/ai-video-ads-real-estate) and real examples on our [AI video samples](/ai-video-samples) page.'],
+      ['Do you make AI video ads for Noida real estate projects?', 'Yes — AI presenter ads and labelled walkthroughs. See [AI video ads for real estate](/services/ai-video-ads-real-estate) and real examples on our [AI video samples](/ai-video-samples) page.'],
     ],
   },
 
@@ -100,7 +100,7 @@ const hubLocal = {
       'ecommerce-d2c': 'Profit-focused Meta ads for Gurugram D2C brands',
     },
     faqs: [
-      ['Do you make AI video ads for Gurugram real estate?', 'Yes — AI presenter ads and labelled walkthroughs, with RERA details on screen, from ₹1,299 per ad. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
+      ['Do you make AI video ads for Gurugram real estate?', 'Yes — AI presenter ads and labelled walkthroughs, with RERA details on screen. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
       ['Can you help a D2C brand lower its cost per purchase?', 'We work on creative testing, offers, landing pages and tracking together — see [D2C & e-commerce](/industries/ecommerce-d2c). We never promise a fixed ROAS.'],
       ['Do you build websites for Gurugram interior designers?', 'Yes — fast portfolio websites with project galleries and enquiry forms. See [architects & interiors](/industries/architects).'],
     ],
@@ -122,7 +122,7 @@ const hubLocal = {
     faqs: [
       ['Can you help a chikankari brand sell online?', 'Yes — a Shopify or custom store with good product photos, variants, shipping across India and Meta ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with Aliganj and Kapoorthala coaching institutes?', 'Yes — course pages, demo-class booking, search ads and WhatsApp follow-up. See [education marketing](/industries/education).'],
-      ['Do you make Hindi ads for Lucknow businesses?', 'Yes. We write Hindi and Hinglish ads and make AI video ads in Hindi from ₹1,299 per ad — see [AI UGC ads](/services/ai-ugc-ads).'],
+      ['Do you make Hindi ads for Lucknow businesses?', 'Yes. We write Hindi and Hinglish ads and make AI video ads in Hindi — see [AI UGC ads](/services/ai-ugc-ads).'],
     ],
   },
 
@@ -142,7 +142,7 @@ const hubLocal = {
     faqs: [
       ['Can a Kanpur leather maker sell directly to customers online?', 'Yes — a branded online store, product photography guidance, marketplace listings and Meta ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with Kanpur hospitals and clinics?', 'Yes, within the NMC advertising guidelines: factual websites, doctor profiles and Google Business Profiles. See [digital marketing for doctors](/industries/clinics).'],
-      ['Do you make Hindi video ads?', 'Yes — AI video ads in Hindi and English from ₹1,299 per ad. See [AI UGC ads](/services/ai-ugc-ads).'],
+      ['Do you make Hindi video ads?', 'Yes — AI video ads in Hindi and English. See [AI UGC ads](/services/ai-ugc-ads).'],
     ],
   },
 
@@ -162,7 +162,7 @@ const hubLocal = {
     faqs: [
       ['Can a Banarasi saree brand get orders from outside India?', 'Yes — an online store with international shipping, product pages written for overseas buyers and targeted ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with coaching institutes near BHU?', 'Yes — course pages, demo-class booking and admission campaigns. See [education marketing](/industries/education).'],
-      ['Do you make AI video ads in Hindi?', 'Yes, from ₹1,299 per ad, labelled where required. See [AI UGC ads](/services/ai-ugc-ads).'],
+      ['Do you make AI video ads in Hindi?', 'Yes, labelled where required. See [AI UGC ads](/services/ai-ugc-ads).'],
     ],
   },
 
@@ -202,7 +202,7 @@ const hubLocal = {
     faqs: [
       ['Can an Agra footwear maker start selling online under its own brand?', 'Yes — a Shopify store, size guides, product videos and Meta ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with clinics in Agra?', 'Yes, within the NMC advertising guidelines — factual websites, doctor profiles and Google Business Profiles. See [clinics](/industries/clinics).'],
-      ['Do you make video ads for Agra businesses?', 'Yes — reels editing and AI video ads in Hindi and English from ₹1,299 per ad. See [AI UGC ads](/services/ai-ugc-ads).'],
+      ['Do you make video ads for Agra businesses?', 'Yes — reels editing and AI video ads in Hindi and English. See [AI UGC ads](/services/ai-ugc-ads).'],
     ],
   },
 
@@ -242,7 +242,7 @@ const hubLocal = {
     faqs: [
       ['Can a Jaipur block-print brand sell abroad?', 'Yes — an online store with international shipping, product pages for overseas buyers and targeted ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with Gopalpura coaching institutes?', 'Yes — course pages, demo-class booking, search ads and WhatsApp follow-up. See [education marketing](/industries/education).'],
-      ['Do you make AI video ads for Jaipur real estate projects?', 'Yes, from ₹1,299 per ad, with RERA details on screen. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
+      ['Do you make AI video ads for Jaipur real estate projects?', 'Yes, with RERA details on screen. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
     ],
   },
 
@@ -280,7 +280,7 @@ const hubLocal = {
       'ecommerce-d2c': 'Online stores and ads for Mohali-based brands',
     },
     faqs: [
-      ['Do you make AI video ads for Mohali real estate projects?', 'Yes — AI presenter ads and labelled walkthroughs, from ₹1,299 per ad. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
+      ['Do you make AI video ads for Mohali real estate projects?', 'Yes — AI presenter ads and labelled walkthroughs. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
       ['Have you built websites for design studios in the Tricity?', 'Yes — we designed and built the website for Morphic Spaces, a spatial design studio in the Chandigarh Tricity. See the [project](/portfolio/morphic-spaces).'],
       ['Can you help a Mohali hospital or clinic online?', 'Yes, within the NMC advertising guidelines. See [digital marketing for doctors](/industries/clinics).'],
     ],
@@ -303,6 +303,91 @@ const hubLocal = {
       ['Have you run real estate ads in Hyderabad?', 'Yes. For a villa-plots project we ran Meta click-to-WhatsApp ads that brought 39 WhatsApp enquiries in six days (18–23 Nov 2026) for about ₹2,627. See the [case study](/case-studies).'],
       ['Do you build real estate websites for Hyderabad builders?', 'Yes — project pages with price bands, floor plans, RERA details and lead capture to WhatsApp and your CRM. See [real estate website development](/services/real-estate-website-development).'],
       ['Do you work with Ameerpet training institutes?', 'Yes — course pages, demo-class booking, search ads and WhatsApp follow-up. See [education marketing](/industries/education).'],
+    ],
+  },
+  /* Added 23 Dec 2026: the seven hubs that had no local section. No `lines`
+     here, so these pages keep their own industry mix. */
+  mumbai: {
+    h2: 'Mumbai: plan by suburb, not by city',
+    paras: [
+      'A customer in Borivali rarely crosses the city for a dentist, a salon or a gym, and a Navi Mumbai family has its own set of choices. For local businesses we therefore plan Google Maps, ads and landing pages around one belt at a time — western suburbs, central suburbs, the island city, Thane or Navi Mumbai — and widen only when the first belt pays for itself. The nearest railway or metro station is often a better location line than the full address.',
+      'Property marketing has its own rules. MahaRERA requires the registration number and the project QR code in advertisements, so we plan space for both from the first draft of a post, landing page or video ([real estate marketing](/industries/real-estate)). For fashion, beauty and food brands selling nationwide, the suburb matters less than product pages and fresh ad creative ([D2C and e-commerce](/industries/ecommerce-d2c)).',
+    ],
+    faqs: [
+      ['Should my Mumbai ads be in English, Hindi or Marathi?', 'It depends on the suburb and the product. We usually test two languages with the same offer and keep the one that brings better enquiries, not just cheaper clicks.'],
+      ['Can one Google Business Profile cover Mumbai, Thane and Navi Mumbai?', 'One genuine location gets one profile. If you have staffed branches in each city, each can have its own. If you travel to customers, you set a service area instead of adding addresses you do not have.'],
+    ],
+  },
+
+  pune: {
+    h2: 'Pune: two cities’ worth of buyers, on two calendars',
+    paras: [
+      'Demand in Pune follows the academic year as much as the festival calendar. Students and parents look for colleges, coaching, hostels and PGs before the June–July intake, so institutes need course pages and ads live by early spring ([education marketing](/industries/education)). Cafés, gyms and salons in Kothrud, Viman Nagar and Karve Nagar feel the same wave a few weeks later.',
+      'The industrial side works differently. A component supplier in Bhosari, Pimpri-Chinchwad or Chakan is judged by a purchase team that wants processes, machine lists, tolerances and certificates before a call. That calls for detailed capability pages and search rather than reels ([manufacturers and exporters](/industries/manufacturers-exporters)). Housing projects around Hinjewadi, Wakad and Kharadi must carry their MahaRERA number and QR code in every ad.',
+    ],
+    faqs: [
+      ['When should a Pune institute start its admission campaign?', 'Have course pages and tracking ready by February or March, run ads through the exam and result months, and keep a small follow-up campaign going until the batch starts.'],
+      ['We supply auto parts in Chakan. Is Instagram useful?', 'Usually as a second step. Start with capability pages, search and LinkedIn, because buyers look for a process or part. Short factory videos then help when a buyer checks who you are.'],
+    ],
+  },
+
+  bengaluru: {
+    h2: 'Bengaluru: neighbourhood demand and national brands',
+    paras: [
+      'Traffic shapes how Bengaluru buys. People in Whitefield, HSR Layout or Yelahanka look for a clinic, class or restaurant they can reach without crossing the city, so a tight radius and an accurate Maps pin beat city-wide targeting. A business with two branches should give each one its own page with timings, parking and the nearest metro station.',
+      'Startups and consumer brands have the opposite problem: their buyers are everywhere. They need clear positioning, comparison and use-case pages for search, and enough ad creative to keep learning ([startups and SaaS](/industries/startups-saas), [D2C brands](/industries/ecommerce-d2c)). We work in English by default and add Kannada or Hindi versions when the audience is local and mixed.',
+    ],
+    faqs: [
+      ['How far should a Bengaluru clinic or café target its ads?', 'Start with the area people can reach in about 20–30 minutes at the time they would visit, not a fixed 10 km circle. We adjust it once we see where enquiries come from.'],
+      ['Do you make Kannada ads?', 'We can produce Kannada versions of ads and captions. We ask your team or a native speaker to approve the wording before it goes live.'],
+    ],
+  },
+
+  ludhiana: {
+    h2: 'Ludhiana: sell the season before it starts',
+    paras: [
+      'Ludhiana’s knitwear trade books winter stock in the summer. Retailers and distributors look for ranges, sizes per box and minimum quantities months before the first cold evening, so catalogue pages, WhatsApp catalogues and dealer campaigns should be live well before August. Cycle, auto-part and machine-tool makers sell all year, and win by naming the exact part, size and application on the page ([manufacturers and exporters](/industries/manufacturers-exporters)).',
+      'The consumer side runs on weddings, study-abroad plans and family visits. Showrooms and venues see demand build towards winter, when relatives from abroad are in town ([events and weddings](/industries/events-weddings)). Study-visa and IELTS centres need careful, factual pages without promises on visas ([immigration consultants](/industries/immigration-consultants)).',
+    ],
+    faqs: [
+      ['When should a Ludhiana knitwear brand start marketing for winter?', 'For wholesale, get the catalogue and dealer campaign live between May and August. For direct sales to shoppers, start building from September and push hardest from November to January.'],
+      ['Should our export pages be separate from our retail pages?', 'Yes. Export buyers want specifications, capacity and packing details. Retail shoppers want price, size and delivery. One page trying to do both usually does neither well.'],
+    ],
+  },
+
+  faridabad: {
+    h2: 'Faridabad: old industrial sectors, new homes across the canal',
+    paras: [
+      'Faridabad is really two markets. The older city — NIT, the numbered sectors and the industrial belt along Mathura Road — has established factories, showrooms and hospitals with loyal customers but dated websites. Greater Faridabad, also called Neharpar, is newer: families moving into its societies are choosing a school, a dentist, a gym and an interior designer for the first time, mostly on Google Maps.',
+      'So the first job differs. A manufacturer needs product and capability pages that a buyer in another state can find ([manufacturers](/industries/manufacturers-exporters)). A clinic or school in Neharpar needs an accurate Maps listing and sector-level pages. Builders outside the Gurugram district register with the Panchkula bench of Haryana RERA, and that number has to appear in the ads ([real estate marketing](/industries/real-estate)).',
+    ],
+    faqs: [
+      ['Should a Faridabad business also target Delhi and Gurugram?', 'Manufacturers and specialists, yes, because buyers will travel or order remotely. For clinics, schools and shops, cover your own sectors well first. Ads in south Delhi cost more and bring fewer visits.'],
+      ['Can you meet us in Faridabad?', 'Yes. Our team is in Delhi NCR, so a meeting or a shoot in Faridabad can be arranged. Most regular work happens on calls and WhatsApp.'],
+    ],
+  },
+
+  panchkula: {
+    h2: 'Panchkula: a planned city with its own searches',
+    paras: [
+      'Many Panchkula businesses hide inside “Chandigarh” marketing and miss the people closest to them. Residents search by sector — a dentist in Sector 11, a tuition centre in Sector 15, a gym near Mansa Devi Complex — and prefer somewhere they can reach in a few minutes. A page and a Maps profile that say Panchkula clearly, with the sector and market name, are the simplest improvement most local businesses can make.',
+      'The second group of customers is passing through. Panchkula is on the road to Kalka, Kasauli and Shimla, so restaurants, stays and showrooms near the highway can reach weekend travellers as well as residents ([hotels and travel](/industries/hotels-travel)). Property ads need the Haryana RERA number, not the Punjab or Chandigarh one, even when the buyer lives in the Tricity ([real estate marketing](/industries/real-estate)).',
+    ],
+    faqs: [
+      ['Should my Panchkula business target “Chandigarh” keywords?', 'Use Panchkula as the main location, because that is where you are. Mention Chandigarh and Mohali only if customers from there really visit you or you serve them at home.'],
+      ['Do I need separate pages for Chandigarh, Mohali and Panchkula?', 'Only if you have a branch, or a clearly different service, in each city. Otherwise one strong page that explains which areas you serve is better than three near-copies.'],
+    ],
+  },
+
+  indirapuram: {
+    h2: 'Indirapuram: win the few kilometres around you',
+    paras: [
+      'Indirapuram is compact, dense and full of competitors, so the search that matters is “near me”. Two clinics in neighbouring khands can appear in completely different map results. We begin with the basics that decide those results: the right primary category, accurate timings, recent photos, the khand and landmark in the description, and genuine reviews collected every week ([local SEO](/services/local-seo)).',
+      'Borders matter as well. Residents move easily between Indirapuram, Vaishali, Vasundhara, Crossings Republik and Noida Sector 62, and many work in Noida or Delhi. Tutors, clinics and salons do better with evening and weekend slots shown clearly than with a bigger ad radius. Property dealers handle mostly resale and rental flats, which need current listings rather than one permanent project page ([real estate marketing](/industries/real-estate)).',
+    ],
+    faqs: [
+      ['Is Indirapuram separate from Ghaziabad for SEO?', 'It is part of Ghaziabad, but people search for it by name. If you are based in Indirapuram, use it in your page title, address line and Maps description, and mention Ghaziabad as the wider city.'],
+      ['How big should my ad radius be in Indirapuram?', 'For a salon, clinic or tuition centre, start with about 3–5 km and check where paying customers come from. A wider radius often adds people who will not travel through the traffic.'],
     ],
   },
 };

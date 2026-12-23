@@ -329,3 +329,19 @@ Kritika felt the ranges were too high. All ₹ tables/FAQs/quick answers now sho
 - 22 social city pages retitled "Social Media Marketing Agency in {City}" (URLs unchanged). Noida website page: "website designing". Hyderabad hub + meta-ads: real villa-plot case study.
 - guideIndex: +47 contextual guide links (weak blogs + new cities). data-cta labels on key buttons. City counts 22 → 24.
 - Build ✅ 227 pages, lint ✅, tests ✅; only intended SEO fields differ from live.
+
+## 23 Dec 2026 — Full SEO audit and fixes (branch seo-full-fix, not deployed)
+Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Checklist and owner questions: seo-audit/SEO-PROGRESS.md.
+- **Prices:** Orizova's own prices removed from pages, titles, FAQs, llms files and schema (owner rule). Market ranges and case study ad spend kept. The price field is also removed from socialPricing.js, because that file ships in the site JavaScript.
+- **Schema:** ProfessionalService → Organization (no address is shown), priceRange and Offer prices removed, dates carry the India time zone, real video lengths.
+- **Links:** /about link to a missing section fixed, old Google guide URL fixed, dead WIPO link removed (PortfolioDetail now handles projects without a link), more links to weak pages.
+- **Titles and copy:** cut-off Meta ads city descriptions repaired, broken question on 22 social city pages fixed (socialCities.js NAMES), new titles for the social cost, video editing and WhatsApp guides, softer AI search claims.
+- **Content:** proof sections on /services/digital-marketing and /services/seo (numbers from caseStudies.js), new sections in the AI video cost, WhatsApp and SEO timeline guides.
+- **City pages:** post ideas for all 22 social pages (`ideas` in socialCities.js); local sections and 2 FAQs for Mumbai, Pune, Bengaluru, Ludhiana, Faridabad, Panchkula, Indirapuram (hubLocal.js). Social page overlap: median 0.51 → 0.45, max 0.55 → 0.49.
+- **Speed:** three posters resized to 360×640 and 240×427. prerender.js warns if the CSS is too big to inline.
+- **Cost guides (low CTR):** new titles, descriptions, opening answers and price tables on the AI video, Meta ads, social, WhatsApp and video editing guides. Every market range site-wide now links a source or was removed. WhatsApp billing rules updated from Meta's page (October 2026 changes).
+- **Buyer searches:** new sections and FAQs on Chandigarh Meta ads, Hyderabad AI video and Meta ads, SEO in Indirapuram, Ahmedabad, Panchkula and Ghaziabad, and the Mohali hub. metaAdsCities.js pages accept `extraBlocks` and `answer`.
+- **Note:** in ContentBlocks, `steps` inside a prose block only shows in blog articles. On city and service pages use `bullets` or a `process` block.
+- **Small fixes:** hero website switcher roles, email line break on mobile, spacing in the home speed card.
+- **Not changed on purpose:** home title/H1 (12 Dec decision), background page prefetch (25 Nov decision). All city pages kept.
+- **Owner decisions applied:** Influencer and Email Marketing removed from services, neutral WIPO label, WhatsApp buttons with white text now #15803D. Home/Noida targeting and Google tag timing unchanged.

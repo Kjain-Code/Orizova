@@ -40,8 +40,8 @@ const answers = {
     a: 'Orizova Digital is a website development company for Ghaziabad that builds business websites, landing pages and online stores for clinics, coaching centres, showrooms, builders and traders in Indirapuram, Vaishali, Raj Nagar Extension, Sahibabad and nearby areas. Sites are fast on mobile, have click-to-call and WhatsApp buttons, and are set up for Google from launch.',
   },
   '/locations/ghaziabad/seo': {
-    q: 'Who provides SEO services in Ghaziabad?',
-    a: 'Orizova Digital provides SEO and local SEO for Ghaziabad businesses: Google Business Profile optimisation, genuine reviews, locality and service pages, and technical fixes — so clinics, coaching centres, showrooms and service businesses in Indirapuram, Vaishali, Raj Nagar and Crossings Republik appear for "near me" and area searches.',
+    q: 'Which SEO company works with Ghaziabad businesses?',
+    a: 'Orizova Digital is a Delhi NCR SEO company working with Ghaziabad clinics, coaching centres, showrooms, manufacturers and service businesses. We optimise your Google Business Profile, build genuine reviews, create service and area pages, and fix technical problems, from Indirapuram and Vaishali to Raj Nagar and Sahibabad. You get a monthly report from your own Search Console.',
   },
   '/locations/noida/website-development': {
     q: 'Who develops websites for Noida companies?',

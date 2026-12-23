@@ -42,7 +42,7 @@ const projects = [
     color: "#8B5CF6",
     image: wipoImg,
     link: "https://wipogroupinllc.com/",
-    result: "Live Investment Platform",
+    result: "Investment Portal Website",
     brief: 'WIPO Group needed an investment portal that makes fractional real-estate ownership feel simple and trustworthy for users who are new to the idea.',
     built: [
       'A wallet dashboard that shows a user’s balance and holdings in one place',

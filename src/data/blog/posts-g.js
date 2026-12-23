@@ -2,15 +2,15 @@
 // had no supporting article — video editing charges, AI video ads for real
 // estate, website cost across India, and getting customers from Instagram.
 // Original writing — no invented statistics, clients, results or prices.
-// The only prices quoted are Orizova Digital's own (socialPricing.js).
+// Market prices need a linked source. Never quote Orizova Digital's own prices.
 
-import socialPlans, { formatINR } from '../services/socialPricing';
+import socialPlans from '../services/socialPricing';
 
 const postsG = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'video-editing-charges-india',
-    title: 'Video Editing Charges in India: Reels, YouTube and Ad Videos (2026 Guide)',
+    title: 'Video Editing Charges in India (2026): Per Reel, Per Minute and Per Hour',
     category: 'Video',
     date: '2026-12-05',
     readMins: 8,
@@ -21,6 +21,22 @@ const postsG = [
       'This guide explains what actually decides video editing charges in India, how per-video and monthly pricing compare, what you should expect in a professional edit, and how to brief an editor so the first cut is close to final.',
     ],
     sections: [
+      {
+        h2: 'Quick answer: video editing rates in India (2026)',
+        table: {
+          caption: 'Published freelance market rates — not Orizova’s prices',
+          head: ['Type of work', 'Published rate', 'Notes'],
+          rows: [
+            ['Instagram reel or YouTube Short', '₹500 – ₹5,000+ per video', 'Median asking price found: ₹499 a reel'],
+            ['Simple edit (cuts, trimming, basic corrections)', '₹1,000 – ₹3,000 per video', 'Depends on the footage length'],
+            ['Corporate video or brand film', '₹5,000 – ₹25,000+ per video', 'Interviews, sound design and graphics'],
+            ['Motion graphics and animation', '₹5,000 – ₹25,000+', 'Depends on how complex the design is'],
+            ['Per hour', 'Median ₹1,122 an hour', 'Middle half of listings: ₹752–₹3,000'],
+            ['Per finished minute', 'Median ₹1,250 a minute', 'Middle half of listings: ₹672–₹3,000'],
+          ],
+          note: 'Source: [Fueler’s freelance video editing rates guide](https://www.fueler.io/blog/freelance-video-editing-rates-india-vs-global-market) (updated December 2026), which reports asking prices from marketplace listings and rate cards. Agencies usually charge more because planning, scripts and revisions are included.',
+        },
+      },
       {
         h2: 'What decides the price of a video edit',
         bullets: [
@@ -79,18 +95,19 @@ const postsG = [
       {
         h2: 'No footage? AI video is an option',
         paras: [
-          'Many businesses don’t have time to shoot every week. For product videos, presenter-style ads and explainers, [AI video production](/services/ai-video-production) can create scenes and presenters from your product photos and a script — then it is edited like any other ad. See [AI video vs a traditional shoot](/blog/ai-video-vs-traditional-video-shoot) for when each makes sense.',
+          'Many businesses don’t have time to shoot every week. For product videos, presenter-style ads and explainers, [AI video production](/services/ai-video-production) can create scenes and presenters from your product photos and a script — then it is edited like any other ad. We make them for businesses across India, for example in [Hyderabad](/locations/hyderabad/ai-video-production). Prices are covered in our [AI video cost guide](/blog/ai-video-production-cost-india). See [AI video vs a traditional shoot](/blog/ai-video-vs-traditional-video-shoot) for when each makes sense.',
         ],
       },
       {
         h2: 'Video editing by Orizova Digital',
         paras: [
-          'Orizova Digital edits [Instagram reels, YouTube Shorts, ad creatives and brand films](/services/video-editing) for businesses across India, from footage you shoot on your phone or camera. Watch our [reels, ads and AI videos](/creative-work), then [send us your footage on WhatsApp](/contact) for a fixed quote. Reels are also included in our [social media management plans](/services/social-media-marketing#pricing).',
+          'Orizova Digital edits [Instagram reels, YouTube Shorts, ad creatives and brand films](/services/video-editing) for businesses across India, from footage you shoot on your phone or camera. Watch our [reels, ads and AI videos](/creative-work), then [send us your footage for a fixed quote](/contact). Reels are also included in our [social media management plans](/services/social-media-marketing#pricing).',
         ],
       },
     ],
     faqs: [
-      ['How much does video editing cost in India?', 'It depends on the length of the final video, how much footage there is, captions, motion graphics, the number of versions and revisions, and turnaround time. Ask for a fixed quote per video or a monthly package with a clear number of edits and revision rounds.'],
+      ['How much does video editing cost in India?', 'Published 2026 freelance rates are about ₹500–₹5,000 or more for a reel and ₹5,000–₹25,000 or more for a corporate or brand video. Length, footage, captions, graphics, versions and revisions decide the final price, so ask for a fixed quote.'],
+      ['How much does a video editor charge per hour in India?', 'One analysis of Indian listings found a median asking price of ₹1,122 an hour, with the middle half between ₹752 and ₹3,000. Hourly billing has no cap, so for reels and ads a fixed price per video is usually safer.'],
       ['Is it cheaper to pay per reel or monthly?', 'If you post every week, a monthly package is usually better value and keeps your style consistent. For one-off ads or films, per-video pricing with fixed revisions is simpler.'],
       ['Can phone footage look professional after editing?', 'Yes. Good editing — a strong hook, tight cuts, captions, colour matching and clean sound — makes well-lit phone footage look professional.'],
       ['How many revisions should be included?', 'Two rounds is common. Agree the number before starting, and send all feedback together to avoid extra rounds.'],
@@ -109,7 +126,7 @@ const postsG = [
     excerpt: 'A practical guide to how builders, developers and plot sellers in India use AI videos in their marketing — the formats, what to show, how to stay honest and RERA-compliant, and how to turn views into site visits.',
     intro: [
       'Real estate sells on trust and visuals. Buyers want to see the project, the location and the people behind it before they call. Shooting a fresh video for every project, offer and language is slow and expensive — which is why more developers and plot sellers in India now use AI-made video ads alongside real site footage.',
-      'This guide explains how real estate developers use AI videos today: the formats that work, what an AI property video should and should not show, the compliance points to keep in mind, and how to connect a video to enquiries that turn into site visits. If you want us to make them for your project, see our [AI video ads for real estate](/services/ai-video-ads-real-estate) service — from ₹1,299 per ad.',
+      'This guide explains how real estate developers use AI videos today: the formats that work, what an AI property video should and should not show, the compliance points to keep in mind, and how to connect a video to enquiries that turn into site visits. If you want us to make them for your project, see our [AI video ads for real estate](/services/ai-video-ads-real-estate) service.',
     ],
     sections: [
       {
@@ -202,19 +219,20 @@ const postsG = [
       {
         h2: 'Quick answer: typical website prices in India (2026)',
         table: {
-          caption: 'Website development cost in India (2026, typical small-agency prices, before GST)',
+          caption: 'Website development cost in India (2026, published estimates)',
           head: ['Type of website', 'Typical range', 'What you usually get'],
           rows: [
-            ['Small business website (5–10 pages)', '₹10,000 – ₹30,000', 'Template or light custom design, contact form, WhatsApp, basic SEO'],
-            ['Custom business website with SEO content', '₹30,000 – ₹80,000', 'Custom design, a page per service, content writing, schema, tracking'],
-            ['Clinic or doctor website', '₹8,000 – ₹80,000', 'Doctor profiles, treatment pages, booking — see [clinic website cost](/blog/doctor-clinic-website-cost-india)'],
-            ['Online store', '₹25,000 – ₹1,50,000+', 'Shopify, WooCommerce or custom; payments, shipping, product upload'],
-            ['Custom web app or portal', '₹80,000 and up', 'Logins, bookings, dashboards, integrations'],
+            ['Small business website (5–15 pages)', '₹10,000 – ₹80,000', 'Template or light custom design, contact form, WhatsApp, basic SEO'],
+            ['Professional custom website (10–20 pages)', '₹80,000 – ₹1,50,000', 'Custom design, a page per service, content writing, schema, tracking'],
+            ['Clinic or doctor website', '₹15,000 – ₹1,50,000', 'Doctor profiles, treatment pages, booking — see [clinic website cost](/blog/doctor-clinic-website-cost-india)'],
+            ['Basic online store', '₹15,000 – ₹50,000', 'Template or store builder with payments and a small catalogue'],
+            ['Agency-built online store', '₹1,50,000 – ₹4,00,000+', 'Custom design, payments, shipping, inventory'],
+            ['Custom web app or portal', '₹2,50,000 – ₹10,00,000+', 'Logins, bookings, dashboards, integrations'],
           ],
-          note: 'Typical prices from small agencies and freelancers in India in 2026. Large agencies often charge more.',
+          note: 'Sources: Hostinger’s [website cost guide](https://www.hostinger.com/in/tutorials/website-cost) and [ecommerce cost guide](https://www.hostinger.com/in/tutorials/ecommerce-website-cost/) for India (2026); the clinic range is from the sources in our clinic guide. These are market estimates, not Orizova’s prices.',
         },
         after: [
-          '**Yearly costs on top:** domain renewal (usually ₹600–₹1,500), hosting (roughly ₹2,000–₹8,000 for most business sites) and optional maintenance (often ₹5,000–₹20,000 a year). The rest of this guide explains what moves a quote up or down.',
+          '**Yearly costs on top:** domain renewal (about ₹500–₹1,500), hosting (about ₹2,000–₹8,000) and optional maintenance (about ₹1,500–₹10,000 a year), according to the same Hostinger guide. The rest of this guide explains what moves a quote up or down.',
         ],
       },
       {
@@ -281,7 +299,7 @@ const postsG = [
       },
     ],
     faqs: [
-      ['How much does a website cost in India?', 'Typical small-agency prices in 2026: a small business website ₹10,000–₹30,000, a custom business site with SEO content ₹30,000–₹80,000, a clinic website ₹8,000–₹80,000 and an online store ₹25,000 upwards, before GST. The type of site, design, number of pages, content and features decide where you fall — ask for an itemised, fixed quote.'],
+      ['How much does a website cost in India?', '[Hostinger’s 2026 guide](https://www.hostinger.com/in/tutorials/website-cost) puts a small business website at about ₹10,000–₹80,000, a professional custom site at ₹80,000–₹1.5 lakh and an agency-built online store at ₹1.5 lakh upwards. The type of site, design, number of pages, content and features decide where you fall — ask for an itemised, fixed quote.'],
       ['What yearly costs come after the website is built?', 'Domain renewal, hosting, any platform or plugin subscriptions and maintenance. Marketing such as SEO or ads is separate.'],
       ['Is a cheap template website enough?', 'For a simple online presence it can be. If you want the site to rank on Google and bring enquiries, you need proper pages for each service, fast loading and tracking — which takes more work.'],
       ['How long does it take to build a website?', 'A small business website usually takes a few weeks, mostly depending on how quickly content and feedback arrive. Online stores and custom apps take longer.'],
@@ -356,8 +374,8 @@ const postsG = [
         ],
         table: {
           caption: 'Orizova Digital social media management plans (per month)',
-          head: ['Plan', 'Price', 'Includes'],
-          rows: socialPlans.map((p) => [p.name, formatINR(p.price), p.items.slice(0, 3).join(', ')]),
+          head: ['Plan', 'Includes every month'],
+          rows: socialPlans.map((p) => [p.name, p.items.slice(0, 3).join(', ')]),
         },
         after: ['[Message us on WhatsApp](/contact) for a free review of your Instagram profile.'],
       },
@@ -367,7 +385,7 @@ const postsG = [
       ['How often should a local business post on Instagram?', 'Consistency matters more than volume. A few useful reels and posts every week, with daily stories, works better than daily low-effort posts.'],
       ['What kind of reels bring enquiries?', 'Reels that show results, the people behind the business, the place, and clear answers to common questions — each ending with how to book or enquire.'],
       ['How do I know if Instagram is bringing customers?', 'Count DMs, WhatsApp chats and calls that mention Instagram, and ask new customers how they found you. Likes alone don’t tell you.'],
-      ['How much does Instagram management cost?', `Orizova Digital’s social media management plans are ${socialPlans.map((p) => formatINR(p.price)).join(', ')} per month for Instagram and Facebook. Ad budget is separate and paid to Meta.`],
+      ['How much does Instagram management cost?', 'It depends on how many reels, posts and stories you need each month and whether replies are included. Orizova Digital gives a fixed monthly quote; ad budget is separate and paid to Meta.'],
     ],
   },
 ];

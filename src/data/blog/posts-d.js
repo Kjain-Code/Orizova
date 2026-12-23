@@ -69,6 +69,17 @@ const postsD = [
         ],
       },
       {
+        h2: 'SEO or Google Ads while you wait?',
+        paras: [
+          'If you need enquiries this month, SEO alone is the wrong tool. [Google Ads](/services/google-ads) can show your business for “near me” and service searches as soon as a campaign is approved, but the traffic stops when the budget does. [SEO](/services/seo) is slower to start and keeps working after the page is written.',
+        ],
+        bullets: [
+          '**New local business:** run a small, tightly targeted ads campaign while your Google Business Profile and service pages are built.',
+          '**Business with steady referrals:** put the money into SEO first and use ads only in the slow season.',
+          '**Either way:** use the search terms that bring paying customers from ads as your keyword list for SEO.',
+        ],
+      },
+      {
         h2: 'What a realistic first 90 days looks like',
         steps: [
           { title: 'Fix what stops Google reading the site', text: 'Indexing errors, slow pages, missing titles and descriptions, duplicate pages and broken links. Submit a sitemap in Google Search Console.' },

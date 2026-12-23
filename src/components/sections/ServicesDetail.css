@@ -53,7 +53,7 @@
   display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 16px; border-radius: 999px;
   font-weight: 700; font-size: 14px; color: #128C4A; background: #E8F9EF; transition: background .25s ease, color .25s ease;
 }
-.sd-wa:hover { background: #25D366; color: #fff; }
+.sd-wa:hover { background: #15803D; color: #fff; }
 .sd-wa svg { font-size: 17px; }
 
 @media (max-width: 900px) {

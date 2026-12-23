@@ -1,7 +1,8 @@
-// Social media management plans — Orizova Digital's own price list
-// (given by Kritika, 24 Nov 2026). Shown on /services/social-media-marketing,
-// the Instagram / Facebook / LinkedIn pages and the city pages, and sent to
-// Google as Offer schema. Change prices or items HERE only.
+// Social media management plans — Orizova Digital's plans
+// (given by Kritika, 24 Nov 2026). Plan names and items are shown on
+// /services/social-media-marketing, the Instagram / Facebook pages and the city
+// pages. Prices must NEVER be added here: this file ships
+// in the site JavaScript, so anyone could read them (owner rule, 23 Dec 2026).
 //
 // Monthly management fee only. Paid ads (Meta Ads) are a separate service and
 // the ad budget is paid to Meta directly.
@@ -11,7 +12,6 @@ const socialPlans = [
     id: 'essential',
     tier: 'Essential',
     name: 'Brand Presence',
-    price: 6000,
     platforms: 'Instagram + Facebook',
     bestFor: 'Small businesses that need an active, professional page every week',
     items: [
@@ -28,7 +28,6 @@ const socialPlans = [
     id: 'popular',
     tier: 'Most Popular',
     name: 'Brand Accelerator',
-    price: 10000,
     popular: true,
     platforms: 'Instagram + Facebook',
     bestFor: 'Growing brands that want more reels, strategy and replies handled',
@@ -48,7 +47,6 @@ const socialPlans = [
     id: 'premium',
     tier: 'Premium',
     name: 'Brand Domination',
-    price: 14000,
     platforms: null, // not fixed in the price list — confirmed per client
     bestFor: 'Brands that want to lead their category and turn followers into enquiries',
     items: [
@@ -65,8 +63,5 @@ const socialPlans = [
     ],
   },
 ];
-
-export const formatINR = (n) => `₹${n.toLocaleString('en-IN')}`;
-export const lowestPlan = socialPlans.reduce((a, b) => (a.price <= b.price ? a : b));
 
 export default socialPlans;

@@ -170,6 +170,20 @@ const pages = [
       },
       {
         type: 'prose',
+        tag: 'Local SEO',
+        h2: 'What our local SEO work in Ahmedabad covers',
+        paras: ['If your customers visit you, or you visit them, this is the part that brings calls. We do it in this order because each step supports the next:'],
+        bullets: [
+          '**One accurate profile per branch** — a clinic with rooms in Satellite and Maninagar needs two complete profiles, not one that mentions both',
+          '**Services in the words people use** — English and Gujarati or Hindi terms for the same treatment, course or product',
+          '**Reviews asked for at the right moment** — after the visit, by WhatsApp, with no gifts or filtering',
+          '**A page for each main service** — with your area, timings, parking or landmark, and photos of the actual place',
+          '**Same name, address and phone everywhere** — website, Google, Justdial and industry directories',
+        ],
+        after: ['Our [Google Business Profile guide](/blog/google-business-profile-guide) shows how to do the first steps yourself.'],
+      },
+      {
+        type: 'prose',
         tag: 'Ahmedabad specifics',
         h2: 'West of the river, east of the river, and the industrial estates',
         paras: [
@@ -180,6 +194,8 @@ const pages = [
       {
         type: 'faq',
         faqs: [
+          ['Are you a local SEO company in Ahmedabad?', 'We work with Ahmedabad businesses remotely from Delhi NCR; we do not have an Ahmedabad office. Local SEO work — your Google profile, reviews, pages and tracking — is done online, and you deal with us on calls and WhatsApp.'],
+          ['Do I need local SEO or product SEO?', 'If customers come from your part of the city, start with local SEO. If buyers are in other cities or countries, start with product pages. Showrooms that also ship often need both.'],
           ['How long does SEO take in Ahmedabad?', 'Google Maps and local improvements can show within weeks; competitive product and service keywords usually take several months.'],
           ['Do you guarantee first-page rankings?', 'No — nobody honestly can. We guarantee consistent work, transparent reporting and focus on searches that bring enquiries.'],
           ['What does SEO cost?', 'It depends on competition and the number of pages. See our [SEO cost guide](/blog/seo-cost-india); you get a fixed monthly scope after an audit.'],
@@ -201,14 +217,14 @@ const answers = {
   },
   '/locations/ahmedabad/seo': {
     q: 'Who provides SEO services in Ahmedabad?',
-    a: 'Orizova Digital provides SEO for Ahmedabad businesses: product and capability SEO for manufacturers and exporters, and local SEO with Google Business Profile and reviews for clinics, coaching centres, showrooms and real estate. Work is planned around real search demand and reported monthly against calls, WhatsApp clicks and enquiries.',
+    a: 'Orizova Digital provides local SEO for Ahmedabad clinics, coaching centres, showrooms and real-estate firms, and product SEO for manufacturers and exporters, working remotely from Delhi NCR. Local work covers your Google Business Profile, genuine reviews, service pages and Maps tracking. Reports show calls, WhatsApp clicks and enquiries every month.',
   },
 };
 
 const meta = {
   '/locations/ahmedabad': { title: 'Digital Marketing Agency in Ahmedabad | Orizova Digital', description: 'Websites, SEO and ads for Ahmedabad manufacturers, exporters, real-estate developers, clinics, institutes and showrooms — English and Gujarati.', h1: 'Digital Marketing Agency in Ahmedabad' },
   '/locations/ahmedabad/website-development': { title: 'Website Development Company in Ahmedabad | Orizova', description: 'Exporter, manufacturer, real-estate, clinic and showroom websites for Ahmedabad businesses — fast, mobile-first, SEO-ready, with a fixed quote.', h1: 'Website Development Company in Ahmedabad' },
-  '/locations/ahmedabad/seo': { title: 'SEO Company in Ahmedabad – B2B, Export & Local SEO', description: 'SEO for Ahmedabad manufacturers, exporters and local businesses — product pages, technical SEO and Google Maps, with monthly enquiry reports.', h1: 'SEO Company in Ahmedabad' },
+  '/locations/ahmedabad/seo': { title: 'Local SEO Company in Ahmedabad – Google Maps & B2B SEO', description: 'Local SEO for Ahmedabad clinics, showrooms and institutes, and product SEO for manufacturers and exporters. Monthly enquiry reports. Free audit first.', h1: 'SEO Company in Ahmedabad' },
 };
 
 const city = { hub, pages, answers, meta };

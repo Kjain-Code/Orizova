@@ -36,12 +36,12 @@ const landingPages = {
   'ai-video-samples': {
     crumb: 'AI Video Samples',
     aiVideo: true,
-    banner: 'Real AI video ads we have made — real estate, AI presenter and product ads — grouped by industry, with what each format is good for. AI video ads start from ₹1,299 per ad.',
+    banner: 'Real AI video ads we have made — real estate, AI presenter and product ads — grouped by industry, with what each format is good for.',
     intro: {
       h2: 'See the work before you brief us',
       paras: [
         'Every video on this page is a real AI video made by Orizova Digital: for property projects in Hyderabad, for festive gifting, and for our own brand. Nothing is a stock demo from a tool’s website. Tap any video to play it with sound.',
-        'Use them to judge the quality, the pacing and how we handle captions, hooks and labels — then tell us what you sell. We will suggest the format that fits your product and your buyers, and send a fixed, written quote. **Orizova’s AI video ads start from ₹1,299 per ad.** For the formats explained in detail, see [AI UGC ads](/services/ai-ugc-ads) and [AI video production](/services/ai-video-production).',
+        'Use them to judge the quality, the pacing and how we handle captions, hooks and labels — then tell us what you sell. We will suggest the format that fits your product and your buyers, and send a fixed, written quote. For the formats explained in detail, see [AI UGC ads](/services/ai-ugc-ads) and [AI video production](/services/ai-video-production).',
       ],
     },
     samples: true,
@@ -63,7 +63,7 @@ const landingPages = {
         type: 'faq',
         faqs: [
           ['Are these real AI videos made by Orizova?', 'Yes. Every video on this page was produced by Orizova Digital — for real estate projects in Hyderabad, festive gifting and our own brand.'],
-          ['How much does an AI video ad cost?', 'Orizova’s AI video ads start from ₹1,299 per ad. Extra hooks, languages, longer runtimes and walkthrough-style visualisations cost more, and you get a fixed, written quote before work starts.'],
+          ['How much does an AI video ad cost?', 'It depends on the format and how many versions you need. Extra hooks, languages, longer runtimes and walkthrough-style visualisations cost more, and you get a fixed, written quote before work starts.'],
           ['Can you make AI videos in Hindi?', 'Yes. We make Hindi, English and Hinglish versions with captions, and other Indian languages on request.'],
           ['Are AI videos labelled?', 'Where rules or platforms require it, yes. Realistic AI content should be labelled in India, and we add a clear note such as “Video created using AI”.'],
           ['Can I see samples for my industry?', 'Yes. Tell us your product or category through the form or WhatsApp and we will share the closest examples we have.'],

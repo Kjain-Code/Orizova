@@ -160,6 +160,35 @@ const cityServices = [
         ],
       },
       {
+        type: 'prose',
+        tag: 'Choosing an agency',
+        h2: 'How to compare SEO companies in Ghaziabad',
+        paras: ['Many agencies offer the same list of services. These questions show the difference quickly:'],
+        bullets: [
+          '**"Which searches will you target first, and why?"** A good answer names your service and area, such as "orthopaedic doctor Raj Nagar", not just "Ghaziabad".',
+          '**"What will you publish or fix in month one?"** Expect a short list of pages, profile changes and technical fixes you can check yourself.',
+          '**"How do you get reviews and links?"** Bought reviews and bulk directory links can get a profile suspended or a site ignored.',
+          '**"Who owns the accounts?"** Your website, Search Console and Google Business Profile should stay in your name.',
+          '**"Can I see real data?"** Ask for Search Console figures. We share those of our own website on the [SEO services page](/services/seo).',
+        ],
+        after: ['Fees vary with competition and the amount of work. Our [SEO cost guide](/blog/seo-cost-india) explains what a monthly plan should include.'],
+      },
+      {
+        type: 'prose',
+        tag: 'By area',
+        h2: 'Local SEO priorities across Ghaziabad',
+        table: {
+          caption: 'What usually matters most in each part of the city',
+          head: ['Area', 'Common searches', 'Where we put the effort'],
+          rows: [
+            ['Indirapuram, Vaishali, Vasundhara', 'Clinics, tuition, salons', 'Maps profile and reviews — see [SEO in Indirapuram](/locations/indirapuram/seo)'],
+            ['Raj Nagar Extension, Crossings Republik', 'Interiors, play schools, home services', 'Service-area pages for newly occupied societies'],
+            ['Raj Nagar, Kavi Nagar', 'Doctors, showrooms, professionals', 'Service pages and a complete, active profile'],
+            ['Sahibabad and other industrial areas', 'Product and supplier searches', 'Product pages with specifications for buyers across NCR'],
+          ],
+        },
+      },
+      {
         type: 'process',
         h2: 'Our SEO process for Ghaziabad',
         steps: [
@@ -182,6 +211,7 @@ const cityServices = [
       {
         type: 'faq',
         faqs: [
+          ['Which is better for a Ghaziabad business, SEO or Google Ads?', 'Ads bring enquiries while you pay; SEO takes months but keeps working. If you need calls this month, start with ads and build your Google profile and pages alongside.'],
           ['How long will it take to rank on Google Maps in Ghaziabad?', 'Profile improvements can show movement within weeks; competitive categories like clinics and coaching take longer and depend on reviews and distance from the searcher.'],
           ['Can I rank in Indirapuram if my clinic is in Vaishali?', 'Map results favour businesses close to the searcher, so ranking far away is hard. Website pages and Google Ads can help you reach nearby areas.'],
           ['Do you do SEO for B2B companies in Ghaziabad?', 'Yes. For manufacturers and traders we focus on product-level pages and searches from buyers across NCR and India.'],

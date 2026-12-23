@@ -22,7 +22,7 @@ const servicePages = {
       {
         type: 'cards',
         tag: 'What we build',
-        h2: 'Types of websites we develop',
+        h2: 'Website design and development: what we build',
         items: [
           { title: 'Business & service websites', desc: 'Multi-page sites for clinics, consultants, showrooms, coaching centres and service companies — with a page for every service you want to rank for.' },
           { title: 'Landing pages for ads', desc: 'Single-offer pages built for Google Ads and Meta campaigns, with one clear action and fast load times so your ad budget is not wasted.' },
@@ -77,18 +77,18 @@ const servicePages = {
         type: 'prose',
         tag: 'Typical prices',
         h2: 'How much does a website cost in India?',
-        paras: ['These are typical prices from small agencies and freelancers in India in 2026, before GST, so you know what to expect:'],
+        paras: ['These are published market estimates for India in 2026, so you know what to expect:'],
         table: {
-          caption: 'Typical website prices in India (2026, small agencies & freelancers)',
-          head: ['Type of website', 'Typical price', 'Good for'],
+          caption: 'Website prices in India (2026, published estimates)',
+          head: ['Type of website', 'Published range', 'Good for'],
           rows: [
-            ['Small business website (5–10 pages)', '₹10,000 – ₹30,000', 'Local services, consultants, shops'],
-            ['Custom business website with SEO content', '₹30,000 – ₹80,000', 'Businesses that want to rank and get enquiries'],
-            ['Clinic / doctor website', '₹8,000 – ₹80,000', 'Doctor profiles, treatments, booking — see [clinic websites](/services/clinic-website-development)'],
-            ['Online store', '₹25,000 – ₹1,50,000+', 'Shopify, WooCommerce or custom stores'],
-            ['Custom web app or portal', '₹80,000+', 'Bookings, dashboards, logins, workflows'],
+            ['Small business website (5–15 pages)', '₹10,000 – ₹80,000', 'Local services, consultants, shops'],
+            ['Professional custom website (10–20 pages)', '₹80,000 – ₹1,50,000', 'Businesses that want to rank and get enquiries'],
+            ['Clinic / doctor website', '₹15,000 – ₹1,50,000', 'Doctor profiles, treatments, booking — see [clinic websites](/services/clinic-website-development)'],
+            ['Agency-built online store', '₹1,50,000 – ₹4,00,000+', 'Shopify, WooCommerce or custom stores'],
+            ['Custom web app or portal', '₹2,50,000 – ₹10,00,000+', 'Bookings, dashboards, logins, workflows'],
           ],
-          note: 'Typical small-agency prices in India in 2026, before GST — not Orizova Digital’s price list. We give a fixed, itemised quote after a short call.',
+          note: 'Sources: [Hostinger’s website cost guide for India](https://www.hostinger.com/in/tutorials/website-cost) and, for clinics, [Codingclave](https://codingclave.com/guides/homeopathy-doctor-website-cost-india-2026). Not Orizova Digital’s price list. We give a fixed, itemised quote after a short call.',
         },
         after: ['Read [website development cost in India](/blog/website-development-cost-india) for the full breakdown, or [what a website costs in Delhi NCR](/blog/website-cost-in-delhi-ncr).'],
       },
@@ -140,7 +140,7 @@ const servicePages = {
           ['Do you write the content?', 'We can. Many clients give us the basics and we write clear, search-friendly page content, which you approve before it goes live.'],
           ['Who owns the website and domain?', 'You do. The domain, hosting account and website files are registered in your name or handed over to you.'],
           ['Do you offer maintenance after launch?', 'Yes — updates, backups, security checks and small content changes can be covered under a monthly support plan.'],
-          ['How much does a website cost in India?', 'Typical prices in 2026: a small business website ₹10,000–₹30,000, a custom business site with SEO content ₹30,000–₹80,000, and an online store ₹25,000 upwards. Orizova Digital gives a fixed, itemised quote after a short call.'],
+          ['How much does a website cost in India?', '[Hostinger’s 2026 guide](https://www.hostinger.com/in/tutorials/website-cost) puts a small business website at about ₹10,000–₹80,000, a professional custom site at ₹80,000–₹1.5 lakh and an agency-built online store at ₹1.5 lakh upwards. Orizova Digital gives a fixed, itemised quote after a short call.'],
           ['Do you make websites for doctors and clinics?', 'Yes — doctor profiles, treatment pages, appointment booking, WhatsApp and Google Maps, within medical advertising rules. See [clinic & doctor websites](/services/clinic-website-development).'],
         ],
       },
@@ -303,7 +303,7 @@ const servicePages = {
       {
         type: 'cards',
         tag: 'Channels',
-        h2: 'Our digital marketing services',
+        h2: 'What our digital marketing company handles for you',
         items: [
           { title: 'Meta Ads (Facebook & Instagram)', desc: 'Lead forms, WhatsApp ads and retargeting.', to: '/services/meta-ads' },
           { title: 'Google Ads', desc: 'Search, Maps, Performance Max and YouTube.', to: '/services/google-ads' },
@@ -337,6 +337,15 @@ const servicePages = {
       },
       {
         type: 'prose',
+        tag: 'Real result',
+        h2: 'What this looks like in practice',
+        paras: [
+          '**39 WhatsApp enquiries in 6 days for a villa-plot project in Hyderabad.** We ran click-to-WhatsApp ads on Facebook and Instagram from 18 to 23 November 2026, with the price and location in the creative so unsuitable buyers scrolled past. The Ads Manager screenshot and the cost per enquiry are on our [case studies page](/case-studies).',
+          'One campaign is not a promise. Property, clinics and retail behave differently, and so do cities. It does show the method: one clear offer, one easy way to reply, and results counted as enquiries rather than likes.',
+        ],
+      },
+      {
+        type: 'prose',
         tag: 'Pricing',
         h2: 'What affects the cost of digital marketing?',
         paras: ['There are two parts: your ad budget (paid directly to Meta or Google) and our management fee. What changes our fee:'],
@@ -354,7 +363,7 @@ const servicePages = {
           ['How soon will I see results?', 'Paid ads can bring enquiries within days of launch, but the first few weeks are a learning period. SEO builds over months. We set expectations for each channel in the plan.'],
           ['Do you guarantee leads or rankings?', 'No honest agency can guarantee rankings or a fixed number of leads, because platforms and competitors change. We commit to transparent work, clear tracking and steady optimisation.'],
           ['Who owns the ad accounts and pages?', 'You do. We work inside your Meta Business account and Google Ads account with partner access.'],
-          ['Can you work with my in-house team?', 'Yes. We can handle ads and strategy while your team creates content, or the other way round.'],
+          ['Can you work with my in-house team?', 'Yes. We can handle ads and strategy while your team creates content, or the other way round. If you are an agency yourself, see our [white-label partnership](/white-label-agency-partner).'],
         ],
       },
     ],
@@ -677,7 +686,7 @@ const servicePages = {
       {
         type: 'cards',
         tag: 'What is included',
-        h2: 'Our SEO services',
+        h2: 'What our SEO agency does for you',
         items: [
           { title: 'Technical SEO', desc: 'Crawlability, speed, mobile usability, indexing, sitemaps, redirects and structured data.' },
           { title: 'On-page SEO', desc: 'Titles, descriptions, headings, internal links and content improvements page by page.' },
@@ -704,6 +713,15 @@ const servicePages = {
           { title: 'Create', desc: 'New service, location and blog content on a monthly schedule.' },
           { title: 'Build authority', desc: 'Listings, PR mentions and links that make sense for your business.' },
           { title: 'Measure', desc: 'Search Console, rankings and enquiries — reviewed every month.' },
+        ],
+      },
+      {
+        type: 'prose',
+        tag: 'Our own proof',
+        h2: 'What our SEO did for our own website',
+        paras: [
+          '**Our own site went from almost no Google visibility in September 2026 to more than 200 impressions a day by mid-November.** Over those three months Search Console recorded 4,030 impressions and 90 clicks, at an average position of 30.5. The screenshot is on our [case studies page](/case-studies).',
+          'Those are early-stage numbers, and we show them as they are. Impressions come first, then better positions, then clicks. The work behind them was the same as we do for clients: fast pre-rendered pages, one clear topic per page, structured data and guides that answer real questions.',
         ],
       },
       {
@@ -736,6 +754,8 @@ const servicePages = {
           { to: '/locations/noida/seo', label: 'SEO company in Noida' },
           { to: '/locations/delhi/seo', label: 'SEO company in Delhi' },
           { to: '/locations/chandigarh/seo', label: 'SEO company in Chandigarh' },
+          { to: '/locations/lucknow/seo', label: 'SEO company in Lucknow' },
+          { to: '/locations/hyderabad/seo', label: 'SEO company in Hyderabad' },
         ],
       },
       {
@@ -763,7 +783,7 @@ const servicePages = {
   'ai-search-optimization': {
     banner: 'More people now ask Google’s AI Overviews, ChatGPT and Gemini “which clinic / agency / builder should I choose?”. We make sure your business is one the answer can find, trust and name.',
     intro: {
-      h2: 'Be the business AI answers recommend',
+      h2: 'Be a business AI answers can find and trust',
       paras: [
         'Search is changing. Instead of ten blue links, many people now read an AI-written answer first — in Google’s AI Overviews and AI Mode, in ChatGPT search, in Gemini or in Perplexity. Those answers name a few businesses and link to a few pages. If your website is unclear, your details are inconsistent or nobody else on the web mentions you, you are simply left out.',
         'AI search optimization — also called AEO (answer engine optimization) or GEO (generative engine optimization) — is the work of making your business easy for these tools to understand, trust and cite. At Orizova Digital we treat it as an extension of good [SEO](/services/seo) and [local SEO](/services/local-seo), not a replacement: the same strong, crawlable, genuinely useful pages are what AI systems read.',

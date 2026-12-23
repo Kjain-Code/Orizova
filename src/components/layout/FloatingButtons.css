@@ -72,9 +72,9 @@
 .float-greet-text { margin: 0 0 12px; font-size: 13.5px; line-height: 1.55; color: var(--text-light, #6B6478); padding-right: 18px; }
 .float-greet-btn {
   display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px;
-  background: #25D366; color: #fff; font-weight: 700; font-size: 14px;
+  background: #15803D; color: #fff; font-weight: 700; font-size: 14px;
 }
-.float-greet-btn:hover { background: #1EBE5A; }
+.float-greet-btn:hover { background: #126B34; }
 .float-greet-close {
   position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; border-radius: 50%;
   display: grid; place-items: center; border: 0; background: transparent; color: #8E86A0; cursor: pointer; font-size: 16px;

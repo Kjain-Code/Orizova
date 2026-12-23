@@ -34,16 +34,17 @@ const NOT_FOUND = {
 
 const businessSchema = {
   '@context': 'https://schema.org',
-  '@type': 'ProfessionalService',
+  // Organization, not ProfessionalService/LocalBusiness: Google requires a street
+  // address for LocalBusiness types and the business does not publish one.
+  '@type': 'Organization',
   '@id': `${SITE_URL}/#organization`,
   name: SITE_NAME,
-  alternateName: ['Orizova', 'Orizova Digital'],
+  alternateName: ['Orizova'],
   url: SITE_URL,
   logo: LOGO,
   image: LOGO,
   email: CONTACT.email,
   telephone: CONTACT.phoneTel,
-  priceRange: '₹₹',
   description:
     'Orizova Digital is a website development, digital marketing and AI video agency based in Noida, India, serving businesses across India and clients worldwide.',
   areaServed: [
@@ -75,7 +76,6 @@ const businessSchema = {
     })),
   },
   sameAs: CONTACT.sameAs,
-  // {{TODO: add "address" (PostalAddress) + "geo" only if you have a real public office, and "openingHoursSpecification" once hours are confirmed}}
 };
 
 const websiteSchema = {

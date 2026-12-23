@@ -13,26 +13,26 @@ const postsH = [
     chips: ['Websites', '9 min read', 'Clinics', 'Cost'],
     excerpt: 'What a website for a doctor, clinic, dental practice, diagnostic lab or small hospital costs in India in 2026 — typical price ranges, what pushes the price up, yearly costs and how to compare quotes.',
     intro: [
-      'Ask five agencies what a clinic website costs and you can get five answers between ₹5,000 and ₹2 lakh. Both ends can be honest: one is quoting a template with your name on it, the other a multi-doctor site with online booking, treatment pages and SEO.',
+      'Ask five agencies what a clinic website costs and you can get five very different answers. Both the lowest and the highest can be honest: one is quoting a template with your name on it, the other a multi-doctor site with online booking, treatment pages and SEO.',
       'This guide gives the typical price ranges for doctor and clinic websites in India in 2026, explains what decides where your site falls, and lists the yearly costs and questions that stop you from overpaying — or paying for a site that never brings a patient.',
     ],
     sections: [
       {
         h2: 'Quick answer: typical clinic website prices in India',
         table: {
-          caption: 'Doctor & clinic website cost in India (2026, typical small-agency prices, before GST)',
-          head: ['Type of practice', 'Typical range', 'What you usually get'],
+          caption: 'Doctor & clinic website cost in India (2026, published estimates)',
+          head: ['Type of practice', 'Published range', 'What you usually get'],
           rows: [
-            ['Single doctor, basic website', '₹8,000 – ₹20,000', '5–8 pages: doctor profile, services, timings, map, WhatsApp and enquiry form'],
-            ['Clinic with treatment pages', '₹20,000 – ₹45,000', 'Custom design, 10–25 pages, a page per treatment, content writing, SEO setup and call tracking'],
-            ['Multi-doctor clinic with online booking', '₹40,000 – ₹80,000', 'Doctor-wise profiles and slots, booking or clinic-software integration, reminders'],
-            ['Diagnostic lab / pathology', '₹30,000 – ₹80,000', 'Tests and packages, home sample booking, branches, report download'],
-            ['Multi-branch clinic or small hospital', '₹80,000 – ₹2,00,000+', 'Departments, branch pages, doctor directory, patient portal'],
+            ['Solo doctor, new practice', '₹15,000 – ₹35,000', '5–7 pages: doctor profile, services, timings, map, WhatsApp and enquiry form'],
+            ['Established practice with booking', '₹40,000 – ₹85,000', 'Treatment pages, appointment booking, WhatsApp and reviews'],
+            ['Multi-doctor clinic', '₹85,000 – ₹1,50,000', 'Doctor-wise profiles and a patient portal'],
+            ['Custom clinic website from a larger agency', '₹90,000 – ₹2,50,000', 'Custom design, booking features and integrations'],
+            ['Diagnostic lab, multi-branch clinic or hospital', 'Quoted per project', 'Tests or departments, branches, report download, doctor directory'],
           ],
-          note: 'Typical prices from small agencies and freelancers in India in 2026. Large agencies often charge more.',
+          note: 'Sources: [Codingclave’s doctor website guide](https://codingclave.com/guides/homeopathy-doctor-website-cost-india-2026) (written for homeopathy doctors, May 2026) and [ColorWhistle’s clinic website estimate](https://colorwhistle.com/website-cost-features/clinic-website-cost-india/). Both build websites, so treat the figures as indicative. They are not Orizova’s prices.',
         },
         after: [
-          'Below about ₹5,000 you are usually buying a website-builder template or a page on a directory. That can be fine to start, but it rarely ranks for treatment searches or brings steady appointments.',
+          'We did not find a reliable published range for labs and hospitals, so ask for an itemised quote. Very cheap offers are usually a website-builder template or a page on a directory. That can be fine to start, but it rarely ranks for treatment searches or brings steady appointments.',
         ],
       },
       {
@@ -50,9 +50,9 @@ const postsH = [
       {
         h2: 'Yearly costs after the website is built',
         bullets: [
-          '**Domain renewal** — a .in or .com domain is usually ₹600–₹1,500 a year. Keep it in the doctor’s or clinic’s name.',
-          '**Hosting** — roughly ₹2,000–₹8,000 a year for most clinic sites, more for booking systems and portals.',
-          '**Maintenance** — updates, backups, security and small changes such as new timings or a new doctor; often ₹5,000–₹20,000 a year if you take a plan.',
+          '**Domain renewal** — a .in or .com domain is about ₹500–₹1,500 a year, according to [Hostinger’s 2026 guide](https://www.hostinger.com/in/tutorials/website-cost). Keep it in the doctor’s or clinic’s name.',
+          '**Hosting** — about ₹2,000–₹8,000 a year in the same guide, more for booking systems and portals.',
+          '**Maintenance** — updates, backups, security and small changes such as new timings or a new doctor; about ₹1,500–₹10,000 a year if outsourced, in the same guide.',
           '**Booking software or plugins** — some charge a monthly fee.',
           '**Marketing** — local SEO, Google Ads or Meta ads are separate from the website.',
         ],
@@ -98,9 +98,9 @@ const postsH = [
       },
     ],
     faqs: [
-      ['How much does a doctor’s website cost in India?', 'A basic single-doctor website usually costs ₹8,000–₹20,000, a clinic website with treatment pages ₹20,000–₹45,000, and a multi-doctor site with online booking ₹40,000–₹80,000 (typical small-agency prices in 2026, before GST).'],
-      ['What is the yearly cost of a clinic website?', 'Domain renewal (usually under ₹1,500), hosting (roughly ₹2,000–₹8,000) and optional maintenance. Booking software and marketing are extra.'],
-      ['Is a free or ₹3,000 website enough for a clinic?', 'It can work as a basic online presence, but it rarely has treatment pages, fast loading or tracking, so it seldom brings steady appointments from Google.'],
+      ['How much does a doctor’s website cost in India?', 'Published 2026 estimates are about ₹15,000–₹35,000 for a solo doctor, ₹40,000–₹85,000 for a clinic site with booking and ₹85,000–₹1.5 lakh for a multi-doctor clinic. See the sources under the price table.'],
+      ['What is the yearly cost of a clinic website?', 'Domain renewal (about ₹500–₹1,500), hosting (about ₹2,000–₹8,000) and optional maintenance. Booking software and marketing are extra.'],
+      ['Is a free or very cheap website enough for a clinic?', 'It can work as a basic online presence, but it rarely has treatment pages, fast loading or tracking, so it seldom brings steady appointments from Google.'],
       ['How long does it take to make a clinic website?', 'Two to three weeks for a single-doctor site once details and photos are ready; four to six weeks for a clinic with many treatment pages or online booking.'],
       ['Can a clinic website have online appointment booking?', 'Yes — a request form that reaches the front desk on WhatsApp, slot-based booking per doctor, or a link to your existing clinic software.'],
       ['Do I need a website if I have a Google Business Profile?', 'The profile gets you on the map; the website convinces patients to choose you and lets each treatment rank in search. They work best together.'],

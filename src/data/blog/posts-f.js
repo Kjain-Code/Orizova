@@ -3,7 +3,7 @@
 // Original writing — no invented statistics, clients, results or prices.
 // Example numbers are labelled as examples.
 
-import socialPlans, { formatINR } from '../services/socialPricing';
+import socialPlans from '../services/socialPricing';
 
 const postsF = [
   /* ------------------------------------------------------------------ */
@@ -68,7 +68,7 @@ const postsF = [
         h2: 'How much does a social media manager cost?',
         paras: [
           'Prices depend mostly on how many **reels** you need (they take far more work than posts), whether replies to comments and DMs are included, and how many platforms are covered. The management fee is separate from any ad budget. For a detailed breakdown see [social media management cost in India](/blog/social-media-marketing-cost-india).',
-          `As a reference, our own plans for Instagram and Facebook are ${socialPlans.map((p) => `${formatINR(p.price)}/month (${p.name})`).join(', ')} — see [what each plan includes](/services/social-media-marketing#pricing).`,
+          `For a sense of scope, our own Instagram and Facebook plans run from ${socialPlans[0].items.slice(0, 3).join(', ').toLowerCase()} a month (${socialPlans[0].name}) to ${socialPlans[2].items.slice(0, 3).join(', ').toLowerCase()} (${socialPlans[2].name}) — see [what each plan includes](/services/social-media-marketing#pricing).`,
         ],
       },
       {
@@ -113,17 +113,20 @@ const postsF = [
       {
         h2: 'Quick answer: what Meta ads cost in India (2026)',
         table: {
-          caption: 'Meta (Facebook & Instagram) ads costs in India — typical 2026 ranges',
-          head: ['Cost', 'Typical range', 'Notes'],
+          caption: 'Meta (Facebook & Instagram) ads costs in India — published 2026 estimates',
+          head: ['Cost', 'Published range', 'Notes'],
           rows: [
-            ['Ad budget (paid to Meta)', 'You choose — many local businesses test with ₹5,000–₹20,000 a month', '18% GST is added by Meta on Indian accounts'],
-            ['Cost per lead', 'About ₹60 – ₹500 for most local businesses', 'Can cross ₹1,000 in competitive categories such as real estate and finance'],
-            ['Agency management fee', '₹8,000 – ₹25,000 a month for small businesses', 'Separate from the ad budget; larger accounts pay more or a % of spend'],
-            ['Ad creatives (videos, images)', 'Included in some plans, charged extra in others', 'Fresh creatives every few weeks keep costs down'],
+            ['1,000 impressions (CPM)', '₹60 – ₹250', 'Narrow audiences and festive weeks cost more'],
+            ['Link click (CPC)', '₹4 – ₹50', 'Finance and real estate are at the higher end'],
+            ['WhatsApp or Messenger conversation', '₹30 – ₹200', 'Depends on how complex the product is'],
+            ['Lead (CPL)', '₹150 – ₹2,000', 'Education about ₹150–₹600, health ₹150–₹800, real estate ₹300–₹1,500'],
+            ['Agency management fee', '₹10,000 – ₹50,000 a month, or 10–20% of spend', 'Separate from the ad budget; ask whether creatives are included'],
+            ['GST', '18% on ad spend', 'Added on Meta’s invoices for Indian accounts'],
           ],
-          note: 'Ranges compiled from published Indian Meta ads benchmarks and agency pricing pages in 2026. Your city, offer, audience and creatives decide your real numbers.',
+          note: 'Sources: [upGrowth’s Facebook ads cost guide](https://upgrowth.in/facebook-advertising-pricing/) (estimates reviewed November 2026) for ad costs and [WeBuildReach’s guide](https://webuildreach.com/meta-facebook-ads-cost-india) for agency fees. Both are agencies, so treat the figures as indicative. They are not Orizova’s prices.',
         },
         after: [
+          '**A real example:** our click-to-WhatsApp campaign for a Hyderabad villa-plot project brought 39 enquiries in 6 days on ₹2,626.75 of ad spend — about ₹67 each. That is one campaign, not a promise; the Ads Manager report is on our [case studies page](/case-studies).',
           'Always separate the **agency fee** from the **ad budget** when comparing quotes — a low fee with a tiny budget rarely produces results. The sections below show how to work out a budget from the number of leads you need.',
         ],
       },
@@ -208,15 +211,16 @@ const postsF = [
       {
         h2: 'Want Meta ads that bring real customers?',
         paras: [
-          'Orizova Digital runs [Meta Ads](/services/meta-ads) for real estate, education, local services and brands across India — with lead-quality filters, tracking, creatives (including [AI video ads](/services/ai-ugc-ads)) and plain monthly reports. The ad account stays in your name. [Talk to us](/contact) for a free review of your current ads or a launch plan.',
+          'Orizova Digital runs [Meta Ads](/services/meta-ads) for real estate, education, local services and brands across India — with lead-quality filters, tracking, creatives (including [AI video ads](/services/ai-ugc-ads)) and plain monthly reports. The ad account stays in your name. See how we plan campaigns in [Chandigarh](/locations/chandigarh/meta-ads), [Hyderabad](/locations/hyderabad/meta-ads) and [Pune](/locations/pune/meta-ads), then [ask for a free review of your current ads](/contact).',
         ],
       },
     ],
     faqs: [
-      ['What is the minimum budget for Facebook ads in India?', 'Meta has very low technical minimums, but a budget that is too small gets too few results to learn from. Work out a budget from the number of leads you want and test for one to two weeks before scaling.'],
+      ['What is the minimum budget for Facebook ads in India?', 'Meta does not publish one fixed rupee minimum; Ads Manager warns you if your budget is too low for the campaign. [upGrowth’s guide](https://upgrowth.in/facebook-advertising-pricing/) suggests about ₹10,000 a month (₹333 a day) as a practical starting point and treats anything lower as a test.'],
+      ['How much do Instagram ads cost per month in India?', 'As much as you decide to spend. Instagram and Facebook ads are bought from the same Ads Manager and budget. Multiply the leads you need by your cost per lead, add 18% GST, and keep agency fees and creatives as separate lines.'],
       ['Is GST charged on Facebook and Instagram ads?', 'Yes. For businesses billed in India, GST is added to ad spend on Meta invoices. GST-registered businesses should add their GSTIN in billing settings.'],
-      ['What is a good cost per lead on Meta?', 'For most local businesses in India it falls roughly between ₹60 and ₹500, and can cross ₹1,000 in competitive categories like real estate and finance. A better test is cost per qualified lead or cost per customer — compare those, not just the cheapest lead.'],
-      ['How much do agencies charge to manage Meta ads in India?', 'Small businesses typically pay about ₹8,000–₹25,000 a month as a management fee, separate from the ad budget paid to Meta. Check whether ad creatives and reporting are included.'],
+      ['What is a good cost per lead on Meta?', 'It depends on your industry. Published 2026 estimates are about ₹150–₹600 for education, ₹150–₹800 for health and ₹300–₹1,500 for real estate. A better test is cost per qualified lead or cost per customer — compare those, not just the cheapest lead.'],
+      ['How much do agencies charge to manage Meta ads in India?', '[One 2026 guide](https://webuildreach.com/meta-facebook-ads-cost-india) puts it at about ₹10,000–₹50,000 a month, or 10–20% of ad spend for larger budgets, separate from what you pay Meta. This is a market estimate, not our price. Check whether ad creatives and reporting are included.'],
       ['Should I boost posts or run ads from Ads Manager?', 'Ads Manager. It gives you proper goals, targeting, placements, testing and tracking. Boosting is fine for a quick visibility push, not for lead generation.'],
       ['How soon do Meta ads bring leads?', 'Often within the first few days. Expect one to three weeks before costs settle and you can judge the campaign fairly.'],
     ],
@@ -330,7 +334,7 @@ const postsF = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'whatsapp-marketing-for-business-india',
-    title: 'WhatsApp Marketing for Business in India: App vs API, Costs and Rules (2026)',
+    title: 'WhatsApp Marketing and Advertising in India: Costs, App vs API and Rules (2026)',
     category: 'Marketing',
     date: '2026-11-13',
     readMins: 9,
@@ -362,19 +366,19 @@ const postsF = [
       {
         h2: 'How WhatsApp API pricing works',
         paras: [
-          'Since July 2025, Meta charges the WhatsApp Business Platform **per message delivered** for template messages, at rates that depend on the message category and the customer’s country. You pay Meta’s charges and, separately, your provider’s subscription.',
+          'Meta charges the WhatsApp Business Platform **per message delivered**, at rates that depend on the message category and the customer’s country. You pay Meta’s charges and, separately, your provider’s subscription. The rules changed on 1 October 2026: some replies that used to be free are now charged.',
         ],
         bullets: [
-          '**Marketing messages** — offers, launches, reminders to come back — are always charged.',
-          '**Utility messages** — order updates, appointment confirmations — are charged at a lower rate.',
-          '**Authentication messages** — one-time passwords — have their own rate.',
-          '**Replies to customers** inside the 24-hour window after they message you are mostly free, within limits Meta has set during 2026.',
-          '**Click-to-WhatsApp ads** open a free messaging window: when someone messages you from a Facebook or Instagram ad and you reply within 24 hours, messages in the next 72 hours are free.',
+          '**Marketing messages** — offers, launches, reminders to come back — about ₹0.86 each to Indian numbers.',
+          '**Utility messages** — order updates, appointment confirmations — about ₹0.115 each, now also when sent inside the 24-hour customer window.',
+          '**Authentication messages** — one-time passwords — about ₹0.115 each.',
+          '**Replies to customers** (service messages) — the first 1,000 a month are free for each business number, then charged per message.',
+          '**Click-to-WhatsApp ads** open a free window: if someone messages you from the ad on their phone and you reply in time, your messages to them are not charged while the window stays open, which can be up to 7 days. Messages sent by Meta’s own AI agent are still charged.',
         ],
         tip: {
           tone: 'tip',
           title: 'Check the current rate card',
-          text: 'Meta updates WhatsApp rates at the start of a quarter, and India billing moved to rupees in 2026. Check [Meta’s official WhatsApp pricing page](https://developers.facebook.com/docs/whatsapp/pricing) or your provider for today’s rates, and whether their quotes include GST.',
+          text: 'Rules are from [Meta’s official WhatsApp pricing page](https://developers.facebook.com/docs/whatsapp/pricing); the India rupee rates are as listed by [Interakt](https://www.interakt.shop/whatsapp-business-api/whatsapp-business-api-pricing/) in December 2026, before 18% GST. Providers may add their own margin. Meta can change rates each quarter, so check both before you budget.',
         },
       },
       {
@@ -403,6 +407,16 @@ const postsF = [
         ],
       },
       {
+        h2: 'WhatsApp advertising in India: three different things',
+        paras: ['People use “WhatsApp advertising” for three separate options. They are bought and billed in different ways:'],
+        bullets: [
+          '**Click-to-WhatsApp ads** — Facebook and Instagram ads that open a chat with you. You pay for them like any other Meta ad. See our [click-to-WhatsApp ads guide](/blog/click-to-whatsapp-ads-india).',
+          '**Marketing messages** — approved templates sent through the WhatsApp Business Platform to people who opted in. Meta charges per delivered message.',
+          '**Broadcast lists and Status** — free in the WhatsApp Business app, but broadcasts only reach people who have saved your number.',
+        ],
+        after: ['For new customers, start with click-to-WhatsApp ads. For people who already know you, use messages and broadcasts.'],
+      },
+      {
         h2: 'Connect WhatsApp to your ads and website',
         paras: [
           'WhatsApp works best as the end of a journey, not on its own. A Meta ad with a “Send message” button opens a chat directly, often with more interested people than an instant form. A website with a WhatsApp button and a pre-filled message (“Hi, I want the price for…”) turns visitors into conversations. And a CRM or shared inbox makes sure no chat is missed.',
@@ -412,12 +426,13 @@ const postsF = [
       {
         h2: 'Need help setting up WhatsApp marketing?',
         paras: [
-          'Orizova Digital connects WhatsApp to your [website](/services/website-development), [Meta Ads](/services/meta-ads) and lead process — click-to-WhatsApp campaigns, pre-filled chat buttons, templates that get approved and follow-up messages that bring customers back. [Talk to us on WhatsApp](/contact).',
+          'Orizova Digital connects WhatsApp to your [website](/services/website-development), [Meta Ads](/services/meta-ads) and lead process — click-to-WhatsApp campaigns, pre-filled chat buttons, message templates written to Meta’s rules and follow-up messages. We run click-to-WhatsApp ads for businesses across India, for example in [Hyderabad](/locations/hyderabad/meta-ads) and [Delhi](/locations/delhi/meta-ads). [Tell us how you handle enquiries today](/contact) and we will suggest a setup.',
         ],
       },
     ],
     faqs: [
-      ['Is WhatsApp Business API free?', 'No. The free option is the WhatsApp Business app. The API (Business Platform) charges per template message delivered, plus your provider’s plan. Replies inside the 24-hour customer window are mostly free.'],
+      ['Is WhatsApp Business API free?', 'No. The free option is the WhatsApp Business app. The API (Business Platform) charges per message delivered, plus your provider’s plan. Since October 2026 each business number gets 1,000 free service replies a month; after that replies are charged too.'],
+      ['How much does WhatsApp advertising cost in India?', 'It depends which kind you mean. Click-to-WhatsApp ads use your normal Meta ad budget; published estimates are about ₹30–₹200 per conversation (see our [Meta ads cost guide](/blog/meta-ads-cost-india)). Marketing messages to opted-in customers cost about ₹0.86 each before GST and provider charges.'],
       ['Can I send bulk WhatsApp messages in India?', 'Yes, through the WhatsApp Business API using approved templates — and only to people who have agreed to receive your messages.'],
       ['Why was my WhatsApp number banned?', 'Usually because of messaging people who did not opt in, many blocks or reports, or using unofficial bulk-sending tools.'],
       ['How do I get the green tick on WhatsApp?', 'Through the official verification process on the WhatsApp Business Platform. It depends on your brand’s public presence and is not guaranteed.'],
@@ -428,7 +443,7 @@ const postsF = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'social-media-marketing-cost-india',
-    title: 'Social Media Management Cost in India: Packages, Prices and What They Include (2026)',
+    title: 'Social Media Management Cost in India: Packages and What They Include (2026)',
     category: 'Marketing',
     date: '2026-11-13',
     readMins: 8,
@@ -439,6 +454,21 @@ const postsF = [
       'This guide explains what you are paying for when you hire someone to manage Instagram, Facebook and LinkedIn, how to compare packages, and how to tell whether it is working.',
     ],
     sections: [
+      {
+        h2: 'Quick answer: social media management charges in India (2026)',
+        table: {
+          caption: 'Published market estimates per month — not Orizova’s prices',
+          head: ['Who does the work', 'Published range a month', 'Usually suits'],
+          rows: [
+            ['Freelancer', '₹15,000 – ₹50,000', 'One or two platforms'],
+            ['Small (boutique) agency', '₹30,000 – ₹1,50,000', 'Two to four platforms with regular content'],
+            ['Full-service agency', '₹1,00,000 – ₹5,00,000+', 'Larger brands on several platforms'],
+            ['In-house manager', '₹33,000 – ₹1,00,000 salary', 'Brands that need daily, high-volume work'],
+          ],
+          note: 'Source: [upGrowth’s social media management pricing guide](https://upgrowth.in/social-media-management-pricing/), estimates for September 2026. upGrowth is an agency, so treat the figures as indicative. Ad spend is extra.',
+        },
+        after: ['Smaller, basic packages exist too: the same company’s [packages guide](https://upgrowth.in/social-media-packages-india/) lists them at about ₹5,000–₹15,000 a month for 8–12 template-based posts. Compare what is included, not only the fee.'],
+      },
       {
         h2: 'What decides the cost of social media management',
         bullets: [
@@ -501,16 +531,15 @@ const postsF = [
         ],
       },
       {
-        h2: 'Our social media management prices',
+        h2: 'What our social media management plans include',
         paras: [
-          'To make this concrete, here are Orizova Digital’s own monthly plans for Instagram and Facebook management. The management fee does not include ad budget.',
+          'To make this concrete, here is what Orizova Digital’s own monthly plans for Instagram and Facebook include. Ask us for a fixed quote; ad budget is always separate.',
         ],
         table: {
           caption: 'Orizova Digital social media management plans (per month)',
-          head: ['Plan', 'Price', 'Reels', 'Posts', 'Stories', 'Also included'],
+          head: ['Plan', 'Reels', 'Posts', 'Stories', 'Also included'],
           rows: socialPlans.map((p) => [
             p.name,
-            formatINR(p.price),
             p.items[0].replace(/ Reels?$/, ''),
             p.items[1].replace(/ (Static \/ Carousel |Static )Posts$/, ''),
             p.items[2].replace(/ Stories$/, ''),
@@ -522,12 +551,12 @@ const postsF = [
       {
         h2: 'Social media that brings enquiries',
         paras: [
-          'Orizova Digital manages [social media marketing](/services/social-media-marketing) for businesses across India — content plans, reels from our [video editing](/services/video-editing) team, community management and [Meta Ads](/services/meta-ads) when you want faster growth. Your accounts stay in your name. [Talk to us](/contact) for a free review of your Instagram profile.',
+          'Orizova Digital manages [social media marketing](/services/social-media-marketing) for businesses across India — content plans, reels from our [video editing](/services/video-editing) team, community management and [Meta Ads](/services/meta-ads) when you want faster growth. If Instagram matters most, see [Instagram management](/services/instagram-management). Your accounts stay in your name. [Ask for a free review of your Instagram profile](/contact).',
         ],
       },
     ],
     faqs: [
-      ['How much does social media management cost in India?', 'It depends on how many reels and posts you need, who shoots the video, how many platforms are covered and whether replies and ads are included. Orizova Digital’s plans are ₹6,000, ₹10,000 and ₹14,000 per month for Instagram and Facebook. Compare packages by what is included, not only the number of posts.'],
+      ['How much does social media management cost in India?', 'Published 2026 estimates are about ₹15,000–₹50,000 a month for a freelancer and ₹30,000–₹1.5 lakh for a small agency. The number of reels, who shoots, how many platforms are covered and whether replies are included decide where a quote falls.'],
       ['Is the ad budget included in the social media package?', 'Usually not. The management fee covers content and posting; ad spend goes to Meta separately, plus GST. Check every quote for this.'],
       ['How many posts per month does a business need?', 'Consistency matters more than volume. A few strong reels and useful posts every week beat daily low-effort posts.'],
       ['Can social media bring customers without ads?', 'Yes, especially for local businesses with good reels and quick replies — but growth is slower. Ads speed up reach to new people.'],

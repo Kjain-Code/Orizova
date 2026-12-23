@@ -178,10 +178,10 @@ const Showreel = () => {
         </div>
       )}
 
-      <div className="hm-tabs" role="tablist" aria-label="Websites we built">
+      <div className="hm-tabs" role="group" aria-label="Websites we built">
         {SHOWREEL.map((s, k) => (
           <button
-            key={s.slug} type="button" role="tab" aria-selected={k === i}
+            key={s.slug} type="button" aria-pressed={k === i}
             className={`hm-tab${k === i ? ' is-on' : ''}`} onClick={() => setI(k)}
           >
             <span className="hm-tab-name">{s.project.title}</span>

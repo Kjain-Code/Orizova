@@ -82,15 +82,13 @@ const allServices = [
     group: "Grow",
     icon: "FiTrendingUp",
     title: "Digital Marketing",
-    shortDesc: "Social media, performance ads & influencer campaigns that convert.",
+    shortDesc: "Social media, performance ads & content that bring enquiries.",
     fullDesc: "We craft strategies that build your brand voice, engage your audience, and turn followers into loyal customers.",
     color: "#C2650C",
     subServices: [
       "Social Media Marketing",
       "Performance Marketing & PPC Ads",
-      "Influencer Marketing",
       "Content Marketing",
-      "Email Marketing",
     ],
   },
   {
@@ -100,7 +98,7 @@ const allServices = [
     icon: "FiInstagram",
     title: "Social Media Management",
     shortDesc: "We post reels, posts & stories on your Instagram, Facebook & LinkedIn — every week.",
-    fullDesc: "Done-for-you social media management: we plan, create and post reels, posts and stories on your Instagram, Facebook and LinkedIn, reply to comments and DMs, and report every month — plans from ₹6,000/month.",
+    fullDesc: "Done-for-you social media management: we plan, create and post reels, posts and stories on your Instagram, Facebook and LinkedIn, reply to comments and DMs, and report every month.",
     color: "#FF6B4A",
     subServices: [
       "Instagram & Facebook Management",
@@ -255,7 +253,7 @@ const allServices = [
     group: "Create",
     icon: "FiUsers",
     title: "AI UGC Ads",
-    shortDesc: "Creator-style AI video ads in Hindi & English — from ₹1,299 per ad.",
+    shortDesc: "Creator-style AI video ads in Hindi & English.",
     fullDesc: "UGC-style video ads made with AI presenters and AI-generated scenes — scripted from your product's real benefits, produced in multiple hooks, lengths and languages, and edited for Meta, Instagram and YouTube ads.",
     color: "#DB2777",
     subServices: [
@@ -385,7 +383,7 @@ allServices.push(
     group: "Create",
     icon: "FiVideo",
     title: "AI Video Ads for Real Estate",
-    shortDesc: "AI property walkthroughs and AI presenter ads for projects — from ₹1,299 per ad.",
+    shortDesc: "AI property walkthroughs and AI presenter ads for property projects, with RERA details on screen.",
     fullDesc: "AI-made video ads for builders, developers, plot sellers and brokers: AI presenter (UGC-style) project ads, clearly labelled AI property walkthroughs and visualisations, and versions in Hindi and English for Instagram, Facebook and YouTube.",
     color: "#7C3AED",
     subServices: [

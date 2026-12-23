@@ -240,7 +240,7 @@ const postsC = [
       {
         h2: 'Red flags',
         bullets: [
-          '**14. Guarantees of #1 rankings or a fixed number of leads.** Google states that no one can guarantee a #1 ranking ([Google’s advice on hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-an-seo)).',
+          '**14. Guarantees of #1 rankings or a fixed number of leads.** Google states that no one can guarantee a #1 ranking ([Google’s advice on hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)).',
           '**15. Vague answers about ownership or reporting.** If an agency avoids these questions now, it will not get easier later.',
         ],
         paras: [
@@ -251,6 +251,7 @@ const postsC = [
         h2: 'Local agency or remote agency?',
         paras: [
           'For websites, SEO and ads, most work happens online anyway — on calls, WhatsApp and shared dashboards. A remote agency can serve you as well as a local one if communication is clear. A local partner helps when you need regular on-site shoots or in-person meetings.',
+          'If you want to put these questions to us, start with the service you need — [digital marketing](/services/digital-marketing), [SEO](/services/seo) or [Meta ads](/services/meta-ads) — or see how we work in [Noida](/locations/noida), [Delhi](/locations/delhi) and [other cities](/locations).',
         ],
       },
       {

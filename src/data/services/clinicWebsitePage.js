@@ -53,21 +53,21 @@ const clinicWebsitePage = {
         tag: 'Pricing',
         h2: 'How much does a clinic or doctor website cost in India?',
         paras: [
-          'Prices vary widely because “a clinic website” can mean a three-page template or a multi-branch site with online booking. These are typical prices from small agencies and freelancers in India in 2026, before GST:',
+          'Prices vary widely because “a clinic website” can mean a three-page template or a multi-branch site with online booking. These are published market estimates for India in 2026:',
         ],
         table: {
-          caption: 'Typical clinic website prices in India (2026, small agencies & freelancers)',
-          head: ['Type of website', 'Typical price', 'Usually includes'],
+          caption: 'Clinic website prices in India (2026, published estimates)',
+          head: ['Type of website', 'Published range', 'Usually includes'],
           rows: [
-            ['Basic single-doctor website', '₹8,000 – ₹20,000', '5–8 pages, doctor profile, timings, map, WhatsApp and enquiry form'],
-            ['Clinic website with treatment pages', '₹20,000 – ₹45,000', 'Custom design, 10–25 pages, a page per treatment, content writing, SEO setup and tracking'],
-            ['Multi-doctor clinic with online booking', '₹40,000 – ₹80,000', 'Doctor-wise profiles and slots, booking or clinic-software integration, reminders'],
-            ['Multi-branch clinic or small hospital', '₹80,000 – ₹2,00,000+', 'Departments, branches, doctor directory, patient portal or report downloads'],
+            ['Solo doctor website', '₹15,000 – ₹35,000', '5–7 pages, doctor profile, timings, map, WhatsApp and enquiry form'],
+            ['Clinic website with booking', '₹40,000 – ₹85,000', 'Treatment pages, appointment booking, WhatsApp and reviews'],
+            ['Multi-doctor clinic', '₹85,000 – ₹1,50,000', 'Doctor-wise profiles and a patient portal'],
+            ['Multi-branch clinic or hospital', 'Quoted per project', 'Departments, branches, doctor directory, report downloads'],
           ],
-          note: 'Typical prices from small agencies and freelancers in India in 2026. They are not Orizova Digital’s price list — we give a fixed, itemised quote after a short call.',
+          note: 'Source: [Codingclave’s doctor website guide](https://codingclave.com/guides/homeopathy-doctor-website-cost-india-2026) (May 2026, written for homeopathy doctors). These are market estimates, not Orizova Digital’s price list — we give a fixed, itemised quote after a short call.',
         },
         after: [
-          '**Yearly costs to budget for:** domain renewal (a .in domain is usually under ₹1,000 a year), hosting (roughly ₹2,000–₹8,000 a year for a clinic site), and optional maintenance. SEO and ads are separate.',
+          '**Yearly costs to budget for:** domain renewal (about ₹500–₹1,500), hosting (about ₹2,000–₹8,000 a year, per [Hostinger’s 2026 guide](https://www.hostinger.com/in/tutorials/website-cost)), and optional maintenance. SEO and ads are separate.',
           'For the full breakdown, read our guide to [clinic and doctor website cost in India](/blog/doctor-clinic-website-cost-india).',
         ],
       },
@@ -132,7 +132,7 @@ const clinicWebsitePage = {
       {
         type: 'faq',
         faqs: [
-          ['How much does a doctor’s website cost in India?', 'A basic single-doctor website usually costs about ₹8,000–₹20,000, a clinic site with treatment pages about ₹20,000–₹45,000, and a multi-doctor site with online booking about ₹40,000–₹80,000 (typical small-agency prices, before GST). Orizova Digital gives a fixed quote after a short call.'],
+          ['How much does a doctor’s website cost in India?', 'Published 2026 estimates are about ₹15,000–₹35,000 for a solo doctor, ₹40,000–₹85,000 for a clinic site with booking and ₹85,000–₹1.5 lakh for a multi-doctor clinic. Orizova Digital gives a fixed quote after a short call.'],
           ['How long does it take to build a clinic website?', 'A single-doctor website usually takes two to three weeks once the doctor’s details and photos are ready. Clinics with many treatment pages or online booking take four to six weeks.'],
           ['Can patients book appointments on the website?', 'Yes. We can add an appointment request form that reaches the front desk on WhatsApp or email, a slot-based booking system, or a link to the clinic software you already use.'],
           ['Will my clinic website show up on Google?', 'Every page is set up for search with titles, medical schema and a sitemap, and submitted to Google Search Console. Showing up for competitive searches takes time and usually needs an accurate Google Business Profile and ongoing local SEO.'],

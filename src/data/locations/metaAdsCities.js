@@ -17,6 +17,7 @@ const SHARED_FAQ = [
 // Build one city page from its own content.
 const page = (city, name, d) => ({
   city,
+  answer: d.answer,
   service: SERVICE,
   label: `Meta ads agency in ${name}`,
   banner: d.banner,
@@ -24,6 +25,7 @@ const page = (city, name, d) => ({
   blocks: [
     { type: 'cards', tag: `Popular in ${name}`, h2: `Meta campaigns we run for ${name} businesses`, items: d.cards },
     { type: 'prose', tag: `${name} specifics`, h2: d.localH2, paras: d.localParas, bullets: d.local },
+    ...(d.extraBlocks || []),
     {
       type: 'links',
       h2: `More for ${name} businesses`,
@@ -368,10 +370,12 @@ const pages = [
 
   page('chandigarh', 'Chandigarh', {
     banner: 'Facebook and Instagram ads for Chandigarh Tricity study-abroad consultants, real-estate projects, clinics, boutiques and restaurants — Punjabi, Hindi and English campaigns that bring serious enquiries.',
+    answer: 'Orizova Digital is a Meta ads agency that plans, creates and manages Facebook and Instagram ads for businesses in Chandigarh, Mohali and Panchkula, working remotely from Delhi NCR. We handle targeting, ad videos and posters, lead forms or WhatsApp chats, tracking and weekly checks. The ad account stays in your name, and our fee is separate from the budget you pay Meta.',
     h2: 'Lead quality for the Tricity’s biggest categories',
     intro: [
       'In Chandigarh, Mohali and Panchkula, Meta ads are crowded with study-abroad and IELTS consultants, real-estate projects in New Chandigarh, Zirakpur and Kharar, clinics and boutiques. Cheap leads are easy to get here; serious, qualified enquiries are not.',
       'We run [Meta ads](/services/meta-ads) for Tricity businesses with qualifying questions, compliant claims, Punjabi and Hindi creatives, and follow-up flows that turn enquiries into counselling sessions, site visits and appointments.',
+      'You can check our work before you call: the [case studies page](/case-studies) shows the Ads Manager report of a Hyderabad villa-plot campaign with 39 WhatsApp enquiries in 6 days, and in the Tricity we built the website for [Morphic Spaces](/portfolio/morphic-spaces).',
     ],
     cards: [
       { title: 'Study-abroad & IELTS leads', desc: 'Intake and course campaigns — no visa or score promises, with eligibility questions.', to: '/industries/immigration-consultants' },
@@ -387,11 +391,43 @@ const pages = [
       '**Tricity targeting** together or by city',
       '**Compliant claims** — no guarantees, clear disclaimers',
     ],
+    extraBlocks: [
+      {
+        type: 'prose',
+        tag: 'Plan before you spend',
+        h2: 'Which Meta campaign suits your Tricity business?',
+        table: {
+          caption: 'Starting points we suggest for Chandigarh, Mohali and Panchkula',
+          head: ['Business', 'Start with', 'Ask before the call', 'Judge it by'],
+          rows: [
+            ['Study-abroad or IELTS centre', 'Lead form with eligibility questions', 'Course, intake and test score', 'Counselling sessions attended'],
+            ['Housing project or broker', 'Click-to-WhatsApp ad with price and location', 'Budget and visit date', 'Site visits'],
+            ['Boutique or wedding wear', 'Reels and carousels that open WhatsApp', 'Occasion and date', 'Store visits and orders'],
+            ['Cafe or restaurant', 'Short reel shown within a few kilometres', 'Nothing — keep it to one tap', 'Bookings and footfall'],
+          ],
+        },
+        after: [
+          'Housing ads for New Chandigarh, Zirakpur and Kharar should show the project’s Punjab RERA number. Not sure what to budget? Start with [what Meta ads cost in India](/blog/meta-ads-cost-india).',
+        ],
+      },
+      {
+        type: 'process',
+        h2: 'Your first month with us',
+        steps: [
+          { title: 'Account check', desc: 'We review your page, ad account, past ads and how leads are followed up.' },
+          { title: 'Offer and creatives', desc: 'Two or three angles in Punjabi, Hindi or English, approved by you.' },
+          { title: 'Launch and filter', desc: 'Campaigns go live with tracking and qualifying questions.' },
+          { title: 'Keep what works', desc: 'Weak ads stop, better ones get the budget, and you see cost per serious enquiry.' },
+        ],
+      },
+    ],
     faqs: [
+      ['What does a Meta ads agency do for a Chandigarh business?', 'It plans the campaign, writes and designs the ads, sets the audience and budget, connects forms or WhatsApp, and improves the ads every week. You approve creatives and follow up the enquiries.'],
+      ['How do I choose a Meta ads agency in Chandigarh?', 'Ask three things: is the ad account in your name, can they show a real Ads Manager report, and do they report serious enquiries rather than only likes and clicks. Be careful with anyone who guarantees a number of leads.'],
       ['Do Meta ads work for immigration consultants?', 'Yes, with careful claims, eligibility questions and fast counselling follow-up. Ads must not promise visas or results.'],
       ['Do you cover Mohali and Panchkula too?', 'Yes — we work across the Tricity, mostly over calls and WhatsApp.'],
     ],
-    extraLinks: [{ to: '/locations/chandigarh/seo', label: 'SEO in Chandigarh' }],
+    extraLinks: [{ to: '/locations/chandigarh/seo', label: 'SEO in Chandigarh' }, { to: '/services/meta-ads', label: 'Our Meta ads service' }, { to: '/contact', label: 'Ask for a free ad account review' }],
   }),
 
   page('mohali', 'Mohali', {
@@ -539,6 +575,19 @@ const pages = [
       'We run [Meta ads](/services/meta-ads) for Hyderabad businesses with language-specific creatives, housing-compliant property campaigns, qualifying questions and CRM or WhatsApp follow-up.',
       'A real example: click-to-WhatsApp ads for a Hyderabad villa-plot project brought 39 enquiries in 6 days on ₹2,626.75 of ad spend (about ₹67 per enquiry, 18–23 Nov 2026). The Ads Manager report is on our [case studies page](/case-studies).',
     ],
+    extraBlocks: [
+      {
+        type: 'prose',
+        tag: 'From our own campaign',
+        h2: 'What our Hyderabad villa-plot campaign was set up to do',
+        bullets: [
+          '**Price and location on the creative** — to filter out people outside the budget or area',
+          '**WhatsApp instead of a long form** — so buyers could ask their first question straight away',
+          '**A narrow area** — shown to buyers in and around the project, not the whole state',
+        ],
+        after: ['You can watch the kind of videos we use for these projects on the [Hyderabad AI video page](/locations/hyderabad/ai-video-production).'],
+      },
+    ],
     cards: [
       { title: 'Plot & villa project leads', desc: 'Campaigns within housing-ad rules for projects across the city’s growth corridors.', to: '/industries/real-estate' },
       { title: 'Hospital & clinic announcements', desc: 'Factual announcements only, within NMC and Meta health rules: a new branch, timings, a health camp or a facility. No offers or doctor promotion.', to: '/industries/clinics' },
@@ -650,7 +699,7 @@ const answers = Object.fromEntries(pages.map((p) => [
   `/locations/${p.city}/meta-ads`,
   {
     q: `Which agency runs Meta ads in ${NAMES[p.city]}?`,
-    a: `Orizova Digital, a Delhi NCR digital marketing agency, runs Meta (Facebook and Instagram) ads in ${NAMES[p.city]}. ${p.banner} Ad accounts stay in the client’s name.`,
+    a: p.answer || `Orizova Digital, a Delhi NCR digital marketing agency, runs Meta (Facebook and Instagram) ads in ${NAMES[p.city]}. ${p.banner} Ad accounts stay in the client’s name.`,
   },
 ]));
 

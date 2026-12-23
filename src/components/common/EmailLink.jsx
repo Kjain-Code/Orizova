@@ -16,7 +16,7 @@ const split = (email) => {
 export const EmailText = ({ email = CONTACT.email }) => {
   const [user, domain] = split(email);
   // One wrapping span keeps it a single piece of text inside flex layouts.
-  return <span className="email-text">{user}{domain && <><span>@</span>{domain}</>}</span>;
+  return <span className="email-text">{user}{domain && <><wbr /><span>@</span>{domain}</>}</span>;
 };
 
 /** <a> that becomes a mailto: link once the page is running. Before that

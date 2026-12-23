@@ -15,7 +15,7 @@ import CtaBand from '../../components/common/CtaBand';
 import Seo from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
 import {
-  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, hasPricing, aiVideoOffers,
+  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, hasPricing,
 } from '../../components/content/ContentBlocks';
 import cityServices from '../../data/locations/cityServices';
 import locations from '../../data/locations/locations';
@@ -56,7 +56,6 @@ const CityServicePage = () => {
             description: route.description,
             path,
             ...(hasPricing(page.blocks) ? { offers: socialOffers(path) } : {}),
-            ...(aiVideo ? { offers: aiVideoOffers(path) } : {}),
             serviceType: svc.title,
             areaServed: [
               { '@type': 'City', name: loc.city },
@@ -102,7 +101,7 @@ const CityServicePage = () => {
             <LinkChips
               h2={`AI video ads for ${loc.city} businesses`}
               links={[
-                { to: '/services/ai-ugc-ads', label: 'AI UGC ads in Hindi & English — from ₹1,299' },
+                { to: '/services/ai-ugc-ads', label: 'AI UGC ads in Hindi & English' },
                 { to: '/ai-video-samples', label: 'Watch our AI video samples' },
                 { to: '/services/ai-video-ads-real-estate', label: 'AI video ads for real estate' },
                 { to: '/services/ai-avatar-videos', label: 'AI avatar videos' },

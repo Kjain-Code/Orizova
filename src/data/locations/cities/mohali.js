@@ -22,6 +22,22 @@ const hub = {
       ],
     },
     {
+      type: 'prose',
+      tag: 'Plan by business type',
+      h2: 'Which channel should a Mohali business start with?',
+      table: {
+        caption: 'Our usual first step for each type of Mohali business',
+        head: ['Business', 'First step', 'Why'],
+        rows: [
+          ['Immigration or IELTS centre', '[Meta ads](/locations/mohali/meta-ads) with eligibility questions', 'Students compare several centres in one evening; filters protect counsellor time'],
+          ['IT or software company', 'Service pages and [SEO](/locations/mohali/seo)', 'Buyers are outside Mohali and search for a skill, not a city'],
+          ['Hospital or clinic', 'Google profile and doctor pages', 'Patients check timings, specialities and reviews before calling'],
+          ['Project in Aerocity or Airport Road', '[Short AI video](/locations/mohali/ai-video-production) plus WhatsApp ads', 'Buyers want to see the project and price before a visit'],
+          ['Cafe or store in Phase 3B2 or Phase 7', '[Reels and stories](/locations/mohali/social-media-marketing)', 'Most first visits start on Instagram'],
+        ],
+      },
+    },
+    {
       type: 'cards',
       tag: 'Where to start',
       h2: 'Popular starting points in Mohali',

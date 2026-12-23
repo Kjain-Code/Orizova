@@ -26,7 +26,7 @@ const NEVER = {
 const socialPages = {
   /* ------------------------------------------------------------------ */
   'social-media-marketing': {
-    banner: 'Done-for-you social media management for Instagram, Facebook and LinkedIn — reels, posts, stories, captions, replies and a monthly report, from ₹6,000/month. You approve, we post every week.',
+    banner: 'Done-for-you social media management for Instagram, Facebook and LinkedIn — reels, posts, stories, captions, replies and a monthly report. You approve, we post every week.',
     intro: {
       h2: 'You built the page. We keep it posting, growing and bringing enquiries.',
       paras: [
@@ -37,7 +37,7 @@ const socialPages = {
     blocks: [
       {
         type: 'pricing',
-        tag: 'Plans & pricing',
+        tag: 'Plans',
         h2: 'Social media management packages',
         intro: 'Clear monthly plans. Every plan includes planning, design, captions, posting and a monthly report.',
       },
@@ -130,7 +130,7 @@ const socialPages = {
       {
         type: 'faq',
         faqs: [
-          ['How much does social media management cost?', 'Our plans start at ₹6,000/month (Brand Presence: 4 reels, 4 posts, 8 stories), ₹10,000/month (Brand Accelerator: 8 reels, 8 posts, 12–16 stories, community management) and ₹14,000/month (Brand Domination: 12 reels, 12 posts, 20–24 stories, advanced strategy). Paid ads are separate.'],
+          ['How much does social media management cost?', 'It depends on how much content you need. We have three monthly plans: Brand Presence (4 reels, 4 posts, 8 stories), Brand Accelerator (8 reels, 8 posts, 12–16 stories, community management) and Brand Domination (12 reels, 12 posts, 20–24 stories, advanced strategy). Message us for a fixed quote. Paid ads are separate.'],
           ['Will you post on my Instagram and Facebook for me?', 'Yes. That is the core of the service — we plan, create and post on a fixed schedule after you approve the monthly calendar. You do not need to log in or design anything.'],
           ['Do I need to send you photos and videos?', 'It helps to send a few phone clips of your shop, team or product each month — we tell you exactly what to shoot. We can also create content from your existing photos, stock-free graphics and AI videos, and arrange an on-location shoot as an extra.'],
           ['Will you reply to comments and DMs?', 'Yes, in the Brand Accelerator and Brand Domination plans. We reply to general comments and questions and pass price, booking and order enquiries to your team so no customer is missed.'],
@@ -147,7 +147,7 @@ const socialPages = {
 
   /* ------------------------------------------------------------------ */
   'instagram-management': {
-    banner: 'Instagram account management for businesses — reels, posts, stories, highlights, captions, hashtags and replies, handled every week by our team. Plans from ₹6,000/month.',
+    banner: 'Instagram account management for businesses — reels, posts, stories, highlights, captions, hashtags and replies, handled every week by our team.',
     intro: {
       h2: 'Your Instagram is your shop window. We keep it full.',
       paras: [
@@ -202,7 +202,8 @@ const socialPages = {
       {
         type: 'faq',
         faqs: [
-          ['How much does Instagram management cost?', 'Plans start at ₹6,000/month for 4 reels, 4 posts and 8 stories, with Brand Accelerator at ₹10,000/month and Brand Domination at ₹14,000/month. Each plan covers Instagram and Facebook together.'],
+          ['What does Instagram management mean for a business?', 'Someone plans, creates and posts your reels, posts and stories, keeps the profile up to date, replies to comments and DMs, and reports what worked each month — so you approve content instead of making it.'],
+          ['How much does Instagram management cost?', 'It depends on how many reels, posts and stories you need. Plans range from 4 reels, 4 posts and 8 stories a month to 12 reels, 12 posts and 20–24 stories, each with a fixed quote. Each plan covers Instagram and Facebook together.'],
           ['How many reels should a business post?', 'One to three reels a week, posted consistently, works well for most local businesses. Our plans include 4, 8 or 12 reels a month.'],
           ['Can you grow my followers?', 'Yes — with real people, through reels, local hashtags, collaborations and optional ads. We never buy followers, and we focus on followers who can become customers, not just a bigger number.'],
           ['Do I have to give you my password?', 'Not if your Instagram is linked to a Facebook page — we use Meta Business Suite access. Otherwise we agree a secure method and you can change the password any time.'],
@@ -215,7 +216,7 @@ const socialPages = {
 
   /* ------------------------------------------------------------------ */
   'facebook-page-management': {
-    banner: 'Facebook page management for local businesses — regular posts and reels, reviews, page messages, events and local reach, handled by our team alongside Instagram. From ₹6,000/month.',
+    banner: 'Facebook page management for local businesses — regular posts and reels, reviews, page messages, events and local reach, handled by our team alongside Instagram.',
     intro: {
       h2: 'Facebook still sends real customers — if the page looks alive',
       paras: [
@@ -267,7 +268,7 @@ const socialPages = {
         type: 'faq',
         faqs: [
           ['Is Facebook still worth it for a business in India?', 'For many local businesses, yes — especially where customers are 30+, families or in smaller cities. Facebook also powers your Instagram ads, so a well-kept page helps both.'],
-          ['How much does Facebook page management cost?', 'Facebook is managed together with Instagram in all our plans: ₹6,000, ₹10,000 or ₹14,000 per month depending on the number of reels, posts and stories.'],
+          ['How much does Facebook page management cost?', 'Facebook is managed together with Instagram in all our plans. The monthly fee depends on the number of reels, posts and stories, and you get a fixed quote before we start.'],
           ['Can you handle Facebook reviews?', 'Yes. We reply to every review, politely and quickly, and help you ask happy customers for recommendations. We never post fake reviews.'],
           ['Can you also run Facebook ads?', 'Yes, as a separate service — see [Meta Ads](/services/meta-ads). The ad budget is paid to Meta directly.'],
           ['My page was made years ago by someone else. Can you take over?', 'Yes. We help you recover admin access through Meta’s process where possible, then clean up and rebrand the page.'],
@@ -315,7 +316,7 @@ const socialPages = {
         tag: 'Pricing',
         h2: 'LinkedIn management pricing',
         paras: [
-          'LinkedIn is quoted on its own or added to an Instagram + Facebook plan, depending on how many posts and carousels you want and whether it is a founder profile, a company page or both. Our Instagram + Facebook plans start at ₹6,000/month — see [all social media plans](/services/social-media-marketing#pricing).',
+          'LinkedIn is quoted on its own or added to an Instagram + Facebook plan, depending on how many posts and carousels you want and whether it is a founder profile, a company page or both. For Instagram and Facebook, see [all social media plans](/services/social-media-marketing#pricing).',
         ],
       },
       {

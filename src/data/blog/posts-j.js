@@ -15,27 +15,27 @@ const postsJ = [
     date: '2026-12-14',
     readMins: 8,
     chips: ['AI Video', 'UGC', '8 min read', 'India'],
-    excerpt: 'What a human UGC creator video and an AI UGC ad typically cost in India in 2026, what you get for the money, and when each one is the better choice. Orizova’s AI UGC ads start from ₹1,299.',
+    excerpt: 'What a human UGC creator video and an AI UGC ad typically cost in India in 2026, what you get for the money, and when each one is the better choice.',
     intro: [
       'UGC-style ads — a person talking to camera about a product — are now the default creative for D2C brands, apps and many service businesses on Instagram and Facebook. You can get them two ways: hire human UGC creators, or have the presenter and scenes made with AI. Both are “UGC ads”, but they cost different amounts, take different amounts of time and suit different jobs.',
-      'This guide compares the two on cost, speed, trust and testing, using typical market ranges in India for 2026. For our own pricing: **Orizova’s AI UGC ads start from ₹1,299 per ad**, with a fixed quote for your brief.',
+      'This guide compares the two on cost, speed, trust and testing, using typical market ranges in India for 2026. For a price on your own ad, ask us for a fixed quote on your brief.',
     ],
     sections: [
       {
         h2: 'Quick answer: the cost of AI UGC vs human UGC in India',
         paras: [
-          'The table shows **typical market ranges** in India in 2026, compiled from published creator rate cards and agency pricing. They are not Orizova’s prices, and real quotes vary with the creator’s following, the product category and usage rights.',
+          'The table shows **published market ranges** in India in 2026. They are not Orizova’s prices, and real quotes vary with the creator’s following, the product category and usage rights.',
         ],
         table: {
-          caption: 'Typical market ranges in India, 2026 (per finished video, before GST) — not Orizova’s prices',
-          head: ['Option', 'Typical market range', 'What is usually included'],
+          caption: 'Published market ranges in India, 2026 (per finished video) — not Orizova’s prices',
+          head: ['Option', 'Published range', 'What is usually included'],
           rows: [
-            ['Human UGC creator (new or nano creator)', '₹2,000 – ₹6,000 per video', 'One video, the creator’s own script or a light brief, limited revisions'],
-            ['Human UGC creator (experienced, ad-focused)', '₹5,000 – ₹15,000+ per video', 'Scripted video, a few hooks, ad usage rights for a fixed period'],
-            ['UGC agency with human creators', '₹15,000 – ₹40,000+ per video', 'Creator sourcing, scripting, editing, usage rights and revisions'],
-            ['AI UGC ad from a freelancer or small agency', '₹3,000 – ₹15,000 per video', 'AI presenter, script, voice, captions and basic editing'],
+            ['Human UGC creator (beginner)', '₹1,000 – ₹5,000 per video', 'One video, the creator’s own script or a light brief, limited revisions'],
+            ['Human UGC creator (standard 20–45 second video)', '₹5,000 – ₹25,000 per video', 'Scripted video; experienced creators charge about ₹15,000–₹45,000, and ad usage rights are often extra'],
+            ['UGC agency with human creators', '₹3,000 – ₹25,000 per video', 'Creator sourcing, scripting, editing, usage rights and revisions'],
+            ['Short AI social video or ad', '₹3,000 – ₹25,000 per video', 'AI presenter, script, voice, captions and basic editing'],
           ],
-          note: 'Orizova’s AI UGC ads start from ₹1,299 per ad. Product shipping to creators, reshoots and extended usage rights are common extra costs for human UGC.',
+          note: 'Sources: [EzUGC’s review of Indian UGC prices](https://www.ezugc.ai/blog/ugc-video-cost-india) (October 2026) and [VisualBest’s AI video cost guide](https://www.visualbest.co/blogs/ai-video-production-cost-india/). Both sell video, so treat the figures as indicative. Product shipping, reshoots and extended usage rights are common extra costs for human UGC.',
         },
       },
       {
@@ -95,16 +95,16 @@ const postsJ = [
         h2: 'How to get a quote you can compare',
         paras: [
           'Ask every provider the same questions: how many hooks per script, which sizes, which languages, how many revision rounds, who owns the files and for how long you can run the ad. Compare the cost per **finished, ad-ready version**, not the headline price.',
-          'If you want to try AI UGC, see [AI UGC ads](/services/ai-ugc-ads) — from ₹1,299 per ad — and real examples on our [AI video samples](/ai-video-samples) page. For the wider market, our [AI video cost guide](/blog/ai-video-production-cost-india) explains what changes the price.',
+          'If you want to try AI UGC, see [AI UGC ads](/services/ai-ugc-ads) — and real examples on our [AI video samples](/ai-video-samples) page. For the wider market, our [AI video cost guide](/blog/ai-video-production-cost-india) explains what changes the price.',
         ],
       },
     ],
     faqs: [
-      ['Is AI UGC cheaper than hiring a UGC creator in India?', 'Usually yes, especially per extra version. Typical market ranges are about ₹2,000–₹15,000+ per human creator video and ₹3,000–₹15,000 for an AI UGC ad from a freelancer or small agency; Orizova’s AI UGC ads start from ₹1,299 per ad.'],
+      ['Is AI UGC cheaper than hiring a UGC creator in India?', 'Usually yes, especially per extra version. Published estimates overlap: about ₹5,000–₹25,000 for a standard human creator video and ₹3,000–₹25,000 for a short AI video. AI saves most when you need several hooks or languages.'],
       ['Do AI UGC ads perform as well as human UGC?', 'For testing hooks and explaining a product they can perform well; for testimonials and trust-heavy categories, real people usually win. Many brands use AI to find the message and creators to scale it.'],
       ['Can I use AI UGC for testimonials?', 'No. Testimonials must come from real customers. An AI presenter can explain a product but should never be presented as a real customer.'],
       ['Do I need usage rights for AI UGC ads?', 'Not in the same way as with human creators. The files are yours to run; there is no creator usage period to renew.'],
-      ['How much does an AI UGC ad cost at Orizova?', 'Orizova’s AI UGC ads start from ₹1,299 per ad. The final price depends on hooks, length, languages and editing, with a fixed, written quote before work starts.'],
+      ['How much does an AI UGC ad cost at Orizova?', 'The final price depends on hooks, length, languages and editing, with a fixed, written quote before work starts.'],
     ],
   },
 
@@ -385,7 +385,7 @@ const postsJ = [
         h2: 'A realistic posting routine',
         paras: [
           'Two or three posts a week is enough for most clinics: one education post, one practical or behind-the-scenes post, and one short doctor reel when possible. Batch-record reels once a month, keep captions in the language your patients speak (often Hindi and English), and save key information — timings, location, how to book — in story highlights.',
-          'Instagram works best alongside a complete Google Business Profile and a clear website. See [digital marketing for doctors](/industries/clinics), [clinic website development](/services/clinic-website-development) and [how clinics get found online](/blog/get-more-patients-clinic-online).',
+          'If nobody in the clinic has time to post, our [Instagram management](/services/instagram-management) covers planning, design and posting within these rules. Instagram works best alongside a complete Google Business Profile and a clear website. See [digital marketing for doctors](/industries/clinics), [clinic website development](/services/clinic-website-development) and [how clinics get found online](/blog/get-more-patients-clinic-online).',
         ],
       },
     ],

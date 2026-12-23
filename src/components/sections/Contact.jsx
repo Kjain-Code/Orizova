@@ -78,7 +78,7 @@ const Contact = () => {
                 <span className="cc-ico" aria-hidden="true"><FaWhatsapp /></span>
                 <span className="cc-body">
                   <strong>WhatsApp</strong>
-                  <span>Fastest — usually a reply within minutes</span>
+                  <span>The fastest way to reach us</span>
                 </span>
                 <FiArrowRight className="cc-arrow" aria-hidden="true" />
               </a>

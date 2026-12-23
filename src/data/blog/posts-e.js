@@ -103,33 +103,34 @@ const postsE = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'ai-video-production-cost-india',
-    title: 'How Much Do AI Videos Cost in India? What Decides the Price (2026)',
+    title: 'AI Video Production Cost in India (2026): Per Video and Per Minute',
     category: 'AI Video',
     date: '2026-11-09',
     readMins: 8,
     chips: ['AI Video', '8 min read', 'Cost', 'India'],
-    excerpt: 'Orizova’s AI video ads start from ₹1,299 per ad. Here is what decides the final price, the typical market ranges in India, and how to compare quotes without getting a pile of raw AI clips.',
+    excerpt: 'What businesses pay for AI video in India in 2026 — per video and per minute, with sources — and how to compare agency quotes without getting a pile of raw AI clips.',
     intro: [
-      'AI has made video cheaper to produce — but “AI video” can mean anything from a 10-second clip someone generated in an app to a planned series of scripted, edited ads in three languages. That is why quotes in the market vary so widely.',
-      '**Orizova Digital’s AI video ads start from ₹1,299 per ad.** The final price depends on what you need — scripting, versions, languages and editing — so this guide explains what decides the price of AI video production in India, the typical market ranges, how it compares with a traditional shoot, and how to make sure you are comparing like with like.',
+      'This guide is for businesses planning to hire someone to make AI videos. “AI video” can mean anything from a 10-second clip someone generated in an app to a planned series of scripted, edited ads in three languages. That is why quotes in the market vary so widely.',
+      '**The price depends on what you need: scripting, versions, languages and editing.** Below are published market ranges with their sources, what moves a quote up or down, how AI compares with a traditional shoot, and how to make sure you are comparing like with like.',
     ],
     sections: [
       {
         h2: 'Quick answer: what AI videos cost in India (2026)',
         paras: [
-          '**Orizova’s price:** our AI video ads start from **₹1,299 per ad**. You get a fixed, written quote for your exact brief before any work starts.',
-          'For comparison, the table below shows **typical market ranges** in India — these are not Orizova’s prices.',
+          '**Published 2026 estimates put a short AI reel or ad at about ₹3,000–₹25,000 per video, and professional agency work at about ₹25,000–₹1,20,000 per finished minute.** A polished 30-second AI ad film is commonly quoted at about ₹75,000–₹1.5 lakh. Doing it yourself costs a tool subscription and your own time.',
+          'These are other companies’ **published market estimates**, not Orizova’s prices. We send a fixed, written quote for your exact brief before any work starts.',
         ],
         table: {
-          caption: 'Typical market ranges for AI video in India, 2026 (per finished video, before GST) — not Orizova’s prices',
-          head: ['Option', 'Typical range', 'What you get'],
+          caption: 'Published market estimates for AI video in India, 2026 — not Orizova’s prices',
+          head: ['Option', 'Published range', 'What you get'],
           rows: [
-            ['Do-it-yourself AI tool', 'Subscriptions from about ₹1,000 a month', 'Raw AI output; you write, generate, fix and edit everything yourself'],
-            ['AI UGC or AI presenter ad from a freelancer or small agency', '₹3,000 – ₹15,000 per video', 'Script, AI presenter or scenes, voice, captions and editing for one ad'],
-            ['Full AI ad production by a larger agency', '₹20,000 – ₹50,000 per video', 'Strategy, several versions, more revisions and brand approvals'],
-            ['For comparison: human UGC creator video', '₹5,000 – ₹15,000+ per video', 'Plus shoot time, reshoots and usage rights for ads'],
+            ['Do-it-yourself avatar tool', '₹300 – ₹900 per finished minute', 'A template presenter reading your script; you write and edit everything'],
+            ['Short AI reel or social ad', '₹3,000 – ₹25,000 per video', 'One finished vertical video; the range depends on who makes it'],
+            ['AI product explainer', '₹40,000 – ₹1,80,000 per finished minute', 'Script, visuals, voice-over and motion graphics'],
+            ['Professional agency work', '₹25,000 – ₹1,20,000 per finished minute', 'Creative direction, scripting, editing, revisions and checks'],
+            ['30-second AI ad film', 'About ₹75,000 – ₹1.5 lakh', 'A polished campaign film, compared with about ₹5 lakh for a basic traditional TV ad'],
           ],
-          note: 'Typical market ranges compiled from published Indian UGC and AI video pricing in 2026. Orizova’s AI video ads start from ₹1,299 per ad. Monthly packages of several videos usually cost less per video than one-off orders.',
+          note: 'Sources: [VisualBest’s AI video cost guide](https://www.visualbest.co/blogs/ai-video-production-cost-india/) (updated December 2026) and [The5thKind’s AI video ad cost guide](https://www.the5thkind.in/blog/ai-video-ad-cost-india/) (September 2026). Both are production companies, so treat the figures as indicative.',
         },
         after: [
           'The real question is cost per **finished, ad-ready** video — script, consistent presenter, voice, captions, music and the right sizes for Reels and YouTube — not the price of raw AI clips. The rest of this guide explains what changes the price.',
@@ -169,6 +170,31 @@ const postsE = [
         },
       },
       {
+        h2: 'AI animation, cartoon and character videos: what changes',
+        paras: [
+          'Animated and character-led videos are priced differently from presenter ads, because the hard part is keeping the same character, clothes and style in every scene. Ask how the seller handles these points before you compare quotes:',
+        ],
+        bullets: [
+          '**Character consistency** — a recurring mascot or cartoon character needs a reference sheet and more rejected takes than a one-off clip',
+          '**Number of scenes** — a 30-second story with eight scenes takes far more work than one talking character',
+          '**Lip-sync and voice** — dialogue between two characters costs more than a voice-over on top',
+          '**Text-to-video or image-to-video** — starting from approved images gives more control, but adds a design step',
+          '**Rights** — confirm that you can use the character commercially and that it does not copy a known cartoon or film style',
+        ],
+      },
+      {
+        h2: 'Freelancer, agency or do it yourself?',
+        table: {
+          caption: 'Which option suits a small business',
+          head: ['Option', 'Choose it when', 'Check first'],
+          rows: [
+            ['Do it yourself', 'You need simple social clips and have a few hours a week to learn the tool', 'Whether the plan allows commercial use and removes the watermark'],
+            ['Freelancer or AI video editor', 'You have a clear script and need one or two videos', 'Finished samples, number of revisions and who owns the project files'],
+            ['Agency', 'You need scripts, several versions, languages and ads that run every month', 'What is included in the quote and who checks claims and AI labels'],
+          ],
+        },
+      },
+      {
         h2: 'AI video vs a traditional shoot: where the money goes',
         paras: [
           'A traditional shoot spends most of its budget before the camera rolls and on the day itself — crew, talent, location, equipment, travel — and each new version needs more shooting or editing. AI moves the cost to scripting and editing, and makes extra versions much cheaper. That is why AI is so strong for ad testing, product catalogues and multilingual content, while a real shoot remains worth it for hero films, testimonials and anything that must show real people and places.',
@@ -198,13 +224,17 @@ const postsE = [
         h2: 'How to get an accurate quote',
         paras: [
           'Send three things: what the videos are for (ads, website, marketplace, training), roughly how many you need per month, and two or three examples of videos you like. With that, an agency can quote a fixed price instead of a range.',
-          'At Orizova Digital, AI video ads start from ₹1,299 per ad, and we send a written, fixed quote after a short call — for [AI UGC ads](/services/ai-ugc-ads), [AI product videos](/services/ai-product-videos), [AI avatar videos](/services/ai-avatar-videos) or a monthly [AI video](/services/ai-video-production) package. [Ask for a quote](/contact).',
+          'At Orizova Digital we send a written, fixed quote after a short call — for [AI UGC ads](/services/ai-ugc-ads), [AI product videos](/services/ai-product-videos), [AI avatar videos](/services/ai-avatar-videos) or a monthly [AI video production](/services/ai-video-production) package. We work with businesses across India, including [Hyderabad](/locations/hyderabad/ai-video-production), [Delhi](/locations/delhi/ai-video-production) and [Pune](/locations/pune/ai-video-production). [Send us your brief for a fixed quote](/contact).',
         ],
       },
     ],
     faqs: [
-      ['How much does one AI video ad cost at Orizova?', 'Orizova’s AI video ads start from ₹1,299 per ad. The final price depends on the type of video, versions, languages and editing, and you get a fixed, written quote before work starts.'],
-      ['What is the typical market price for an AI video ad in India?', 'Typical 2026 market ranges (not Orizova’s prices): about ₹3,000–₹15,000 per finished AI UGC or AI presenter ad from a freelancer or small agency, and ₹20,000–₹50,000 for full production by a larger agency, before GST. Monthly packages cost less per video.'],
+      ['How much does one AI video ad cost at Orizova?', 'The final price depends on the type of video, versions, languages and editing, and you get a fixed, written quote before work starts.'],
+      ['What is the typical market price for an AI video ad in India?', 'Published 2026 estimates (not Orizova’s prices) put short AI social videos at about ₹3,000–₹25,000 each and a polished 30-second AI ad film at about ₹75,000–₹1.5 lakh. See the sources under the price table above.'],
+      ['How much does AI video cost per minute in India?', 'Published guides put professional agency work at about ₹25,000–₹1,20,000 per finished minute, and do-it-yourself avatar tools at about ₹300–₹900 per minute. The gap is scripting, creative direction, editing and checks — not the AI tool itself.'],
+      ['Can I make AI videos free or on a student budget?', 'Yes, for practice and college projects. Most AI video tools have a free or trial plan, usually with a watermark, short clips or limits on commercial use, and some offer student discounts — check each tool’s own pricing page. For paid ads, confirm that your plan allows commercial use.'],
+      ['What is the cheapest way for a small business to get AI videos?', 'Start with one short reel from your existing product photos, one language and a stock presenter. Order several versions from the same script instead of new concepts. Paying less for raw, unedited clips rarely saves money if you cannot use them as ads.'],
+      ['How much does an AI video editor charge?', 'There is no fixed rate. For ordinary editing, one [2026 rate analysis](https://www.fueler.io/blog/freelance-video-editing-rates-india-vs-global-market) found median asking prices of about ₹1,122 an hour and ₹499 a reel in India. AI work also includes prompting, rejected takes and tool costs, so ask for a price per finished video. See our [video editing charges guide](/blog/video-editing-charges-india).'],
       ['Are AI videos cheaper than a normal shoot?', 'Usually per version, yes — especially when you need many hooks, languages or product videos. For a single hero film with real people, a shoot can still be the better choice.'],
       ['Why do AI video quotes vary so much?', 'Because some quotes are for raw AI clips and others include scripting, editing, versions and checks. Compare finished samples, not just prices.'],
       ['Is a monthly AI video package worth it?', 'If you advertise continuously, yes: setup is shared and each batch can build on what performed.'],
