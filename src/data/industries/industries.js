@@ -1,6 +1,6 @@
 // Industry pages: /industries/<slug>. Original copy, no invented results.
 // name/short come from data/siteIndex.js (shared with nav/footer/home).
-import { industryMeta, industriesIndex } from '../site/siteIndex';
+import { industryMeta, industriesIndex } from '../site/industriesIndex';
 import moreIndustries from './more';
 import focusIndustryPages from './focus';
 import restaurants from './restaurants';
@@ -16,7 +16,7 @@ const industries = [
     intro: {
       h2: 'In finance, trust comes before the lead',
       paras: [
-        'People looking for a home loan, business loan or insurance policy are cautious — and they should be. They have heard about fraud, hidden charges and pushy agents. Before they share their phone number, they want to know who you are, which lenders or companies you work with, and what the process looks like.',
+        'People looking for a home loan, business loan or insurance policy are cautious — and they should be. They have heard about fraud, hidden charges and pushy agents. Before they share their phone number, they want to know who you are, which lenders or companies you work with, and what the process looks like. We worked on the same question for WIPO Group: how to make [a fractional property portal](/portfolio/wipo-group) feel understandable to first-time users.',
         'We help loan agents, DSAs and financial advisors build that trust online first: a clear, professional website with honest disclosures, a strong Google profile, and lead campaigns that follow financial-services rules — so the enquiries you get are serious, and your ad accounts stay safe.',
       ],
     },

@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'Bengaluru visitors judge your website the way they judge an app: is it fast, clear and easy to use? For startups, the site has to explain what you do in seconds, show proof and make the next step obvious — whether that is a demo, a sign-up or a purchase.',
         'We design and build websites with that bar in mind: tight messaging, clean design, fast custom code, analytics and SEO foundations, and the flexibility to keep shipping new pages as your product evolves.',
+        'Need logins, dashboards or a mobile product as well? See the [wallet and listings portal we built for WIPO Group](/portfolio/wipo-group), our [app development](/services/app-development) work and how we choose a stack for [custom websites](/services/website-development).',
       ],
     },
     blocks: [

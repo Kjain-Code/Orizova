@@ -13,7 +13,7 @@ import {
 } from '../../components/content/ContentBlocks';
 import industries from '../../data/industries/industries';
 import { Link, useParams } from 'react-router-dom';
-import { citiesIndex as locations, focusIndustries } from '../../data/site/siteIndex';
+import { citiesIndex as locations, focusIndustries } from '../../data/site/navIndex';
 import { waLink } from '../../data/site/contact';
 import NotFound from '../core/NotFound';
 

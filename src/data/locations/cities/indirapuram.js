@@ -54,6 +54,7 @@ const pages = [
       paras: [
         'When someone in Shakti Khand searches for a physiotherapist or a mother in Niti Khand looks for a pre-school, they tap the first convincing result and decide within seconds. Your website’s job is simple: show what you offer, where you are, when you are open and how to book — all on the first screen of a phone.',
         'We build exactly that for Indirapuram businesses: clean, fast websites with your real photos, clear services or packages, a map and landmark directions, and WhatsApp and call buttons that stay visible as the visitor scrolls. Everything is set up for Google so the site supports your Maps ranking instead of sitting idle.',
+        'Curious what you receive at the end? The [website handover checklist](/services/website-development) covers logins, code, analytics and the walkthrough.',
       ],
     },
     blocks: [

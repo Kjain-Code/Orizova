@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'For a Ludhiana manufacturer, a website is a salesperson who never sleeps: buyers in other states and countries can browse your full range, check specifications and send an enquiry at any hour. Most factory websites, though, show a few photos and a contact page — and lose those buyers.',
         'We build catalogue and export websites with clear product structures, specifications and enquiry forms, and fast, credible websites for Ludhiana’s hospitals, schools, consultants, venues and shops.',
+        'A large catalogue needs planning before design, and usually new product photos. Our [website design team](/services/website-development) explains the order of work, and the same people handle [catalogue and brand design](/services/branding-designing).',
       ],
     },
     blocks: [

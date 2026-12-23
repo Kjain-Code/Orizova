@@ -47,7 +47,7 @@ const pages = [
     h2: 'Delhi customers scroll first and buy later',
     intro: [
       'In Delhi, shoppers discover a Karol Bagh wedding store, a Lajpat Nagar boutique or a South Delhi skin clinic on Instagram long before they walk in. Students in Mukherjee Nagar and Laxmi Nagar compare coaching institutes through Reels. That makes Meta ads one of the fastest ways to reach Delhi customers — and one of the easiest to waste money on.',
-      'We run [Meta ads](/services/meta-ads) for Delhi businesses with one focus: enquiries that turn into customers. That means the right objective, area targeting by zone, a qualifying question or a WhatsApp conversation instead of a casual form, and creatives that look like your brand.',
+      'We run [Meta ads](/services/meta-ads) for Delhi businesses with one focus: enquiries that turn into customers. That means the right objective, area targeting by zone, a qualifying question or a WhatsApp conversation instead of a casual form, and creatives that look like your brand. See [what a WhatsApp ad conversation costs](/blog/click-to-whatsapp-ads-india).',
     ],
     cards: [
       { title: 'Click-to-WhatsApp for retail', desc: 'Garment, jewellery and furniture stores get chats with price and stock questions, not anonymous form fills.', to: '/industries/retail-showrooms' },
@@ -74,7 +74,7 @@ const pages = [
     h2: 'From Expressway projects to Sector 62 startups',
     intro: [
       'Noida’s biggest Meta advertisers are property projects along the Noida Expressway and in the 150s sectors, edtech and coaching companies, D2C brands run from small offices, and clinics serving the city’s new residential sectors. Each wants leads — but property, education and health ads all need careful setup to bring genuine buyers.',
-      'We plan [Meta ads](/services/meta-ads) for Noida businesses around lead quality: higher-intent forms, a qualifying question on budget or timeline, WhatsApp flows and tracking that teaches Meta which leads actually converted.',
+      'We plan [Meta ads](/services/meta-ads) for Noida businesses around lead quality: higher-intent forms, a qualifying question on budget or timeline, WhatsApp flows and tracking that teaches Meta which leads actually converted. Property teams can start with [how builders and brokers get leads](/blog/real-estate-lead-generation-india).',
     ],
     cards: [
       { title: 'Real-estate site-visit leads', desc: 'Project campaigns within Meta’s housing-ad rules, with budget and timeline questions.', to: '/industries/real-estate' },
@@ -182,7 +182,7 @@ const pages = [
     h2: 'Premium audiences, higher stakes',
     intro: [
       'Gurugram buyers are used to polished brands. Luxury projects on Golf Course Extension and the Dwarka Expressway, aesthetic clinics, premium restaurants and D2C brands all compete for the same affluent audience — where a single good lead can be worth a lot, and a careless campaign wastes more.',
-      'We run [Meta ads](/services/meta-ads) in Gurugram with brand-standard creatives, strict lead-quality settings, CRM integration and weekly reviews with your sales team about which leads actually converted.',
+      'We run [Meta ads](/services/meta-ads) in Gurugram with brand-standard creatives, strict lead-quality settings, CRM integration and weekly reviews with your sales team about which leads actually converted. For property launches we can also make [AI presenter and walkthrough ads](/services/ai-video-ads-real-estate) and share our approach to [builder and broker lead generation](/blog/real-estate-lead-generation-india).',
     ],
     cards: [
       { title: 'Luxury real-estate leads', desc: 'Project campaigns within housing-ad rules, with budget and timeline questions.', to: '/industries/real-estate' },
@@ -585,7 +585,7 @@ const pages = [
           '**WhatsApp instead of a long form** — so buyers could ask their first question straight away',
           '**A narrow area** — shown to buyers in and around the project, not the whole state',
         ],
-        after: ['You can watch the kind of videos we use for these projects on the [Hyderabad AI video page](/locations/hyderabad/ai-video-production).'],
+        after: ['You can watch the kind of videos we use for these projects on the [Hyderabad AI video page](/locations/hyderabad/ai-video-production). See also our [AI real estate ad formats](/services/ai-video-ads-real-estate), [project landing pages](/services/real-estate-website-development) and [property lead generation guide](/blog/real-estate-lead-generation-india).'],
       },
     ],
     cards: [
@@ -669,7 +669,7 @@ const pages = [
     h2: 'Performance in India’s most expensive ad market',
     intro: [
       'Mumbai and the wider MMR are among the most competitive Meta ad markets in India: fashion and beauty D2C brands, real-estate projects from Thane to Navi Mumbai, aesthetic clinics, restaurants and service businesses all bid for the same scrolling audience. Every rupee has to work.',
-      'We run [Meta ads](/services/meta-ads) for Mumbai businesses with server-side tracking, steady creative testing — including AI and UGC-style video — housing-compliant property campaigns and reporting on cost per real customer.',
+      'We run [Meta ads](/services/meta-ads) for Mumbai businesses with server-side tracking, steady creative testing — including AI and UGC-style video — housing-compliant property campaigns and reporting on cost per real customer. Where buyers ask before they buy, we use [WhatsApp chat ads](/blog/click-to-whatsapp-ads-india).',
     ],
     cards: [
       { title: 'Fashion & beauty D2C', desc: 'Catalogue and conversion campaigns with weekly creative testing.', to: '/industries/ecommerce-d2c' },

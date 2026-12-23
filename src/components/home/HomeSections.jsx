@@ -2,7 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { m } from 'framer-motion';
 import services from '../../data/services/services';
-import { industriesIndex, citiesIndex } from '../../data/site/siteIndex';
+import { industriesIndex } from '../../data/site/industriesIndex';
+import { citiesIndex } from '../../data/site/navIndex';
 import { tone, toneStyle } from '../../utils/tone';
 import './HomeSections.css';
 

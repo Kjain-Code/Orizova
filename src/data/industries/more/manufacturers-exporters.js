@@ -41,7 +41,7 @@ const industry = {
       tag: 'Honesty',
       h2: 'Credibility without exaggeration',
       paras: [
-        'Buyers verify. We only show certifications, capacities, customer names and export markets you can back up, and we ask permission before naming any customer. A modest, accurate website builds more trust with serious buyers than inflated claims.',
+        'Buyers verify. We only show certifications, capacities, customer names and export markets you can back up, and we ask permission before naming any customer. A modest, accurate website builds more trust with serious buyers than inflated claims. If dealers or customers should order online, look at [B2B and direct-to-customer stores](/services/ecommerce-solutions).',
       ],
     },
     {

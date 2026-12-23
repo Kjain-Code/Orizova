@@ -38,17 +38,71 @@ const NO_STACK = /^\/thank-you$/;
 // What the floating UI must never sit on top of.
 const AVOID = 'form, .hm-actions, .pb-actions, .cta-buttons, .audit-box-actions, .cta-band .btn-gold, .svc-card--cta';
 
-const overlaps = (el) => {
-  if (!el || typeof document === 'undefined') return false;
-  const r = el.getBoundingClientRect();
-  if (!r.width || !r.height) return false;
-  const pad = 8;
-  return [...document.querySelectorAll(AVOID)].some((t) => {
-    const b = t.getBoundingClientRect();
-    return b.width > 0 && b.height > 0
-      && b.left < r.right + pad && b.right > r.left - pad
-      && b.top < r.bottom + pad && b.bottom > r.top - pad;
-  });
+/* True while `ref` would sit on top of a form or CTA. An IntersectionObserver
+   whose root is cut down to the element's own rectangle does the work, so
+   nothing is measured (and no layout is forced) while the page loads or scrolls. */
+const PAD = 8;
+const useOverlap = (ref, path, active) => {
+  const [away, setAway] = useState(false);
+  useEffect(() => {
+    setAway(false);
+    if (!active || typeof window === 'undefined' || !('IntersectionObserver' in window)) return undefined;
+    let io = null;
+    let raf = 0;
+    let last = 0;
+    let known = new Set();
+    const hits = new Set();
+
+    // New forms and buttons appear when lazy sections or a new page render.
+    const watch = () => {
+      if (!io) return;
+      document.querySelectorAll(AVOID).forEach((el) => {
+        if (!known.has(el)) { known.add(el); io.observe(el); }
+      });
+      known.forEach((el) => {
+        if (!el.isConnected) { known.delete(el); io.unobserve(el); if (hits.delete(el)) setAway(hits.size > 0); }
+      });
+    };
+    const start = () => {
+      raf = 0;
+      const el = ref.current;
+      if (!el) return;
+      if (io) io.disconnect();
+      known = new Set();
+      hits.clear();
+      // offset* ignore the fade-out transform; position: fixed makes them viewport based.
+      const { offsetTop: t, offsetLeft: l, offsetWidth: w, offsetHeight: h } = el;
+      if (!w || !h) return;
+      const W = document.documentElement.clientWidth;
+      const H = window.innerHeight;
+      const edge = (n) => `${-Math.max(0, Math.round(n - PAD))}px`;
+      io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          const r = e.boundingClientRect;
+          if (e.isIntersecting && r.width > 0 && r.height > 0) hits.add(e.target); else hits.delete(e.target);
+        });
+        setAway(hits.size > 0);
+      }, { rootMargin: `${edge(t)} ${edge(W - l - w)} ${edge(H - t - h)} ${edge(l)}` });
+      watch();
+    };
+    const queue = () => { if (!raf) raf = requestAnimationFrame(start); };
+    const onScroll = () => {
+      const now = Date.now();
+      if (now - last > 400) { last = now; watch(); }
+    };
+    const t1 = setTimeout(queue, 100); // after the first paint of this page
+    const t2 = setTimeout(watch, 700); // after lazy sections render
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', queue);
+    return () => {
+      clearTimeout(t1); clearTimeout(t2);
+      if (raf) cancelAnimationFrame(raf);
+      if (io) io.disconnect();
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', queue);
+    };
+  }, [ref, path, active]);
+  return away;
 };
 
 const seen = () => { try { return sessionStorage.getItem(SEEN_KEY) === '1'; } catch (e) { return false; } };
@@ -59,8 +113,6 @@ const FloatingButtons = () => {
   const path = pathname.replace(/(.)\/$/, '$1');
   const [meta, setMeta] = useState(() => ({ path, h1: (peekRouteMeta(path) || {}).h1 }));
   const [greet, setGreet] = useState(false);
-  const [stackAway, setStackAway] = useState(false);
-  const [greetAway, setGreetAway] = useState(false);
   const stackRef = useRef(null);
   const greetRef = useRef(null);
 
@@ -72,6 +124,9 @@ const FloatingButtons = () => {
   const chatLink = contextualWaLink(path, meta.path === path ? meta.h1 : (peekRouteMeta(path) || {}).h1);
   const ai = isAiVideoPath(path);
   const noGreet = NO_GREET.test(path);
+  // Keep the stack and the bubble off forms and CTA buttons.
+  const stackAway = useOverlap(stackRef, path, !NO_STACK.test(path));
+  const greetAway = useOverlap(greetRef, path, greet && !noGreet);
 
   // Greeting: once per session, after 25 s or 60 % scroll.
   useEffect(() => {
@@ -90,27 +145,6 @@ const FloatingButtons = () => {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => { clearTimeout(t); window.removeEventListener('scroll', onScroll); };
   }, [noGreet, path]);
-
-  // Keep the stack and the bubble off forms and CTA buttons.
-  useEffect(() => {
-    let raf = 0;
-    const check = () => {
-      raf = 0;
-      setStackAway(overlaps(stackRef.current));
-      setGreetAway(overlaps(greetRef.current));
-    };
-    const queue = () => { if (!raf) raf = requestAnimationFrame(check); };
-    queue();
-    const t = setTimeout(queue, 600); // after lazy sections render
-    window.addEventListener('scroll', queue, { passive: true });
-    window.addEventListener('resize', queue);
-    return () => {
-      clearTimeout(t);
-      if (raf) cancelAnimationFrame(raf);
-      window.removeEventListener('scroll', queue);
-      window.removeEventListener('resize', queue);
-    };
-  }, [path, greet]);
 
   if (NO_STACK.test(path)) return null;
 

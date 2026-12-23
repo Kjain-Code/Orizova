@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'Panchkula customers do not need flashy websites — they need clear ones. Who are you, what do you offer, which sector are you in, when are you open, and can they trust you? A good Panchkula website answers all five in the first scroll, with real photos and genuine reviews.',
         'We design and build exactly that, plus the features your business needs: appointment requests for clinics, admission enquiries for schools, date and package enquiries for venues, and WhatsApp everywhere.',
+        'You do not need to know anything technical to begin. Our [websites for small businesses](/services/website-development) page lists what we ask you for and what you get back.',
       ],
     },
     blocks: [

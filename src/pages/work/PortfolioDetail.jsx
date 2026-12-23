@@ -74,6 +74,7 @@ const PortfolioDetail = () => {
 
           <Prose tag="The brief" h2={p.own ? 'What we set out to do' : 'What the client needed'} paras={[p.brief]} />
           <Prose tag="What we built" h2="Key features of the website" bullets={p.built} />
+          {(p.details || []).map((d) => <Prose key={d.h2} {...d} />)}
           <div className="loc-block content-prose">
             <span className="section-tag">Takeaway</span>
             <h2 className="section-title content-h2">What other businesses can learn</h2>

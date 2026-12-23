@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'A purchase manager looking for a new supplier of machined components or sheet-metal parts wants to know a few things quickly: what you make, the processes and machines you have, the industries you supply, the quality systems you follow and how to send a drawing for a quote. Most industrial websites hide this behind generic text.',
         'We build Faridabad manufacturer websites that put capabilities first, with product and process pages that rank on Google, and an enquiry form that accepts drawings or specifications. For local businesses, we build fast, simple websites that turn nearby searches into calls.',
+        'Before you ask for a quote, look at [websites we have designed and the technology behind them](/services/website-development). It helps you decide how large your first version should be.',
       ],
     },
     blocks: [

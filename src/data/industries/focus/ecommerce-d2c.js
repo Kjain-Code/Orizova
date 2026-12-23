@@ -17,7 +17,7 @@ const ecommerceD2c = {
     h2: 'Most D2C brands don’t have a traffic problem. They have a store problem.',
     paras: [
       'A founder in Noida launches a skincare, snacks or ethnic-wear brand, gets a Shopify theme set up in a week and starts running Instagram ads. Clicks come in. Orders don’t — or they come in at a cost that eats the whole margin. When we look closer, it is usually the same story: a slow mobile store, product pages that don’t answer basic questions, a checkout that hides COD or shipping charges, and ads that send everyone to the home page.',
-      'Orizova Digital is a Shopify website development agency in Noida that works with D2C and e-commerce brands across India. We build fast Shopify stores, rewrite product pages so they convert, set up Meta catalogue ads and abandoned-cart flows, and make AI product reels so you can test more creatives without a shoot every week.',
+      'Orizova Digital is a Shopify website development agency in Noida that works with D2C and e-commerce brands across India. We build fast Shopify stores, rewrite product pages so they convert, set up Meta catalogue ads and abandoned-cart flows, and make AI product reels so you can test more creatives without a shoot every week. New brands can add [logo and packaging design](/services/branding-designing) before launch.',
     ],
   },
   blocks: [
@@ -86,7 +86,7 @@ const ecommerceD2c = {
       tag: 'AI UGC',
       h2: 'AI UGC ads for D2C brands',
       paras: [
-        'D2C brands need a steady supply of new ad creatives, and booking human creators for every test is slow. AI UGC ads let us produce creator-style “talking to camera” ads with AI presenters in days — several hooks per script, in Hindi, English or Hinglish, sized for Reels, Stories and feeds — so you can find winning angles faster and refresh ads before they fatigue.',
+        'D2C brands need a steady supply of new ad creatives, and booking human creators for every test is slow. AI UGC ads let us produce creator-style “talking to camera” ads with AI presenters in days — several hooks per script, in Hindi, English or Hinglish, sized for Reels, Stories and feeds — so you can find winning angles faster and refresh ads before they fatigue. There are [sample reels to watch](/ai-video-samples).',
         'Scripts come from your product’s real benefits and customer questions, and real product shots are cut in. We never present an AI person as a real customer or show fake reviews. When an angle clearly wins, it is often worth remaking with real customers too. See [AI UGC ads](/services/ai-ugc-ads).',
       ],
     },

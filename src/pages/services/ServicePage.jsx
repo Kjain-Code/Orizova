@@ -13,9 +13,10 @@ import {
 } from '../../components/content/ContentBlocks';
 import { allServices as services } from '../../data/services/services';
 import servicePages from '../../data/services/servicePages';
-import {
-  cityServicesIndex as cityServices, citiesIndex as locations, serviceIndustries, industryMeta,
-} from '../../data/site/siteIndex';
+import { cityServicesIndex as cityServices } from '../../data/site/cityServicesIndex';
+import { citiesIndex as locations } from '../../data/site/navIndex';
+import { serviceIndustries } from '../../data/site/serviceIndustries';
+import { industryMeta } from '../../data/site/industriesIndex';
 import NotFound from '../core/NotFound';
 import AiVideoForm from '../../components/common/AiVideoForm';
 import AiVideoCtaBox from '../../components/common/AiVideoCtaBox';

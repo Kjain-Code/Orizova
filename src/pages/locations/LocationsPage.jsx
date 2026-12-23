@@ -8,7 +8,8 @@ import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
 import Seo, { SITE_URL } from '../../components/seo/Seo';
 import { CtaButtons, LinkChips } from '../../components/content/ContentBlocks';
-import { citiesIndex, cityZones, cityServicesIndex } from '../../data/site/siteIndex';
+import { citiesIndex, cityZones } from '../../data/site/navIndex';
+import { cityServicesIndex } from '../../data/site/cityServicesIndex';
 
 /* Pan-India hub. Not in the main navigation (we work everywhere, so a
    "Locations" menu item looked odd) — reached from the footer strip, the home

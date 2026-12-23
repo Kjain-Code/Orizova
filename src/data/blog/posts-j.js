@@ -182,6 +182,22 @@ const postsJ = [
         ],
       },
       {
+        h2: 'First replies you can copy',
+        paras: ['A good first reply answers the likely question and asks one thing back. Change the brackets and keep it short:'],
+        table: {
+          caption: 'Sample first replies for WhatsApp ads',
+          head: ['Business', 'First reply', 'Why it works'],
+          rows: [
+            ['Property project', '“Thanks for asking about [project]. Prices start at [price]. Are you looking for a 2 or 3 BHK?”', 'Filters by budget at once'],
+            ['Coaching institute', '“Hello! The [course] batch starts on [date]. Which class is the student in?”', 'Leads to the right batch'],
+            ['Salon', '“Hi! [Service] takes about [time]. Would a weekday or the weekend suit you?”', 'Moves towards a booking'],
+            ['Online store', '“Yes, [product] is available. Which size do you need, and what is your PIN code?”', 'Settles size and delivery'],
+            ['Interior designer', '“Thank you. Is this for a full home or one room, and in which area?”', 'Shows the size of the job'],
+          ],
+        },
+        after: ['Send one follow-up the next day if the person goes quiet. After that, leave the chat alone unless they have agreed to receive updates.'],
+      },
+      {
         h2: 'Common mistakes',
         bullets: [
           'Running ads to a number nobody checks after 7 pm or on Sundays',
@@ -275,6 +291,22 @@ const postsJ = [
         paras: [
           'For a villa-plots project in Hyderabad, we ran click-to-WhatsApp ads on Facebook and Instagram with project-focused creatives showing price and location, targeted at buyers in and around the project area. Between 18 and 23 November 2026 they brought 39 WhatsApp enquiries from interested plot buyers for about ₹2,627 in ad spend. The details and the Ads Manager screenshot are in the [case study](/case-studies).',
         ],
+      },
+      {
+        h2: 'The weekly review that keeps leads useful',
+        paras: ['Sit with sales and marketing together for half an hour each week. Work down this list in order, because each number explains the next one:'],
+        table: {
+          caption: 'Weekly real estate lead review',
+          head: ['Look at', 'If it is weak', 'Try first'],
+          rows: [
+            ['Leads reached by phone or chat', 'Numbers are wrong or replies are late', 'Reply faster, and add one more question to the form'],
+            ['Reached leads that fit the budget', 'The ad is attracting the wrong buyer', 'Show the starting price in the first line'],
+            ['Suitable leads that booked a visit', 'The sales call is not giving a reason to come', 'Offer two fixed slots and send the location pin'],
+            ['Booked visits that happened', 'People forget or cancel', 'Remind them the evening before and that morning'],
+            ['Visits that moved forward', 'The site did not match the promise', 'Compare the ad with what visitors actually see'],
+          ],
+        },
+        after: ['Change one thing at a time. If you change the ad, form and script together, you will not know which one helped.'],
       },
       {
         h2: 'RERA and honesty rules for lead generation',
@@ -380,6 +412,21 @@ const postsJ = [
           title: 'Comments and DMs',
           text: 'Do not diagnose or advise individual patients in comments or DMs. Reply with general information and invite them to book a consultation.',
         },
+      },
+      {
+        h2: 'Turn one topic into four posts',
+        paras: ['You do not need a new idea every time. Take one topic, such as preparing for a fasting blood test, and use it four ways:'],
+        table: {
+          caption: 'One clinic topic, four formats',
+          head: ['Format', 'What to show', 'Caption idea'],
+          rows: [
+            ['Carousel', 'Three or four simple steps, one per slide', '“Save this before your next blood test.”'],
+            ['Short reel', 'A staff member shows the lab counter and explains the process', '“What happens when you arrive.”'],
+            ['Story poll', 'One yes-or-no question about a common belief', '“Is black tea allowed while fasting? Answer tomorrow.”'],
+            ['Pinned highlight', 'Timings, location and how to get the report', '“Lab timings and reports.”'],
+          ],
+        },
+        after: ['Ask a doctor to check the medical facts once, before all four are designed. It saves time and keeps the posts consistent.'],
       },
       {
         h2: 'A realistic posting routine',

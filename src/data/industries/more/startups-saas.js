@@ -5,8 +5,8 @@ const industry = {
   intro: {
     h2: 'Clarity sells software',
     paras: [
-      'Most startup and SaaS websites fail the same test: a visitor cannot tell, within a few seconds, what the product does, who it is for and why it is better. Founders know their product deeply, but that knowledge rarely makes it onto the homepage in plain language.',
-      'Orizova Digital helps startups, SaaS companies and IT service firms fix that — sharp positioning, a fast and modern website, product, pricing and use-case pages, SEO that compounds, and paid campaigns tied to sign-ups, demos and pipeline.',
+      'Most startup and SaaS websites fail the same test: a visitor cannot tell, within a few seconds, what the product does, who it is for and why it is better. Founders know their product deeply, but that knowledge rarely makes it onto the homepage in plain language. When the product is a dashboard, clear screens matter as much as clear words; the [WIPO Group investment portal](/portfolio/wipo-group) is one we built.',
+      'Orizova Digital helps startups, SaaS companies and IT service firms fix that — sharp positioning, a fast and modern website, product, pricing and use-case pages, SEO that compounds, and paid campaigns tied to sign-ups, demos and pipeline. We also build the product side: [MVPs, web apps and mobile apps](/services/app-development).',
     ],
   },
   blocks: [

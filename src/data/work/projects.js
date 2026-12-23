@@ -65,6 +65,40 @@ const projects = [
       'A coin-trading interface for buying and selling fractional units',
       'Responsive layouts so the dashboard works on phones as well as desktops',
     ],
+    details: [
+      {
+        tag: 'Screen by screen',
+        h2: 'How the portal is laid out',
+        paras: ['The site has to explain a new idea and act as a working tool. We gave each job its own place:'],
+        table: {
+          caption: 'Main parts of the WIPO Group portal',
+          head: ['Part', 'What it does', 'Design choice'],
+          rows: [
+            ['Opening screen', 'Says what the portal is for in one short headline', 'The wallet card sits beside the headline, so visitors see the product at once'],
+            ['Main menu', 'Properties, Committees, Coin Trading, Referrals and App Interface', 'Five plain labels, with one clear button'],
+            ['Wallet card', 'Groups the main figures in small tiles', 'One number per tile, with a short label above it'],
+            ['Property listings', 'Shows each opportunity in the same format', 'Repeating the layout makes projects easier to compare'],
+            ['Trading screen', 'Lets a user buy or sell fractional units', 'Buy and sell actions are kept clearly apart'],
+            ['Android button', 'Leads to the app download', 'Kept in the header, where returning users look first'],
+          ],
+          note: 'The figures visible in the screenshot belong to the portal’s interface. They are not results claimed by Orizova Digital.',
+        },
+      },
+      {
+        tag: 'Planning a portal?',
+        h2: 'Questions to settle before building something similar',
+        paras: ['A portal costs more to change later than a normal website. These answers shape the build, so we ask them early:'],
+        bullets: [
+          'Who can see what: visitor, registered user, staff and administrator?',
+          'Where do balances and transactions come from, and which system is the official record?',
+          'Which identity checks, licences and risk notices does your legal adviser require?',
+          'What should a new user understand before being asked to pay?',
+          'Which actions need a confirmation step, a receipt or a message?',
+          'Is a web portal enough at first, or is a [mobile app](/services/app-development) needed from day one?',
+        ],
+        after: ['We design and code the product. Licences, investment terms and legal wording must come from the business and its advisers.'],
+      },
+    ],
     takeaway: 'Financial products depend on clarity. Dashboards, listings and trading screens were designed to keep numbers readable and actions obvious — the same principles we apply to any site handling money or sensitive decisions.',
     clientResult: null, // {{TODO: add real client result}}
     testimonial: null, // {{TODO: add client quote with permission}}

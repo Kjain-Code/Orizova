@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'A Pune website might need to convince a global software buyer, a procurement head at an automaker, a student choosing a program, or a family choosing a clinic. Each needs different information, presented clearly and quickly.',
         'We start with who your buyer is and what they need to decide, then build a fast, well-structured website around it — with tracking, SEO and enquiry flows set up from day one.',
+        'Some briefs that start as a website turn out to be [web apps or mobile apps](/services/app-development). Our [website development process](/services/website-development) shows where that line sits.',
       ],
     },
     blocks: [

@@ -24,28 +24,28 @@ const ScrollReveal = () => {
 
     let io;
     const timer = setTimeout(() => {
-      const els = Array.from(document.querySelectorAll(SELECTOR));
       const fold = window.innerHeight * 0.92;
+      const seen = new WeakSet();
+      // The observer reports every element's position once, right after the
+      // browser's own layout. Using that report (instead of measuring 100+
+      // elements here) means no forced layout. Sections skipped by
+      // content-visibility report an empty box: they are off screen.
       io = new IntersectionObserver((entries) => {
         entries.forEach((e) => {
+          const el = e.target;
+          const first = !seen.has(el);
+          seen.add(el);
           if (e.isIntersecting) {
-            e.target.classList.add('rv-in');
-            io.unobserve(e.target);
+            if (el.classList.contains('rv')) el.classList.add('rv-in');
+            io.unobserve(el);
+          } else if (first && !el.classList.contains('rv') && (e.boundingClientRect.top >= fold || !e.boundingClientRect.height)) {
+            const idx = el.parentElement ? Math.max(0, Array.prototype.indexOf.call(el.parentElement.children, el)) : 0;
+            el.style.setProperty('--rv-delay', `${Math.min(idx, 4) * 0.05}s`);
+            el.classList.add('rv');
           }
         });
       }, { rootMargin: '0px 0px 12% 0px', threshold: 0 });
-
-      // Read every position first, then write. Interleaving reads
-      // (getBoundingClientRect) with writes (class/style changes) forced a
-      // fresh layout per element — a long main-thread task on pages with
-      // 100+ cards. Same result, one layout.
-      const below = els.filter((el) => !el.classList.contains('rv') && el.getBoundingClientRect().top >= fold);
-      below.forEach((el) => {
-        const idx = el.parentElement ? Math.max(0, Array.prototype.indexOf.call(el.parentElement.children, el)) : 0;
-        el.style.setProperty('--rv-delay', `${Math.min(idx, 4) * 0.05}s`);
-        el.classList.add('rv');
-        io.observe(el);
-      });
+      document.querySelectorAll(SELECTOR).forEach((el) => io.observe(el));
     }, 60); // wait for the page transition to mount
 
     return () => {

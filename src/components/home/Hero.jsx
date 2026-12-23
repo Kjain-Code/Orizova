@@ -8,6 +8,7 @@ import { waLink, AUDIT_MESSAGE } from '../../data/site/contact';
 import projects from '../../data/work/projects';
 import creativeWork from '../../data/work/creativeWork';
 import { heroProof } from './HomeResults';
+import heroReel from '../../assets/videos-web/ai-villa-hero-360.mp4';
 import morphicSm from '../../assets/portfolio/small/morphic-spaces-720.webp';
 import fpsSm from '../../assets/portfolio/small/fps-subtitle-720.webp';
 import ganeshSm from '../../assets/portfolio/small/ganesh-creation-720.webp';
@@ -29,7 +30,8 @@ const SHOWREEL = [
   { slug: 'ganesh-creation', focus: 'center 40%', small: ganeshSm, w: 800 },
 ].map((s) => ({ ...s, project: bySlug[s.slug] })).filter((s) => s.project);
 const SLIDE_MS = 5000;
-// Lightest real reel (≈2.5 MB) plays inside the phone on desktop only.
+// This real reel plays inside the phone on desktop only, muted. The hero uses
+// its own small silent copy (heroReel); /creative-work plays the full file.
 const reel = creativeWork.find((c) => c.id === 13) || creativeWork.find((c) => c.category === 'AI Videos' && c.poster) || creativeWork[0];
 
 const host = (p) => (p && p.link ? p.link.replace(/^https?:\/\//, '').replace(/\/$/, '') : `${p.slug}.in`);
@@ -252,7 +254,7 @@ const Hero = () => {
           <Link to="/creative-work" className="hm-phone" aria-label={`Watch our reels and ad videos — ${reel.title}`}>
             <img src={reel.poster} alt={reel.alt} width="180" height="320" loading="eager" decoding="async" />
             {playReel && reel.video && (
-              <video className="hm-phone-video" src={reel.video} poster={reel.poster} muted loop autoPlay playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
+              <video className="hm-phone-video" src={reel.id === 13 ? heroReel : reel.video} poster={reel.poster} muted loop autoPlay playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
             )}
             {!playReel && <span className="hm-phone-play" aria-hidden="true"><FiPlay /></span>}
             <span className="hm-phone-tag">{reel.title}</span>

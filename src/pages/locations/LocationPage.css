@@ -74,38 +74,6 @@
   font-size: 14px;
 }
 
-.loc-projects { padding-left: 18px; color: var(--text-light); line-height: 1.8; margin-bottom: 16px; }
-.loc-projects li { margin-bottom: 10px; }
-.loc-projects a { color: var(--primary); font-weight: 600; }
-
-.loc-faq {
-  border: 1.5px solid var(--lavender);
-  border-radius: var(--radius);
-  padding: 18px 22px;
-  margin-bottom: 12px;
-  max-width: 820px;
-  background: var(--lilac);
-}
-
-.loc-faq summary { cursor: pointer; font-weight: 700; color: var(--ink); }
-.loc-faq p { margin-top: 10px; color: var(--text-light); }
-
-.loc-other-title { font-size: 1.3rem; margin-bottom: 14px; color: var(--ink); }
-.loc-other { display: flex; flex-wrap: wrap; gap: 10px; }
-
-.chip-link {
-  display: inline-flex;
-  padding: 10px 18px;
-  border-radius: 100px;
-  background: var(--lavender);
-  color: var(--primary);
-  font-weight: 600;
-  font-size: 14px;
-  transition: background .25s ease, color .25s ease;
-}
-
-.chip-link:hover { background: var(--primary); color: #fff; }
-
 @media (max-width: 900px) {
   .loc-intro { grid-template-columns: 1fr; }
   .loc-services { grid-template-columns: 1fr 1fr; }

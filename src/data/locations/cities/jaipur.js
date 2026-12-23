@@ -52,6 +52,7 @@ const pages = [
       paras: [
         'Jaipur businesses are often famous for beautiful work — architecture, jewellery, textiles, hospitality — but their websites rarely show it. Slow image galleries, outdated templates and missing contact details send visitors back to Google, or to a booking portal that takes a commission.',
         'Orizova Digital designs websites that do justice to what you make or offer, while staying fast enough to load on a phone in a hotel lobby or an importer’s office. Large, optimised images, clear information, simple enquiry and booking flows, and SEO from the first day.',
+        'Selling jewellery or textiles directly? A [Shopify or WooCommerce store](/services/ecommerce-solutions) may suit you better than a brochure site. Compare both routes on our [website development services](/services/website-development) page.',
       ],
     },
     blocks: [

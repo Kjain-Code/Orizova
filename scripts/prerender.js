@@ -204,12 +204,19 @@ const unhideAnimated = (html) =>
 const markRh = (tag) => tag.replace(/^<(title|meta|link)\b/i, '<$1 data-rh="true"');
 
 let MAIN_CSS = null;
+// Characters. Above CSS_LIMIT the stylesheet is linked instead of inlined.
+const CSS_LIMIT = 200000;
+const CSS_WARN = 180000;
 const loadMainCss = (template) => {
   const m = template.match(/<link href="(\/static\/css\/main\.[a-f0-9]+\.css)" rel="stylesheet">/);
   if (!m) return null;
   const css = fs.readFileSync(path.join(BUILD, m[1]), 'utf8').replace(/\/\*# sourceMappingURL=.*?\*\//g, '');
-  if (css.length > 200000 || /<\/style/i.test(css)) { // too big / unsafe to inline
-    console.warn(`  ! main CSS NOT inlined (${Math.round(css.length / 1000)} KB, limit 200 KB): pages will load slower.`);
+  // Early warning, so there is time to trim before pages lose the inline CSS.
+  if (css.length > CSS_WARN && css.length <= CSS_LIMIT) {
+    console.warn(`  ! main CSS is ${Math.round(css.length / 1000)} KB, close to the ${CSS_LIMIT / 1000} KB inline limit: remove unused rules before adding more.`);
+  }
+  if (css.length > CSS_LIMIT || /<\/style/i.test(css)) { // too big / unsafe to inline
+    console.warn(`  ! main CSS NOT inlined (${Math.round(css.length / 1000)} KB, limit ${CSS_LIMIT / 1000} KB): pages will load slower.`);
     return null;
   }
   return { tag: m[0], css };

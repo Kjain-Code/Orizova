@@ -54,6 +54,7 @@ const pages = [
       paras: [
         'In Lucknow, word of mouth still decides a lot — but that word of mouth now ends with "check them on Google". A parent comparing coaching institutes in Aliganj, a family choosing a hospital in Gomti Nagar or a buyer in Bengaluru looking for authentic Chikankari will all open your website before they call. If it looks outdated, loads slowly or hides the phone number, they move to the next result.',
         'Orizova Digital designs and develops websites that pass that check: what you do and where you are in the first screen, real photos instead of stock images, click-to-call and WhatsApp buttons on every page, and pages set up for Google from launch so the site keeps bringing visitors after it goes live.',
+        'Chikankari and craft sellers can add an [online store](/services/ecommerce-solutions) when they are ready. For the core site, here is [our website process, step by step](/services/website-development).',
       ],
     },
     blocks: [

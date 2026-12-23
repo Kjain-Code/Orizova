@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { FiArrowRight } from 'react-icons/fi';
 import { SectionHead } from './ContentBlocks';
 import { industryIcons as IND_ICON } from '../../data/site/industryIcons';
-import { focusIndustries } from '../../data/site/siteIndex';
+import { focusIndustries } from '../../data/site/navIndex';
 import { tone, toneStyle } from '../../utils/tone';
 
 // City pages that show the "Industries we specialise in" block (our home market).

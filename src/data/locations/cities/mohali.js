@@ -69,6 +69,7 @@ const pages = [
       paras: [
         'When a student compares three visa consultants in Phase 3B2, or an investor compares two projects on Airport Road, the decision often comes down to which one looks more established and transparent. A thin website with stock photos and bold promises makes people suspicious; a clear site with real team photos, process, licences you hold and honest FAQs builds trust.',
         'Orizova Digital builds websites that earn that trust and filter enquiries at the same time — with forms that ask the right questions, WhatsApp that reaches the right counsellor or sales person, and pages structured for Google from day one.',
+        'Developers on Airport Road can see our [property project websites](/services/real-estate-website-development). For consultants, institutes and clinics, our [main website page](/services/website-development) shows examples, technology and ownership terms.',
       ],
     },
     blocks: [

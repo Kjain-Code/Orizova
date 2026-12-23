@@ -61,6 +61,7 @@ const pages = [
       paras: [
         'For an Ahmedabad exporter, the website is often the first thing a new buyer checks after finding you on a trade portal. It has to show what you make, the capacity and quality systems behind it, and make sending an RFQ easy — in clear English, on a phone, in a few seconds.',
         'For a clinic, coaching centre or showroom, the job is different: show the service, the location, timings and an obvious WhatsApp button. We build each website around the decision your buyer is making, with tracking and SEO set up before launch.',
+        'Exporters often ask who keeps the domain, the code and the enquiry data. You do. The full handover list is on our [main website development page](/services/website-development).',
       ],
     },
     blocks: [

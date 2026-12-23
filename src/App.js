@@ -7,7 +7,7 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import FloatingButtons from './components/layout/FloatingButtons';
 import { loadRouteMeta } from './data/site/routeMeta';
-import ScrollToTop from './components/layout/ScrollToTop';
+import ScrollToTop, { showAllSections } from './components/layout/ScrollToTop';
 import ScrollProgress from './components/layout/ScrollProgress';
 import ScrollReveal from './components/layout/ScrollReveal';
 import motionFeatures from './motionFeatures';
@@ -121,9 +121,9 @@ export const LANDING_SLUGS = ['ai-video-samples', 'global', 'white-label-agency-
 // ---- Faster clicks: download a page's file before it is needed ----
 // When the pointer moves over (or a finger touches) an internal link, start
 // loading that page's file, so by the time the click lands it is ready.
-// After the first page has loaded and the browser is idle, the other page
-// files are fetched quietly too — skipped on Data Saver and slow (2G/3G)
-// connections so nobody's data is wasted.
+// Only links the visitor shows interest in are fetched. (An earlier version
+// also downloaded every page file once the browser was idle: about 350 KB of
+// JavaScript per visit that most people never used.)
 const ROUTE_LOADERS = [
   [/^\/$/, 'Home'],
   [/^\/services\/?$/, 'ServicesPage'],
@@ -168,34 +168,14 @@ const LinkPrefetcher = () => {
     document.addEventListener('mouseover', onIntent, opts);
     document.addEventListener('touchstart', onIntent, opts);
     document.addEventListener('focusin', onIntent, opts);
-
-    let timer;
-    let idleId;
-    const conn = navigator.connection || {};
-    const slow = conn.saveData || /(^|-)(2g|3g)$/.test(conn.effectiveType || '');
-    const idle = window.requestIdleCallback || ((cb) => setTimeout(cb, 200));
-    const warmAll = () => {
-      const names = Object.keys(pageLoaders);
-      const next = () => {
-        const name = names.shift();
-        if (!name) return;
-        prefetchPage(name);
-        idleId = idle(next);
-      };
-      idleId = idle(next);
-    };
-    const start = () => { timer = setTimeout(warmAll, 2500); };
-    if (!slow) {
-      if (document.readyState === 'complete') start();
-      else window.addEventListener('load', start, { once: true });
-    }
+    // Before the browser follows a #section link (blog contents, hub menus).
+    const onHash = (e) => { if (e.target && e.target.closest && e.target.closest('a[href*="#"]')) showAllSections(); };
+    document.addEventListener('click', onHash, true);
     return () => {
       document.removeEventListener('mouseover', onIntent, opts);
       document.removeEventListener('touchstart', onIntent, opts);
       document.removeEventListener('focusin', onIntent, opts);
-      window.removeEventListener('load', start);
-      clearTimeout(timer);
-      if (window.cancelIdleCallback && idleId) window.cancelIdleCallback(idleId);
+      document.removeEventListener('click', onHash, true);
     };
   }, []);
   return null;
@@ -271,12 +251,14 @@ export const AppShell = () => (
     <ScrollReveal />
     <PixelPageView />
     <LinkPrefetcher />
-    <Navbar />
+    {/* Suspense boundaries let React hydrate the menu, page and footer in
+        separate small steps instead of one long task. Nothing here waits. */}
+    <Suspense fallback={null}><Navbar /></Suspense>
     <main id="main">
       <PageArea />
     </main>
-    <Footer />
-    <FloatingButtons />
+    <Suspense fallback={null}><Footer /></Suspense>
+    <Suspense fallback={null}><FloatingButtons /></Suspense>
   </LazyMotion>
 );
 

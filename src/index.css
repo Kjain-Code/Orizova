@@ -223,14 +223,6 @@ section {
 }
 
 /* Animated gradient text — a small "cool" accent for key headline words */
-.gradient-text {
-  background: linear-gradient(90deg, var(--primary), var(--violet), var(--gold-deep), var(--coral), var(--primary));
-  background-size: 300% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: gradient-shift 6s linear infinite;
-}
 
 @keyframes gradient-shift {
   to { background-position: 300% center; }
@@ -255,17 +247,7 @@ section {
   50% { transform: translateY(-8px) rotate(-4deg); }
 }
 
-@keyframes doodle-spin-soft {
-  0%, 100% { transform: rotate(-6deg); }
-  50% { transform: rotate(6deg); }
-}
-
 /* Marquee strip */
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: marquee-scroll 28s linear infinite;
-}
 
 @keyframes marquee-scroll {
   from { transform: translateX(0); }
@@ -355,49 +337,8 @@ section {
     padding-top:90px;
   }
 
-  .hero-inner{
-    grid-template-columns:1fr !important;
-    gap:40px;
-    padding:40px 20px !important;
-  }
-
-  .hero-content{
-    width:100%;
-    text-align:center;
-    align-items:center;
-  }
-
-  .hero-title{
-    font-size:2.3rem;
-    line-height:1.2;
-  }
-
-  .hero-desc{
-    max-width:100%;
-    font-size:16px;
-  }
-
-  .hero-btns{
-    justify-content:center;
-    width:100%;
-  }
-
-  .hero-stats{
-    grid-template-columns:repeat(2,1fr);
-    gap:20px;
-  }
-
-  .hero-visual{
-    display:none !important;
-  }
-
-}
-
-@media (max-width: 768px), (prefers-reduced-motion: reduce) {
-  .gradient-text { animation: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .marquee-track { animation-duration: 80s; }
 }

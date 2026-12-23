@@ -125,8 +125,8 @@ const postsG = [
     chips: ['AI Video', 'Real Estate', '9 min read', 'India'],
     excerpt: 'A practical guide to how builders, developers and plot sellers in India use AI videos in their marketing — the formats, what to show, how to stay honest and RERA-compliant, and how to turn views into site visits.',
     intro: [
-      'Real estate sells on trust and visuals. Buyers want to see the project, the location and the people behind it before they call. Shooting a fresh video for every project, offer and language is slow and expensive — which is why more developers and plot sellers in India now use AI-made video ads alongside real site footage.',
-      'This guide explains how real estate developers use AI videos today: the formats that work, what an AI property video should and should not show, the compliance points to keep in mind, and how to connect a video to enquiries that turn into site visits. If you want us to make them for your project, see our [AI video ads for real estate](/services/ai-video-ads-real-estate) service.',
+      'Real estate sells on trust and visuals. Buyers want to see the project, the location and the people behind it before they call. Shooting a fresh video for every project, offer and language is slow and expensive — which is why more developers and plot sellers in India now use AI-made video ads alongside real site footage. Video is one part of a wider [lead generation system for property](/blog/real-estate-lead-generation-india).',
+      'This guide explains how real estate developers use AI videos today: the formats that work, what an AI property video should and should not show, the compliance points to keep in mind, and how to connect a video to enquiries that turn into site visits. Marketing property in the UAE? Permit rules differ there; see [AI property ads for Dubai](/ai-video-ads-dubai-real-estate). If you want us to make them for your project, see our [AI video ads for real estate](/services/ai-video-ads-real-estate) service.',
     ],
     sections: [
       {
@@ -155,7 +155,7 @@ const postsG = [
           ],
         },
         after: [
-          'The strongest campaigns use both: AI video to test messages quickly, then real site footage, possession photos and walk-through videos to prove it. See [AI video vs a traditional shoot](/blog/ai-video-vs-traditional-video-shoot).',
+          'The strongest campaigns use both: AI video to test messages quickly, then real site footage, possession photos and walk-through videos to prove it. The ad also needs a page that answers price, location and RERA questions, which is what our [websites for builders and property projects](/services/real-estate-website-development) do. See [AI video vs a traditional shoot](/blog/ai-video-vs-traditional-video-shoot).',
         ],
       },
       {
@@ -334,7 +334,7 @@ const postsG = [
       {
         h2: 'Step 2: Post content that answers buyers’ questions',
         paras: [
-          'People follow a business on Instagram to decide whether to trust it. Content that helps them decide brings enquiries; greetings and quotes rarely do.',
+          'People follow a business on Instagram to decide whether to trust it. Content that helps them decide brings enquiries; greetings and quotes rarely do. A consistent [visual identity](/services/branding-designing) also helps people recognise your posts.',
         ],
         bullets: [
           '**Show the result** — before/after (where allowed), finished work, happy customers who agreed to be filmed.',
@@ -344,7 +344,7 @@ const postsG = [
           '**Make one clear offer at a time** — and say exactly how to claim it.',
         ],
         after: [
-          'Need ideas? See [30 Instagram content ideas for restaurants and cafes](/blog/instagram-ideas-restaurants-cafes) — most work for any local business.',
+          'Need ideas? See [30 Instagram content ideas for restaurants and cafes](/blog/instagram-ideas-restaurants-cafes) — most work for any local business. Clinics should use our [healthcare-specific list](/blog/instagram-ideas-for-clinics) instead, because NMC rules apply.',
         ],
       },
       {
@@ -359,7 +359,7 @@ const postsG = [
       {
         h2: 'Step 4: Add ads when the basics work',
         paras: [
-          'Organic posts reach people who already follow you. To reach new people nearby, run Instagram and Facebook ads targeted around your location — starting with your best-performing reel and a click-to-WhatsApp or lead-form objective. See [what Meta ads cost in India](/blog/meta-ads-cost-india) to plan a budget.',
+          'Organic posts reach people who already follow you. To reach new people nearby, run Instagram and Facebook ads targeted around your location — starting with your best-performing reel and a click-to-WhatsApp or lead-form objective. Our [WhatsApp ads guide](/blog/click-to-whatsapp-ads-india) covers the set-up. See [what Meta ads cost in India](/blog/meta-ads-cost-india) to plan a budget.',
         ],
         tip: {
           tone: 'tip',

@@ -30,7 +30,7 @@ const socialPages = {
     intro: {
       h2: 'You built the page. We keep it posting, growing and bringing enquiries.',
       paras: [
-        'Almost every business now has an Instagram and Facebook page — and most of them stop posting after a few weeks. There is no time to plan, shoot, design, write captions and reply to comments while running the business. An inactive page quietly loses customers, because people check your Instagram before they call, visit or buy.',
+        'Almost every business now has an Instagram and Facebook page — and most of them stop posting after a few weeks. There is no time to plan, shoot, design, write captions and reply to comments while running the business. An inactive page quietly loses customers, because people check your Instagram before they call, visit or buy. Doctors can start from our [clinic post and reel ideas](/blog/instagram-ideas-for-clinics).',
         'Our **social media management** service takes that whole job off your plate. Each month we plan your content calendar, script and edit reels, design posts and carousels, write captions and hashtags, post on schedule, reply to comments and messages, and send you a clear report. You only approve the plan and share a few clips from your phone when needed — or we create the visuals ourselves, including [AI videos](/services/ai-video-production).',
       ],
     },

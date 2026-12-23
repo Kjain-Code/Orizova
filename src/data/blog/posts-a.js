@@ -164,7 +164,7 @@ const postsA = [
       {
         h2: 'Step 7: Make the rest of the internet agree with your profile',
         paras: [
-          'Google cross-checks your name, address and phone (NAP) across your website and directories such as Justdial, Sulekha, IndiaMART, Bing Places and Apple Maps. Inconsistent details confuse it. Use exactly the same details everywhere, and add a matching contact section and local schema markup on your website.',
+          'Google cross-checks your name, address and phone (NAP) across your website and directories such as Justdial, Sulekha, IndiaMART, Bing Places and Apple Maps. Inconsistent details confuse it. Use exactly the same details everywhere, and add a matching contact section and local schema markup on your website. If the site itself is outdated, a [rebuilt business website](/services/website-development) gives your profile somewhere good to send people.',
         ],
       },
       {
@@ -210,7 +210,7 @@ const postsA = [
         h2: 'The core difference: intent vs. interruption',
         paras: [
           '**Google Ads** show when someone is actively searching — "physiotherapist near me", "2 BHK in Raj Nagar Extension", "website designer Noida". The person already has a need. Your job is to be the most convincing answer.',
-          '**Meta Ads** (Facebook and Instagram) appear while people scroll. They were not looking for you, but they match an area, age range or interest you target. Your job is to catch attention and create interest.',
+          '**Meta Ads** (Facebook and Instagram) appear while people scroll. They were not looking for you, but they match an area, age range or interest you target. Your job is to catch attention and create interest. One common format is the [click-to-WhatsApp ad](/blog/click-to-whatsapp-ads-india).',
           'Put simply: Google captures existing demand; Meta creates new demand.',
         ],
       },
@@ -254,7 +254,7 @@ const postsA = [
       {
         h2: 'Running both together',
         paras: [
-          'For many businesses the best result comes from using each platform for what it does well. A common pattern: Google search ads for high-intent keywords, Meta for awareness and retargeting, and both sending people to the same fast landing page. Over time, SEO and Google Maps visibility reduce how much you depend on ads at all.',
+          'For many businesses the best result comes from using each platform for what it does well. A common pattern: Google search ads for high-intent keywords, Meta for awareness and retargeting, and both sending people to the same fast landing page. Over time, SEO and Google Maps visibility reduce how much you depend on ads at all. That starts with [a website that turns visits into enquiries](/services/website-development).',
         ],
       },
       {
@@ -355,7 +355,7 @@ const postsA = [
       {
         h2: '3. Publish educational content, not promotion',
         paras: [
-          'Health-awareness content is allowed when it does not promote a doctor’s practice or solicit patients (cl. 5.1). It is also what people actually search for: when to see a doctor for a symptom, how to prepare for a test or procedure, aftercare, myths and facts. Useful articles and short videos in the clinic’s name answer those questions and help Google understand what the clinic does.',
+          'Health-awareness content is allowed when it does not promote a doctor’s practice or solicit patients (cl. 5.1). It is also what people actually search for: when to see a doctor for a symptom, how to prepare for a test or procedure, aftercare, myths and facts. Useful articles and short videos in the clinic’s name answer those questions and help Google understand what the clinic does. Short on topics? Use these [Instagram ideas for doctors and clinics](/blog/instagram-ideas-for-clinics).',
         ],
         bullets: [
           'Write for the patient’s question, not for the clinic — “What happens during a root canal, step by step”, not “Why we are the best dentists”',
@@ -440,7 +440,7 @@ const postsA = [
       {
         h2: 'Fix 1: Put the filter in the ad itself',
         paras: [
-          'Mention the location, configuration and starting price range (where you are allowed to) directly in the ad. It reduces clicks from people who could never buy — which is a good thing. The people who still respond are much closer to your buyer profile.',
+          'Mention the location, configuration and starting price range (where you are allowed to) directly in the ad. It reduces clicks from people who could never buy — which is a good thing. The people who still respond are much closer to your buyer profile. Testing several price-first versions is easier with [AI-made property ads](/services/ai-video-ads-real-estate).',
         ],
       },
       {
@@ -464,7 +464,7 @@ const postsA = [
       {
         h2: 'Fix 5: Use landing pages for higher intent',
         paras: [
-          'A dedicated project landing page with floor plans, amenities, location map, RERA number and a form generally produces fewer but more serious enquiries than an instant form. Many campaigns run both and compare cost per site visit.',
+          'A dedicated project landing page with floor plans, amenities, location map, RERA number and a form generally produces fewer but more serious enquiries than an instant form. Many campaigns run both and compare cost per site visit. Here is [what a project landing page should contain](/services/real-estate-website-development).',
         ],
       },
       {
@@ -487,7 +487,7 @@ const postsA = [
       {
         h2: 'Measure cost per site visit, not cost per lead',
         paras: [
-          'A campaign that produces cheap leads but no site visits is more expensive than one with costlier leads that convert. Ask your sales team to mark each lead — not reachable, not interested, qualified, site visit booked, booked — in a shared sheet or CRM. Within a few weeks you will see which campaigns, creatives and forms actually produce buyers, and where to move the budget.',
+          'A campaign that produces cheap leads but no site visits is more expensive than one with costlier leads that convert. Ask your sales team to mark each lead — not reachable, not interested, qualified, site visit booked, booked — in a shared sheet or CRM. Within a few weeks you will see which campaigns, creatives and forms actually produce buyers, and where to move the budget. For channels beyond Meta, read [real estate lead generation in India](/blog/real-estate-lead-generation-india).',
         ],
       },
       {

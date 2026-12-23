@@ -17,6 +17,8 @@
 .section-title.hs-left { text-align: left; margin-left: 0; }
 .hs-intro .hs-checks { grid-template-columns: 1fr 1fr; gap: 14px 22px; }
 .hs-intro .hs-checks li { font-size: 15px; }
+/* text links inside home paragraphs */
+.hs-lead a, .section-subtitle a { color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .hs-lead { color: var(--text-light); font-size: var(--fs-lead); line-height: 1.8; margin: 0 0 22px; }
 
 .hs-checks { list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 12px; }

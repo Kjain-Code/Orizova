@@ -60,6 +60,25 @@ const landingPages = {
         after: ['Want a sample closer to your category? Use the form below or message us on WhatsApp and we will share relevant work.'],
       },
       {
+        type: 'prose',
+        tag: 'Watch like a buyer',
+        h2: 'How to judge an AI video before you order one',
+        paras: ['Play two or three samples on your phone, first with the sound off. Then check these points, on our work or anyone else’s:'],
+        table: {
+          caption: 'Quality checks for AI video ads',
+          head: ['Check', 'Good sign', 'Warning sign'],
+          rows: [
+            ['First two seconds', 'You know what is being offered', 'A slow logo or an empty scene'],
+            ['Face and lips', 'The words match the mouth, even in Hindi', 'Lips drift or the face changes between cuts'],
+            ['Hands and objects', 'The product keeps its shape and label', 'Extra fingers, bent packs or unreadable text'],
+            ['Captions', 'Large, correct and clear of the app buttons', 'Spelling mistakes or text under the like icon'],
+            ['Honesty', 'Visualisations and AI people are labelled', 'An AI person posing as a real customer'],
+            ['Ending', 'One clear next step', 'Three offers and two phone numbers'],
+          ],
+        },
+        after: ['Property teams outside India can also see how the same formats are adapted for [Dubai brokers and developers](/ai-video-ads-dubai-real-estate).'],
+      },
+      {
         type: 'faq',
         faqs: [
           ['Are these real AI videos made by Orizova?', 'Yes. Every video on this page was produced by Orizova Digital — for real estate projects in Hyderabad, festive gifting and our own brand.'],
@@ -123,7 +142,7 @@ const landingPages = {
         tag: 'How we work remotely',
         h2: 'Process, time zones and communication',
         paras: [
-          'We are in India Standard Time (UTC+5:30). That gives a full working-day overlap with the UAE, a comfortable afternoon overlap with the UK, and morning overlap with Australia. For the US and Canada we schedule calls in your morning, which is our evening, and keep everything else moving asynchronously, so you often wake up to finished drafts.',
+          'We are in India Standard Time (UTC+5:30). That gives a full working-day overlap with the UAE, where we make [off-plan and listing video ads](/ai-video-ads-dubai-real-estate), a comfortable afternoon overlap with the UK, and morning overlap with Australia. For the US and Canada we schedule calls in your morning, which is our evening, and keep everything else moving asynchronously, so you often wake up to finished drafts.',
         ],
         bullets: [
           '**Communication:** email for briefs and approvals, WhatsApp for quick questions, Zoom or Google Meet for kick-off and reviews',
@@ -324,6 +343,22 @@ const landingPages = {
           { title: 'Delivery', desc: 'Sizes for Reels, Stories, feeds, TikTok and YouTube; drafts usually in about 3–5 working days.' },
         ],
         tag: 'How it works',
+      },
+      {
+        type: 'prose',
+        tag: 'What to send',
+        h2: 'A brief that gets you a usable first draft',
+        table: {
+          caption: 'What to send for each type of Dubai property ad',
+          head: ['Ad', 'Send us', 'Decide first'],
+          rows: [
+            ['Off-plan launch', 'Approved renders, floor plans, unit types and the handover date', 'Which payment plan wording is approved'],
+            ['Ready unit or resale', 'Real photos, size, floor, view and service details', 'Whether the price may be shown'],
+            ['Area guide', 'The community, landmarks and buyer nationality you target', 'Which travel times you can support'],
+            ['Agent introduction', 'Agent name, licence details and areas covered', 'Whether the agent should appear in person instead'],
+          ],
+        },
+        after: ['If a real agent’s face matters more than speed, film the agent on a phone and use our [video editing](/services/video-editing) instead. For ads aimed at buyers in India, read [AI video ads for Indian property projects](/services/ai-video-ads-real-estate), where RERA registration rules apply.'],
       },
       {
         type: 'prose',

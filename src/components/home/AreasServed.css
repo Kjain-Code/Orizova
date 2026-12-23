@@ -1,52 +1,5 @@
 .areas-section { background: var(--cream); }
 
-.areas-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.area-card {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  background: var(--paper);
-  border: 1.5px solid var(--lavender);
-  border-radius: var(--radius-lg);
-  padding: 26px 24px;
-  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
-}
-
-.area-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-lg);
-  border-color: rgba(139, 92, 246, .35);
-}
-
-.area-pin {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  border-radius: 12px;
-  background: var(--lavender);
-  color: var(--primary);
-  font-size: 20px;
-}
-
-.area-card h3 { font-size: var(--fs-h3); color: var(--ink); }
-.area-card p { color: var(--text-light); font-size: var(--fs-card); line-height: 1.6; }
-
-.area-link {
-  margin-top: auto;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: var(--primary);
-  font-weight: 700;
-  font-size: 14px;
-}
-
 .home-faq { max-width: 820px; margin: 90px auto 0; }
 .home-faq .section-title { margin-bottom: 28px; }
 
@@ -60,20 +13,10 @@
 
 .home-faq-item summary { cursor: pointer; font-weight: 700; color: var(--ink); }
 .home-faq-item p { margin-top: 10px; color: var(--text-light); }
-
-@media (max-width: 991px) { .areas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) {
-  .areas-grid { grid-template-columns: 1fr; }
   .home-faq { margin-top: 64px; }
 }
 
-@media (min-width: 992px) { .areas-grid--cities { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
-
-/* Pan-India city list (replaces the old city-card grid) */
-.areas-cities { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 6px; max-width: 900px; margin: 0 auto; }
-.areas-city { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; font-size: 14.5px; font-weight: 600; color: var(--text-light); border-radius: 999px; transition: color .2s ease, background .2s ease; }
-.areas-city:hover { color: var(--primary); background: var(--lavender); }
-.areas-city--all { color: var(--primary); }
 
 /* Industry tiles on the home page: coloured icon badge */
 .ind-ico {
@@ -82,11 +25,6 @@
   background: color-mix(in srgb, var(--c) 12%, #fff);
   transition: transform .3s ease, background .3s ease, color .3s ease;
 }
-.area-card:hover .ind-ico { transform: rotate(-6deg) scale(1.08); background: var(--c); color: #fff; }
-.area-card--all { background: var(--grad-primary); border-color: transparent; }
-.area-card--all h3, .area-card--all .area-link { color: #fff; }
-.area-card--all p { color: rgba(255, 255, 255, .82); }
-.area-card--all .ind-ico { background: rgba(255, 255, 255, .16); color: #fff; }
 
 /* Home FAQ as its own section (no city grid above it any more) */
 .home-faq-section .home-faq { margin-top: 0; }

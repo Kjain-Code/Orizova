@@ -71,7 +71,7 @@ const restaurants = {
       h2: 'For restaurants and family dining',
       paras: [
         'Restaurants live on repeat customers and occasions — birthdays, family dinners, office parties and festivals. Your profile and website should make it effortless to see the menu and prices, book a table, and enquire about group bookings or catering. A separate page for private dining and parties often brings the highest-value enquiries of the month.',
-        'We also help you own the relationship: a WhatsApp number on the menu and bill, a short message list for regulars (with their consent) for new dishes and festive menus, and direct ordering for nearby customers so not every order goes through an app.',
+        'We also help you own the relationship: a WhatsApp number on the menu and bill, a short message list for regulars (with their consent) for new dishes and festive menus, and direct ordering for nearby customers so not every order goes through an app. If regulars order often, you may later want [your own ordering app](/services/app-development).',
       ],
     },
     {
@@ -87,7 +87,7 @@ const restaurants = {
       tag: 'Cloud kitchens',
       h2: 'For cloud kitchens and delivery brands',
       paras: [
-        'A cloud kitchen has no shopfront, so its online presence is the whole brand. Strong photos and descriptions on delivery apps, a clear brand on Instagram, and a simple website with direct ordering for repeat customers in the delivery radius help reduce dependence on commissions. Short reels of dishes being made, honest portion shots and launch offers for new localities work well in Meta ads targeted to the delivery area.',
+        'A cloud kitchen has no shopfront, so its online presence is the whole brand. Strong photos and descriptions on delivery apps, a clear brand on Instagram, and a simple website with direct ordering for repeat customers in the delivery radius help reduce dependence on commissions. Short reels of dishes being made, honest portion shots and launch offers for new localities work well in Meta ads targeted to the delivery area. For table and party bookings, try [ads that start a WhatsApp chat](/blog/click-to-whatsapp-ads-india).',
       ],
     },
     {

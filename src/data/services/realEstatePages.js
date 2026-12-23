@@ -106,7 +106,24 @@ const realEstatePages = {
           'For general website pricing in India, see our [website development cost guide](/blog/website-development-cost-india).',
         ],
       },
-      { type: 'work' },
+      {
+        type: 'prose',
+        tag: 'Choosing',
+        h2: 'One project page or a full builder website?',
+        table: {
+          caption: 'Which real estate website to build first',
+          head: ['Your situation', 'Start with', 'Add later'],
+          rows: [
+            ['One launch, ads starting this month', 'A single project landing page', 'A company website once the launch settles'],
+            ['Several running projects', 'Builder website with a page for each project', 'Separate ad pages for the priority project'],
+            ['Broker or channel partner', 'A small site with locality and project pages', 'Listing filters when the inventory grows'],
+            ['Plots or villas outside the city', 'A project page with a map and visit booking', 'Drone photos and progress updates'],
+          ],
+        },
+        after: [
+          'Our closest property-related build is the [WIPO Group investment portal](/portfolio/wipo-group), with listings and a wallet dashboard. For design-led work, see the [Morphic Spaces studio website](/portfolio/morphic-spaces). To compare platforms and see the handover list, visit [website development](/services/website-development).',
+        ],
+      },
       {
         type: 'faq',
         faqs: [
@@ -189,6 +206,23 @@ const realEstatePages = {
           'Three to five hooks per script, so Meta can find the angle buyers respond to',
           'A matching [project landing page](/services/real-estate-website-development) when the ad needs more detail than a chat',
         ],
+      },
+      {
+        type: 'prose',
+        tag: 'Inside an ad',
+        h2: 'A 30-second property ad, second by second',
+        paras: ['Most viewers decide in the first few seconds. This is the order we normally script, and you can use it for your own videos too:'],
+        table: {
+          caption: 'Structure of a short real estate video ad',
+          head: ['Time', 'On screen', 'What it must answer'],
+          rows: [
+            ['0–3 sec', 'Locality and starting price in large text', 'Is this for me?'],
+            ['3–10 sec', 'Presenter or labelled walkthrough', 'What is being built, and where?'],
+            ['10–18 sec', 'Plot sizes or flat types, with a simple map', 'Does it suit my family and commute?'],
+            ['18–25 sec', 'Approval status and construction stage', 'Can I check that this is genuine?'],
+            ['25–30 sec', 'RERA details and a WhatsApp button', 'What should I do next?'],
+          ],
+        },
       },
       {
         type: 'prose',

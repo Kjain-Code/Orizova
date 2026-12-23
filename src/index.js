@@ -27,7 +27,6 @@ import './components/common/CtaBand.css';
 import './components/sections/About.css';
 import './components/sections/Contact.css';
 import './components/home/AreasServed.css';
-import './components/sections/CreativeRingGallery.css';
 import './components/sections/CreativeWorkSections.css';
 import './components/sections/ServicesDetail.css';
 import './components/common/GoalPicker.css';

@@ -7,10 +7,10 @@
  *    H1 from each file's `meta`), so the pre-renderer builds them and they go
  *    into sitemap.xml and llms.txt. Existing lastmod dates are kept.
  * 2. Regenerates the lightweight citiesIndex / cityServicesIndex in
- *    src/data/site/siteIndex.js (used by the footer, home page and hubs).
+ *    src/data/site/navIndex.js and cityServicesIndex.js (footer, home page, hubs).
  * 3. Warns about titles over 60 characters, descriptions outside 110–160
  *    characters, and pages missing a quick answer or meta.
- * New industries also need a line in industriesIndex (siteIndex.js).
+ * New industries also need a line in industriesIndex.js and INDUSTRY_COUNT (navIndex.js).
  */
 const fs = require('fs'); const path = require('path');
 const esbuild = require('esbuild');
@@ -62,8 +62,8 @@ fs.writeFileSync(seoPath, JSON.stringify(seo, null, 2) + '\n');
 // siteIndex generated blocks
 const locations = load('src/data/locations/locations.js');
 const cityServices = load('src/data/locations/cityServices.js');
-const sitePath = path.join(ROOT, 'src/data/site/siteIndex.js');
-let site = fs.readFileSync(sitePath, 'utf8');
+const navPath = path.join(ROOT, 'src/data/site/navIndex.js');
+const cityServicesPath = path.join(ROOT, 'src/data/site/cityServicesIndex.js');
 const q = (s) => `'${String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 const ZONES = {
   'Delhi NCR': ['delhi', 'noida', 'greater-noida', 'ghaziabad', 'indirapuram', 'gurugram', 'faridabad'],
@@ -79,12 +79,11 @@ const citiesBlock = `export const cityZones = [${Object.keys(ZONES).map(q).join(
 const csBlock = `export const cityServicesIndex = [\n${cityServices.map((c) => `  { city: ${q(c.city)}, service: ${q(c.service)}, label: ${q(c.label)} },`).join('\n')}\n];`;
 const replaceBlock = (src, name, block) => {
   const re = new RegExp(`export const ${name} = \\[[\\s\\S]*?\\n\\];`);
-  if (re.test(src)) return src.replace(re, block);
-  return src.replace('export const postsIndex', `${block}\n\nexport const postsIndex`);
+  if (!re.test(src)) throw new Error(`${name} not found`);
+  return src.replace(re, block);
 };
-site = site.replace(/export const cityZones = .*;\n\n/, '');
-site = replaceBlock(site, 'citiesIndex', citiesBlock);
-site = replaceBlock(site, 'cityServicesIndex', csBlock);
-fs.writeFileSync(sitePath, site);
+const nav = fs.readFileSync(navPath, 'utf8').replace(/export const cityZones = .*;\r?\n\r?\n/, '');
+fs.writeFileSync(navPath, replaceBlock(nav, 'citiesIndex', citiesBlock));
+fs.writeFileSync(cityServicesPath, replaceBlock(fs.readFileSync(cityServicesPath, 'utf8'), 'cityServicesIndex', csBlock));
 console.log(`cities: ${locations.length}, city×service: ${cityServices.length}, routes: ${seo.routes.length}`);
 if (warn.length) console.log('WARN\n' + warn.join('\n'));

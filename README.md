@@ -10,7 +10,7 @@ npm run build      # production build + pre-render every page (scripts/prerender
 npm run lint
 npm test
 npm run indexnow   # after deploy: notify Bing/Yandex (and ChatGPT search via Bing) of all URLs
-npm run sync-pages # after adding a city or industry file: updates seo.json + siteIndex.js
+npm run sync-pages # after adding a city or industry file: updates seo.json + navIndex.js + cityServicesIndex.js
 ```
 
 ## How the site is organised
@@ -51,7 +51,7 @@ src/
 │
 └── data/                       ALL copy lives here — edit text without touching components
     ├── site/                   seo.json (every route: title, description, H1, lastmod),
-    │                           contact.js, facts.js (brand fact sheet), siteIndex.js (nav/footer index),
+    │                           contact.js, facts.js (brand fact sheet), navIndex.js (cities and industries for nav/footer; siteIndex.js re-exports all indexes),
     │                           faqs.js, legal.js, answers.js (quick answers for home & hub pages)
     ├── services/               services.js (cards), servicePages.js (long copy), answers.js
     ├── locations/              locations.js (city hubs), cityServices.js (city × service), answers.js
@@ -63,14 +63,14 @@ src/
 ## Adding a city or an industry (most common)
 
 - **City:** copy the structure of `src/data/locations/cities/lucknow.js` into `cities/<slug>.js` (hub + website-development + seo pages, quick answers, meta) and **write genuinely local copy** — areas, industries, landmarks. Import it in `cities/index.js`, add its slug to a zone in `ZONES` inside `scripts/sync-pages.js`, then run `npm run sync-pages`.
-- **Industry:** copy `src/data/industries/more/dental-clinics.js` into `more/<slug>.js`, import it in `more/index.js`, add a line (slug, group, name, short) to `industriesIndex` in `src/data/site/siteIndex.js`, optionally list it in `serviceIndustries`, then run `npm run sync-pages`.
+- **Industry:** copy `src/data/industries/more/dental-clinics.js` into `more/<slug>.js`, import it in `more/index.js`, add a line (slug, group, name, short) to `industriesIndex` in `src/data/site/industriesIndex.js`, optionally list it in `src/data/site/serviceIndustries.js`, then run `npm run sync-pages`.
 
 ## Adding a page
 
 1. Write the copy in the matching `src/data/<section>/` file (services, locations, industries, blog, work).
 2. Add the route to `src/data/site/seo.json`: `path`, `title` (≤ 60 characters), `description` (120–160), `h1`, `lastmod`.
 3. Add a quick answer in `src/data/<section>/answers.js`: one question plus a direct 40–80 word answer that names Orizova Digital and the place. Facts only.
-4. New location pages also go in `cityServicesIndex` in `src/data/site/siteIndex.js` (nav, footer, internal links).
+4. New location pages also go in `src/data/site/cityServicesIndex.js` (nav, footer, internal links).
 5. Run `npm run build`. Every page is pre-rendered, and `sitemap.xml`, `robots.txt`, `llms.txt` and `llms-full.txt` are regenerated.
 6. After deploy: request indexing in Search Console and run `npm run indexnow`.
 

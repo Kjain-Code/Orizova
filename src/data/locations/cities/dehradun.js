@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'Parents considering a boarding school want to see the campus, understand boarding life, fees structure and the admission process. Students choosing a coaching institute want batch details and honest results. Travellers want room photos, distances and directions. If your website does not answer these questions, they choose someone whose website does.',
         'We build Dehradun websites that answer them clearly, with fast pages, real photography and simple enquiry and booking flows.',
+        'Schools and hotels usually want to update photos, fees and dates themselves. Our guide to [choosing WordPress, Shopify or custom code](/services/website-development) explains which build makes that easy.',
       ],
     },
     blocks: [

@@ -7,10 +7,10 @@ import {
 import { FaWhatsapp } from 'react-icons/fa';
 import { whatsappLink } from '../../data/site/contact';
 import services, { allServices } from '../../data/services/services';
-import { industriesIndex, focusIndustries } from '../../data/site/siteIndex';
+import { INDUSTRY_COUNT, focusIndustries } from '../../data/site/navIndex';
 import { tone, toneStyle } from '../../utils/tone';
 import './Navbar.css';
-import logo from '../../assets/logo.webp';
+import logo from '../../assets/logo-small.webp';
 
 // Specialised sub-pages (e.g. AI UGC videos) listed under their main service.
 const childrenOf = (slug) => allServices.filter((s) => s.parent === slug);
@@ -136,7 +136,7 @@ const Navbar = () => {
                       {focusIndustries.map((i) => (
                         <li key={i.slug}><Link to={`/industries/${i.slug}`} onClick={() => setMegaOpen(false)}>{i.label} <FiArrowRight aria-hidden="true" /></Link></li>
                       ))}
-                      <li><Link to="/industries" onClick={() => setMegaOpen(false)}>All {industriesIndex.length} industries <FiArrowRight aria-hidden="true" /></Link></li>
+                      <li><Link to="/industries" onClick={() => setMegaOpen(false)}>All {INDUSTRY_COUNT} industries <FiArrowRight aria-hidden="true" /></Link></li>
                     </ul>
                     <div className="mega-cta">
                       <strong>Not sure where to start?</strong>
@@ -216,7 +216,7 @@ const Navbar = () => {
                 {focusIndustries.map((i) => (
                   <Link key={i.slug} to={`/industries/${i.slug}`} className="mobile-sub-link" onClick={() => setMenuOpen(false)}>{i.label}</Link>
                 ))}
-                <Link to="/industries" className="mobile-sub-link mobile-sub-all" onClick={() => setMenuOpen(false)}>All {industriesIndex.length} industries</Link>
+                <Link to="/industries" className="mobile-sub-link mobile-sub-all" onClick={() => setMenuOpen(false)}>All {INDUSTRY_COUNT} industries</Link>
               </div>
             </div>
           </div>
