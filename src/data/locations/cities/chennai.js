@@ -61,6 +61,7 @@ const pages = [
       paras: [
         'A Chennai website might be read by a SaaS buyer in another country, a vendor-development engineer at an automaker, a parent choosing a college or a patient choosing a specialist. Each needs different detail, in a clear order, on a phone.',
         'We start with who your buyer is and what convinces them, then build a fast, well-structured website around it — with analytics, enquiry tracking and SEO in place before launch.',
+        'If the site has to connect to a dealer portal or an app, we plan both together with our [app development team](/services/app-development). For the website itself, read [how we build and hand over websites](/services/website-development).',
       ],
     },
     blocks: [

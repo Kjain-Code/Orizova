@@ -345,3 +345,13 @@ Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Check
 - **Small fixes:** hero website switcher roles, email line break on mobile, spacing in the home speed card.
 - **Not changed on purpose:** home title/H1 (12 Dec decision), background page prefetch (25 Nov decision). All city pages kept.
 - **Owner decisions applied:** Influencer and Email Marketing removed from services, neutral WIPO label, WhatsApp buttons with white text now #15803D. Home/Noida targeting and Google tag timing unchanged.
+
+## 23 Dec 2026 — Weak pages and mobile speed (branch index-and-speed, not merged)
+- **12 weak pages:** all return 200 with a self canonical, no noindex, a sitemap entry and full text in the raw HTML. The likely causes were few links and similar text, so both were improved.
+- **/services/website-development:** rewritten around five real projects, technology choices, pre-launch checks, ownership and a handover list. Every /locations/*/website-development page now links up to it inside the main text (one sentence per city in `cities/*.js` and `cityServices.js`).
+- **Links:** new text links to each of the 12 pages from related services, industries, blogs, city pages and the home page. No URL, title or H1 changed.
+- **Less repeated text:** the shared project cards were removed from the website, online store and real estate website pages. New checklists and tables on the other pages. Case studies accept an optional `details` list in projects.js.
+- **Speed:** no background download of every page chunk (hover, touch and focus still prefetch), small navbar logo, light hero video, split site indexes, 88 unused CSS rules removed, fewer forced layouts, Navbar/Footer/FloatingButtons hydrate separately.
+- **content-visibility:** in utilities.css for sections below the first screen. Links to a #section switch it off first (html.no-cv). Full-page screenshots show these sections blank; scroll to see them.
+- **CSS limit:** prerender.js warns at 180,000 characters and stops inlining at 200,000.
+- **Not changed on purpose:** Google tag and Meta Pixel timing, home title/H1, WIPO has no live link.

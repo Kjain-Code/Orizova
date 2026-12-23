@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'An importer in Europe sourcing leather goods, a retailer in Bihar looking for a hosiery supplier, or a parent comparing coaching institutes — all of them judge a Kanpur business by its website before making contact. Most local websites do not give them enough to go on.',
         'We build websites that do: product lines with clear specifications, company capability and quality information, verifiable results for institutes, and enquiry forms that reach the right person — fast on mobile and set up for Google.',
+        'Two or three product lines can start small and grow later. See [how we scope a website project](/services/website-development), with real examples of what was built.',
       ],
     },
     blocks: [

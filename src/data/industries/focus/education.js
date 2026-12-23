@@ -86,7 +86,7 @@ const education = {
       h2: 'School website design that parents can use',
       paras: [
         'Parents visit a school website at a few clear moments — admissions, fee deadlines, events and urgent notices — and almost always on a phone. School website design should make those moments easy: an admissions page with the process, eligibility and dates; a notices section the office can update in minutes; transport routes; the academic calendar; and contact details for each department.',
-        'We also add the information a CBSE or state-board school is expected to publish, such as mandatory public disclosures, in a format that is easy to keep up to date, along with a gallery of real school photos rather than stock images. The result is a site that answers parents’ questions without a phone call and shows up when families search for schools in your area. See [website development](/services/website-development).',
+        'We also add the information a CBSE or state-board school is expected to publish, such as mandatory public disclosures, in a format that is easy to keep up to date, along with a gallery of real school photos rather than stock images. The result is a site that answers parents’ questions without a phone call and shows up when families search for schools in your area. For attendance, notices and fee reminders, a [school or coaching app](/services/app-development) can follow later. See [website development](/services/website-development).',
       ],
     },
     {

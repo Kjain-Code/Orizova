@@ -207,7 +207,7 @@ const postsD = [
         h2: 'Custom-built store: when your needs are not standard',
         paras: [
           'A custom store is built specifically for your business — for example a React or Next.js front end with your own product and order system. There is no platform fee and no limit on how checkout, pricing or product pages work, and it can be the fastest option, because nothing loads that your store does not need.',
-          'The trade-off is a higher build cost and time, and you depend on developers for new features. It makes sense when you have rules the standard platforms handle badly: dealer and retail pricing, B2B bulk orders, custom product builders, subscriptions, multiple warehouses, or very high traffic.',
+          'The trade-off is a higher build cost and time, and you depend on developers for new features. It makes sense when you have rules the standard platforms handle badly: dealer and retail pricing, B2B bulk orders, custom product builders, subscriptions, multiple warehouses, or very high traffic. Projects like these are close to [custom app development](/services/app-development).',
         ],
         bullets: [
           '**Good for:** manufacturers and wholesalers with B2B pricing, brands with complex products, high-traffic stores that need top speed',
@@ -363,7 +363,7 @@ const postsD = [
       {
         h2: 'Should you manage Google Ads yourself or hire someone?',
         paras: [
-          'You can run a simple local campaign yourself if you have time to learn, set up tracking properly and check the account every week. An experienced manager is worth it when the budget is meaningful, the industry is competitive, or you need landing pages and tracking built. Either way, the account should be in your name and you should see every report.',
+          'You can run a simple local campaign yourself if you have time to learn, set up tracking properly and check the account every week. An experienced manager is worth it when the budget is meaningful, the industry is competitive, or you need landing pages and tracking built. Either way, the account should be in your name and you should see every report. Builders can see how search fits with Meta and WhatsApp in our [real estate lead generation guide](/blog/real-estate-lead-generation-india).',
           'Orizova Digital manages [Google Ads](/services/google-ads) for clinics, real estate, education, home services and local businesses across India — with conversion tracking, landing pages and plain-language monthly reports. [Talk to us](/contact) for a free account review or launch plan.',
         ],
       },

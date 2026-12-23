@@ -20,6 +20,7 @@ const cityServices = [
       paras: [
         'A parent in Indirapuram looking for a coaching centre, a family in Raj Nagar Extension looking for a dentist, or a buyer searching for a manufacturer in Sahibabad — all of them search on a phone, compare two or three results, and call the one that looks most trustworthy and answers their question fastest.',
         'We design websites that win that comparison: your services and locality visible in the first screen, timings and directions one tap away, WhatsApp and call buttons that follow the visitor down the page, and real photos instead of stock images. Under the hood each page is set up for Google so the site keeps bringing visitors long after launch.',
+        'Builders around Raj Nagar Extension can see how we handle [real estate project pages](/services/real-estate-website-development). For the wider picture, with real projects and what each one runs on, visit our [website development](/services/website-development) page.',
       ],
     },
     blocks: [
@@ -233,6 +234,7 @@ const cityServices = [
       paras: [
         'Noida needs two kinds of websites. Startups, SaaS products and IT service companies around Sectors 62, 63 and the Expressway need sites that explain a product clearly, look credible to clients and investors, and convert visitors into demos or sales calls. Consumer businesses in the residential sectors and Greater Noida West need sites that load instantly on a phone and get people to call, book or visit.',
         'We build both. For product companies that means clear messaging, feature and pricing pages, case studies and integrations with your CRM. For local businesses it means services, locality, reviews and WhatsApp — and nothing that slows the page down.',
+        'Builders and channel partners usually need [landing pages for each property project](/services/real-estate-website-development). Startups can read [how we choose between Next.js, React, WordPress and Shopify](/services/website-development).',
       ],
     },
     blocks: [
@@ -411,6 +413,7 @@ const cityServices = [
       paras: [
         'In Delhi your website is compared not just with the business next door but with the best brands customers follow online. A fashion label in Shahpur Jat, a dermatology clinic in Greater Kailash or a CA firm in Nehru Place is judged in a few seconds on how established and trustworthy it looks.',
         'Our Delhi web design work focuses on first impressions and clarity: strong photography and typography, a clear statement of what you do and where, and an obvious next step. We back the design with clean code, fast loading and on-page SEO so it also performs in Google search.',
+        'If the brand itself needs work first, we can begin with [logo and identity design](/services/branding-designing). To see finished sites and what was handed over, open our [website designing and development](/services/website-development) page.',
       ],
     },
     blocks: [
@@ -600,6 +603,7 @@ const cityServices = [
         "Customers in the Tricity research carefully. Someone hiring an architect for a new house in Mohali, choosing a visa consultant in Sector 17, comparing clinics in Panchkula or booking a venue on Zirakpur's VIP Road will open two or three websites side by side. The business whose site loads fastest, explains clearly and shows real proof usually gets the call.",
         "Orizova Digital is a **website development and web design company serving Chandigarh, Mohali and Panchkula**. We plan, design, write and code websites that put your strongest proof first — projects, credentials and genuine reviews — in a clean, premium design that still opens in a couple of seconds on a phone. Every site is set up for Google from day one, so it keeps bringing enquiries after launch.",
         "We already build for the Tricity: [Morphic Spaces](/portfolio/morphic-spaces), a spatial design studio working across Chandigarh and the Tricity, runs on a cinematic, image-led website we designed and developed.",
+        'Our [website development service](/services/website-development) page explains what that project runs on, how we work and what you own at the end.',
       ],
     },
     blocks: [
@@ -841,6 +845,7 @@ const cityServices = [
       paras: [
         'In Varanasi, a large share of your customers find you before they ever reach the city. Pilgrims compare guest houses near Dashashwamedh and Assi Ghat, parents compare coaching institutes in Lanka and Sigra, and buyers across India look for genuine Banarasi sarees online. A clear, fast, trustworthy website is what turns those searches into direct calls, bookings and orders — without paying portal commissions.',
         "Orizova Digital is a **website development company working with Varanasi businesses**. We plan, write, design and code your website, set it up for Google from day one and connect it to WhatsApp, Google Maps and analytics. Our team is based in Delhi NCR and works with Banaras clients over calls, video meetings and WhatsApp.",
+        'Our [website service page](/services/website-development) shows real sites, the platform choices behind them and the handover list, so you can see what you are paying for.',
       ],
     },
     blocks: [

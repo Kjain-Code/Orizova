@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'Gurugram buyers use well-funded apps and polished websites every day, and they judge yours against them. A clunky template, slow product pages or a form that breaks on mobile can quietly undo an expensive ad campaign.',
         'Orizova Digital builds custom websites that load fast, look premium and are engineered for conversion — clear value propositions, social proof, frictionless forms and checkout, and analytics that show where visitors drop off.',
+        'For property launches we build separate [project landing pages](/services/real-estate-website-development) that match each campaign. Everything else, from structure to ownership, is on our [website design and development](/services/website-development) page.',
       ],
     },
     blocks: [

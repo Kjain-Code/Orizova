@@ -61,6 +61,7 @@ const pages = [
       paras: [
         'A CTO in the US evaluating a Gachibowli software company and a family in Kukatpally choosing a hospital have one thing in common: they form an opinion within seconds of opening your website. For the CTO, it is about clarity and credibility. For the family, it is about trust and how easy it is to book.',
         'Orizova Digital builds websites for both kinds of buyer. We plan the structure around what your visitor needs to know, write and design pages that make the decision easy, and code them to load fast, scale with your business and rank on Google.',
+        'Builders can start with our [real estate websites](/services/real-estate-website-development). Software and healthcare teams can read [how we plan, code and hand over a website](/services/website-development).',
       ],
     },
     blocks: [

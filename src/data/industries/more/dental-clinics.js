@@ -10,7 +10,7 @@ const industry = {
     h2: 'Patients choose a dentist in minutes — usually on Google Maps',
     paras: [
       'Dental decisions start in two ways. Emergencies — a broken tooth, swelling, a child in pain — send people to Google Maps to find the nearest open clinic. Planned treatments — implants, aligners, root canals, braces — involve research: reading about the procedure, checking the clinic’s facilities and the dentists’ qualifications, and asking about fees.',
-      'Orizova Digital helps dental clinics give patients accurate information at both moments. We keep your Google Business Profile complete and correct, build clear treatment pages that answer patients’ real questions, and run factual announcement ads for things like new timings, a new branch or a dental-awareness camp — about the clinic as an institution, not promotion of an individual dentist.',
+      'Orizova Digital helps dental clinics give patients accurate information at both moments. We keep your Google Business Profile complete and correct, build clear treatment pages that answer patients’ real questions, and run factual announcement ads for things like new timings, a new branch or a dental-awareness camp — about the clinic as an institution, not promotion of an individual dentist. Several of our [NMC-safe Instagram ideas](/blog/instagram-ideas-for-clinics) suit dental practices.',
     ],
   },
   blocks: [

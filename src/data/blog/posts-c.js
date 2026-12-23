@@ -250,7 +250,7 @@ const postsC = [
       {
         h2: 'Local agency or remote agency?',
         paras: [
-          'For websites, SEO and ads, most work happens online anyway — on calls, WhatsApp and shared dashboards. A remote agency can serve you as well as a local one if communication is clear. A local partner helps when you need regular on-site shoots or in-person meetings.',
+          'For websites, SEO and ads, most work happens online anyway — on calls, WhatsApp and shared dashboards. A remote agency can serve you as well as a local one if communication is clear. A local partner helps when you need regular on-site shoots or in-person meetings. Website projects run especially well remotely; here is [what a website project includes](/services/website-development).',
           'If you want to put these questions to us, start with the service you need — [digital marketing](/services/digital-marketing), [SEO](/services/seo) or [Meta ads](/services/meta-ads) — or see how we work in [Noida](/locations/noida), [Delhi](/locations/delhi) and [other cities](/locations).',
         ],
       },

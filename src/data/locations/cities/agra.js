@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'For a hotel near the Taj or a tour operator, every booking that comes through your own website instead of a portal keeps more money in your business. For a footwear manufacturer, a professional catalogue site can bring retailers and distributors who would never have found you through contacts.',
         'We build Agra websites around those goals: beautiful but fast pages, clear information travellers and buyers need, and direct enquiry, booking and WhatsApp options — set up for Google from the first day.',
+        'Planning a catalogue or a booking site and unsure how the project runs? Our [website development page](/services/website-development) shows the steps, the technology choices and what is handed over at the end.',
       ],
     },
     blocks: [

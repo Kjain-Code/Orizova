@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'Many Greater Noida businesses are new — opened to serve a society that did not exist a few years ago, or a campus that keeps expanding. They need a website quickly, but one that looks established and works well on phones, since most of their customers will find them on mobile.',
         'We build focused websites that do that well: clear services, location and timings, real photos, and booking or enquiry options that reach you on WhatsApp — all set up for Google from the start.',
+        'A new business rarely needs a big site on day one. Our [business website service](/services/website-development) explains what to launch first and what can wait.',
       ],
     },
     blocks: [

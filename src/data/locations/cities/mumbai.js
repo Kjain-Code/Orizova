@@ -51,6 +51,7 @@ const pages = [
       paras: [
         'Mumbai brands often invest heavily in product, shoots and campaigns — and then send that traffic to a website that undersells them. Slow lookbooks, cluttered product pages and weak trust signals lose customers who were ready to buy.',
         'We build premium, fast websites that carry your brand properly: refined design, smooth browsing on mobile, clear product and service pages, and conversion tracking that tells you which campaigns drive real sales.',
+        'Brands that sell online should also look at our [e-commerce development](/services/ecommerce-solutions) work. The [custom website service](/services/website-development) page covers design, build and handover for everything else.',
       ],
     },
     blocks: [

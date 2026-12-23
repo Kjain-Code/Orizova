@@ -52,6 +52,7 @@ const pages = [
       paras: [
         'A sports-goods buyer in Chennai, an academy owner in Pune or a distributor in Dubai will judge a Meerut manufacturer by its website before asking for a quote. If the site shows a few blurry photos and a phone number, they move on to someone who shows clear product pages, specifications and proof of experience.',
         'Orizova Digital builds websites that make that first impression count — for manufacturers and exporters as well as for Meerut’s hospitals, schools, jewellers and showrooms. Every site is fast on mobile, easy to update and set up for Google, with enquiry forms and WhatsApp that reach the right person on your team.',
+        'If buyers should order samples or stock online, we build [B2B-friendly online stores](/services/ecommerce-solutions). For an enquiry-led site, start with our [website development](/services/website-development) overview.',
       ],
     },
     blocks: [

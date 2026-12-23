@@ -29,7 +29,7 @@ const aiVideoPages = {
     intro: {
       h2: 'Video content at the speed ads and reels now need',
       paras: [
-        'Brands that do well on Instagram, YouTube and Meta ads publish a lot of video and keep testing new versions. A traditional shoot — models, location, crew, edit — makes that slow and expensive. AI video changes the maths: from a script and your product photos, we can produce UGC-style ads, product videos and presenter videos in days, in several hooks and languages, and refresh them whenever an ad starts to tire.',
+        'Brands that do well on Instagram, YouTube and Meta ads publish a lot of video and keep testing new versions. A traditional shoot — models, location, crew, edit — makes that slow and expensive. AI video changes the maths: from a script and your product photos, we can produce UGC-style ads, product videos and presenter videos in days, in several hooks and languages, and refresh them whenever an ad starts to tire. We also make them for [property teams in the UAE](/ai-video-ads-dubai-real-estate).',
         'AI alone is not the hard part — anyone can generate a clip. What makes an AI video sell is the same as any ad: a hook that stops the scroll, a script built on the reason people buy, honest product visuals, clean editing and captions, and testing. That is what we do, with our [video editing](/services/video-editing) team finishing every video and our [Meta Ads](/services/meta-ads) team using them in real campaigns.',
       ],
     },
@@ -58,7 +58,7 @@ const aiVideoPages = {
         tag: 'AI vs shoot',
         h2: 'AI video or a traditional shoot?',
         paras: [
-          'Both have a place. AI is strongest when you need many versions quickly; a real shoot is still best when trust depends on seeing real people, places and results.',
+          'Both have a place. AI is strongest when you need many versions quickly; a real shoot is still best when trust depends on seeing real people, places and results. Judge the quality yourself with our [AI video examples by industry](/ai-video-samples).',
         ],
         table: {
           caption: 'AI video production vs a traditional video shoot',
@@ -288,7 +288,7 @@ const aiVideoPages = {
     intro: {
       h2: 'Every product deserves a video — now it can have one',
       paras: [
-        'Shoppers want to see a product move: how it looks from every side, how big it is, how it is used. Most brands have good photos but no video for most of their catalogue, because shooting every product is slow and costly.',
+        'Shoppers want to see a product move: how it looks from every side, how big it is, how it is used. Most brands have good photos but no video for most of their catalogue, because shooting every product is slow and costly. See [sample product and festive ads](/ai-video-samples) for the idea.',
         'With AI we turn your product photos into short videos: rotating showcase shots, the product placed in real-life settings, detail close-ups and ad-ready cuts with text and music. We keep the product itself accurate — colour, shape, label and size — and build the scene around it. It is part of our wider [AI video production](/services/ai-video-production) service.',
       ],
     },
@@ -322,7 +322,7 @@ const aiVideoPages = {
           'Your logo, brand colours and any packaging shots',
           'A few reference videos you like (optional)',
         ],
-        after: ['Better photos give better videos. If your photos are not ready, we can advise on simple phone product photography.'],
+        after: ['Better photos give better videos. If your photos are not ready, we can advise on simple phone product photography. If the pack itself needs work, start with [packaging and label design](/services/branding-designing).'],
       },
       {
         type: 'process',

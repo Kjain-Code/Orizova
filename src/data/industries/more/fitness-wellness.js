@@ -5,7 +5,7 @@ const industry = {
   intro: {
     h2: 'Fitness is a habit — marketing has to get the first visit',
     paras: [
-      'Most people who join a gym or fitness studio choose somewhere close to home or work, after a trial session that felt right. Online marketing’s job is to get that first visit: show the space, the trainers and the community honestly, make offers clear and make booking a trial effortless.',
+      'Most people who join a gym or fitness studio choose somewhere close to home or work, after a trial session that felt right. Online marketing’s job is to get that first visit: show the space, the trainers and the community honestly, make offers clear and make booking a trial effortless. Once members book classes every week, a [member app](/services/app-development) starts to make sense.',
       'For dietitians, nutritionists and wellness coaches who work online, the challenge is trust. Clear credentials, helpful content and realistic expectations matter more than flashy transformation claims.',
     ],
   },

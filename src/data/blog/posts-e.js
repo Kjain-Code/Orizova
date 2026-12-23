@@ -20,8 +20,8 @@ const postsE = [
       {
         h2: 'What is an AI UGC video ad?',
         paras: [
-          'An AI UGC ad is a short, vertical video in the style of creator content — a presenter speaking to camera, quick cuts, captions, a product demo — where the presenter, their voice or parts of the scene are generated with AI instead of filmed. The script, the product facts and the editing still come from people.',
-          'The point is not to fool viewers. It is to make the testing of ad ideas fast and affordable: instead of booking a creator for every version, a brand can try many hooks, angles and languages, find what works, and invest more in the winners.',
+          'An AI UGC ad is a short, vertical video in the style of creator content — a presenter speaking to camera, quick cuts, captions, a product demo — where the presenter, their voice or parts of the scene are generated with AI instead of filmed. The script, the product facts and the editing still come from people. Our [AI presenter examples](/ai-video-samples) show how that looks.',
+          'The point is not to fool viewers. It is to make the testing of ad ideas fast and affordable: instead of booking a creator for every version, a brand can try many hooks, angles and languages, find what works, and invest more in the winners. Builders use the same method for [real estate video ads](/services/ai-video-ads-real-estate).',
         ],
       },
       {
@@ -70,7 +70,7 @@ const postsE = [
         h2: 'AI labels and the rules in India (2026)',
         paras: [
           'Three sets of rules matter. India’s amended IT Rules — notified on 10 February 2026 and in force from 20 February 2026 — require platforms to label realistic synthetically generated content. YouTube asks creators to [disclose realistic altered or synthetic content](https://blog.youtube/news-and-events/disclosing-ai-generated-content), and Meta adds “AI info” labels to many ads made or edited with AI. And the Advertising Standards Council of India released draft guidelines in May 2026 proposing labels such as “Video created using AI” where AI could influence a buying decision, while treating deepfakes, unconsented likenesses and fake authority figures as unacceptable.',
-          'In practice, that means: label realistic AI presenters, never present an AI person as a real customer or expert, use a real person’s face or voice only with written consent, and make sure every claim is true.',
+          'In practice, that means: label realistic AI presenters, never present an AI person as a real customer or expert, use a real person’s face or voice only with written consent, and make sure every claim is true. Property ads abroad have local rules too, such as [advertising permits in Dubai](/ai-video-ads-dubai-real-estate).',
         ],
         tip: {
           tone: 'warn',
@@ -111,7 +111,7 @@ const postsE = [
     excerpt: 'What businesses pay for AI video in India in 2026 — per video and per minute, with sources — and how to compare agency quotes without getting a pile of raw AI clips.',
     intro: [
       'This guide is for businesses planning to hire someone to make AI videos. “AI video” can mean anything from a 10-second clip someone generated in an app to a planned series of scripted, edited ads in three languages. That is why quotes in the market vary so widely.',
-      '**The price depends on what you need: scripting, versions, languages and editing.** Below are published market ranges with their sources, what moves a quote up or down, how AI compares with a traditional shoot, and how to make sure you are comparing like with like.',
+      '**The price depends on what you need: scripting, versions, languages and editing.** Below are published market ranges with their sources, what moves a quote up or down, how AI compares with a traditional shoot, and how to make sure you are comparing like with like. To see finished examples first, [watch our sample AI ads](/ai-video-samples).',
     ],
     sections: [
       {
@@ -197,7 +197,7 @@ const postsE = [
       {
         h2: 'AI video vs a traditional shoot: where the money goes',
         paras: [
-          'A traditional shoot spends most of its budget before the camera rolls and on the day itself — crew, talent, location, equipment, travel — and each new version needs more shooting or editing. AI moves the cost to scripting and editing, and makes extra versions much cheaper. That is why AI is so strong for ad testing, product catalogues and multilingual content, while a real shoot remains worth it for hero films, testimonials and anything that must show real people and places.',
+          'A traditional shoot spends most of its budget before the camera rolls and on the day itself — crew, talent, location, equipment, travel — and each new version needs more shooting or editing. AI moves the cost to scripting and editing, and makes extra versions much cheaper. That is why AI is so strong for ad testing, product catalogues and multilingual content, while a real shoot remains worth it for hero films, testimonials and anything that must show real people and places. Property projects have their own formats and labels: see [AI video ads for builders and plot sellers](/services/ai-video-ads-real-estate).',
           'We compare the two in detail in [AI video vs a traditional shoot](/blog/ai-video-vs-traditional-video-shoot).',
         ],
       },
@@ -298,7 +298,7 @@ const postsE = [
       {
         h2: 'The hybrid approach most brands end up with',
         paras: [
-          'The smartest teams use both. AI produces the volume — test ads, product videos, language versions, explainers — and the results show which messages work. Then the budget for real shoots goes into the proven winners and the content that must be real: testimonials, places and people.',
+          'The smartest teams use both. AI produces the volume — test ads, product videos, language versions, explainers — and the results show which messages work. Then the budget for real shoots goes into the proven winners and the content that must be real: testimonials, places and people. For property, that usually means [labelled AI walkthroughs and presenter ads](/services/ai-video-ads-real-estate) before launch and site footage after it.',
         ],
         steps: [
           { title: 'Test with AI', text: 'Produce several AI ad versions around different hooks and angles.' },
@@ -310,7 +310,7 @@ const postsE = [
       {
         h2: 'A quick way to decide for each video',
         paras: [
-          'Ask one question: **does this video’s job depend on the viewer believing that what they see is real?** If yes — a testimonial, a result, a place, a person — shoot it. If no — an explanation, a product shown accurately, an offer, a test of a message — AI video is likely faster and better value.',
+          'Ask one question: **does this video’s job depend on the viewer believing that what they see is real?** If yes — a testimonial, a result, a place, a person — shoot it. If no — an explanation, a product shown accurately, an offer, a test of a message — AI video is likely faster and better value. Compare with [finished AI videos](/ai-video-samples) before you decide.',
         ],
         tip: {
           tone: 'example',

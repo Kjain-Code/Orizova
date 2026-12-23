@@ -186,7 +186,7 @@ const postsF = [
       {
         h2: 'Why the cheapest leads are often the most expensive',
         paras: [
-          'It is easy to get cheap leads from Meta: an instant form with pre-filled details and no questions will collect names quickly. But many of those people tapped by mistake, do not remember filling the form, or were never going to buy. Your team spends hours calling them, and the real cost per customer goes up.',
+          'It is easy to get cheap leads from Meta: an instant form with pre-filled details and no questions will collect names quickly. But many of those people tapped by mistake, do not remember filling the form, or were never going to buy. Your team spends hours calling them, and the real cost per customer goes up. For anything people ask questions about, [ads that open a WhatsApp chat](/blog/click-to-whatsapp-ads-india) often filter better.',
           'Better-quality setups add a little friction on purpose — a question about budget or timeline, a “higher intent” form, a WhatsApp conversation instead of a form, or a landing page that explains the offer first. Our guide to [better-quality real estate leads](/blog/real-estate-leads-meta-ads) shows how this works in one of the most competitive categories.',
         ],
       },

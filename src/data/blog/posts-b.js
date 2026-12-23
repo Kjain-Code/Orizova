@@ -54,7 +54,7 @@ const postsB = [
       {
         h2: 'What affects the cost of a business website?',
         paras: [
-          'A website price mostly reflects time and responsibility. That is why two quotes can be far apart — they are rarely quoting for the same thing.',
+          'A website price mostly reflects time and responsibility. That is why two quotes can be far apart — they are rarely quoting for the same thing. A five-page site and [a portal with a wallet, listings and trading screens](/portfolio/wipo-group) are different jobs.',
         ],
         bullets: [
           '**Number of pages:** a single landing page and a 20-page website are very different jobs.',
@@ -389,7 +389,7 @@ const postsB = [
           '**Friday:** weekend offer, event or new menu item',
           '**Daily stories:** service moments, reposts of tags, polls',
         ],
-        after: ['Batch-shoot during a quiet hour once a week, then edit and schedule. Consistency matters more than perfection.'],
+        after: ['Batch-shoot during a quiet hour once a week, then edit and schedule. Consistency matters more than perfection. A set of [post and story templates in your brand style](/services/branding-designing) makes the routine quicker.'],
       },
     ],
     faqs: [
@@ -447,7 +447,7 @@ const postsB = [
       {
         h2: 'Instagram and the website should work together',
         paras: [
-          'Instagram is where people discover you; the website is where they decide. Link each project post to its project page, keep a "Projects" highlight, and use reels for process and transformations. The website, meanwhile, ranks on Google for searches like "architect in Chandigarh" or "interior designer in Noida", which Instagram cannot do.',
+          'Instagram is where people discover you; the website is where they decide. Link each project post to its project page, keep a "Projects" highlight, and use reels for process and transformations. The website, meanwhile, ranks on Google for searches like "architect in Chandigarh" or "interior designer in Noida", which Instagram cannot do. Keep the same logo, type and colours in both places; our [brand identity design](/services/branding-designing) covers that.',
           'Read more in [marketing for architects & interior designers](/industries/architects) or see our [website development service](/services/website-development).',
         ],
       },
@@ -592,7 +592,7 @@ const postsB = [
     readMins: 7,
     excerpt: 'A practical checklist covering Google Business Profile, reviews, website pages, citations and tracking — for shops, clinics, cafes and service businesses.',
     intro: [
-      'Local SEO helps nearby customers find your business when they search on Google or Google Maps. It is not complicated, but it has many small parts — and skipping a few is often why a business does not appear where it should.',
+      'Local SEO helps nearby customers find your business when they search on Google or Google Maps. It is not complicated, but it has many small parts — and skipping a few is often why a business does not appear where it should. Several of those parts sit on your own site, so a [well-built business website](/services/website-development) makes the list shorter.',
       'Use this checklist to review your own setup. Tick off what you have, and work through the rest one section at a time.',
     ],
     sections: [

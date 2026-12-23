@@ -52,7 +52,7 @@ const realEstate = {
       tag: 'Lead quality',
       h2: 'How we turn real estate leads into site visits',
       paras: [
-        'Most of the improvement in property marketing doesn’t come from a clever ad. It comes from what happens in the five minutes after someone fills in a form.',
+        'Most of the improvement in property marketing doesn’t come from a clever ad. It comes from what happens in the five minutes after someone fills in a form. Our guide to [generating property leads](/blog/real-estate-lead-generation-india) walks through each step.',
       ],
       bullets: [
         'Filter in the ad: name the locality, configuration and starting price, so the wrong budget doesn’t click',
@@ -104,7 +104,7 @@ const realEstate = {
       tag: 'AI video',
       h2: 'AI video for real estate: faster creatives, honestly labelled',
       paras: [
-        'Project ads tire quickly, and every new tower, offer or language traditionally needs another shoot. AI video lets us make presenter ads and walkthrough-style visualisations in days, in Hindi and English, so you can keep creatives fresh and test several hooks at once. We have made real AI ads for villa and plot projects in Hyderabad — a luxury villa ad, an AI villa walkthrough and a presenter ad for villa plots.',
+        'Project ads tire quickly, and every new tower, offer or language traditionally needs another shoot. AI video lets us make presenter ads and walkthrough-style visualisations in days, in Hindi and English, so you can keep creatives fresh and test several hooks at once. We have made real AI ads for villa and plot projects in Hyderabad — a luxury villa ad, an AI villa walkthrough and a presenter ad for villa plots. For UAE projects, see [video ads for Dubai brokers and developers](/ai-video-ads-dubai-real-estate).',
         'The rules stay strict: visualisations are labelled as such and never shown as finished construction, the AI presenter is never presented as a buyer, and the RERA number appears on screen. Real site footage still matters for trust once construction is visible. See [AI video ads for real estate](/services/ai-video-ads-real-estate).',
       ],
     },

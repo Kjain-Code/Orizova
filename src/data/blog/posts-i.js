@@ -105,7 +105,7 @@ const postsI = [
           'Where AI-made or materially AI-altered content is used and that matters to the viewer, it must be disclosed',
           'Feeding patient information into AI tools must respect privacy and data-protection law',
         ],
-        after: ['In practice: AI can help draft an educational article the doctor checks and approves, but AI avatars, AI “patients” and AI result visuals should stay out of clinic marketing.'],
+        after: ['In practice: AI can help draft an educational article the doctor checks and approves, but AI avatars, AI “patients” and AI result visuals should stay out of clinic marketing. For posts that are safe, see these [30 educational post ideas for clinics](/blog/instagram-ideas-for-clinics).'],
       },
       {
         h2: 'Agencies, influencers and online platforms',

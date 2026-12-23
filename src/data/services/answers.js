@@ -7,7 +7,7 @@
 const answers = {
   '/services/website-development': {
     q: 'What does Orizova Digital’s website development service include?',
-    a: 'Orizova Digital is a website development company that builds business websites, landing pages for ads, portfolio sites, WordPress sites, online stores and custom web apps for businesses across India. Every site is coded mobile-first, set up for Google from day one (titles, schema, sitemap, Search Console) and connected to WhatsApp, Google Business Profile, Meta Pixel and Analytics. A focused business website usually takes a few weeks once content is ready.',
+    a: 'Orizova Digital plans, designs, codes and launches business websites, landing pages, WordPress sites, online stores and web apps. The price is fixed in writing before work starts. At handover you get the domain, hosting, website files and Google accounts in your own name. A focused business website usually takes a few weeks once your text and photos are ready.',
   },
   '/services/clinic-website-development': {
     q: 'How much does a clinic or doctor website cost, and what does Orizova Digital include?',
