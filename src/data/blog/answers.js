@@ -7,7 +7,7 @@
 const answers = {
   '/blog/ai-ugc-vs-human-ugc-cost-india': {
     q: 'Is AI UGC cheaper than a human UGC creator in India?',
-    a: 'Usually, yes — especially for extra versions. Typical market ranges in India in 2026 are about ₹2,000–₹15,000+ per human UGC creator video and ₹3,000–₹15,000 per AI UGC ad from freelancers or small agencies. Use AI UGC to test hooks and angles quickly, and real creators for testimonials and trust-heavy products.',
+    a: 'Often, yes — especially for extra versions. Published 2026 estimates in India put a standard human creator video at about ₹5,000–₹25,000 and a short AI social video at about ₹3,000–₹25,000, so compare the cost of the full set of versions you need. Use AI UGC to test hooks and angles quickly, and real creators for testimonials and trust-heavy products.',
   },
   '/blog/click-to-whatsapp-ads-india': {
     q: 'What are click-to-WhatsApp ads and what do they cost in India?',
@@ -34,12 +34,12 @@ const answers = {
   },
   '/blog/video-editing-charges-india': {
     q: "How much does video editing cost in India?",
-    a: "Video editing charges in India depend on the final length, how much raw footage there is, captions, motion graphics, colour and sound work, the number of versions and revisions, and turnaround time. Brands posting every week usually save with a monthly reel package; one-off ads and films suit per-video pricing. Orizova Digital edits reels, ads and brand films for businesses across India and quotes a fixed price after seeing the footage.",
+    a: "Published 2026 rates in India put reel editing at about ₹500–₹5,000 or more per video, and corporate or brand videos at about ₹5,000–₹25,000 or more. One analysis of listings found median asking prices of ₹1,122 an hour and ₹1,250 per finished minute. Footage, captions, graphics, versions and revisions decide the price. These are market rates, not Orizova’s prices.",
     takeaways: [
+      "Reel edit: about ₹500–₹5,000+ (published market rates).",
       "Length, footage volume and graphics drive the price.",
       "Monthly packages suit weekly posting; per-video suits one-offs.",
       "Agree revision rounds before starting.",
-      "A good reel opens with a hook and has readable captions.",
       "A clear brief means fewer, cheaper revisions.",
     ],
   },
@@ -56,9 +56,9 @@ const answers = {
   },
   '/blog/doctor-clinic-website-cost-india': {
     q: 'How much does a doctor or clinic website cost in India?',
-    a: 'In 2026 a basic single-doctor website in India typically costs ₹8,000–₹20,000, a clinic website with treatment pages ₹20,000–₹45,000, a multi-doctor site with online booking ₹40,000–₹80,000 and a multi-branch clinic or small hospital ₹80,000–₹2,00,000 or more, before GST. Budget yearly for domain, hosting and maintenance. Orizova Digital builds clinic websites across India with a fixed, itemised quote.',
+    a: 'Published 2026 estimates put a basic solo-doctor website in India at about ₹15,000–₹35,000, a clinic site with booking at about ₹40,000–₹85,000 and a multi-doctor clinic site at about ₹85,000–₹1.5 lakh. Some agencies quote ₹90,000–₹2.5 lakh for a custom clinic website. Budget yearly for domain, hosting and maintenance. Orizova Digital builds clinic websites across India with a fixed, itemised quote.',
     takeaways: [
-      'Basic doctor site: ₹8,000–₹20,000; clinic with treatment pages: ₹20,000–₹45,000.',
+      'Solo doctor: about ₹15,000–₹35,000; clinic with booking: about ₹40,000–₹85,000 (published estimates).',
       'Treatment pages and content writing drive most of the cost.',
       'Booking, more doctors, branches and languages push the price up.',
       'Budget yearly for domain, hosting and maintenance.',
@@ -67,7 +67,7 @@ const answers = {
   },
   '/blog/website-development-cost-india': {
     q: "How much does a website cost in India?",
-    a: "In 2026 a small business website in India typically costs ₹10,000–₹30,000, a custom business site with SEO content ₹30,000–₹80,000 and an online store ₹25,000 upwards. The cost depends on the type of site (business site, landing page, online store or web app), custom design versus a template, the number of pages, who writes the content, features like booking or payments, and the SEO and tracking setup. Orizova Digital builds websites for businesses across India with a fixed, itemised quote.",
+    a: "Hostinger’s 2026 guide puts a small business website in India at about ₹10,000–₹80,000, a custom 10–20 page site at ₹80,000–₹1.5 lakh and an agency-built online store at ₹1.5 lakh upwards. The cost depends on the type of site (business site, landing page, online store or web app), custom design versus a template, the number of pages, who writes the content, features like booking or payments, and the SEO and tracking setup. Orizova Digital builds websites for businesses across India with a fixed, itemised quote.",
     takeaways: [
       "Type of site and custom design drive most of the cost.",
       "Content writing is often the hidden job.",
@@ -89,10 +89,10 @@ const answers = {
   },
   '/blog/meta-ads-cost-india': {
     q: "How much do Facebook and Instagram ads cost in India?",
-    a: "Meta ads have no fixed price in India: you set the budget and an auction decides how far it goes, with GST added on Meta’s invoices. Most local businesses see roughly ₹60–₹500 per lead and pay an agency about ₹8,000–₹25,000 a month to manage ads, separate from the budget. Work out a budget from the customers you want — customers × leads per customer × cost per lead — and test for one to two weeks.",
+    a: "Facebook and Instagram ads have no fixed price in India. You set the budget and an auction decides how far it goes. Published 2026 estimates put costs at about ₹60–₹250 per 1,000 impressions, ₹4–₹50 per click and ₹150–₹2,000 per lead, plus 18% GST. Agency fees are separate. Work out your budget as customers wanted × leads per customer × cost per lead.",
     takeaways: [
-      "You set the budget; the auction sets the price.",
-      "GST is added to ad spend for India billing.",
+      "Published estimates: ₹4–₹50 per click, ₹150–₹2,000 per lead.",
+      "18% GST and any agency fee come on top of ad spend.",
       "Budget = customers × leads per customer × cost per lead.",
       "Cheap instant-form leads often cost more per customer.",
       "Fresh creatives and fast follow-up lower costs.",
@@ -110,12 +110,12 @@ const answers = {
     ],
   },
   '/blog/whatsapp-marketing-for-business-india': {
-    q: "How can a business use WhatsApp marketing in India?",
-    a: "Small businesses can start with the free WhatsApp Business app; teams that need bulk messages, automation and a shared inbox use the WhatsApp Business API through a provider. Since July 2025 Meta charges per delivered template message by category, while replies inside the 24-hour customer window are mostly free. Message only people who opted in, using approved templates.",
+    q: "How does WhatsApp marketing work in India, and what does it cost?",
+    a: "Start with the free WhatsApp Business app. Teams that need bulk messages and automation use the WhatsApp Business API through a provider: Meta’s listed India rate is about ₹0.86 per delivered marketing message and ₹0.115 per utility message, before GST and provider charges. To reach new customers, run click-to-WhatsApp ads. Only message people who have agreed to hear from you.",
     takeaways: [
       "Free app for small businesses; API for teams and bulk messages.",
-      "Marketing templates are charged per message.",
-      "Click-to-WhatsApp ads open a 72-hour free window.",
+      "Marketing messages: about ₹0.86 each to Indian numbers, before GST.",
+      "Click-to-WhatsApp ads open a free messaging window of up to 7 days.",
       "Only message opted-in contacts with approved templates.",
       "Unofficial bulk-sender tools get numbers banned.",
     ],
@@ -131,12 +131,12 @@ const answers = {
   },
   '/blog/social-media-marketing-cost-india': {
     q: "How much does social media management cost in India?",
-    a: "Social media management cost in India depends on the number of reels versus posts, who shoots the video, how many platforms are covered, community management and reporting. The management fee is separate from the ad budget, which goes to Meta plus GST. Judge results by profile visits and enquiries, not likes.",
+    a: "Published 2026 estimates put social media management in India at about ₹15,000–₹50,000 a month with a freelancer, ₹30,000–₹1.5 lakh with a small agency and ₹1 lakh or more with a full-service agency. Reels, shoots, number of platforms and replies decide the price. Ad budget is always separate. These are market estimates, not Orizova’s prices.",
     takeaways: [
-      "Reels cost more than static posts — and do more.",
+      "Freelancer: about ₹15,000–₹50,000 a month (published estimate).",
+      "Reels, shoots and replies move the price most.",
       "Management fee and ad budget are separate.",
       "A package needs a plan, replies and reports.",
-      "Avoid bought followers and greeting-only calendars.",
       "Judge by enquiries over two to three months.",
     ],
   },
@@ -163,11 +163,11 @@ const answers = {
     ],
   },
   '/blog/ai-video-production-cost-india': {
-    q: 'How much do AI videos cost in India?',
-    a: 'Typical 2026 market ranges for AI video ads in India are about ₹3,000–₹15,000 per finished AI UGC or AI presenter ad from a freelancer or small agency and ₹20,000–₹50,000 from a larger agency. The cost depends on the type of video, how many videos and versions you need, languages, stock presenter vs custom digital twin, and editing depth. Per version, AI is usually much cheaper than a shoot because extra hooks, sizes and languages are fast to make.',
+    q: 'How much does AI video production cost in India?',
+    a: 'Published 2026 estimates put a short AI reel or ad in India at about ₹3,000–₹25,000 per video, and professional agency work at about ₹25,000–₹1,20,000 per finished minute. Script, number of versions, languages, presenter and editing decide where a quote falls. These are market estimates from other production companies, linked in the table below, not Orizova’s prices.',
     takeaways: [
-      'Scripting and editing are most of the value, not the AI tool.',
-      'Versions, languages and custom avatars raise the price.',
+      'Short AI reel or ad: about ₹3,000–₹25,000 (published estimates).',
+      'Agency work: about ₹25,000–₹1,20,000 per finished minute.',
       'Monthly batches cost less per video than one-offs.',
       'Ask about revisions, sizes, music and file ownership.',
       'Compare finished samples, not just prices.',

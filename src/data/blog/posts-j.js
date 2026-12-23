@@ -24,18 +24,18 @@ const postsJ = [
       {
         h2: 'Quick answer: the cost of AI UGC vs human UGC in India',
         paras: [
-          'The table shows **typical market ranges** in India in 2026, compiled from published creator rate cards and agency pricing. They are not Orizova’s prices, and real quotes vary with the creator’s following, the product category and usage rights.',
+          'The table shows **published market ranges** in India in 2026. They are not Orizova’s prices, and real quotes vary with the creator’s following, the product category and usage rights.',
         ],
         table: {
-          caption: 'Typical market ranges in India, 2026 (per finished video, before GST) — not Orizova’s prices',
-          head: ['Option', 'Typical market range', 'What is usually included'],
+          caption: 'Published market ranges in India, 2026 (per finished video) — not Orizova’s prices',
+          head: ['Option', 'Published range', 'What is usually included'],
           rows: [
-            ['Human UGC creator (new or nano creator)', '₹2,000 – ₹6,000 per video', 'One video, the creator’s own script or a light brief, limited revisions'],
-            ['Human UGC creator (experienced, ad-focused)', '₹5,000 – ₹15,000+ per video', 'Scripted video, a few hooks, ad usage rights for a fixed period'],
-            ['UGC agency with human creators', '₹15,000 – ₹40,000+ per video', 'Creator sourcing, scripting, editing, usage rights and revisions'],
-            ['AI UGC ad from a freelancer or small agency', '₹3,000 – ₹15,000 per video', 'AI presenter, script, voice, captions and basic editing'],
+            ['Human UGC creator (beginner)', '₹1,000 – ₹5,000 per video', 'One video, the creator’s own script or a light brief, limited revisions'],
+            ['Human UGC creator (standard 20–45 second video)', '₹5,000 – ₹25,000 per video', 'Scripted video; experienced creators charge about ₹15,000–₹45,000, and ad usage rights are often extra'],
+            ['UGC agency with human creators', '₹3,000 – ₹25,000 per video', 'Creator sourcing, scripting, editing, usage rights and revisions'],
+            ['Short AI social video or ad', '₹3,000 – ₹25,000 per video', 'AI presenter, script, voice, captions and basic editing'],
           ],
-          note: 'Product shipping to creators, reshoots and extended usage rights are common extra costs for human UGC.',
+          note: 'Sources: [EzUGC’s review of Indian UGC prices](https://www.ezugc.ai/blog/ugc-video-cost-india) (October 2026) and [VisualBest’s AI video cost guide](https://www.visualbest.co/blogs/ai-video-production-cost-india/). Both sell video, so treat the figures as indicative. Product shipping, reshoots and extended usage rights are common extra costs for human UGC.',
         },
       },
       {
@@ -100,7 +100,7 @@ const postsJ = [
       },
     ],
     faqs: [
-      ['Is AI UGC cheaper than hiring a UGC creator in India?', 'Usually yes, especially per extra version. Typical market ranges are about ₹2,000–₹15,000+ per human creator video and ₹3,000–₹15,000 for an AI UGC ad from a freelancer or small agency.'],
+      ['Is AI UGC cheaper than hiring a UGC creator in India?', 'Usually yes, especially per extra version. Published estimates overlap: about ₹5,000–₹25,000 for a standard human creator video and ₹3,000–₹25,000 for a short AI video. AI saves most when you need several hooks or languages.'],
       ['Do AI UGC ads perform as well as human UGC?', 'For testing hooks and explaining a product they can perform well; for testimonials and trust-heavy categories, real people usually win. Many brands use AI to find the message and creators to scale it.'],
       ['Can I use AI UGC for testimonials?', 'No. Testimonials must come from real customers. An AI presenter can explain a product but should never be presented as a real customer.'],
       ['Do I need usage rights for AI UGC ads?', 'Not in the same way as with human creators. The files are yours to run; there is no creator usage period to renew.'],

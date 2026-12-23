@@ -11,7 +11,7 @@ const answers = {
   },
   '/services/clinic-website-development': {
     q: 'How much does a clinic or doctor website cost, and what does Orizova Digital include?',
-    a: 'Orizova Digital builds websites for doctors, clinics, dentists, diagnostic labs and small hospitals across India: doctor profiles, a page per treatment, OPD timings, appointment booking, WhatsApp, Google Maps and medical schema, written within NMC and ad-platform rules. In India a basic single-doctor site typically costs ₹8,000–₹20,000 and a clinic site with treatment pages ₹20,000–₹45,000 (typical small-agency prices); Orizova gives a fixed quote after a short call.',
+    a: 'Orizova Digital builds websites for doctors, clinics, dentists, diagnostic labs and small hospitals across India: doctor profiles, a page per treatment, OPD timings, appointment booking, WhatsApp, Google Maps and medical schema, written within NMC and ad-platform rules. Published 2026 estimates in India are about ₹15,000–₹35,000 for a solo doctor and ₹40,000–₹85,000 for a clinic site with booking; Orizova gives a fixed quote after a short call.',
   },
   '/services/ecommerce-solutions': {
     q: 'Can Orizova Digital build an online store?',
