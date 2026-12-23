@@ -438,7 +438,7 @@ const postsF = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'social-media-marketing-cost-india',
-    title: 'Social Media Management Cost in India: Packages, Prices and What They Include (2026)',
+    title: 'Social Media Management Cost in India: Packages and What They Include (2026)',
     category: 'Marketing',
     date: '2026-11-13',
     readMins: 8,
