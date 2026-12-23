@@ -82,15 +82,13 @@ const allServices = [
     group: "Grow",
     icon: "FiTrendingUp",
     title: "Digital Marketing",
-    shortDesc: "Social media, performance ads & influencer campaigns that convert.",
+    shortDesc: "Social media, performance ads & content that bring enquiries.",
     fullDesc: "We craft strategies that build your brand voice, engage your audience, and turn followers into loyal customers.",
     color: "#C2650C",
     subServices: [
       "Social Media Marketing",
       "Performance Marketing & PPC Ads",
-      "Influencer Marketing",
       "Content Marketing",
-      "Email Marketing",
     ],
   },
   {

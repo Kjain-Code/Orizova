@@ -19,6 +19,15 @@ Report: seo-audit/orizovadigital.co.in-audit/FULL-AUDIT-REPORT.md and ACTION-PLA
 - [x] 4. Build, mobile + desktop checks, WORK-LOG
 - [x] 5. Hinglish summary
 
+## Owner decisions (23 Dec 2026)
+- Own prices stay removed; market price source links stay (items 1, 2).
+- Home and Noida page targeting unchanged (item 3). Google tag not delayed (item 6).
+- Influencer and Email Marketing removed as services (item 4).
+- WIPO link stays removed; label is now "Investment Portal Website" (item 5).
+- White-on-green WhatsApp buttons changed to #15803D (item 13).
+
+Still open: items 7–12 and 14.
+
 ## Needs Kritika
 **Decide**
 1. Own prices (social plans and the AI video starting price) are removed everywhere because of the "never show prices" rule. They were added earlier on purpose, so please confirm. The old numbers are saved only on this computer, in the audit folder.

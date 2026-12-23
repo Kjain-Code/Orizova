@@ -344,3 +344,4 @@ Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Check
 - **Note:** in ContentBlocks, `steps` inside a prose block only shows in blog articles. On city and service pages use `bullets` or a `process` block.
 - **Small fixes:** hero website switcher roles, email line break on mobile, spacing in the home speed card.
 - **Not changed on purpose:** home title/H1 (12 Dec decision), background page prefetch (25 Nov decision). All city pages kept.
+- **Owner decisions applied:** Influencer and Email Marketing removed from services, neutral WIPO label, WhatsApp buttons with white text now #15803D. Home/Noida targeting and Google tag timing unchanged.
