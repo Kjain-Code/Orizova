@@ -13,8 +13,7 @@ import { factRows } from '../../data/site/facts';
 import { EmailText } from '../common/EmailLink';
 import creativeWork from '../../data/work/creativeWork';
 import { VideoGrid } from '../sections/CreativeWorkSections';
-import socialPlans, { formatINR } from '../../data/services/socialPricing';
-import { AI_VIDEO_PRICE_FROM } from '../../data/site/aiVideo';
+import socialPlans from '../../data/services/socialPricing';
 import '../../pages/locations/LocationPage.css';
 import './ContentPage.css';
 import Inline from './Inline';
@@ -212,7 +211,7 @@ export const Cards = ({ tag, h2, intro, items }) => (
 
 /* Social media management price plans (data/services/socialPricing.js).
    Usage in page data: { type: 'pricing', tag, h2, intro, note, compact }
-   compact: true shows only name, price and the reels/posts/stories counts
+   compact: true shows only the name and the reels/posts/stories counts
    (used on city pages, so 22 city pages don't repeat the full plan lists —
    the full lists live on /services/social-media-marketing#pricing). */
 export const Pricing = ({ tag = 'Pricing', h2 = 'Social media management plans', intro, note, context = 'social media management', compact = false }) => (
@@ -224,7 +223,6 @@ export const Pricing = ({ tag = 'Pricing', h2 = 'Social media management plans',
         <div key={plan.id} className={`cb-plan${plan.popular ? ' cb-plan--popular' : ''}`}>
           <p className="cb-plan-tier">{plan.tier}</p>
           <h3 className="cb-plan-name">{plan.name}</h3>
-          <p className="cb-plan-price"><strong>{formatINR(plan.price)}</strong><span>/ month</span></p>
           {compact ? (
             <p className="cb-plan-for">{plan.items.slice(0, 3).join(' · ')}</p>
           ) : (
@@ -237,7 +235,7 @@ export const Pricing = ({ tag = 'Pricing', h2 = 'Social media management plans',
           )}
           {!compact && plan.platforms && <p className="cb-plan-platforms">{plan.platforms}</p>}
           <a
-            href={waLink(`Hi Orizova Digital, I'm interested in the ${plan.name} plan (${formatINR(plan.price)}/month) for ${context}. Can we discuss?`)}
+            href={waLink(`Hi Orizova Digital, I'm interested in the ${plan.name} plan for ${context}. Can we discuss?`)}
             target="_blank" rel="noopener noreferrer"
             className={`cb-plan-btn${plan.popular ? ' is-primary' : ''}`}
             data-cta="pricing_plan"
@@ -249,7 +247,7 @@ export const Pricing = ({ tag = 'Pricing', h2 = 'Social media management plans',
     </div>
     {compact && <p className="cb-plan-note"><Inline text="[See everything included in each plan](/services/social-media-marketing#pricing). Paid ads are separate; the ad budget is paid to Meta directly." /></p>}
     {!compact && <p className="cb-plan-note">
-      {note || 'Prices are our monthly management fee. Paid ads (Meta Ads) are a separate service, and the ad budget is paid to Meta directly. Need LinkedIn, extra reels or an on-location shoot? Ask for a custom quote.'}
+      {note || 'Ask us for a fixed monthly quote. Paid ads (Meta Ads) are a separate service, and the ad budget is paid to Meta directly. Need LinkedIn, extra reels or an on-location shoot? Ask for a custom quote.'}
     </p>}
   </div>
 );
@@ -438,6 +436,8 @@ export const FactSheet = ({ h2 = 'Orizova Digital at a glance' }) => (
 // Upload dates of older videos = when each was first published on this site
 // (git history). Newer entries carry their own `uploadDate` in creativeWork.js.
 const VIDEO_DATES = { 11: '2026-10-02', 12: '2026-11-21', 13: '2026-11-21', 14: '2026-12-02', 15: '2026-12-02', 18: '2026-12-08', 19: '2026-12-08', 20: '2026-12-08' };
+/** Google asks for a time zone on schema dates; ours are Indian dates. */
+export const isoDate = (d) => (/^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T00:00:00+05:30` : d);
 const absUrl = (u) => (/^https?:/.test(u) ? u : `${SITE_URL}${u && u.startsWith('/') ? '' : '/'}${u}`);
 
 /** VideoObject schema for creativeWork entries (by id). */
@@ -451,7 +451,7 @@ export const videoObjectSchema = (ids) => [...new Set(ids)]
     description: v.description || `${v.title}: an AI video ad made by Orizova Digital for ${v.client}.`,
     thumbnailUrl: [absUrl(v.poster)],
     contentUrl: absUrl(v.video),
-    uploadDate: v.uploadDate || VIDEO_DATES[v.id] || '2026-12-14',
+    uploadDate: isoDate(v.uploadDate || VIDEO_DATES[v.id] || '2026-12-14'),
     ...(v.duration ? { duration: v.duration } : {}),
     publisher: { '@id': `${SITE_URL}/#organization` },
   }));
@@ -482,7 +482,8 @@ export const serviceSchema = ({ name, description, path, areaServed, serviceType
   ...(offers ? { hasOfferCatalog: offers } : {}),
 });
 
-/** Offer schema for pages that show the social media plans. */
+/** Plan names and contents only. Our own prices are never published (owner
+ *  rule), on the page or in schema. */
 export const socialOffers = (path) => ({
   '@type': 'OfferCatalog',
   name: 'Social media management plans',
@@ -490,29 +491,10 @@ export const socialOffers = (path) => ({
     '@type': 'Offer',
     name: `${p.name} — ${p.tier}`,
     description: p.items.join(', '),
-    price: p.price,
-    priceCurrency: 'INR',
     url: `${SITE_URL}${path}#pricing`,
-    priceSpecification: { '@type': 'UnitPriceSpecification', price: p.price, priceCurrency: 'INR', unitText: 'MONTH' },
   })),
 });
 
 export const hasPricing = (blocks) => blocks.some((b) => b.type === 'pricing');
-
-/** Offer schema for AI video pages in India: a real starting price only. */
-export const aiVideoOffers = (path) => ({
-  '@type': 'OfferCatalog',
-  name: 'AI video ads',
-  itemListElement: [{
-    '@type': 'Offer',
-    name: 'AI video ad',
-    description: `AI video ads from ₹${AI_VIDEO_PRICE_FROM.toLocaleString('en-IN')} per ad; final price depends on versions, languages and editing.`,
-    url: `${SITE_URL}${path}`,
-    priceCurrency: 'INR',
-    price: AI_VIDEO_PRICE_FROM,
-    priceSpecification: { '@type': 'PriceSpecification', minPrice: AI_VIDEO_PRICE_FROM, priceCurrency: 'INR' },
-    areaServed: { '@type': 'Country', name: 'India' },
-  }],
-});
 
 export const collectFaqs = (blocks) => blocks.filter((b) => b.type === 'faq').flatMap((b) => b.faqs);

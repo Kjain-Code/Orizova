@@ -16,7 +16,7 @@ const AREAS = Object.fromEntries(locations.map((l) => [l.slug, l.areas || []]));
 // Only the price question is repeated on every city page; ownership and
 // "do you buy followers" are answered once on /services/social-media-marketing.
 const SHARED_FAQ = [
-  ['How much does social media management cost?', 'Our plans are ₹6,000/month (4 reels, 4 posts, 8 stories), ₹10,000/month (8 reels, 8 posts, 12–16 stories, community management) and ₹14,000/month (12 reels, 12 posts, 20–24 stories, advanced strategy). Paid ads are separate.'],
+  ['How much does social media management cost?', 'It depends on how many reels, posts and stories you need each month. We have three plans: Brand Presence (4 reels, 4 posts, 8 stories), Brand Accelerator (8 reels, 8 posts, 12–16 stories, community management) and Brand Domination (12 reels, 12 posts, 20–24 stories, advanced strategy). Message us for a fixed quote; paid ads are separate.'],
 ];
 
 
@@ -29,7 +29,7 @@ const page = (city, name, d) => ({
   blocks: [
     { type: 'cards', tag: `Popular in ${name}`, h2: `Social media we manage for ${name} businesses`, items: d.cards },
     { type: 'prose', tag: `${name} specifics`, h2: `What works on Instagram in ${name}`, bullets: d.local },
-    { type: 'pricing', compact: true, tag: 'Plans & pricing', h2: `Social media management packages in ${name}`, context: `social media management in ${name}` },
+    { type: 'pricing', compact: true, tag: 'Plans', h2: `Social media management packages in ${name}`, context: `social media management in ${name}` },
     ...(AREAS[city] && AREAS[city].length ? [{
       type: 'prose',
       tag: `Areas in ${name}`,
@@ -56,7 +56,7 @@ const page = (city, name, d) => ({
 
 const pages = [
   page('delhi', 'Delhi', {
-    banner: 'Social media management in Delhi for restaurants, boutiques, clinics, coaching institutes and professional firms — reels, posts, stories and replies handled every week, from ₹6,000/month.',
+    banner: 'Social media management in Delhi for restaurants, boutiques, clinics, coaching institutes and professional firms — reels, posts, stories and replies handled every week.',
     h2: 'Delhi customers check Instagram before they visit',
     intro: [
       'From cafés in Hauz Khas and Connaught Place to boutiques in Lajpat Nagar, clinics in South Delhi and coaching centres in Mukherjee Nagar and Laxmi Nagar, Delhi customers look up a business on Instagram before they visit, book or call. Competition is intense, so a page that posts rarely is easily ignored.',
@@ -76,12 +76,12 @@ const pages = [
     ],
     faqs: [
       ['Can you visit our Delhi outlet to shoot?', 'Yes. Our team is in Delhi NCR, so on-location shoots can be arranged as an extra. Most months we edit clips you record on your phone.'],
-      ['Do you work with small Delhi businesses?', 'Yes — our Brand Presence plan at ₹6,000/month is designed for small shops, clinics and cafés.'],
+      ['Do you work with small Delhi businesses?', 'Yes — our Brand Presence plan is designed for small shops, clinics and cafés.'],
     ],
   }),
 
   page('noida', 'Noida', {
-    banner: 'Social media management in Noida for restaurants, salons, clinics, real-estate brokers, edtech and startups — Instagram, Facebook and LinkedIn handled every week, from ₹6,000/month.',
+    banner: 'Social media management in Noida for restaurants, salons, clinics, real-estate brokers, edtech and startups — Instagram, Facebook and LinkedIn handled every week.',
     h2: 'From Sector 18 cafés to Sector 62 startups',
     intro: [
       'Noida’s businesses range from cafés and salons in Sector 18 and the 50s sectors to clinics in new residential sectors, real-estate brokers along the Expressway, and edtech and IT startups in Sector 62 and 63. All of them are found on Instagram first — and most struggle to post consistently.',
@@ -106,7 +106,7 @@ const pages = [
   }),
 
   page('greater-noida', 'Greater Noida', {
-    banner: 'Social media management in Greater Noida and Greater Noida West for gyms, salons, cafés, schools, coaching and brokers — weekly reels, posts and replies, from ₹6,000/month.',
+    banner: 'Social media management in Greater Noida and Greater Noida West for gyms, salons, cafés, schools, coaching and brokers — weekly reels, posts and replies.',
     h2: 'Reach the new families of Greater Noida West',
     intro: [
       'Greater Noida West adds thousands of new families every year, and new gyms, salons, cafés, play schools and coaching centres open in every society market. These residents discover local businesses through Instagram reels, society WhatsApp groups and Facebook — which makes a consistent page a real advantage.',
@@ -125,13 +125,13 @@ const pages = [
       '**Admission-season content** for schools and coaching institutes',
     ],
     faqs: [
-      ['Do you work with small shops in Greater Noida West?', 'Yes — the ₹6,000/month Brand Presence plan suits single-outlet businesses.'],
+      ['Do you work with small shops in Greater Noida West?', 'Yes — the Brand Presence plan suits single-outlet businesses.'],
       ['Can you shoot at my gym or salon?', 'Yes, on-location shoots in Greater Noida can be arranged as an extra.'],
     ],
   }),
 
   page('ghaziabad', 'Ghaziabad', {
-    banner: 'Social media management in Ghaziabad for shops, showrooms, clinics, coaching institutes and builders — Hindi and Hinglish reels, posts and quick replies, from ₹6,000/month.',
+    banner: 'Social media management in Ghaziabad for shops, showrooms, clinics, coaching institutes and builders — Hindi and Hinglish reels, posts and quick replies.',
     h2: 'Hindi-first content for a big local market',
     intro: [
       'Ghaziabad is a large, value-conscious market — retailers in Turab Nagar, showrooms on RDC, coaching in Raj Nagar and Vaishali, hospitals and clinics across the city and builders in Raj Nagar Extension. Customers respond to clear Hindi offers, real faces and quick WhatsApp replies.',
@@ -156,7 +156,7 @@ const pages = [
   }),
 
   page('indirapuram', 'Indirapuram', {
-    banner: 'Social media management in Indirapuram for cafés, salons, clinics, tutors, boutiques and property dealers — weekly reels and posts that reach nearby societies, from ₹6,000/month.',
+    banner: 'Social media management in Indirapuram for cafés, salons, clinics, tutors, boutiques and property dealers — weekly reels and posts that reach nearby societies.',
     h2: 'Be the name every society nearby knows',
     intro: [
       'Indirapuram is dense and local: families from Shakti Khand, Niti Khand, Ahinsa Khand and Vaibhav Khand shop, eat and book services within a few kilometres. The businesses that win are the ones residents keep seeing on Instagram and in their society groups.',
@@ -176,12 +176,12 @@ const pages = [
     ],
     faqs: [
       ['Do you work in Indirapuram?', 'Yes. Our team is in Delhi NCR and can visit for shoots when needed.'],
-      ['I only have a small shop. Is it worth it?', 'Yes — local businesses gain most from being seen regularly. Start with the ₹6,000/month plan.'],
+      ['I only have a small shop. Is it worth it?', 'Yes — local businesses gain most from being seen regularly. Start with the Brand Presence plan (4 reels, 4 posts and 8 stories a month).'],
     ],
   }),
 
   page('gurugram', 'Gurugram', {
-    banner: 'Social media management in Gurugram for restaurants, salons, real-estate firms, startups and consultants — Instagram, Facebook and LinkedIn handled weekly, from ₹6,000/month.',
+    banner: 'Social media management in Gurugram for restaurants, salons, real-estate firms, startups and consultants — Instagram, Facebook and LinkedIn handled weekly.',
     h2: 'Premium audiences expect a premium feed',
     intro: [
       'Gurugram’s customers — from Golf Course Road and DLF phases to Sohna Road and Cyber City — expect a polished feed. Restaurants, salons, interior studios, real-estate firms and startups compete for attention from busy, digital-first professionals.',
@@ -206,7 +206,7 @@ const pages = [
   }),
 
   page('faridabad', 'Faridabad', {
-    banner: 'Social media management in Faridabad for retailers, clinics, schools, gyms and manufacturers — Hindi-friendly reels, posts and replies every week, from ₹6,000/month.',
+    banner: 'Social media management in Faridabad for retailers, clinics, schools, gyms and manufacturers — Hindi-friendly reels, posts and replies every week.',
     h2: 'Local trust, built one reel at a time',
     intro: [
       'Faridabad’s businesses — showrooms in NIT and Sector 15, clinics and hospitals, schools, gyms in Greater Faridabad and manufacturers in the industrial areas — win customers through trust and word of mouth. Instagram and Facebook are where that word of mouth now lives.',
@@ -231,7 +231,7 @@ const pages = [
   }),
 
   page('lucknow', 'Lucknow', {
-    banner: 'Social media management in Lucknow for restaurants, sweet shops, boutiques, clinics, coaching and real estate — reels, posts and replies with a local touch, from ₹6,000/month.',
+    banner: 'Social media management in Lucknow for restaurants, sweet shops, boutiques, clinics, coaching and real estate — reels, posts and replies with a local touch.',
     h2: 'Lucknow’s tehzeeb, on your Instagram',
     intro: [
       'Lucknow loves its food, fashion and celebrations — from Aminabad and Hazratganj to Gomti Nagar and Indira Nagar. Restaurants, chikankari boutiques, sweet shops, clinics, coaching institutes and builders all compete for attention on Instagram and Facebook.',
@@ -256,7 +256,7 @@ const pages = [
   }),
 
   page('meerut', 'Meerut', {
-    banner: 'Social media management in Meerut for sports-goods brands, jewellers, showrooms, schools, clinics and builders — reels, posts and replies every week, from ₹6,000/month.',
+    banner: 'Social media management in Meerut for sports-goods brands, jewellers, showrooms, schools, clinics and builders — reels, posts and replies every week.',
     h2: 'Make Meerut’s best businesses look their best online',
     intro: [
       'Meerut is known for sports goods, jewellery, textiles and a strong education sector, with busy markets in Abu Lane, Begum Bridge and Sadar. Many of these businesses have loyal customers offline but almost no consistent presence on Instagram.',
@@ -281,7 +281,7 @@ const pages = [
   }),
 
   page('agra', 'Agra', {
-    banner: 'Social media management in Agra for hotels, restaurants, handicraft and marble shops, footwear brands and clinics — reels for tourists and locals, from ₹6,000/month.',
+    banner: 'Social media management in Agra for hotels, restaurants, handicraft and marble shops, footwear brands and clinics — reels for tourists and locals.',
     h2: 'Reach tourists before they arrive — and locals every week',
     intro: [
       'Agra’s hotels, restaurants and handicraft shops serve visitors who plan their trip on Instagram, while footwear makers, clinics and schools serve a large local market. Both need a feed that looks trustworthy and current.',
@@ -306,7 +306,7 @@ const pages = [
   }),
 
   page('kanpur', 'Kanpur', {
-    banner: 'Social media management in Kanpur for leather and textile businesses, showrooms, clinics, coaching institutes and restaurants — weekly reels and posts, from ₹6,000/month.',
+    banner: 'Social media management in Kanpur for leather and textile businesses, showrooms, clinics, coaching institutes and restaurants — weekly reels and posts.',
     h2: 'Show what Kanpur makes and sells',
     intro: [
       'Kanpur’s leather, textile and manufacturing businesses, its busy markets in Swaroop Nagar and Mall Road, coaching institutes in Kakadeo and hospitals across the city all have stories worth showing — but few have the time to post every week.',
@@ -326,12 +326,12 @@ const pages = [
     ],
     faqs: [
       ['Do you manage LinkedIn for Kanpur exporters?', 'Yes — see [LinkedIn management](/services/linkedin-management).'],
-      ['Is ₹6,000/month enough to start?', 'Yes, the Brand Presence plan gives a consistent weekly presence on Instagram and Facebook.'],
+      ['Is the smallest plan enough to start?', 'Yes, the Brand Presence plan gives a consistent weekly presence on Instagram and Facebook.'],
     ],
   }),
 
   page('varanasi', 'Varanasi', {
-    banner: 'Social media management in Varanasi for hotels, guest houses, Banarasi saree sellers, restaurants and tour operators — reels for travellers and buyers, from ₹6,000/month.',
+    banner: 'Social media management in Varanasi for hotels, guest houses, Banarasi saree sellers, restaurants and tour operators — reels for travellers and buyers.',
     h2: 'Banaras is made for reels',
     intro: [
       'Ghats at sunrise, Banarasi silk on the loom, kachori-jalebi mornings — Varanasi’s businesses have content most cities would envy. Hotels and guest houses near the ghats, saree weavers and sellers, restaurants and tour operators can reach travellers and buyers across India and abroad.',
@@ -356,7 +356,7 @@ const pages = [
   }),
 
   page('chandigarh', 'Chandigarh', {
-    banner: 'Social media management in Chandigarh for cafés, salons, clinics, immigration consultants, real estate and boutiques — polished reels, posts and replies, from ₹6,000/month.',
+    banner: 'Social media management in Chandigarh for cafés, salons, clinics, immigration consultants, real estate and boutiques — polished reels, posts and replies.',
     h2: 'A city with taste expects a good-looking feed',
     intro: [
       'Chandigarh’s cafés in Sector 7 and 26, salons, clinics, boutiques, immigration and IELTS consultants and real-estate firms serve an audience that notices design. A neat, consistent Instagram and Facebook presence is often the difference between a visit and a scroll.',
@@ -381,7 +381,7 @@ const pages = [
   }),
 
   page('mohali', 'Mohali', {
-    banner: 'Social media management in Mohali for IT companies, immigration consultants, clinics, real estate, gyms and cafés — Instagram, Facebook and LinkedIn handled weekly, from ₹6,000/month.',
+    banner: 'Social media management in Mohali for IT companies, immigration consultants, clinics, real estate, gyms and cafés — Instagram, Facebook and LinkedIn handled weekly.',
     h2: 'Startups, studios and consultants — all on one feed',
     intro: [
       'Mohali has a growing IT and startup scene in the industrial and Airport Road areas, a large immigration and IELTS market, new residential sectors with gyms and cafés, and hospitals and clinics serving the tricity.',
@@ -406,7 +406,7 @@ const pages = [
   }),
 
   page('panchkula', 'Panchkula', {
-    banner: 'Social media management in Panchkula for clinics, schools, salons, gyms, cafés and property dealers — weekly reels, posts and replies for local families, from ₹6,000/month.',
+    banner: 'Social media management in Panchkula for clinics, schools, salons, gyms, cafés and property dealers — weekly reels, posts and replies for local families.',
     h2: 'Local families, local favourite',
     intro: [
       'Panchkula is a calm, family-oriented city where clinics, schools, salons, gyms, cafés and property dealers depend on local reputation. Residents discover and compare businesses on Instagram and Facebook, and ask friends before they visit.',
@@ -425,13 +425,13 @@ const pages = [
       '**Tricity reach** with Chandigarh and Mohali',
     ],
     faqs: [
-      ['Is social media worth it for a small Panchkula clinic?', 'Yes — patients check pages before booking. Start with the ₹6,000/month plan.'],
+      ['Is social media worth it for a small Panchkula clinic?', 'Yes — patients check pages before booking. Start with the Brand Presence plan (4 reels, 4 posts and 8 stories a month).'],
       ['Can you shoot in Panchkula?', 'On-location shoots can be arranged as an extra.'],
     ],
   }),
 
   page('ludhiana', 'Ludhiana', {
-    banner: 'Social media management in Ludhiana for hosiery and garment brands, manufacturers, showrooms, restaurants and clinics — product reels, posts and replies, from ₹6,000/month.',
+    banner: 'Social media management in Ludhiana for hosiery and garment brands, manufacturers, showrooms, restaurants and clinics — product reels, posts and replies.',
     h2: 'Ludhiana makes it — Instagram sells it',
     intro: [
       'Ludhiana’s hosiery, garment, cycle-parts and machinery makers, its showrooms on Ferozepur Road and in Sarabha Nagar, and its restaurants and clinics have great products — but often a sleepy Instagram and Facebook page.',
@@ -456,7 +456,7 @@ const pages = [
   }),
 
   page('jaipur', 'Jaipur', {
-    banner: 'Social media management in Jaipur for hotels, restaurants, jewellers, handicraft and textile brands, wedding businesses and clinics — reels and posts every week, from ₹6,000/month.',
+    banner: 'Social media management in Jaipur for hotels, restaurants, jewellers, handicraft and textile brands, wedding businesses and clinics — reels and posts every week.',
     h2: 'Jaipur’s colour deserves a feed to match',
     intro: [
       'Jaipur’s hotels and cafés, jewellers in Johari Bazaar, block-print and textile brands, wedding venues and planners, and clinics in Malviya Nagar and C-Scheme all have rich visual stories — and audiences on Instagram in India and abroad.',
@@ -481,7 +481,7 @@ const pages = [
   }),
 
   page('dehradun', 'Dehradun', {
-    banner: 'Social media management in Dehradun for schools, coaching institutes, cafés, homestays, clinics and real estate — reels, posts and replies every week, from ₹6,000/month.',
+    banner: 'Social media management in Dehradun for schools, coaching institutes, cafés, homestays, clinics and real estate — reels, posts and replies every week.',
     h2: 'From Rajpur Road cafés to hill-view homestays',
     intro: [
       'Dehradun is an education hub with a lively café scene on Rajpur Road, a growing number of homestays and resorts towards Mussoorie, and clinics and builders serving new residents. Students, parents and travellers all research on Instagram.',
@@ -506,7 +506,7 @@ const pages = [
   }),
 
   page('hyderabad', 'Hyderabad', {
-    banner: 'Social media management in Hyderabad for restaurants, real-estate projects, clinics, salons, startups and boutiques — reels in English, Telugu-friendly content and quick replies, from ₹6,000/month.',
+    banner: 'Social media management in Hyderabad for restaurants, real-estate projects, clinics, salons, startups and boutiques — reels in English, Telugu-friendly content and quick replies.',
     h2: 'Biryani reels to villa-plot walkthroughs',
     intro: [
       'Hyderabad’s restaurants, real-estate projects towards Shadnagar, Kokapet and Shamshabad, clinics, salons, boutiques and Hitech City startups all compete on Instagram. We already make real-estate and AI video content for Hyderabad-area projects, so we know what works here.',
@@ -531,7 +531,7 @@ const pages = [
   }),
 
   page('bengaluru', 'Bengaluru', {
-    banner: 'Social media management in Bengaluru for startups, D2C brands, cafés, clinics, gyms and real estate — Instagram, Facebook and LinkedIn handled weekly, from ₹6,000/month.',
+    banner: 'Social media management in Bengaluru for startups, D2C brands, cafés, clinics, gyms and real estate — Instagram, Facebook and LinkedIn handled weekly.',
     h2: 'Built for startup-speed brands',
     intro: [
       'Bengaluru’s startups, D2C brands, cafés and breweries in Indiranagar and Koramangala, gyms, clinics and real-estate projects towards Whitefield and Sarjapur all compete for a digital-first audience that scrolls fast and expects quality.',
@@ -556,7 +556,7 @@ const pages = [
   }),
 
   page('pune', 'Pune', {
-    banner: 'Social media management in Pune for cafés, coaching and colleges, clinics, real estate, salons and startups — reels, posts and replies every week, from ₹6,000/month.',
+    banner: 'Social media management in Pune for cafés, coaching and colleges, clinics, real estate, salons and startups — reels, posts and replies every week.',
     h2: 'Students, professionals and families — one city',
     intro: [
       'Pune mixes a huge student population, IT professionals in Hinjewadi and Kharadi, families in new suburbs and a strong café culture in Koregaon Park, Baner and Viman Nagar. Each audience lives on Instagram, and each expects something different.',
@@ -581,11 +581,11 @@ const pages = [
   }),
 
   page('mumbai', 'Mumbai', {
-    banner: 'Social media management in Mumbai for restaurants, salons, boutiques, real estate, clinics, startups and creators — reels, posts and replies every week, from ₹6,000/month.',
+    banner: 'Social media management in Mumbai for restaurants, salons, boutiques, real estate, clinics, startups and creators — reels, posts and replies every week.',
     h2: 'Keep up with the fastest feed in India',
     intro: [
       'Mumbai’s restaurants and bars in Bandra and Lower Parel, salons and boutiques, real-estate projects across the suburbs, clinics, startups and personal brands compete in the most crowded feed in the country. Consistency and quality are the minimum.',
-      'We manage your [social media](/services/social-media-marketing) with sharp reels, premium design, LinkedIn for professionals and quick DM handling — at clear monthly prices.',
+      'We manage your [social media](/services/social-media-marketing) with sharp reels, premium design, LinkedIn for professionals and quick DM handling.',
     ],
     cards: [
       { title: 'Restaurants & bars', desc: 'Ambience, chef and event reels.', to: '/industries/restaurants-cafes' },
@@ -612,7 +612,7 @@ const answers = Object.fromEntries(pages.map((p) => [
   `/locations/${p.city}/${SERVICE}`,
   {
     q: `Who offers social media management in ${NAMES[p.city]}?`,
-    a: `Orizova Digital, a Delhi NCR agency, manages Instagram, Facebook and LinkedIn for ${NAMES[p.city]} businesses — ${p.blocks[0].items.slice(0, 3).map((c) => c.title.toLowerCase()).join(', ')} — with a monthly content calendar, reels, posts, stories, captions, posting and replies. Plans are ₹6,000, ₹10,000 and ₹14,000 per month; paid ads are separate.`,
+    a: `Orizova Digital, a Delhi NCR agency, manages Instagram, Facebook and LinkedIn for ${NAMES[p.city]} businesses — ${p.blocks[0].items.slice(0, 3).map((c) => c.title.toLowerCase()).join(', ')} — with a monthly content calendar, reels, posts, stories, captions, posting and replies. Plans differ by the number of reels, posts and stories; paid ads are separate.`,
   },
 ]));
 

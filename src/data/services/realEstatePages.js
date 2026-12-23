@@ -137,13 +137,12 @@ const realEstatePages = {
 
   /* ------------------------------------------------------------------ */
   'ai-video-ads-real-estate': {
-    priceFrom: 1299,
-    banner: 'AI presenter ads and clearly labelled AI property walkthroughs for builders, plot sellers and brokers — in Hindi and English, sized for Instagram, Facebook and YouTube. From ₹1,299 per ad.',
+    banner: 'AI presenter ads and clearly labelled AI property walkthroughs for builders, plot sellers and brokers — in Hindi and English, sized for Instagram, Facebook and YouTube.',
     intro: {
       h2: 'Property video ads without waiting for a shoot',
       paras: [
         'Real estate sells on visuals and trust, but video is slow to make. A shoot needs the site to look finished, a presenter, a crew and good weather, and every new offer, tower or language means shooting again. Meanwhile your ads keep running the same tired creative and the cost per lead creeps up.',
-        'Orizova Digital makes AI video ads for real estate: a presenter introducing your project in Hindi or English, AI-assisted walkthroughs and visualisations that are clearly labelled as such, and short launch and offer ads for plots, villas and apartments. We script every ad from your real project facts — location, configurations, price band, approvals — and put the RERA number on screen. **AI video ads start from ₹1,299 per ad.** The samples below are real ads we made for villa and plot projects in Hyderabad.',
+        'Orizova Digital makes AI video ads for real estate: a presenter introducing your project in Hindi or English, AI-assisted walkthroughs and visualisations that are clearly labelled as such, and short launch and offer ads for plots, villas and apartments. We script every ad from your real project facts — location, configurations, price band, approvals — and put the RERA number on screen. The samples below are real ads we made for villa and plot projects in Hyderabad.',
       ],
     },
     blocks: [
@@ -172,7 +171,7 @@ const realEstatePages = {
         tag: 'Price',
         h2: 'What AI real estate video ads cost',
         paras: [
-          '**AI video ads start from ₹1,299 per ad.** The starting price covers a short, scripted AI presenter ad with captions in one size. Walkthrough-style visualisations, several hooks, extra languages and monthly batches for multiple projects cost more, and you get a fixed, written quote before any work starts.',
+          '**Every AI video ad gets a fixed, written quote.** The basic scope is a short, scripted AI presenter ad with captions in one size. Walkthrough-style visualisations, several hooks, extra languages and monthly batches for multiple projects cost more, and you get a fixed, written quote before any work starts.',
           'Market ranges and what changes the price are explained in our [AI video cost guide](/blog/ai-video-production-cost-india).',
         ],
       },
@@ -221,7 +220,7 @@ const realEstatePages = {
       {
         type: 'faq',
         faqs: [
-          ['How much do AI video ads for real estate cost?', 'Orizova’s AI video ads start from ₹1,299 per ad. Walkthrough-style visualisations, extra hooks, languages and monthly batches cost more, and you get a fixed, written quote before work starts.'],
+          ['How much do AI video ads for real estate cost?', 'It depends on the format and how many versions you need. Walkthrough-style visualisations, extra hooks, languages and monthly batches cost more, and you get a fixed, written quote before work starts.'],
           ['Can you make a walkthrough before the project is built?', 'Yes, as a visualisation based on your approved renders and layout. It is labelled as a visualisation or artist’s impression and is never presented as the finished project.'],
           ['Do AI property ads need the RERA number?', 'Yes. Registered projects must show the RERA registration number and RERA website in advertisements, including video ads. We add them on screen in every project ad.'],
           ['Can the ads be in Hindi?', 'Yes. We produce Hindi, English and Hinglish versions, with captions, and other Indian languages on request.'],

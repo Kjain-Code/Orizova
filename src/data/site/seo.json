@@ -79,7 +79,7 @@
       "path": "/services/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Management Services in India | Orizova",
-      "description": "Done-for-you social media management for Instagram, Facebook & LinkedIn — reels, posts, stories, captions & replies. Plans from ₹6,000/month.",
+      "description": "Done-for-you social media management for Instagram, Facebook & LinkedIn — reels, posts, stories, captions & replies. Free profile review.",
       "h1": "Social Media Management Services — Instagram, Facebook & LinkedIn",
       "lastmod": "2026-11-24"
     },
@@ -88,7 +88,7 @@
       "path": "/services/instagram-management",
       "priority": "0.9",
       "title": "Instagram Management Services for Business | Orizova",
-      "description": "Instagram account management: reels with hooks & scripts, posts, stories, highlights, captions, hashtags and DM replies. Plans from ₹6,000/month.",
+      "description": "Instagram account management: reels with hooks & scripts, posts, stories, highlights, captions, hashtags and DM replies. Free profile review.",
       "h1": "Instagram Management Services — Reels, Posts & Stories Done for You",
       "lastmod": "2026-11-24"
     },
@@ -97,7 +97,7 @@
       "path": "/services/facebook-page-management",
       "priority": "0.8",
       "title": "Facebook Page Management Services | Orizova Digital",
-      "description": "Facebook page management for local businesses: weekly posts & reels, reviews, Messenger replies, events and offers — with Instagram, from ₹6,000/month.",
+      "description": "Facebook page management for local businesses: weekly posts & reels, reviews, Messenger replies, events and offers, together with Instagram.",
       "h1": "Facebook Page Management — Posts, Reviews & Replies Handled",
       "lastmod": "2026-11-24"
     },
@@ -168,8 +168,8 @@
       "key": "service:ai-ugc-ads",
       "path": "/services/ai-ugc-ads",
       "priority": "0.8",
-      "title": "AI UGC Ads in Hindi & English – From ₹1,299 | Orizova",
-      "description": "AI UGC video ads in Hindi and English from ₹1,299 per ad: scripted hooks, AI presenters and sizes for Instagram, Facebook and YouTube. Use cases by industry.",
+      "title": "AI UGC Ads Agency India – Hindi & English | Orizova",
+      "description": "AI UGC video ads in Hindi and English for Indian brands: scripted hooks, AI presenters and sizes for Instagram, Facebook and YouTube. Use cases by industry.",
       "h1": "AI UGC Ads in Hindi & English",
       "lastmod": "2026-12-14"
     },
@@ -177,8 +177,8 @@
       "key": "service:ai-video-ads-real-estate",
       "path": "/services/ai-video-ads-real-estate",
       "priority": "0.8",
-      "title": "AI Video Ads for Real Estate – From ₹1,299 | Orizova",
-      "description": "AI presenter ads and labelled AI property walkthroughs for builders, plots and villas, in Hindi & English with RERA on screen. From ₹1,299 per ad.",
+      "title": "AI Video Ads for Real Estate Projects India | Orizova",
+      "description": "AI presenter ads and labelled AI property walkthroughs for builders, plots and villas, in Hindi & English with RERA on screen.",
       "h1": "AI Video Ads for Real Estate",
       "lastmod": "2026-12-14"
     },
@@ -1222,7 +1222,7 @@
       "path": "/locations/delhi/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Delhi | Orizova",
-      "description": "Social media management in Delhi for restaurants, boutiques, clinics & coaching institutes. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Delhi for restaurants, boutiques, clinics & coaching institutes. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Delhi",
       "lastmod": "2026-12-10"
     },
@@ -1231,7 +1231,7 @@
       "path": "/locations/noida/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Noida | Orizova",
-      "description": "Social media management in Noida for restaurants, salons, clinics & real-estate brokers. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Noida for restaurants, salons, clinics & real-estate brokers. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Noida",
       "lastmod": "2026-12-10"
     },
@@ -1240,7 +1240,7 @@
       "path": "/locations/greater-noida/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Greater Noida | Orizova",
-      "description": "Social media management in Greater Noida for gyms, salons, cafés, schools & coaching. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Greater Noida for gyms, salons, cafés, schools & coaching. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Greater Noida",
       "lastmod": "2026-12-10"
     },
@@ -1249,7 +1249,7 @@
       "path": "/locations/ghaziabad/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Ghaziabad | Orizova",
-      "description": "Social media management in Ghaziabad for shops, showrooms, clinics & coaching institutes. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Ghaziabad for shops, showrooms, clinics & coaching institutes. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Ghaziabad",
       "lastmod": "2026-12-10"
     },
@@ -1258,7 +1258,7 @@
       "path": "/locations/indirapuram/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Indirapuram | Orizova",
-      "description": "Social media management in Indirapuram for cafés, salons, clinics, tutors & boutiques. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Indirapuram for cafés, salons, clinics, tutors & boutiques. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Indirapuram",
       "lastmod": "2026-12-10"
     },
@@ -1267,7 +1267,7 @@
       "path": "/locations/gurugram/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Gurugram | Orizova",
-      "description": "Social media management in Gurugram for restaurants, salons, real-estate firms & startups. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Gurugram for restaurants, salons, real-estate firms & startups. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Gurugram",
       "lastmod": "2026-12-10"
     },
@@ -1276,7 +1276,7 @@
       "path": "/locations/faridabad/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Faridabad | Orizova",
-      "description": "Social media management in Faridabad for retailers, clinics, schools, gyms & manufacturers. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Faridabad for retailers, clinics, schools, gyms & manufacturers. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Faridabad",
       "lastmod": "2026-12-10"
     },
@@ -1285,7 +1285,7 @@
       "path": "/locations/lucknow/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Lucknow | Orizova",
-      "description": "Social media management in Lucknow for restaurants, sweet shops, boutiques & clinics. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Lucknow for restaurants, sweet shops, boutiques & clinics. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Lucknow",
       "lastmod": "2026-12-10"
     },
@@ -1294,7 +1294,7 @@
       "path": "/locations/meerut/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Meerut | Orizova",
-      "description": "Social media management in Meerut for sports-goods brands, jewellers, showrooms & schools. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Meerut for sports-goods brands, jewellers, showrooms & schools. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Meerut",
       "lastmod": "2026-12-10"
     },
@@ -1303,7 +1303,7 @@
       "path": "/locations/agra/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Agra | Orizova",
-      "description": "Social media management in Agra for hotels, restaurants, handicraft & marble shops. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Agra for hotels, restaurants, handicraft & marble shops. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Agra",
       "lastmod": "2026-12-10"
     },
@@ -1312,7 +1312,7 @@
       "path": "/locations/kanpur/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Kanpur | Orizova",
-      "description": "Social media management in Kanpur for leather & textile businesses, showrooms & clinics. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Kanpur for leather & textile businesses, showrooms & clinics. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Kanpur",
       "lastmod": "2026-12-10"
     },
@@ -1321,7 +1321,7 @@
       "path": "/locations/varanasi/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Varanasi | Orizova",
-      "description": "Social media management in Varanasi for hotels, guest houses & Banarasi saree sellers. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Varanasi for hotels, guest houses & Banarasi saree sellers. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Varanasi",
       "lastmod": "2026-12-10"
     },
@@ -1330,7 +1330,7 @@
       "path": "/locations/chandigarh/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Chandigarh | Orizova",
-      "description": "Social media management in Chandigarh for cafés, salons, clinics & immigration consultants. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Chandigarh for cafés, salons, clinics & immigration consultants. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Chandigarh",
       "lastmod": "2026-12-10"
     },
@@ -1339,7 +1339,7 @@
       "path": "/locations/mohali/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Mohali | Orizova",
-      "description": "Social media management in Mohali for IT companies, immigration consultants & clinics. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Mohali for IT companies, immigration consultants & clinics. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Mohali",
       "lastmod": "2026-12-10"
     },
@@ -1348,7 +1348,7 @@
       "path": "/locations/panchkula/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Panchkula | Orizova",
-      "description": "Social media management in Panchkula for clinics, schools, salons, gyms & cafés. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Panchkula for clinics, schools, salons, gyms & cafés. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Panchkula",
       "lastmod": "2026-12-10"
     },
@@ -1357,7 +1357,7 @@
       "path": "/locations/ludhiana/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Ludhiana | Orizova",
-      "description": "Social media management in Ludhiana for hosiery & garment brands, manufacturers & showrooms. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Ludhiana for hosiery & garment brands, manufacturers & showrooms. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Ludhiana",
       "lastmod": "2026-12-10"
     },
@@ -1366,7 +1366,7 @@
       "path": "/locations/jaipur/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Jaipur | Orizova",
-      "description": "Social media management in Jaipur for hotels, restaurants, jewellers & handicraft brands. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Jaipur for hotels, restaurants, jewellers & handicraft brands. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Jaipur",
       "lastmod": "2026-12-10"
     },
@@ -1375,7 +1375,7 @@
       "path": "/locations/dehradun/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Dehradun | Orizova",
-      "description": "Social media management in Dehradun for schools, coaching institutes, cafés & homestays. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Dehradun for schools, coaching institutes, cafés & homestays. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Dehradun",
       "lastmod": "2026-12-10"
     },
@@ -1384,7 +1384,7 @@
       "path": "/locations/hyderabad/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Hyderabad | Orizova",
-      "description": "Social media management in Hyderabad for restaurants, real-estate projects & clinics. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Hyderabad for restaurants, real-estate projects & clinics. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Hyderabad",
       "lastmod": "2026-12-10"
     },
@@ -1393,7 +1393,7 @@
       "path": "/locations/bengaluru/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Bengaluru | Orizova",
-      "description": "Social media management in Bengaluru for startups, D2C brands, cafés, clinics & gyms. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Bengaluru for startups, D2C brands, cafés, clinics & gyms. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Bengaluru",
       "lastmod": "2026-12-10"
     },
@@ -1402,7 +1402,7 @@
       "path": "/locations/pune/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Pune | Orizova",
-      "description": "Social media management in Pune for cafés, coaching, colleges, clinics & real estate. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Pune for cafés, coaching, colleges, clinics & real estate. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Pune",
       "lastmod": "2026-12-10"
     },
@@ -1411,7 +1411,7 @@
       "path": "/locations/mumbai/social-media-marketing",
       "priority": "0.9",
       "title": "Social Media Marketing Agency in Mumbai | Orizova",
-      "description": "Social media management in Mumbai for restaurants, salons, boutiques & real estate. Reels, posts, stories & DM replies every week — from ₹6,000/month.",
+      "description": "Social media management in Mumbai for restaurants, salons, boutiques & real estate. Reels, posts, stories & DM replies every week. Free profile review.",
       "h1": "Social Media Marketing Agency in Mumbai",
       "lastmod": "2026-12-10"
     },
@@ -1663,7 +1663,7 @@
       "path": "/blog/ai-ugc-vs-human-ugc-cost-india",
       "priority": "0.7",
       "title": "AI UGC vs Human UGC Creator Cost in India (2026)",
-      "description": "AI UGC ads vs human UGC creator videos in India: typical market price ranges, speed, trust and testing, and when each one is worth it. Ours from ₹1,299.",
+      "description": "AI UGC ads vs human UGC creator videos in India: typical market price ranges, speed, trust and testing, and when each one is worth paying for.",
       "h1": "AI UGC vs Human UGC Creator: Cost Comparison India 2026",
       "lastmod": "2026-12-14"
     },
@@ -1779,8 +1779,8 @@
       "key": "post:ai-video-production-cost-india",
       "path": "/blog/ai-video-production-cost-india",
       "priority": "0.7",
-      "title": "AI Video Cost in India (2026): From ₹1,299 per Ad",
-      "description": "Orizova’s AI video ads start from ₹1,299 per ad. See typical 2026 market ranges in India, what changes the price and how to compare quotes.",
+      "title": "AI Video Production Cost in India (2026): Price Guide",
+      "description": "What AI video ads cost in India in 2026: typical market ranges by type, what moves the price up or down, and how to compare quotes from different sellers.",
       "h1": "How Much Do AI Videos Cost in India? What Decides the Price",
       "lastmod": "2026-12-14"
     },
@@ -2078,7 +2078,7 @@
       "key": "aiVideoSamples",
       "path": "/ai-video-samples",
       "title": "AI Video Samples by Industry – Real AI Ads | Orizova",
-      "description": "Watch real AI video ads by Orizova: real estate villa & plot ads, AI presenter ads and product ads, grouped by industry. AI video ads from ₹1,299 per ad.",
+      "description": "Watch real AI video ads by Orizova: real estate villa & plot ads, AI presenter ads and product ads, grouped by industry. Free idea and quote.",
       "h1": "AI Video Samples by Industry"
     },
     {

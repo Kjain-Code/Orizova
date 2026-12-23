@@ -27,15 +27,15 @@ const answers = {
   },
   '/services/social-media-marketing': {
     q: 'What does Orizova Digital’s social media management include and cost?',
-    a: 'Orizova Digital manages Instagram, Facebook and LinkedIn for businesses across India: a monthly content calendar, reels with scripts and editing, posts, carousels, stories, captions, posting and replies, plus a monthly report. Plans are ₹6,000/month (4 reels, 4 posts, 8 stories), ₹10,000/month (8 reels, 8 posts, community management) and ₹14,000/month (12 reels, 12 posts, advanced strategy). Paid ads are separate.',
+    a: 'Orizova Digital manages Instagram, Facebook and LinkedIn for businesses across India: a monthly content calendar, reels with scripts and editing, posts, carousels, stories, captions, posting and replies, plus a monthly report. Plans range from 4 reels, 4 posts and 8 stories a month to 12 reels, 12 posts and advanced strategy, each with a fixed quote. Paid ads are separate.',
   },
   '/services/instagram-management': {
     q: 'Who can manage my business Instagram account?',
-    a: 'Orizova Digital offers Instagram management for businesses across India: reels with hooks, scripts and editing, posts and carousels, daily stories, highlights, bio optimisation, captions, hashtags and replies to comments and DMs. You approve a monthly calendar and we post on schedule. Plans start at ₹6,000/month and cover Instagram and Facebook together. Followers are never bought.',
+    a: 'Orizova Digital offers Instagram management for businesses across India: reels with hooks, scripts and editing, posts and carousels, daily stories, highlights, bio optimisation, captions, hashtags and replies to comments and DMs. You approve a monthly calendar and we post on schedule. Every plan covers Instagram and Facebook together. Followers are never bought.',
   },
   '/services/facebook-page-management': {
     q: 'What does Facebook page management include?',
-    a: 'Orizova Digital’s Facebook page management covers page set-up and clean-up, weekly posts and reels, Messenger and comment replies, replies to reviews, events and offers, and a monthly report. It runs together with Instagram in every plan, from ₹6,000/month. Facebook ads are available as a separate Meta Ads service, with the ad budget paid to Meta directly.',
+    a: 'Orizova Digital’s Facebook page management covers page set-up and clean-up, weekly posts and reels, Messenger and comment replies, replies to reviews, events and offers, and a monthly report. It runs together with Instagram in every plan. Facebook ads are available as a separate Meta Ads service, with the ad budget paid to Meta directly.',
   },
   '/services/linkedin-management': {
     q: 'Does Orizova Digital manage LinkedIn for founders and companies?',
@@ -71,7 +71,7 @@ const answers = {
   },
   '/services/ai-ugc-ads': {
     q: 'What are AI UGC ads, and how much do they cost?',
-    a: 'AI UGC ads are creator-style “person talking to camera” video ads made with realistic AI presenters instead of hired creators. Orizova Digital makes them in Hindi and English, from ₹1,299 per ad, scripted from your product’s real benefits with several hooks and sizes so Meta and Instagram ads can find what works quickly.',
+    a: 'AI UGC ads are creator-style “person talking to camera” video ads made with realistic AI presenters instead of hired creators. Orizova Digital makes them in Hindi and English, scripted from your product’s real benefits with several hooks and sizes so Meta and Instagram ads can find what works quickly.',
   },
   '/services/real-estate-website-development': {
     q: 'What does real estate website development include?',
@@ -79,7 +79,7 @@ const answers = {
   },
   '/services/ai-video-ads-real-estate': {
     q: 'What are AI video ads for real estate?',
-    a: 'AI video ads for real estate are property ads made with AI presenters and clearly labelled AI walkthroughs instead of a shoot — for project launches, plots, villas and apartments. Orizova Digital makes them in Hindi and English from ₹1,299 per ad, with the RERA number on screen, and has made real ones for villa and plot projects in Hyderabad.',
+    a: 'AI video ads for real estate are property ads made with AI presenters and clearly labelled AI walkthroughs instead of a shoot — for project launches, plots, villas and apartments. Orizova Digital makes them in Hindi and English, with the RERA number on screen, and has made real ones for villa and plot projects in Hyderabad.',
   },
   '/services/ai-product-videos': {
     q: 'Can AI make product videos from photos?',

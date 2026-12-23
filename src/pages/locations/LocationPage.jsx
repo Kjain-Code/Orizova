@@ -40,6 +40,7 @@ const LocationPage = () => {
             '@context': 'https://schema.org',
             '@type': 'Service',
             name: `Website Development & Digital Marketing in ${loc.city}`,
+            description: loc.tagline,
             serviceType: ['Website Development', 'Digital Marketing', 'SEO', 'App Development', 'Branding'],
             provider: { '@id': `${SITE_URL}/#organization` },
             areaServed: [

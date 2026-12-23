@@ -22,7 +22,7 @@ const hubLocal = {
     faqs: [
       ['Can we meet you in person in Noida?', 'Yes. Our team is based in Noida, so in-person meetings are easy to arrange for Noida and Greater Noida businesses; most day-to-day work happens on WhatsApp and calls.'],
       ['Which Noida sectors do you cover for local SEO?', 'All of them. We set up Google Business Profiles and location pages for businesses from Sector 18 and Sector 62 to the Noida Expressway sectors and Greater Noida West.'],
-      ['Do you make AI video ads for Noida real estate projects?', 'Yes — AI presenter ads and labelled walkthroughs, from ₹1,299 per ad. See [AI video ads for real estate](/services/ai-video-ads-real-estate) and real examples on our [AI video samples](/ai-video-samples) page.'],
+      ['Do you make AI video ads for Noida real estate projects?', 'Yes — AI presenter ads and labelled walkthroughs. See [AI video ads for real estate](/services/ai-video-ads-real-estate) and real examples on our [AI video samples](/ai-video-samples) page.'],
     ],
   },
 
@@ -100,7 +100,7 @@ const hubLocal = {
       'ecommerce-d2c': 'Profit-focused Meta ads for Gurugram D2C brands',
     },
     faqs: [
-      ['Do you make AI video ads for Gurugram real estate?', 'Yes — AI presenter ads and labelled walkthroughs, with RERA details on screen, from ₹1,299 per ad. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
+      ['Do you make AI video ads for Gurugram real estate?', 'Yes — AI presenter ads and labelled walkthroughs, with RERA details on screen. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
       ['Can you help a D2C brand lower its cost per purchase?', 'We work on creative testing, offers, landing pages and tracking together — see [D2C & e-commerce](/industries/ecommerce-d2c). We never promise a fixed ROAS.'],
       ['Do you build websites for Gurugram interior designers?', 'Yes — fast portfolio websites with project galleries and enquiry forms. See [architects & interiors](/industries/architects).'],
     ],
@@ -122,7 +122,7 @@ const hubLocal = {
     faqs: [
       ['Can you help a chikankari brand sell online?', 'Yes — a Shopify or custom store with good product photos, variants, shipping across India and Meta ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with Aliganj and Kapoorthala coaching institutes?', 'Yes — course pages, demo-class booking, search ads and WhatsApp follow-up. See [education marketing](/industries/education).'],
-      ['Do you make Hindi ads for Lucknow businesses?', 'Yes. We write Hindi and Hinglish ads and make AI video ads in Hindi from ₹1,299 per ad — see [AI UGC ads](/services/ai-ugc-ads).'],
+      ['Do you make Hindi ads for Lucknow businesses?', 'Yes. We write Hindi and Hinglish ads and make AI video ads in Hindi — see [AI UGC ads](/services/ai-ugc-ads).'],
     ],
   },
 
@@ -142,7 +142,7 @@ const hubLocal = {
     faqs: [
       ['Can a Kanpur leather maker sell directly to customers online?', 'Yes — a branded online store, product photography guidance, marketplace listings and Meta ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with Kanpur hospitals and clinics?', 'Yes, within the NMC advertising guidelines: factual websites, doctor profiles and Google Business Profiles. See [digital marketing for doctors](/industries/clinics).'],
-      ['Do you make Hindi video ads?', 'Yes — AI video ads in Hindi and English from ₹1,299 per ad. See [AI UGC ads](/services/ai-ugc-ads).'],
+      ['Do you make Hindi video ads?', 'Yes — AI video ads in Hindi and English. See [AI UGC ads](/services/ai-ugc-ads).'],
     ],
   },
 
@@ -162,7 +162,7 @@ const hubLocal = {
     faqs: [
       ['Can a Banarasi saree brand get orders from outside India?', 'Yes — an online store with international shipping, product pages written for overseas buyers and targeted ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with coaching institutes near BHU?', 'Yes — course pages, demo-class booking and admission campaigns. See [education marketing](/industries/education).'],
-      ['Do you make AI video ads in Hindi?', 'Yes, from ₹1,299 per ad, labelled where required. See [AI UGC ads](/services/ai-ugc-ads).'],
+      ['Do you make AI video ads in Hindi?', 'Yes, labelled where required. See [AI UGC ads](/services/ai-ugc-ads).'],
     ],
   },
 
@@ -202,7 +202,7 @@ const hubLocal = {
     faqs: [
       ['Can an Agra footwear maker start selling online under its own brand?', 'Yes — a Shopify store, size guides, product videos and Meta ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with clinics in Agra?', 'Yes, within the NMC advertising guidelines — factual websites, doctor profiles and Google Business Profiles. See [clinics](/industries/clinics).'],
-      ['Do you make video ads for Agra businesses?', 'Yes — reels editing and AI video ads in Hindi and English from ₹1,299 per ad. See [AI UGC ads](/services/ai-ugc-ads).'],
+      ['Do you make video ads for Agra businesses?', 'Yes — reels editing and AI video ads in Hindi and English. See [AI UGC ads](/services/ai-ugc-ads).'],
     ],
   },
 
@@ -242,7 +242,7 @@ const hubLocal = {
     faqs: [
       ['Can a Jaipur block-print brand sell abroad?', 'Yes — an online store with international shipping, product pages for overseas buyers and targeted ads. See [D2C & e-commerce](/industries/ecommerce-d2c).'],
       ['Do you work with Gopalpura coaching institutes?', 'Yes — course pages, demo-class booking, search ads and WhatsApp follow-up. See [education marketing](/industries/education).'],
-      ['Do you make AI video ads for Jaipur real estate projects?', 'Yes, from ₹1,299 per ad, with RERA details on screen. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
+      ['Do you make AI video ads for Jaipur real estate projects?', 'Yes, with RERA details on screen. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
     ],
   },
 
@@ -280,7 +280,7 @@ const hubLocal = {
       'ecommerce-d2c': 'Online stores and ads for Mohali-based brands',
     },
     faqs: [
-      ['Do you make AI video ads for Mohali real estate projects?', 'Yes — AI presenter ads and labelled walkthroughs, from ₹1,299 per ad. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
+      ['Do you make AI video ads for Mohali real estate projects?', 'Yes — AI presenter ads and labelled walkthroughs. See [AI video ads for real estate](/services/ai-video-ads-real-estate).'],
       ['Have you built websites for design studios in the Tricity?', 'Yes — we designed and built the website for Morphic Spaces, a spatial design studio in the Chandigarh Tricity. See the [project](/portfolio/morphic-spaces).'],
       ['Can you help a Mohali hospital or clinic online?', 'Yes, within the NMC advertising guidelines. See [digital marketing for doctors](/industries/clinics).'],
     ],

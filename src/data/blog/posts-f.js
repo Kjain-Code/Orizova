@@ -3,7 +3,7 @@
 // Original writing — no invented statistics, clients, results or prices.
 // Example numbers are labelled as examples.
 
-import socialPlans, { formatINR } from '../services/socialPricing';
+import socialPlans from '../services/socialPricing';
 
 const postsF = [
   /* ------------------------------------------------------------------ */
@@ -68,7 +68,7 @@ const postsF = [
         h2: 'How much does a social media manager cost?',
         paras: [
           'Prices depend mostly on how many **reels** you need (they take far more work than posts), whether replies to comments and DMs are included, and how many platforms are covered. The management fee is separate from any ad budget. For a detailed breakdown see [social media management cost in India](/blog/social-media-marketing-cost-india).',
-          `As a reference, our own plans for Instagram and Facebook are ${socialPlans.map((p) => `${formatINR(p.price)}/month (${p.name})`).join(', ')} — see [what each plan includes](/services/social-media-marketing#pricing).`,
+          `For a sense of scope, our own Instagram and Facebook plans run from ${socialPlans[0].items.slice(0, 3).join(', ').toLowerCase()} a month (${socialPlans[0].name}) to ${socialPlans[2].items.slice(0, 3).join(', ').toLowerCase()} (${socialPlans[2].name}) — see [what each plan includes](/services/social-media-marketing#pricing).`,
         ],
       },
       {
@@ -501,16 +501,15 @@ const postsF = [
         ],
       },
       {
-        h2: 'Our social media management prices',
+        h2: 'What our social media management plans include',
         paras: [
-          'To make this concrete, here are Orizova Digital’s own monthly plans for Instagram and Facebook management. The management fee does not include ad budget.',
+          'To make this concrete, here is what Orizova Digital’s own monthly plans for Instagram and Facebook include. Ask us for a fixed quote; ad budget is always separate.',
         ],
         table: {
           caption: 'Orizova Digital social media management plans (per month)',
-          head: ['Plan', 'Price', 'Reels', 'Posts', 'Stories', 'Also included'],
+          head: ['Plan', 'Reels', 'Posts', 'Stories', 'Also included'],
           rows: socialPlans.map((p) => [
             p.name,
-            formatINR(p.price),
             p.items[0].replace(/ Reels?$/, ''),
             p.items[1].replace(/ (Static \/ Carousel |Static )Posts$/, ''),
             p.items[2].replace(/ Stories$/, ''),
@@ -527,7 +526,7 @@ const postsF = [
       },
     ],
     faqs: [
-      ['How much does social media management cost in India?', 'It depends on how many reels and posts you need, who shoots the video, how many platforms are covered and whether replies and ads are included. Orizova Digital’s plans are ₹6,000, ₹10,000 and ₹14,000 per month for Instagram and Facebook. Compare packages by what is included, not only the number of posts.'],
+      ['How much does social media management cost in India?', 'It depends on how many reels and posts you need, who shoots the video, how many platforms are covered and whether replies and ads are included. Compare packages by what is included, not only the number of posts.'],
       ['Is the ad budget included in the social media package?', 'Usually not. The management fee covers content and posting; ad spend goes to Meta separately, plus GST. Check every quote for this.'],
       ['How many posts per month does a business need?', 'Consistency matters more than volume. A few strong reels and useful posts every week beat daily low-effort posts.'],
       ['Can social media bring customers without ads?', 'Yes, especially for local businesses with good reels and quick replies — but growth is slower. Ads speed up reach to new people.'],

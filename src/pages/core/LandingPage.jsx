@@ -5,7 +5,7 @@ import CtaBand from '../../components/common/CtaBand';
 import Seo from '../../components/seo/Seo';
 import QuickAnswer from '../../components/content/QuickAnswer';
 import {
-  Blocks, CtaButtons, Inline, VideoSamples, collectFaqs, faqSchema, serviceSchema, aiVideoOffers, videoObjectSchema, videoIdsInBlocks,
+  Blocks, CtaButtons, Inline, VideoSamples, collectFaqs, faqSchema, serviceSchema, videoObjectSchema, videoIdsInBlocks,
 } from '../../components/content/ContentBlocks';
 import AiVideoForm from '../../components/common/AiVideoForm';
 import { readRouteMeta } from '../../data/site/routeMeta';
@@ -45,7 +45,6 @@ const LandingPage = ({ slug }) => {
             areaServed: page.global
               ? GLOBAL_AREAS.map((name) => ({ '@type': 'Country', name }))
               : { '@type': 'Country', name: 'India' },
-            ...(page.aiVideo ? { offers: aiVideoOffers(path) } : {}),
           }),
           ...(faqs.length ? [faqSchema(faqs)] : []),
           ...videoObjectSchema([...sampleIds, ...videoIdsInBlocks(page.blocks)]),

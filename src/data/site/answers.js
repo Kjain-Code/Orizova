@@ -7,7 +7,7 @@
 const answers = {
   '/ai-video-samples': {
     q: 'Where can I see examples of Orizova’s AI video ads?',
-    a: 'This page shows real AI video ads made by Orizova Digital, grouped by industry: real estate villa and plot ads from Hyderabad, AI presenter ads for services, and product and festive ads. Orizova’s AI video ads start from ₹1,299 per ad, in Hindi and English, with a fixed quote before work starts.',
+    a: 'This page shows real AI video ads made by Orizova Digital, grouped by industry: real estate villa and plot ads from Hyderabad, AI presenter ads for services, and product and festive ads. We make them in Hindi and English, with a fixed quote before work starts.',
   },
   '/global': {
     q: 'Does Orizova Digital work with clients outside India?',

@@ -7,7 +7,7 @@ import PageTransition from '../../components/layout/PageTransition';
 import CtaBand from '../../components/common/CtaBand';
 import Seo, { SITE_URL, SITE_NAME } from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
-import { CtaButtons, Faqs, Prose, Inline, faqSchema } from '../../components/content/ContentBlocks';
+import { CtaButtons, Faqs, Prose, Inline, faqSchema, isoDate } from '../../components/content/ContentBlocks';
 import posts, { AUTHOR } from '../../data/blog';
 import BlogCards, { formatDate } from '../../components/common/BlogCards';
 import NotFound from '../core/NotFound';
@@ -53,8 +53,8 @@ const BlogPost = () => {
             '@type': 'BlogPosting',
             headline: post.title,
             description: post.excerpt,
-            datePublished: post.date,
-            dateModified: modified,
+            datePublished: isoDate(post.date),
+            dateModified: isoDate(modified),
             articleSection: post.category,
             isPartOf: { '@id': `${SITE_URL}/#website` },
             about: post.category,

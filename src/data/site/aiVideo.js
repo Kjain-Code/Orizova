@@ -7,9 +7,5 @@ export const AI_VIDEO_FORM_ID = 'ai-quote';
 export const AI_VIDEO_SERVICES = ['ai-video-production', 'ai-avatar-videos', 'ai-ugc-ads', 'ai-video-ads-real-estate'];
 export const AI_VIDEO_POSTS = ['ai-video-production-cost-india', 'ai-ugc-vs-human-ugc-cost-india'];
 
-// Starting price for AI video ads in India (₹, per ad). Shown on Indian pages
-// and in Service schema `offers`; never on the global pages.
-export const AI_VIDEO_PRICE_FROM = 1299;
-
 const AI_VIDEO_PATH = /^\/(services\/ai-(video-production|avatar-videos|ugc-ads|video-ads-real-estate)|locations\/[^/]+\/ai-video-production|blog\/(ai-video-production-cost-india|ai-ugc-vs-human-ugc-cost-india)|ai-video-samples|ai-video-ads-dubai-real-estate)\/?$/;
 export const isAiVideoPath = (path) => AI_VIDEO_PATH.test(String(path || ''));

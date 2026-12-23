@@ -7,7 +7,7 @@
 const answers = {
   '/blog/ai-ugc-vs-human-ugc-cost-india': {
     q: 'Is AI UGC cheaper than a human UGC creator in India?',
-    a: 'Usually, yes — especially for extra versions. Typical market ranges in India in 2026 are about ₹2,000–₹15,000+ per human UGC creator video and ₹3,000–₹15,000 per AI UGC ad from freelancers or small agencies; Orizova Digital’s AI UGC ads start from ₹1,299 per ad. Use AI UGC to test hooks and angles quickly, and real creators for testimonials and trust-heavy products.',
+    a: 'Usually, yes — especially for extra versions. Typical market ranges in India in 2026 are about ₹2,000–₹15,000+ per human UGC creator video and ₹3,000–₹15,000 per AI UGC ad from freelancers or small agencies. Use AI UGC to test hooks and angles quickly, and real creators for testimonials and trust-heavy products.',
   },
   '/blog/click-to-whatsapp-ads-india': {
     q: 'What are click-to-WhatsApp ads and what do they cost in India?',
@@ -45,7 +45,7 @@ const answers = {
   },
   '/blog/ai-video-ads-real-estate-india': {
     q: "How do real estate developers use AI videos?",
-    a: "Builders, developers and plot sellers in India use AI presenter ads, project walkthroughs made from renders and photos, and location explainers on Instagram and Facebook. They work best combined with real site footage, kept accurate to the brochure with artist’s impressions labelled, and showing the project’s RERA registration details. Orizova Digital makes AI real-estate video ads for projects across India, from ₹1,299 per ad.",
+    a: "Builders, developers and plot sellers in India use AI presenter ads, project walkthroughs made from renders and photos, and location explainers on Instagram and Facebook. They work best combined with real site footage, kept accurate to the brochure with artist’s impressions labelled, and showing the project’s RERA registration details. Orizova Digital makes AI real-estate video ads for projects across India.",
     takeaways: [
       "AI suits under-construction projects and many languages.",
       "Combine AI ads with real site footage for trust.",
@@ -78,7 +78,7 @@ const answers = {
   },
   '/blog/get-customers-from-instagram-local-business': {
     q: "How can a local business get customers from Instagram?",
-    a: "Set up the profile so it is easy to enquire (what you do and where in the name, call and WhatsApp buttons, highlights with services and reviews), post reels that answer buyers’ questions and show real results, reply to DMs within the hour, and track enquiries that mention Instagram. Add location-targeted ads once the basics work. Orizova Digital manages Instagram for local businesses across India from ₹6,000/month.",
+    a: "Set up the profile so it is easy to enquire (what you do and where in the name, call and WhatsApp buttons, highlights with services and reviews), post reels that answer buyers’ questions and show real results, reply to DMs within the hour, and track enquiries that mention Instagram. Add location-targeted ads once the basics work. Orizova Digital manages Instagram for local businesses across India.",
     takeaways: [
       "Name field should say what you do and where.",
       "Reels that answer questions beat greetings.",
@@ -131,7 +131,7 @@ const answers = {
   },
   '/blog/social-media-marketing-cost-india': {
     q: "How much does social media management cost in India?",
-    a: "Social media management cost in India depends on the number of reels versus posts, who shoots the video, how many platforms are covered, community management and reporting. Orizova Digital’s Instagram and Facebook plans are ₹6,000, ₹10,000 and ₹14,000 per month. The management fee is separate from the ad budget, which goes to Meta plus GST. Judge results by profile visits and enquiries, not likes.",
+    a: "Social media management cost in India depends on the number of reels versus posts, who shoots the video, how many platforms are covered, community management and reporting. The management fee is separate from the ad budget, which goes to Meta plus GST. Judge results by profile visits and enquiries, not likes.",
     takeaways: [
       "Reels cost more than static posts — and do more.",
       "Management fee and ad budget are separate.",
@@ -164,7 +164,7 @@ const answers = {
   },
   '/blog/ai-video-production-cost-india': {
     q: 'How much do AI videos cost in India?',
-    a: 'Orizova Digital’s AI video ads start from ₹1,299 per ad. For comparison, typical 2026 market ranges in India are about ₹3,000–₹15,000 per finished AI UGC or AI presenter ad from a freelancer or small agency and ₹20,000–₹50,000 from a larger agency. The cost depends on the type of video, how many videos and versions you need, languages, stock presenter vs custom digital twin, and editing depth. Per version, AI is usually much cheaper than a shoot because extra hooks, sizes and languages are fast to make.',
+    a: 'Typical 2026 market ranges for AI video ads in India are about ₹3,000–₹15,000 per finished AI UGC or AI presenter ad from a freelancer or small agency and ₹20,000–₹50,000 from a larger agency. The cost depends on the type of video, how many videos and versions you need, languages, stock presenter vs custom digital twin, and editing depth. Per version, AI is usually much cheaper than a shoot because extra hooks, sizes and languages are fast to make.',
     takeaways: [
       'Scripting and editing are most of the value, not the AI tool.',
       'Versions, languages and custom avatars raise the price.',

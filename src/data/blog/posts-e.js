@@ -108,16 +108,16 @@ const postsE = [
     date: '2026-11-09',
     readMins: 8,
     chips: ['AI Video', '8 min read', 'Cost', 'India'],
-    excerpt: 'Orizova’s AI video ads start from ₹1,299 per ad. Here is what decides the final price, the typical market ranges in India, and how to compare quotes without getting a pile of raw AI clips.',
+    excerpt: 'What decides the price of an AI video ad, the typical market ranges in India, and how to compare quotes without getting a pile of raw AI clips.',
     intro: [
       'AI has made video cheaper to produce — but “AI video” can mean anything from a 10-second clip someone generated in an app to a planned series of scripted, edited ads in three languages. That is why quotes in the market vary so widely.',
-      '**Orizova Digital’s AI video ads start from ₹1,299 per ad.** The final price depends on what you need — scripting, versions, languages and editing — so this guide explains what decides the price of AI video production in India, the typical market ranges, how it compares with a traditional shoot, and how to make sure you are comparing like with like.',
+      '**The price of an AI video ad depends on what you need: scripting, versions, languages and editing.** This guide explains what decides the price of AI video production in India, the typical market ranges, how it compares with a traditional shoot, and how to make sure you are comparing like with like.',
     ],
     sections: [
       {
         h2: 'Quick answer: what AI videos cost in India (2026)',
         paras: [
-          '**Orizova’s price:** our AI video ads start from **₹1,299 per ad**. You get a fixed, written quote for your exact brief before any work starts.',
+          '**Orizova’s price:** we don’t sell a one-size package. You get a fixed, written quote for your exact brief before any work starts.',
           'For comparison, the table below shows **typical market ranges** in India — these are not Orizova’s prices.',
         ],
         table: {
@@ -129,7 +129,7 @@ const postsE = [
             ['Full AI ad production by a larger agency', '₹20,000 – ₹50,000 per video', 'Strategy, several versions, more revisions and brand approvals'],
             ['For comparison: human UGC creator video', '₹5,000 – ₹15,000+ per video', 'Plus shoot time, reshoots and usage rights for ads'],
           ],
-          note: 'Typical market ranges compiled from published Indian UGC and AI video pricing in 2026. Orizova’s AI video ads start from ₹1,299 per ad. Monthly packages of several videos usually cost less per video than one-off orders.',
+          note: 'Typical market ranges compiled from published Indian UGC and AI video pricing in 2026. Monthly packages of several videos usually cost less per video than one-off orders.',
         },
         after: [
           'The real question is cost per **finished, ad-ready** video — script, consistent presenter, voice, captions, music and the right sizes for Reels and YouTube — not the price of raw AI clips. The rest of this guide explains what changes the price.',
@@ -198,12 +198,12 @@ const postsE = [
         h2: 'How to get an accurate quote',
         paras: [
           'Send three things: what the videos are for (ads, website, marketplace, training), roughly how many you need per month, and two or three examples of videos you like. With that, an agency can quote a fixed price instead of a range.',
-          'At Orizova Digital, AI video ads start from ₹1,299 per ad, and we send a written, fixed quote after a short call — for [AI UGC ads](/services/ai-ugc-ads), [AI product videos](/services/ai-product-videos), [AI avatar videos](/services/ai-avatar-videos) or a monthly [AI video](/services/ai-video-production) package. [Ask for a quote](/contact).',
+          'At Orizova Digital we send a written, fixed quote after a short call — for [AI UGC ads](/services/ai-ugc-ads), [AI product videos](/services/ai-product-videos), [AI avatar videos](/services/ai-avatar-videos) or a monthly [AI video](/services/ai-video-production) package. [Ask for a quote](/contact).',
         ],
       },
     ],
     faqs: [
-      ['How much does one AI video ad cost at Orizova?', 'Orizova’s AI video ads start from ₹1,299 per ad. The final price depends on the type of video, versions, languages and editing, and you get a fixed, written quote before work starts.'],
+      ['How much does one AI video ad cost at Orizova?', 'The final price depends on the type of video, versions, languages and editing, and you get a fixed, written quote before work starts.'],
       ['What is the typical market price for an AI video ad in India?', 'Typical 2026 market ranges (not Orizova’s prices): about ₹3,000–₹15,000 per finished AI UGC or AI presenter ad from a freelancer or small agency, and ₹20,000–₹50,000 for full production by a larger agency, before GST. Monthly packages cost less per video.'],
       ['Are AI videos cheaper than a normal shoot?', 'Usually per version, yes — especially when you need many hooks, languages or product videos. For a single hero film with real people, a shoot can still be the better choice.'],
       ['Why do AI video quotes vary so much?', 'Because some quotes are for raw AI clips and others include scripting, editing, versions and checks. Compare finished samples, not just prices.'],

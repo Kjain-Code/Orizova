@@ -4,7 +4,7 @@
 // Original writing — no invented statistics, clients, results or prices.
 // The only prices quoted are Orizova Digital's own (socialPricing.js).
 
-import socialPlans, { formatINR } from '../services/socialPricing';
+import socialPlans from '../services/socialPricing';
 
 const postsG = [
   /* ------------------------------------------------------------------ */
@@ -109,7 +109,7 @@ const postsG = [
     excerpt: 'A practical guide to how builders, developers and plot sellers in India use AI videos in their marketing — the formats, what to show, how to stay honest and RERA-compliant, and how to turn views into site visits.',
     intro: [
       'Real estate sells on trust and visuals. Buyers want to see the project, the location and the people behind it before they call. Shooting a fresh video for every project, offer and language is slow and expensive — which is why more developers and plot sellers in India now use AI-made video ads alongside real site footage.',
-      'This guide explains how real estate developers use AI videos today: the formats that work, what an AI property video should and should not show, the compliance points to keep in mind, and how to connect a video to enquiries that turn into site visits. If you want us to make them for your project, see our [AI video ads for real estate](/services/ai-video-ads-real-estate) service — from ₹1,299 per ad.',
+      'This guide explains how real estate developers use AI videos today: the formats that work, what an AI property video should and should not show, the compliance points to keep in mind, and how to connect a video to enquiries that turn into site visits. If you want us to make them for your project, see our [AI video ads for real estate](/services/ai-video-ads-real-estate) service.',
     ],
     sections: [
       {
@@ -356,8 +356,8 @@ const postsG = [
         ],
         table: {
           caption: 'Orizova Digital social media management plans (per month)',
-          head: ['Plan', 'Price', 'Includes'],
-          rows: socialPlans.map((p) => [p.name, formatINR(p.price), p.items.slice(0, 3).join(', ')]),
+          head: ['Plan', 'Includes every month'],
+          rows: socialPlans.map((p) => [p.name, p.items.slice(0, 3).join(', ')]),
         },
         after: ['[Message us on WhatsApp](/contact) for a free review of your Instagram profile.'],
       },
@@ -367,7 +367,7 @@ const postsG = [
       ['How often should a local business post on Instagram?', 'Consistency matters more than volume. A few useful reels and posts every week, with daily stories, works better than daily low-effort posts.'],
       ['What kind of reels bring enquiries?', 'Reels that show results, the people behind the business, the place, and clear answers to common questions — each ending with how to book or enquire.'],
       ['How do I know if Instagram is bringing customers?', 'Count DMs, WhatsApp chats and calls that mention Instagram, and ask new customers how they found you. Likes alone don’t tell you.'],
-      ['How much does Instagram management cost?', `Orizova Digital’s social media management plans are ${socialPlans.map((p) => formatINR(p.price)).join(', ')} per month for Instagram and Facebook. Ad budget is separate and paid to Meta.`],
+      ['How much does Instagram management cost?', 'It depends on how many reels, posts and stories you need each month and whether replies are included. Orizova Digital gives a fixed monthly quote; ad budget is separate and paid to Meta.'],
     ],
   },
 ];
