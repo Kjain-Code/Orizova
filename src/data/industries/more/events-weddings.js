@@ -6,7 +6,7 @@ const industry = {
     h2: 'Wedding decisions are visual — and they happen on Instagram and Google',
     paras: [
       'Couples and families shortlisting a venue, photographer or planner scroll through hundreds of reels and photos, then compare a handful of businesses on Google and Instagram before calling. The ones that stand out show their best work beautifully, make packages and capacities easy to understand, and reply quickly.',
-      'Orizova Digital helps wedding and event businesses build that presence: portfolio-led websites, Google profiles that rank for venue and vendor searches, reels that show real events, and Meta and Google campaigns timed around the wedding season.',
+      'Orizova Digital helps wedding and event businesses build that presence: portfolio-led websites, Google profiles that rank for venue and vendor searches, reels that show real events, and Meta and Google campaigns timed around the wedding season. For destination venues, see our [Meta ads in Jaipur](/locations/jaipur/meta-ads) page.',
     ],
   },
   blocks: [

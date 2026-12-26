@@ -25,7 +25,7 @@ const postsI = [
         h2: 'The guidelines in brief',
         paras: [
           'They were issued as NMC Public Notice No. R-13014/01/2024-Ethics, dated 6 October 2026, and are read with the Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002 and the NMC Act, 2019.',
-          'They cover two groups: **Registered Medical Practitioners (RMPs)** and **hospitals / medical institutions** (clinical establishments). For hospitals, the applicable Clinical Establishments Act or state law prevails if there is a conflict (cl. 4.3).',
+          'They cover two groups: **Registered Medical Practitioners (RMPs)** and **hospitals / medical institutions** (clinical establishments). [Dental clinics](/industries/dental-clinics) follow their own council’s rules, while [skin and hair clinics](/industries/skin-hair-clinics) come under these guidelines when run by registered doctors. For hospitals, the applicable Clinical Establishments Act or state law prevails if there is a conflict (cl. 4.3).',
         ],
         bullets: [
           'Goal: keep healthcare communication factual, verifiable and non-commercial',

@@ -355,3 +355,9 @@ Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Check
 - **content-visibility:** in utilities.css for sections below the first screen. Links to a #section switch it off first (html.no-cv). Full-page screenshots show these sections blank; scroll to see them.
 - **CSS limit:** prerender.js warns at 180,000 characters and stops inlining at 200,000.
 - **Not changed on purpose:** Google tag and Meta Pixel timing, home title/H1, WIPO has no live link.
+
+## 26 Dec 2026 — Enquiry pages (branch enquiry-pages)
+- **Hero:** Meta ads, AI video, clinic, real estate and website pages (service, city, industry) show one line, a large WhatsApp button and a call button first. Text, proof and steps live in src/data/site/offers.js; WhatsApp messages in waMessages.js.
+- **Proof near the top:** real videos, websites or the verified Hyderabad case study, then WhatsApp again after the proof and after the FAQs (OfferBlocks.jsx).
+- **Price:** "from ₹1,299 per ad" is back, only for AI video ads in India (aiVideo.js). offers.test.js guards this. No other Orizova prices.
+- **Copy:** new FAQs, H1s on three pages, descriptions and links from related blogs and industries. No title or URL changed.

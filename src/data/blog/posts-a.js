@@ -210,7 +210,7 @@ const postsA = [
         h2: 'The core difference: intent vs. interruption',
         paras: [
           '**Google Ads** show when someone is actively searching — "physiotherapist near me", "2 BHK in Raj Nagar Extension", "website designer Noida". The person already has a need. Your job is to be the most convincing answer.',
-          '**Meta Ads** (Facebook and Instagram) appear while people scroll. They were not looking for you, but they match an area, age range or interest you target. Your job is to catch attention and create interest. One common format is the [click-to-WhatsApp ad](/blog/click-to-whatsapp-ads-india).',
+          '**Meta Ads** (Facebook and Instagram) appear while people scroll. They were not looking for you, but they match an area, age range or interest you target. Your job is to catch attention and create interest. One common format is the [click-to-WhatsApp ad](/blog/click-to-whatsapp-ads-india). See local examples for [Jaipur](/locations/jaipur/meta-ads) and [Chandigarh](/locations/chandigarh/meta-ads).',
           'Put simply: Google captures existing demand; Meta creates new demand.',
         ],
       },

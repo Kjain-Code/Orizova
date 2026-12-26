@@ -127,6 +127,8 @@ const realEstatePages = {
       {
         type: 'faq',
         faqs: [
+          ['What features should a real estate website have?', 'Location with a map, configurations, floor plans, a price band, RERA details, real site photos, a brochure and an enquiry button that opens WhatsApp or a short form. Portals with many projects also need search and filters.'],
+          ['Do you build websites for brokers and channel partners?', 'Yes. A broker website groups projects by area and budget and sends each enquiry to your WhatsApp with the project name.'],
           ['What is the difference between a builder website and a project landing page?', 'A builder website presents your company and all your projects and is built for trust and search. A project landing page focuses on one project and one action — booking a site visit — and is built for ad traffic. Most developers need both.'],
           ['Do real estate websites need the RERA number?', 'Yes. Registered projects must show the RERA registration number and the RERA website address in advertisements, which includes websites and landing pages. We place them on every project page; please confirm the details with your legal team.'],
           ['Can leads go straight to our CRM and WhatsApp?', 'Yes. We connect forms to most real estate CRMs or a shared Google Sheet, send an instant WhatsApp reply to the buyer, and notify your sales team with the lead’s source.'],
@@ -164,13 +166,6 @@ const realEstatePages = {
     },
     blocks: [
       {
-        type: 'videos',
-        ids: [13, 15, 12],
-        tag: 'Real samples',
-        h2: 'AI real estate ads we have made',
-        intro: 'A luxury villa ad, an AI villa walkthrough and an AI presenter ad for villa plots — all for projects in and around Hyderabad. More on our [AI video samples](/ai-video-samples) page.',
-      },
-      {
         type: 'cards',
         tag: 'Formats',
         h2: 'AI video ad formats for property',
@@ -188,7 +183,7 @@ const realEstatePages = {
         tag: 'Price',
         h2: 'What AI real estate video ads cost',
         paras: [
-          '**Every AI video ad gets a fixed, written quote.** The basic scope is a short, scripted AI presenter ad with captions in one size. Walkthrough-style visualisations, several hooks, extra languages and monthly batches for multiple projects cost more, and you get a fixed, written quote before any work starts.',
+          '**AI video ads start from ₹1,299 per ad.** The starting price covers a short, scripted AI presenter ad with captions in one size. Walkthrough-style visualisations, several hooks, extra languages and monthly batches for multiple projects cost more, and you get a fixed, written quote before any work starts.',
           'Market ranges and what changes the price are explained in our [AI video cost guide](/blog/ai-video-production-cost-india).',
         ],
       },
@@ -254,7 +249,7 @@ const realEstatePages = {
       {
         type: 'faq',
         faqs: [
-          ['How much do AI video ads for real estate cost?', 'It depends on the format and how many versions you need. Walkthrough-style visualisations, extra hooks, languages and monthly batches cost more, and you get a fixed, written quote before work starts.'],
+          ['How much do AI video ads for real estate cost?', 'Orizova’s AI video ads start from ₹1,299 per ad. Walkthrough-style visualisations, extra hooks, languages and monthly batches cost more, and you get a fixed, written quote before work starts.'],
           ['Can you make a walkthrough before the project is built?', 'Yes, as a visualisation based on your approved renders and layout. It is labelled as a visualisation or artist’s impression and is never presented as the finished project.'],
           ['Do AI property ads need the RERA number?', 'Yes. Registered projects must show the RERA registration number and RERA website in advertisements, including video ads. We add them on screen in every project ad.'],
           ['Can the ads be in Hindi?', 'Yes. We produce Hindi, English and Hinglish versions, with captions, and other Indian languages on request.'],

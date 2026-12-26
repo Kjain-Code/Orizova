@@ -119,7 +119,6 @@ const clinicWebsitePage = {
           'Appointment forms collect only what the front desk needs — name, phone, preferred doctor and time — and never ask for medical history on an open web form. Forms are sent over HTTPS, data stays in tools you control, and we add a clear privacy notice in line with India’s Digital Personal Data Protection Act, 2023. Reports and prescriptions belong in your clinic software or lab portal, not on the marketing website.',
         ],
       },
-      { type: 'work' },
       {
         type: 'prose',
         tag: 'After launch',

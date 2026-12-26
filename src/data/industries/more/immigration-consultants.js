@@ -6,7 +6,7 @@ const industry = {
     h2: 'In a crowded category, trust and lead quality decide profit',
     paras: [
       'Immigration and study-abroad is one of the most competitive advertising categories in Punjab, the Tricity, Delhi NCR and Gujarat. Costs per lead are high, many enquiries are not eligible or not ready, and applicants are wary after hearing stories of fraud. Consultancies that grow are the ones that look trustworthy, filter early and follow up professionally.',
-      'Orizova Digital builds websites and campaigns for that reality: transparent websites with real team, credentials and processes, Google and Meta campaigns that comply with platform policies, lead forms with qualifying questions, and CRM or WhatsApp follow-up so counsellors focus on serious applicants.',
+      'Orizova Digital builds websites and campaigns for that reality: transparent websites with real team, credentials and processes, Google and Meta campaigns that comply with platform policies, lead forms with qualifying questions, and CRM or WhatsApp follow-up so counsellors focus on serious applicants. Consultants in Punjab can read about our [Meta ads in Chandigarh](/locations/chandigarh/meta-ads).',
     ],
   },
   blocks: [

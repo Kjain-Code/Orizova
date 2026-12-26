@@ -125,7 +125,7 @@ const postsJ = [
       {
         h2: 'What are click-to-WhatsApp ads?',
         paras: [
-          'Click-to-WhatsApp ads are Meta ads (Facebook and Instagram) whose button opens a WhatsApp chat with your business number. In Ads Manager you usually choose the Engagement or Leads objective with “Messaging apps” as the conversion location and WhatsApp as the destination. Meta then shows the ad to people most likely to start a conversation, and reports results as “messaging conversations started”.',
+          'Click-to-WhatsApp ads are Meta ads (Facebook and Instagram) whose button opens a WhatsApp chat with your business number. In Ads Manager you usually choose the Engagement or Leads objective with “Messaging apps” as the conversion location and WhatsApp as the destination. Meta then shows the ad to people most likely to start a conversation, and reports results as “messaging conversations started”. Our page on [Meta ads in Chandigarh](/locations/chandigarh/meta-ads) shows when to use them instead of a form.',
           'You need a WhatsApp Business account (the free app works for small volumes; the WhatsApp Business Platform suits teams and automation) connected to your Facebook Page.',
         ],
       },
@@ -251,7 +251,7 @@ const postsJ = [
       {
         h2: 'Step 1: a landing page for each project',
         paras: [
-          'Never send ad traffic to your home page. Each project needs its own landing page with the locality, configurations, real starting price or price band, floor plans, location advantages, possession status and the RERA registration number and website. The form should be short and the “Book a site visit” and WhatsApp buttons always visible on mobile.',
+          'Never send ad traffic to your home page. Each project needs its own landing page with the locality, configurations, real starting price or price band, floor plans, location advantages, possession status and the RERA registration number and website. The form should be short and the “Book a site visit” and WhatsApp buttons always visible on mobile. Video helps here too: see our [AI video ads for Hyderabad projects](/locations/hyderabad/ai-video-production).',
           'We explain what to put on these pages in [real estate website development](/services/real-estate-website-development).',
         ],
       },

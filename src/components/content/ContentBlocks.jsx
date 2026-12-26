@@ -17,6 +17,8 @@ import socialPlans from '../../data/services/socialPricing';
 import '../../pages/locations/LocationPage.css';
 import './ContentPage.css';
 import Inline from './Inline';
+import { OfferCta } from './OfferBlocks';
+import { AI_VIDEO_PRICE_FROM, AI_VIDEO_PRICE_TEXT } from '../../data/site/aiVideo';
 
 /* Shared building blocks for the content-heavy pages (services, cities,
    industries, blog, FAQ). They only reuse the site's existing classes and
@@ -285,12 +287,12 @@ const FaqItem = ({ q, a, defaultOpen }) => {
   );
 };
 
-export const Faqs = ({ h2 = 'Frequently asked questions', faqs, tag = 'FAQs' }) => (
+export const Faqs = ({ h2 = 'Frequently asked questions', faqs, tag = 'FAQs', message }) => (
   <div className="loc-block cb-faqs">
     <div className="cb-faqs-left">
       <SectionHead tag={tag} h2={h2} />
       <p className="loc-text">Can&apos;t find your answer? Ask us directly — we usually reply quickly on WhatsApp.</p>
-      <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="cb-faq-cta" data-cta="faq">
+      <a href={message ? waLink(message) : whatsappLink} target="_blank" rel="noopener noreferrer" className="cb-faq-cta" data-cta="faq">
         <FaWhatsapp aria-hidden="true" /> Ask on WhatsApp
       </a>
     </div>
@@ -399,7 +401,8 @@ export const Examples = ({ tag = 'Examples', h2, intro, groups }) => (
   </div>
 );
 
-export const Blocks = ({ blocks }) =>
+/** `offer` (data/site/offers.js) adds a WhatsApp + call row after the FAQs. */
+export const Blocks = ({ blocks, offer }) =>
   blocks.map((b, i) => {
     const key = `${b.type}-${i}`;
     switch (b.type) {
@@ -407,7 +410,12 @@ export const Blocks = ({ blocks }) =>
       case 'cards': return <Cards key={key} {...b} />;
       case 'pricing': return <Pricing key={key} {...b} />;
       case 'process': return <Process key={key} {...b} />;
-      case 'faq': return <Faqs key={key} {...b} />;
+      case 'faq': return offer ? (
+        <React.Fragment key={key}>
+          <Faqs {...b} message={offer.message} />
+          <div className="loc-block"><OfferCta offer={offer} cta="offer_after_faq" title="Still have a question? Ask us now." /></div>
+        </React.Fragment>
+      ) : <Faqs key={key} {...b} />;
       case 'links': return <LinkChips key={key} {...b} />;
       case 'work': return <RealWork key={key} {...b} />;
       case 'videos': return <VideoSamples key={key} {...b} />;
@@ -435,7 +443,7 @@ export const FactSheet = ({ h2 = 'Orizova Digital at a glance' }) => (
 /* ---------- schema helpers ---------- */
 // Upload dates of older videos = when each was first published on this site
 // (git history). Newer entries carry their own `uploadDate` in creativeWork.js.
-const VIDEO_DATES = { 11: '2026-10-02', 12: '2026-11-21', 13: '2026-11-21', 14: '2026-12-02', 15: '2026-12-02', 18: '2026-12-08', 19: '2026-12-08', 20: '2026-12-08' };
+const VIDEO_DATES = { 2: '2026-10-02', 5: '2026-10-02', 11: '2026-10-02', 12: '2026-11-21', 13: '2026-11-21', 14: '2026-12-02', 15: '2026-12-02', 18: '2026-12-08', 19: '2026-12-08', 20: '2026-12-08' };
 /** Google asks for a time zone on schema dates; ours are Indian dates. */
 export const isoDate = (d) => (/^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T00:00:00+05:30` : d);
 const absUrl = (u) => (/^https?:/.test(u) ? u : `${SITE_URL}${u && u.startsWith('/') ? '' : '/'}${u}`);
@@ -448,7 +456,7 @@ export const videoObjectSchema = (ids) => [...new Set(ids)]
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
     name: `${v.title} — ${v.client}`,
-    description: v.description || `${v.title}: an AI video ad made by Orizova Digital for ${v.client}.`,
+    description: v.description || (v.category === 'AI Videos' ? `${v.title}: an AI video ad made by Orizova Digital for ${v.client}.` : `${v.alt}, from the Orizova Digital portfolio.`),
     thumbnailUrl: [absUrl(v.poster)],
     contentUrl: absUrl(v.video),
     uploadDate: isoDate(v.uploadDate || VIDEO_DATES[v.id] || '2026-12-14'),
@@ -482,7 +490,21 @@ export const serviceSchema = ({ name, description, path, areaServed, serviceType
   ...(offers ? { hasOfferCatalog: offers } : {}),
 });
 
-/** Plan names and contents only. Our own prices are never published (owner
+/** Starting price for AI video ads: the one Orizova price the owner publishes.
+ *  Use only on pages that show the same price (offer.priceText). */
+export const aiVideoOffers = (path) => ({
+  '@type': 'OfferCatalog',
+  name: 'AI video ads',
+  itemListElement: [{
+    '@type': 'Offer',
+    name: 'AI video ad',
+    description: `${AI_VIDEO_PRICE_TEXT}. The final price depends on versions, languages and editing.`,
+    url: `${SITE_URL}${path}`,
+    priceSpecification: { '@type': 'PriceSpecification', minPrice: AI_VIDEO_PRICE_FROM, priceCurrency: 'INR' },
+  }],
+});
+
+/** Plan names and contents only: plan prices are never published (owner
  *  rule), on the page or in schema. */
 export const socialOffers = (path) => ({
   '@type': 'OfferCatalog',

@@ -1,0 +1,37 @@
+/* Enquiry pages: green WhatsApp + call buttons, proof and three steps. */
+.pb-btn--wa { background: #15803D; color: #fff; min-height: 54px; padding: 14px 30px; font-size: 17px; font-weight: 800; box-shadow: 0 8px 20px rgba(21, 128, 61, .26); }
+.pb-btn--wa:hover { background: #126B33; color: #fff; transform: translateY(-2px); }
+.pb-btn--wa svg { font-size: 21px; }
+.pb-btn--call { background: #fff; color: var(--primary); border: 2px solid var(--primary); min-height: 54px; }
+.pb-btn--call:hover { background: #F7F1FF; }
+.pb-price, .of-price { font-weight: 700; color: var(--ink); }
+.pb-price { margin: -14px 0 20px; }
+.of { margin-bottom: 56px; }
+.of > .sh-title { margin-bottom: 18px; }
+.of-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 24px 0 0; }
+.of-cta-title { flex: 1 1 100%; font-weight: 700; color: var(--ink); }
+.of-case { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px; align-items: center; padding: 26px; border-radius: 22px; background: var(--paper); border: 1px solid rgba(139, 92, 246, .16); }
+.of-case-big { margin-bottom: 10px; font-size: 1.1rem; font-weight: 700; color: var(--ink); }
+.of-case-big strong { font-size: 2.6rem; line-height: 1; color: var(--primary); }
+.of-case img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.of-case figcaption { margin-top: 8px; font-size: 13px; color: var(--text-light); }
+.of-steps-title { margin: 40px 0 16px; font-size: var(--fs-h3); color: var(--ink); }
+.of-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; counter-reset: of; }
+.of-steps li { counter-increment: of; display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; border-radius: 18px; background: var(--paper); border: 1px solid rgba(139, 92, 246, .16); }
+.of-steps strong { color: var(--ink); }
+.of-steps strong::before { content: counter(of) '. '; color: var(--primary); }
+.of-steps span { font-size: 14.5px; line-height: 1.55; color: var(--text-light); }
+@media (max-width: 760px) {
+  .of-case, .of-steps { grid-template-columns: minmax(0, 1fr); }
+  .of-case { padding: 18px; gap: 18px; }
+  .of-steps { gap: 10px; }
+  .of-cta .pb-btn { flex: 1 1 100%; justify-content: center; }
+}
+@media (max-width: 600px) {
+  .pb--offer { padding-top: 104px; }
+  .pb--offer .pb-title { font-size: clamp(1.75rem, 7.6vw, 2.2rem); margin-bottom: 14px; }
+  .pb--offer .pb-sub { margin-bottom: 20px; }
+  .pb--offer .pb-price { margin-top: -8px; margin-bottom: 14px; }
+}
+/* Phones: the three steps below cover the same ground, so the work moves up. */
+@media (max-width: 600px) { .pb--offer .pb-proof { display: none; } }

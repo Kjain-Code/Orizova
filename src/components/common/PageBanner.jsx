@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { FaWhatsapp } from 'react-icons/fa';
 import { FiArrowRight, FiPhone, FiCheckCircle, FiCheck } from 'react-icons/fi';
-import CONTACT, { whatsappLink } from '../../data/site/contact';
+import CONTACT, { whatsappLink, waLink } from '../../data/site/contact';
 import facts from '../../data/site/facts';
 import './PageBanner.css';
 
@@ -59,7 +59,7 @@ const ProofCard = () => (
   </aside>
 );
 
-const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true, auditTo = '/contact#audit', waHref = whatsappLink, ctaLabel = 'Get Free Audit' }) => {
+const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true, auditTo = '/contact#audit', waHref = whatsappLink, ctaLabel = 'Get Free Audit', offer = null }) => {
   const titleWords = String(title || '').split(' ').filter(Boolean).length;
   // A leading/trailing em dash is kept as a plain-text separator so the H1
   // reads "Local SEO Services — Rank on Google Maps", not "...Services Rank...".
@@ -72,7 +72,7 @@ const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, c
   const showProof = proof;
 
   return (
-    <section className={`pb ${compact ? 'pb--compact' : ''}`}>
+    <section className={`pb ${compact ? 'pb--compact' : ''}${offer ? ' pb--offer' : ''}`}>
       <div className={`container pb-inner${showProof ? '' : ' pb-inner--solo'}`}>
         <div className="pb-copy">
           {eyebrow && <p className="pb-eyebrow">{eyebrow}</p>}
@@ -85,8 +85,23 @@ const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, c
               </span>
             )}
           </h1>
-          {subtitle && <p className="pb-sub">{subtitle}</p>}
-          {actions && (
+          {(offer || subtitle) && <p className="pb-sub">{offer ? offer.line : subtitle}</p>}
+          {offer && offer.priceText && <p className="pb-price">{offer.priceText}</p>}
+          {/* Enquiry pages (data/site/offers.js): WhatsApp first, then call. */}
+          {offer && (
+            <div className="pb-actions">
+              <a href={waLink(offer.message)} target="_blank" rel="noopener noreferrer" className="pb-btn pb-btn--wa" data-cta="page_hero">
+                <FaWhatsapp aria-hidden="true" /> WhatsApp us
+              </a>
+              <a href={`tel:${CONTACT.phoneTel}`} className="pb-btn pb-btn--call" data-cta="page_hero">
+                <FiPhone aria-hidden="true" /> Call us
+              </a>
+              <Link to={auditTo} className="pb-link" data-cta="page_hero_audit">
+                {ctaLabel} <FiArrowRight aria-hidden="true" />
+              </Link>
+            </div>
+          )}
+          {!offer && actions && (
             <div className="pb-actions">
               <Link to={auditTo} className="pb-btn pb-btn--primary" data-cta="page_hero_audit">
                 {ctaLabel} <FiArrowRight aria-hidden="true" />

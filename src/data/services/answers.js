@@ -71,7 +71,7 @@ const answers = {
   },
   '/services/ai-ugc-ads': {
     q: 'What are AI UGC ads, and how much do they cost?',
-    a: 'AI UGC ads are creator-style “person talking to camera” video ads made with realistic AI presenters instead of hired creators. Orizova Digital makes them in Hindi and English, scripted from your product’s real benefits with several hooks and sizes so Meta and Instagram ads can find what works quickly.',
+    a: 'AI UGC ads are creator-style “person talking to camera” video ads made with realistic AI presenters instead of hired creators. Orizova Digital makes them in Hindi and English, from ₹1,299 per ad, scripted from your product’s real benefits with several hooks and sizes so Meta and Instagram ads can find what works quickly.',
   },
   '/services/real-estate-website-development': {
     q: 'What does real estate website development include?',
@@ -79,7 +79,7 @@ const answers = {
   },
   '/services/ai-video-ads-real-estate': {
     q: 'What are AI video ads for real estate?',
-    a: 'AI video ads for real estate are property ads made with AI presenters and clearly labelled AI walkthroughs instead of a shoot — for project launches, plots, villas and apartments. Orizova Digital makes them in Hindi and English, with the RERA number on screen, and has made real ones for villa and plot projects in Hyderabad.',
+    a: 'AI video ads for real estate are property ads made with AI presenters and clearly labelled AI walkthroughs instead of a shoot — for project launches, plots, villas and apartments. Orizova Digital makes them in Hindi and English from ₹1,299 per ad, with the RERA number on screen, and has made real ones for villa and plot projects in Hyderabad.',
   },
   '/services/ai-product-videos': {
     q: 'Can AI make product videos from photos?',
