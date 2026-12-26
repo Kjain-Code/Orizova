@@ -6,7 +6,7 @@ const industry = {
     h2: 'Win more direct bookings, pay less commission',
     paras: [
       'Most travellers discover a property on a booking portal or Instagram — and then search its name on Google before deciding. If they find a beautiful website with real photos, clear room details and an easy way to book or ask a question on WhatsApp, many will book directly. If they find nothing, or an outdated page, they go back to the portal and you pay the commission.',
-      'Orizova Digital builds fast, photo-led websites for hotels, homestays and resorts, optimises your Google Business Profile and hotel listing information, creates content that answers travellers’ questions, and runs campaigns that bring direct enquiries. For tour operators and travel agents, we build package pages and lead campaigns around specific destinations.',
+      'Orizova Digital builds fast, photo-led websites for hotels, homestays and resorts, optimises your Google Business Profile and hotel listing information, creates content that answers travellers’ questions, and runs campaigns that bring direct enquiries. For tour operators and travel agents, we build package pages and lead campaigns around specific destinations. For tourist cities, see how we plan [Meta ads for Jaipur hotels](/locations/jaipur/meta-ads).',
     ],
   },
   blocks: [

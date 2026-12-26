@@ -6,7 +6,7 @@ const industry = {
     h2: 'Online research, offline purchase',
     paras: [
       'Most big-ticket retail purchases in India still happen in a store — but they start online. A family buying jewellery for a wedding, furniture for a new flat or a two-wheeler will look at collections on Instagram, check Google reviews and directions, and compare showrooms before visiting. The store that shows its range clearly and makes visiting easy gets the footfall.',
-      'Orizova Digital helps retailers and showrooms turn online attention into store visits and WhatsApp enquiries: collection websites, Google Maps optimisation, Instagram reels and local campaigns around festivals, launches and offers. Ready to sell online as well? We also set up [online stores for retailers](/services/ecommerce-solutions).',
+      'Orizova Digital helps retailers and showrooms turn online attention into store visits and WhatsApp enquiries: collection websites, Google Maps optimisation, Instagram reels and local campaigns around festivals, launches and offers. Two city examples are [Meta ads in Jaipur](/locations/jaipur/meta-ads) for jewellers and [AI video ads in Delhi](/locations/delhi/ai-video-production) for traders. Ready to sell online as well? We also set up [online stores for retailers](/services/ecommerce-solutions).',
     ],
   },
   blocks: [

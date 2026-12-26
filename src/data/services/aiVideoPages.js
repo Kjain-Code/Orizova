@@ -143,13 +143,15 @@ const aiVideoPages = {
       {
         type: 'faq',
         faqs: [
+          ['What does an AI video agency do?', 'It turns your product or service into finished videos using AI tools and human editors. At Orizova that means the idea, script, AI presenter or product scenes, voice, captions, editing and the right sizes for Instagram, Facebook and YouTube.'],
+          ['How do I choose an AI video production company?', 'Watch real finished videos, not tool demos. Ask who writes the script, how many changes are included, whether the video is labelled as AI where needed and whether you get the final files. Our own work is on the [AI video samples](/ai-video-samples) page.'],
           ['What is AI video production?', 'Making marketing videos with AI tools — AI presenters, AI-generated scenes and product shots, AI voices and dubbing — guided by a human script and finished by human editors, instead of filming everything with a crew.'],
           ['Do AI videos work for ads?', 'Yes, especially for testing. AI makes it practical to try many hooks and angles quickly. The winning messages can then be scaled with AI or re-made with real creators.'],
           ['Do I need to send footage?', 'No. Usually your product photos, logo, key facts and a few references are enough. If you have footage, we can mix it in.'],
           ['Which languages can you make videos in?', 'English and Hindi most often, and other Indian languages on request, with matching captions.'],
           ['Will the video be labelled as AI?', 'Where rules or platforms require it, yes — we will tell you when, and add a clear note such as “Video created using AI”.'],
           ['How long does it take?', 'Usually a few days from approved script to first draft, depending on the number of videos and versions.'],
-          ['How much do your AI video ads cost?', 'The final price depends on the type of video, number of versions, languages and editing, and you get a fixed, written quote before work starts.'],
+          ['How much do your AI video ads cost?', 'Orizova’s AI video ads start from ₹1,299 per ad. The final price depends on the type of video, number of versions, languages and editing, and you get a fixed, written quote before work starts.'],
         ],
       },
     ],
@@ -171,7 +173,7 @@ const aiVideoPages = {
         tag: 'Price',
         h2: 'What an AI UGC ad costs at Orizova',
         paras: [
-          '**Every AI UGC ad gets a fixed, written quote.** The basic scope is a short, scripted ad with an AI presenter, voice, captions and one aspect ratio. The final quote depends on what you add — more hooks, longer runtimes, extra languages, product scenes or a monthly batch — and you get it in writing before any work starts.',
+          '**AI UGC ads start from ₹1,299 per ad.** That starting price covers a short, scripted ad with an AI presenter, voice, captions and one aspect ratio. The final quote depends on what you add — more hooks, longer runtimes, extra languages, product scenes or a monthly batch — and you get it in writing before any work starts.',
           'For context, our [AI video cost guide](/blog/ai-video-production-cost-india) lists typical market ranges in India, and [AI UGC vs human UGC creators](/blog/ai-ugc-vs-human-ugc-cost-india) compares the two side by side.',
         ],
         bullets: [
@@ -194,13 +196,6 @@ const aiVideoPages = {
           { title: 'Objection handling', desc: 'Price, quality, delivery or “does it really work?” answered in a natural, honest way.' },
           { title: 'Hindi, English & Hinglish', desc: 'The same script in the language your buyers scroll in, with captions burned in for silent viewing.' },
         ],
-      },
-      {
-        type: 'videos',
-        ids: [22, 23, 13, 15, 12],
-        tag: 'Samples',
-        h2: 'AI UGC ads we have produced',
-        intro: 'Real AI ads we have made: two UGC-style presenter reels for our own brand (why a new website needs SEO, and Google Ads vs Meta Ads) and ads for property projects in Hyderabad. More examples, grouped by industry, are on our [AI video samples](/ai-video-samples) page.',
       },
       {
         type: 'cards',
@@ -256,7 +251,8 @@ const aiVideoPages = {
       {
         type: 'faq',
         faqs: [
-          ['How much do AI UGC ads cost?', 'The final price depends on the number of hooks, length, languages, sizes and editing, and you get a fixed, written quote before work starts.'],
+          ['How much do AI UGC ads cost?', 'Orizova’s AI UGC ads start from ₹1,299 per ad. The final price depends on the number of hooks, length, languages, sizes and editing, and you get a fixed, written quote before work starts.'],
+          ['What is included in the starting price?', 'A short, scripted ad with an AI presenter, voice, captions and one size. More hooks, languages, sizes or longer videos are quoted separately in writing.'],
           ['What is an AI UGC ad?', 'A video ad in the style of user-generated content — a person talking to camera about a product — where the presenter and some scenes are created with AI instead of being filmed with a real creator.'],
           ['Can the AI presenter speak Hindi?', 'Yes. We produce Hindi, English and Hinglish versions with matching captions, and other Indian languages on request.'],
           ['Are AI UGC ads allowed on Meta and Instagram?', 'Yes. Meta may add an “AI info” label, and in India realistic AI content should be labelled. The ad must not mislead — no fake reviews, fake customers or false claims.'],
@@ -395,13 +391,6 @@ const aiVideoPages = {
         ],
       },
       {
-        type: 'videos',
-        ids: [22, 23, 14, 18, 19],
-        tag: 'Samples',
-        h2: 'AI avatar videos we have made',
-        intro: 'AI presenter videos we made for our own brand, Orizova Digital, on SEO, Google Ads vs Meta Ads, social media and Meta ads. Tap any video to watch it with sound.',
-      },
-      {
         type: 'prose',
         tag: 'Two options',
         h2: 'Stock AI presenter or your own digital twin?',
@@ -453,7 +442,7 @@ const aiVideoPages = {
           'Editing: B-roll, screen recordings, graphics',
           'One-off series or ongoing monthly videos',
         ],
-        after: ['**The price depends on length, languages and presenter.** Longer avatar explainers, extra languages or a custom digital twin cost more — you get a fixed, written quote before work starts.'],
+        after: ['**Orizova’s AI video ads start from ₹1,299 per ad.** Longer avatar explainers, extra languages or a custom digital twin cost more — you get a fixed, written quote before work starts.'],
       },
       {
         type: 'faq',
@@ -462,7 +451,7 @@ const aiVideoPages = {
           ['Can you make an AI avatar of me?', 'Yes, with your written consent. We use a short recording of you to create a digital twin, and you approve how it is used.'],
           ['Can my avatar speak Hindi and other languages?', 'Yes. One script can be produced in Hindi, English and other Indian languages with lip-sync and captions.'],
           ['Do AI avatar videos look real?', 'Modern avatars look natural for most talking-head videos. Where they look realistic, we add an AI note if platforms or rules require it.'],
-          ['How much does an AI avatar video cost?', 'It depends on the length, languages and presenter. Longer avatar explainers, extra languages or a custom digital twin cost more, and you get a fixed, written quote before work starts.'],
+          ['How much does an AI avatar video cost?', 'Orizova’s AI video ads start from ₹1,299 per ad. Longer avatar explainers, extra languages or a custom digital twin cost more, and you get a fixed, written quote before work starts.'],
           ['Is it legal to use AI avatars in India?', 'Yes, when used honestly and with consent. Realistic AI content should be labelled, and avatars must not mislead viewers or impersonate real people.'],
         ],
       },

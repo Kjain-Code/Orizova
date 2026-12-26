@@ -4,6 +4,7 @@ import { FaWhatsapp, FaInstagram, FaPhoneAlt } from 'react-icons/fa';
 import { FiX } from 'react-icons/fi';
 import CONTACT, { whatsappLink, waLink } from '../../data/site/contact';
 import { loadRouteMeta, peekRouteMeta } from '../../data/site/routeMeta';
+import { enquiryMessage } from '../../data/site/waMessages';
 import { isAiVideoPath, AI_VIDEO_MESSAGE } from '../../data/site/aiVideo';
 import './FloatingButtons.css';
 
@@ -13,6 +14,8 @@ import './FloatingButtons.css';
    pre-rendered HTML and the browser produce the same link. */
 const GENERIC = /^\/(|services|locations|industries|faq|about|contact|thank-you|privacy-policy|terms)$/;
 const contextualWaLink = (path, h1) => {
+  const own = enquiryMessage(path);
+  if (own) return waLink(own);
   if (isAiVideoPath(path)) return waLink(AI_VIDEO_MESSAGE);
   if (!h1 || GENERIC.test(path)) return whatsappLink;
   const topic = h1.split(/ — | – /)[0].trim();

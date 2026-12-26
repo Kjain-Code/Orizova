@@ -15,11 +15,13 @@ import CtaBand from '../../components/common/CtaBand';
 import Seo from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
 import {
-  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, hasPricing,
+  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, aiVideoOffers, hasPricing, videoObjectSchema,
 } from '../../components/content/ContentBlocks';
 import cityServices from '../../data/locations/cityServices';
 import locations from '../../data/locations/locations';
 import { allServices as services } from '../../data/services/services';
+import OfferTop from '../../components/content/OfferBlocks';
+import { offerFor, offerVideoIds } from '../../data/site/offers';
 import NotFound from '../core/NotFound';
 
 const CityServicePage = () => {
@@ -34,6 +36,7 @@ const CityServicePage = () => {
   const aiVideo = service === 'ai-video-production';
   const aiTo = `${path}#${AI_VIDEO_FORM_ID}`;
   const aiBanner = aiVideo ? { ctaLabel: AI_VIDEO_CTA, auditTo: aiTo, waHref: waLink(AI_VIDEO_MESSAGE) } : {};
+  const offer = offerFor(path);
   const route = readRouteMeta(path) || {};
   const [h1Main, h1Place] = splitHeading(route.h1 || page.label, / (?=in [A-Z])/);
   const faqs = collectFaqs(page.blocks);
@@ -56,6 +59,7 @@ const CityServicePage = () => {
             description: route.description,
             path,
             ...(hasPricing(page.blocks) ? { offers: socialOffers(path) } : {}),
+            ...(offer && offer.priceText ? { offers: aiVideoOffers(path) } : {}),
             serviceType: svc.title,
             areaServed: [
               { '@type': 'City', name: loc.city },
@@ -63,20 +67,22 @@ const CityServicePage = () => {
             ],
           }),
           faqSchema(faqs),
+          ...videoObjectSchema(offerVideoIds(offer)),
         ]}
       />
-      <PageBanner crumbs={crumbs} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={loc.areas.slice(0, 5)} {...aiBanner} />
+      <PageBanner crumbs={crumbs} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={loc.areas.slice(0, 5)} {...aiBanner} offer={offer} />
 
       <section className="loc-section content-section">
         <div className="container">
+          {offer && <OfferTop offer={offer} />}
           <div className="loc-intro">
             <div>
               <span className="section-tag">{page.label}</span>
               <h2 className="section-title content-h2">{page.intro.h2}</h2>
               {page.intro.paras.map((p) => <p className="loc-text" key={p.slice(0, 30)}><Inline text={p} /></p>)}
               {aiVideo
-                ? <CtaButtons label={AI_VIDEO_CTA} auditTo={aiTo} message={`${AI_VIDEO_MESSAGE} (${loc.city})`} />
-                : <CtaButtons message={`Hi Orizova Digital, I'm looking for ${svc.title.toLowerCase()} in ${loc.city}. Can we discuss?`} />}
+                ? <CtaButtons label={AI_VIDEO_CTA} auditTo={aiTo} message={offer.message} />
+                : <CtaButtons message={offer ? offer.message : `Hi Orizova Digital, I'm looking for ${svc.title.toLowerCase()} in ${loc.city}. Can we discuss?`} />}
             </div>
             <aside className="loc-card">
               <h3>Areas we serve in {loc.city}</h3>
@@ -91,9 +97,9 @@ const CityServicePage = () => {
             </aside>
           </div>
           <QuickAnswer answers={sectionAnswers} path={path} />
-          {aiVideo ? <AiVideoCtaBox to={aiTo} cta="city_ai_video_box" /> : <AuditCtaBox cta="city_audit_box" />}
+          {aiVideo ? <AiVideoCtaBox to={aiTo} cta="city_ai_video_box" message={offer.message} /> : <AuditCtaBox cta="city_audit_box" message={offer ? offer.message : undefined} />}
 
-          <Blocks blocks={page.blocks} />
+          <Blocks blocks={page.blocks} offer={offer} />
 
           {SPECIALIST_CITIES.includes(city) && <FocusIndustries city={loc.city} />}
 

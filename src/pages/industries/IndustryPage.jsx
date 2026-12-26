@@ -9,12 +9,14 @@ import AuditForm from '../../components/common/AuditForm';
 import Seo from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
 import {
-  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema,
+  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, videoObjectSchema,
 } from '../../components/content/ContentBlocks';
 import industries from '../../data/industries/industries';
 import { Link, useParams } from 'react-router-dom';
 import { citiesIndex as locations, focusIndustries } from '../../data/site/navIndex';
 import { waLink } from '../../data/site/contact';
+import OfferTop from '../../components/content/OfferBlocks';
+import { offerFor, offerVideoIds } from '../../data/site/offers';
 import NotFound from '../core/NotFound';
 
 // Hero chips are decorative: keep them short so they don't overlap.
@@ -42,6 +44,7 @@ const IndustryPage = () => {
   const faqs = collectFaqs(ind.blocks);
   const crumbs = [{ name: 'Industries', path: '/industries' }, { name: ind.name, path }];
   const serviceCards = ind.blocks.find((b) => b.type === 'cards' && b.role === 'services') || ind.blocks.find((b) => b.type === 'cards');
+  const offer = offerFor(path);
   const waHref = waLink(ind.waMessage || `Hi Orizova Digital, I run a business in ${ind.name}. I'd like a plan for my website and marketing.`);
   const auditTo = withAudit ? `${path}#audit` : '/contact#audit';
   const sideCities = focus ? locations.filter((l) => NCR_SLUGS.includes(l.slug)) : locations.slice(0, 9);
@@ -62,22 +65,24 @@ const IndustryPage = () => {
               : { '@type': 'Country', name: 'India' },
           }),
           ...(faqs.length ? [faqSchema(faqs)] : []),
+          ...videoObjectSchema(offerVideoIds(offer)),
         ]}
       />
       <PageBanner
         crumbs={crumbs} title={h1Main} highlight={h1Place} subtitle={ind.banner}
         chips={(serviceCards ? serviceCards.items : []).map((it) => shortChip(it.title)).slice(0, 5)}
-        auditTo={auditTo} waHref={waHref}
+        auditTo={auditTo} waHref={waHref} offer={offer}
       />
 
       <section className="loc-section content-section">
         <div className="container">
+          {offer && <OfferTop offer={offer} />}
           <div className="loc-intro">
             <div>
               <span className="section-tag">{ind.name}</span>
               <h2 className="section-title content-h2">{ind.intro.h2}</h2>
               {ind.intro.paras.map((p) => <p className="loc-text" key={p.slice(0, 30)}><Inline text={p} /></p>)}
-              <CtaButtons auditTo={auditTo} message={ind.waMessage || `Hi Orizova Digital, I run a business in ${ind.name}. I'd like a plan for my website and marketing.`} />
+              <CtaButtons auditTo={auditTo} message={(offer && offer.message) || ind.waMessage || `Hi Orizova Digital, I run a business in ${ind.name}. I'd like a plan for my website and marketing.`} />
             </div>
             <aside className="loc-card">
               <h3>We help with</h3>
@@ -95,7 +100,7 @@ const IndustryPage = () => {
           </div>
           <QuickAnswer answers={sectionAnswers} path={path} />
 
-          <Blocks blocks={ind.blocks} />
+          <Blocks blocks={ind.blocks} offer={offer} />
 
           <RelatedGuides path={path} />
 

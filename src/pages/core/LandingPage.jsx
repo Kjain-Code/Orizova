@@ -5,7 +5,7 @@ import CtaBand from '../../components/common/CtaBand';
 import Seo from '../../components/seo/Seo';
 import QuickAnswer from '../../components/content/QuickAnswer';
 import {
-  Blocks, CtaButtons, Inline, VideoSamples, collectFaqs, faqSchema, serviceSchema, videoObjectSchema, videoIdsInBlocks,
+  Blocks, CtaButtons, Inline, VideoSamples, collectFaqs, faqSchema, serviceSchema, aiVideoOffers, videoObjectSchema, videoIdsInBlocks,
 } from '../../components/content/ContentBlocks';
 import AiVideoForm from '../../components/common/AiVideoForm';
 import { readRouteMeta } from '../../data/site/routeMeta';
@@ -13,6 +13,8 @@ import siteAnswers from '../../data/site/answers';
 import landingPages, { GLOBAL_AREAS, SAMPLE_GROUPS } from '../../data/site/landingPages';
 import { AI_VIDEO_CTA, AI_VIDEO_FORM_ID, AI_VIDEO_MESSAGE } from '../../data/site/aiVideo';
 import { waLink } from '../../data/site/contact';
+import OfferTop from '../../components/content/OfferBlocks';
+import { offerFor } from '../../data/site/offers';
 import NotFound from './NotFound';
 
 const GLOBAL_MESSAGE = 'Hi Orizova, I am contacting you from outside India about a project.';
@@ -28,7 +30,8 @@ const LandingPage = ({ slug }) => {
   const faqs = collectFaqs(page.blocks);
   const formTo = `${path}#${AI_VIDEO_FORM_ID}`;
   const sampleIds = page.samples ? SAMPLE_GROUPS.flatMap((g) => g.ids) : [];
-  const message = page.global ? GLOBAL_MESSAGE : AI_VIDEO_MESSAGE;
+  const offer = offerFor(path);
+  const message = offer ? offer.message : (page.global ? GLOBAL_MESSAGE : AI_VIDEO_MESSAGE);
   const ctaLabel = page.global ? 'Get a Free Plan & Quote' : AI_VIDEO_CTA;
 
   return (
@@ -42,6 +45,7 @@ const LandingPage = ({ slug }) => {
             description: route.description,
             path,
             serviceType: route.h1 || page.crumb,
+            ...(offer && offer.priceText ? { offers: aiVideoOffers(path) } : {}),
             areaServed: page.global
               ? GLOBAL_AREAS.map((name) => ({ '@type': 'Country', name }))
               : { '@type': 'Country', name: 'India' },
@@ -52,7 +56,7 @@ const LandingPage = ({ slug }) => {
       />
       <PageBanner
         crumbs={crumbs} title={h1Main} highlight={h1Place} subtitle={page.banner}
-        ctaLabel={ctaLabel} auditTo={formTo} waHref={waLink(message)} proof={!page.global}
+        ctaLabel={ctaLabel} auditTo={formTo} waHref={waLink(message)} proof={!page.global} offer={offer}
       />
 
       <section className="loc-section content-section">
@@ -70,7 +74,8 @@ const LandingPage = ({ slug }) => {
             </div>
           ))}
 
-          <Blocks blocks={page.blocks} />
+          {offer && <OfferTop offer={offer} />}
+          <Blocks blocks={page.blocks} offer={offer} />
 
           <AiVideoForm
             source={`landing_form_${slug}`}

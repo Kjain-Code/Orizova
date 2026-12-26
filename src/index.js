@@ -22,6 +22,7 @@ import { loadRouteMeta } from './data/site/routeMeta';
 // page first painted unstyled and then jumped (CLS ≈ 0.43 on desktop).
 import './components/common/PageBanner.css';
 import './components/content/ContentPage.css';
+import './components/content/OfferBlocks.css';
 import './pages/locations/LocationPage.css';
 import './components/common/CtaBand.css';
 import './components/sections/About.css';

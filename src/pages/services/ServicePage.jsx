@@ -9,7 +9,7 @@ import CtaBand from '../../components/common/CtaBand';
 import Seo from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
 import {
-  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, hasPricing, videoObjectSchema, videoIdsInBlocks,
+  Blocks, CtaButtons, RelatedGuides, Inline, LinkChips, collectFaqs, faqSchema, serviceSchema, socialOffers, aiVideoOffers, hasPricing, videoObjectSchema, videoIdsInBlocks,
 } from '../../components/content/ContentBlocks';
 import { allServices as services } from '../../data/services/services';
 import servicePages from '../../data/services/servicePages';
@@ -17,6 +17,8 @@ import { cityServicesIndex as cityServices } from '../../data/site/cityServicesI
 import { citiesIndex as locations } from '../../data/site/navIndex';
 import { serviceIndustries } from '../../data/site/serviceIndustries';
 import { industryMeta } from '../../data/site/industriesIndex';
+import OfferTop from '../../components/content/OfferBlocks';
+import { offerFor, offerVideoIds } from '../../data/site/offers';
 import NotFound from '../core/NotFound';
 import AiVideoForm from '../../components/common/AiVideoForm';
 import AiVideoCtaBox from '../../components/common/AiVideoCtaBox';
@@ -36,6 +38,8 @@ const ServicePage = () => {
   // AI video pages offer a free AI video idea & quote instead of the website audit.
   const aiVideo = AI_VIDEO_SERVICES.includes(service.slug);
   const aiTo = `${path}#${AI_VIDEO_FORM_ID}`;
+  const offer = offerFor(path);
+  const message = offer ? offer.message : (aiVideo && AI_VIDEO_MESSAGE);
   const route = readRouteMeta(path) || {};
   const [h1Main, h1Place] = splitHeading(route.h1 || service.title, / (?=in [A-Z]|— )/);
   const faqs = collectFaqs(page.blocks);
@@ -58,25 +62,27 @@ const ServicePage = () => {
             description: route.description || service.fullDesc,
             path,
             ...(hasPricing(page.blocks) ? { offers: socialOffers(path) } : {}),
+            ...(offer && offer.priceText ? { offers: aiVideoOffers(path) } : {}),
             serviceType: service.title,
             areaServed: { '@type': 'Country', name: 'India' },
           }),
           ...(faqs.length ? [faqSchema(faqs)] : []),
-          ...videoObjectSchema(videoIdsInBlocks(page.blocks)),
+          ...videoObjectSchema([...offerVideoIds(offer), ...videoIdsInBlocks(page.blocks)]),
         ]}
       />
-      <PageBanner crumbs={[{ name: 'Services', path: '/services' }, { name: service.title, path }]} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={service.subServices.map((x) => x.split(/[(/]/)[0].trim()).slice(0, 5)} {...(aiVideo ? { ctaLabel: AI_VIDEO_CTA, auditTo: aiTo, waHref: waLink(AI_VIDEO_MESSAGE) } : {})} />
+      <PageBanner crumbs={[{ name: 'Services', path: '/services' }, { name: service.title, path }]} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={service.subServices.map((x) => x.split(/[(/]/)[0].trim()).slice(0, 5)} {...(aiVideo ? { ctaLabel: AI_VIDEO_CTA, auditTo: aiTo, waHref: waLink(AI_VIDEO_MESSAGE) } : {})} offer={offer} />
 
       <section className="loc-section content-section">
         <div className="container">
+          {offer && <OfferTop offer={offer} />}
           <div className="loc-intro">
             <div>
               <span className="section-tag">{service.title}</span>
               <h2 className="section-title content-h2">{page.intro.h2}</h2>
               {page.intro.paras.map((p) => <p className="loc-text" key={p.slice(0, 30)}><Inline text={p} /></p>)}
               {aiVideo
-                ? <CtaButtons label={AI_VIDEO_CTA} auditTo={aiTo} message={AI_VIDEO_MESSAGE} />
-                : <CtaButtons message={`Hi Orizova Digital, I'm interested in ${service.title}. Can we discuss my requirement?`} />}
+                ? <CtaButtons label={AI_VIDEO_CTA} auditTo={aiTo} message={message} />
+                : <CtaButtons message={message || `Hi Orizova Digital, I'm interested in ${service.title}. Can we discuss my requirement?`} />}
             </div>
             <aside className="loc-card">
               <h3>What&apos;s included</h3>
@@ -95,9 +101,9 @@ const ServicePage = () => {
             </aside>
           </div>
           <QuickAnswer answers={sectionAnswers} path={path} />
-          {aiVideo && <AiVideoCtaBox to={aiTo} cta="service_ai_video_box" />}
+          {aiVideo && <AiVideoCtaBox to={aiTo} cta="service_ai_video_box" message={message} />}
 
-          <Blocks blocks={page.blocks} />
+          <Blocks blocks={page.blocks} offer={offer} />
 
           <RelatedGuides path={path} />
 

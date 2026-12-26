@@ -87,7 +87,7 @@ const ecommerceD2c = {
       h2: 'AI UGC ads for D2C brands',
       paras: [
         'D2C brands need a steady supply of new ad creatives, and booking human creators for every test is slow. AI UGC ads let us produce creator-style “talking to camera” ads with AI presenters in days — several hooks per script, in Hindi, English or Hinglish, sized for Reels, Stories and feeds — so you can find winning angles faster and refresh ads before they fatigue. There are [sample reels to watch](/ai-video-samples).',
-        'Scripts come from your product’s real benefits and customer questions, and real product shots are cut in. We never present an AI person as a real customer or show fake reviews. When an angle clearly wins, it is often worth remaking with real customers too. See [AI UGC ads](/services/ai-ugc-ads).',
+        'Scripts come from your product’s real benefits and customer questions, and real product shots are cut in. We never present an AI person as a real customer or show fake reviews. When an angle clearly wins, it is often worth remaking with real customers too. Delhi brands can see [AI video ads in Delhi](/locations/delhi/ai-video-production). See [AI UGC ads](/services/ai-ugc-ads).',
       ],
     },
     {

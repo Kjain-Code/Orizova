@@ -13,6 +13,7 @@ const AiVideoCtaBox = ({
   title = 'Planning an AI video?',
   text = 'Tell us what the video is for and we’ll send a free idea and a fixed quote on WhatsApp.',
   cta = 'ai_video_box',
+  message = AI_VIDEO_MESSAGE,
 }) => (
   <aside className="audit-box" data-cta={cta}>
     <div className="audit-box-copy">
@@ -24,7 +25,7 @@ const AiVideoCtaBox = ({
       <Link to={to} className="audit-box-btn">
         {AI_VIDEO_CTA} <FiArrowRight aria-hidden="true" />
       </Link>
-      <a href={waLink(AI_VIDEO_MESSAGE)} target="_blank" rel="noopener noreferrer" className="audit-box-btn audit-box-btn--ghost">
+      <a href={waLink(message)} target="_blank" rel="noopener noreferrer" className="audit-box-btn audit-box-btn--ghost">
         <FaWhatsapp aria-hidden="true" /> WhatsApp
       </a>
     </div>

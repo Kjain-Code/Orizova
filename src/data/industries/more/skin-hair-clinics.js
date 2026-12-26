@@ -9,7 +9,7 @@ const industry = {
     h2: 'High-consideration treatments need clear, honest information',
     paras: [
       'Someone considering a hair transplant, laser hair removal, acne-scar treatment or an anti-ageing procedure usually researches for weeks. They want to understand the procedure, the number of sessions, recovery, risks, the clinic’s facilities, the doctors’ qualifications and the fees. Most of this happens on Google, YouTube and Instagram before they contact a clinic.',
-      'Orizova Digital helps skin, hair and aesthetic clinics give accurate answers during that research: clear treatment pages, educational content in the clinic’s name, an accurate Google profile for every branch, factual announcement ads and quick replies to enquiries — about the clinic as an institution, with every statement kept accurate and approved by your doctors.',
+      'Orizova Digital helps skin, hair and aesthetic clinics give accurate answers during that research: clear treatment pages, educational content in the clinic’s name, an accurate Google profile for every branch, factual announcement ads and quick replies to enquiries — about the clinic as an institution, with every statement kept accurate and approved by your doctors. See what we include in [clinic website development](/services/clinic-website-development).',
     ],
   },
   blocks: [

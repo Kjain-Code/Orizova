@@ -1078,6 +1078,8 @@ const pages = [
       {
         type: 'faq',
         faqs: [
+          ['How much does an AI video ad cost in Hyderabad?', 'Orizova’s AI video ads start from ₹1,299 per ad. Telugu, Hindi and English versions, extra hooks and longer videos are added to a fixed, written quote.'],
+          ['Can you make AI explainer and product videos in Hyderabad?', 'Yes. We make explainers for software and service companies and [product videos](/services/ai-product-videos) from your photos. Everything is done online, so no shoot is needed.'],
           ['Have you made AI video ads for Hyderabad businesses?', 'Yes — for villa-plot and villa projects in and around Hyderabad. The videos are on this page and in our [creative work](/creative-work).'],
           ['Can you make AI videos in Telugu?', 'Yes — Telugu, Hindi and English versions with matching captions.'],
           ['Can pharma and healthcare companies use AI video?', 'Yes for corporate, process and awareness content, with every medical claim reviewed by your team. Patient testimonials should be real.'],

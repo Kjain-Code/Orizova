@@ -73,6 +73,7 @@ const pages = [
       {
         type: 'faq',
         faqs: [
+          ['How much does an AI video ad cost in Delhi?', 'Orizova’s AI video ads start from ₹1,299 per ad. More versions, languages or longer videos cost more, and you get a fixed, written quote first.'],
           ['Do you make AI videos for Delhi businesses?', 'Yes. Our team is based in Delhi NCR and works with Delhi brands, traders, coaching institutes and clinics over calls, WhatsApp and meetings when needed.'],
           ['Can the AI presenter speak Hinglish?', 'Yes. We write scripts in natural Hindi, English or Hinglish and produce matching voice and captions.'],
           ['Can you make product videos from our catalogue photos?', 'Yes. Clear photos from a few angles are usually enough for showcase and lifestyle-style product videos.'],

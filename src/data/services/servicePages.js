@@ -622,6 +622,9 @@ const servicePages = {
       {
         type: 'faq',
         faqs: [
+          ['Is Orizova also a Facebook ads agency?', 'Yes. Meta ads is the current name for Facebook and Instagram ads. We plan and run both from one ad account, which stays in your name.'],
+          ['I am searching for a Meta ads agency near me. Do you work in my city?', 'We are in Delhi NCR and work with businesses across India over calls and WhatsApp. Ads can be shown only in the areas you serve. See our pages for [Chandigarh](/locations/chandigarh/meta-ads), [Jaipur](/locations/jaipur/meta-ads), [Hyderabad](/locations/hyderabad/meta-ads) and [Noida](/locations/noida/meta-ads).'],
+          ['How much does a Meta ads agency charge in India?', 'Agencies charge a management fee, and the ad budget is paid to Meta separately. The fee depends on the number of campaigns, creatives and landing pages. We give a fixed, written quote. For market ranges, read [what Meta ads cost in India](/blog/meta-ads-cost-india).'],
           ['What is the minimum budget for Meta ads?', 'You can start small, but the campaign needs enough budget to exit the learning phase. We recommend a starting daily budget after looking at your area and goal.'],
           ['Why are my current Meta leads junk?', 'Usually because the form is set for maximum volume, the offer is vague, or nobody follows up quickly. Fixing the form type, adding qualifying questions and speeding up follow-up generally helps.'],
           ['Do you design the ad creatives?', 'Yes. We design static, carousel and reel ads, and can edit videos you shoot.'],

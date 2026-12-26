@@ -534,8 +534,36 @@ const pages = [
       '**English and Hindi** versions for different buyers',
     ],
     faqs: [
+      ['What does a Meta ads agency in Jaipur do?', 'It plans, makes and manages your Facebook and Instagram ads: the audience, photos and videos, budget, WhatsApp or website link, and weekly improvements based on which enquiries were serious.'],
+      ['How do I choose a Meta ads agency in Jaipur?', 'Ask to see a real Ads Manager report, check that the ad account stays in your name, and ask how they check lead quality. Avoid anyone who promises a fixed number of sales.'],
       ['Can Meta ads bring wedding venue enquiries?', 'Yes — with date, guest-count and budget questions to filter serious families and planners.'],
       ['Can you sell our jewellery online with Meta ads?', 'Yes, with catalogue campaigns connected to your store and Conversions API tracking.'],
+    ],
+    extraBlocks: [
+      {
+        type: 'prose',
+        tag: 'Plan by season',
+        h2: 'When Jaipur businesses should start their ads',
+        paras: ['Jaipur sells in seasons, so the start date matters as much as the ad. We plan creatives and tracking before demand rises:'],
+        bullets: [
+          '**Hotels and homestays:** start before the winter tourist months, while travellers in other cities are still choosing dates',
+          '**Wedding venues and jewellers:** start well before the wedding dates, because families compare for weeks',
+          '**Block-print and handicraft brands:** test product ads early, then spend more on the winners around festivals',
+          '**Coaching institutes:** match ads to batch dates and exam results, and ask for the course and class in the first message',
+        ],
+      },
+      {
+        type: 'prose',
+        tag: 'Cost',
+        h2: 'What affects the cost of Meta ads in Jaipur?',
+        bullets: [
+          '**Area:** ads for local customers need a smaller budget than ads for buyers across India',
+          '**Goal:** an online sale usually costs more to get than a WhatsApp chat',
+          '**Creatives:** new product photos, reels or [AI video ads](/locations/jaipur/ai-video-production) add to the work',
+          '**Season:** more advertisers compete around Diwali and the wedding season',
+        ],
+        after: ['Your ad budget goes to Meta. Our management fee is a separate, fixed quote. See [typical Meta ads costs in India](/blog/meta-ads-cost-india).'],
+      },
     ],
     extraLinks: [{ to: '/locations/jaipur/seo', label: 'SEO in Jaipur' }],
   }),
@@ -603,6 +631,8 @@ const pages = [
       '**Fast call-backs** — property buyers contact several projects at once',
     ],
     faqs: [
+      ['How do I choose a Meta ads agency in Hyderabad?', 'Ask for a real campaign report, ads in the language your customers speak and an ad account in your own name. Our Hyderabad villa-plot report is on the [case studies page](/case-studies).'],
+      ['How much do Meta ads cost in Hyderabad?', 'It depends on your area, offer and season. Property and hospital ads face more competition than a local restaurant offer. The ad budget goes to Meta, and our fee is a separate fixed quote. See [market costs in India](/blog/meta-ads-cost-india).'],
       ['Can you run Telugu Meta ads?', 'Yes — Telugu, Hindi and English creatives with matching captions.'],
       ['Do you run ads for plot projects near Hyderabad?', 'Yes, within Meta’s housing rules, with qualifying questions and site-visit follow-up.'],
     ],

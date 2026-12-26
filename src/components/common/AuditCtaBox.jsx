@@ -14,6 +14,7 @@ const AuditCtaBox = ({
   industry,
   auditTo,
   cta = 'audit_box',
+  message = AUDIT_MESSAGE,
 }) => (
   <aside className="audit-box" data-cta={cta}>
     <div className="audit-box-copy">
@@ -30,7 +31,7 @@ const AuditCtaBox = ({
       <Link to={auditTo || (industry ? `/industries/${industry.slug}#audit` : '/contact#audit')} className="audit-box-btn">
         Get Free Audit <FiArrowRight aria-hidden="true" />
       </Link>
-      <a href={waLink(AUDIT_MESSAGE)} target="_blank" rel="noopener noreferrer" className="audit-box-btn audit-box-btn--ghost">
+      <a href={waLink(message)} target="_blank" rel="noopener noreferrer" className="audit-box-btn audit-box-btn--ghost">
         <FaWhatsapp aria-hidden="true" /> WhatsApp
       </a>
     </div>

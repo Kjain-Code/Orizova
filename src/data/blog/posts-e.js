@@ -21,7 +21,7 @@ const postsE = [
         h2: 'What is an AI UGC video ad?',
         paras: [
           'An AI UGC ad is a short, vertical video in the style of creator content — a presenter speaking to camera, quick cuts, captions, a product demo — where the presenter, their voice or parts of the scene are generated with AI instead of filmed. The script, the product facts and the editing still come from people. Our [AI presenter examples](/ai-video-samples) show how that looks.',
-          'The point is not to fool viewers. It is to make the testing of ad ideas fast and affordable: instead of booking a creator for every version, a brand can try many hooks, angles and languages, find what works, and invest more in the winners. Builders use the same method for [real estate video ads](/services/ai-video-ads-real-estate).',
+          'The point is not to fool viewers. It is to make the testing of ad ideas fast and affordable: instead of booking a creator for every version, a brand can try many hooks, angles and languages, find what works, and invest more in the winners. See how this works for [Delhi brands](/locations/delhi/ai-video-production). Builders use the same method for [real estate video ads](/services/ai-video-ads-real-estate).',
         ],
       },
       {
