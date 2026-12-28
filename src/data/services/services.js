@@ -405,7 +405,7 @@ allServices.push(
     icon: "FiMessageCircle",
     title: "WhatsApp Business API",
     shortDesc: "Broadcasts, chatbot and a team inbox on one WhatsApp number.",
-    fullDesc: "We set up the official Meta WhatsApp Cloud API for your business and build on it: approved templates, broadcasts to opted-in customers, a chatbot, a shared team inbox, CRM, and Shopify or WooCommerce order messages.",
+    fullDesc: "The official Meta WhatsApp Cloud API for your business: approved templates, broadcasts to opted-in customers, a chatbot, a shared team inbox, CRM, and Shopify or WooCommerce order messages. We help you choose a plan, with setup and support through our technology partner.",
     color: "#16A34A",
     subServices: [
       "Official Cloud API setup",
@@ -424,7 +424,7 @@ allServices.push(
     icon: "FiMessageCircle",
     title: "WhatsApp for Shopify & WooCommerce",
     shortDesc: "Cart reminders, COD confirmation and order updates on WhatsApp.",
-    fullDesc: "WhatsApp automation for online stores: abandoned cart and checkout reminders, COD confirmation before dispatch, prepaid nudges, order and payment updates, and winback messages for opted-in customers of Shopify and WooCommerce stores.",
+    fullDesc: "WhatsApp automation for online stores: abandoned cart and checkout reminders, COD confirmation before dispatch, prepaid nudges, order and payment updates, and winback messages for opted-in customers of Shopify and WooCommerce stores. Setup and support through our technology partner.",
     color: "#16A34A",
     subServices: [
       "Cart & checkout recovery",

@@ -56,9 +56,9 @@ const ThankYou = () => {
             <h2 className="cb-chips-title">What happens next</h2>
             {waApi ? (
               <ol className="thanks-steps">
-                <li>We agree on a time and ask how you handle chats and orders today.</li>
+                <li>We agree on a time and ask how you handle chats and orders today. Our technology partner may join the demo.</li>
                 <li>You see the inbox, broadcasts and bot builder with an example from your kind of business.</li>
-                <li>We list the documents you need and send a custom quote in writing.</li>
+                <li>We suggest a plan, list the documents you need and send a custom quote in writing.</li>
               </ol>
             ) : (
             <ol className="thanks-steps">

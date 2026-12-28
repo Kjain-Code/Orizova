@@ -483,13 +483,14 @@ export const faqSchema = (faqs) => ({
   })),
 });
 
-export const serviceSchema = ({ name, description, path, areaServed, serviceType, offers }) => ({
+export const serviceSchema = ({ name, description, path, areaServed, serviceType, offers, viaPartner }) => ({
   '@context': 'https://schema.org',
   '@type': 'Service',
   name,
   description,
   serviceType: serviceType || name,
-  provider: { '@id': `${SITE_URL}/#organization` },
+  // viaPartner: we arrange the service, a technology partner delivers it.
+  [viaPartner ? 'broker' : 'provider']: { '@id': `${SITE_URL}/#organization` },
   areaServed,
   url: `${SITE_URL}${path}`,
   ...(offers ? { hasOfferCatalog: offers } : {}),

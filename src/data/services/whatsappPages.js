@@ -3,7 +3,10 @@
 //   whatsapp-shopify-automation  "WhatsApp automation for Shopify / WooCommerce"
 // Rules (owner, Dec 2026): no Orizova prices ("custom quote"), no provider names or
 // comparisons, never "Meta partner", no promises about approval, sales or recovery,
-// messages only to opted-in people. Meta facts were read on Meta's own pages on
+// messages only to opted-in people.
+// Who does what (owner, Dec 2026): Orizova handles consultation and sales. Setup,
+// platform and support come from "our technology partner", which is never named.
+// So never write "we set up", "our platform" or "our dashboard". Meta facts were read on Meta's own pages on
 // 28 Dec 2026; rates also live in data/site/whatsappApi.js. Never write that all
 // replies inside 24 hours are free: only the first 1,000 a month per number are.
 import { META_PRICING_URL } from '../site/whatsappApi';
@@ -42,12 +45,13 @@ const whatsappPages = {
         { title: 'Chat assigned', text: 'To the design team' },
       ],
     },
-    banner: 'We set up the official WhatsApp API on your number, then build the broadcasts, chatbot, team inbox and store flows your business will use.',
+    banner: 'Broadcasts, chatbot, team inbox and store messages on one WhatsApp number. We help you choose the right plan, with setup and support through our technology partner.',
     intro: {
       h2: 'One number your whole team can sell and support from',
       paras: [
         'WhatsApp usually starts on one phone. Then enquiries grow. Two people need to reply, an offer has to reach hundreds of customers, and somebody forgets to follow up. The free app was not built for that.',
-        'Orizova Digital sets up the official Meta WhatsApp Cloud API for businesses across India and builds the working system on top: approved message templates, broadcasts to people who opted in, a chatbot, a shared inbox and CRM, and your Shopify or WooCommerce store. You deal with us directly from the first call.',
+        'The official Meta WhatsApp Cloud API was. It brings approved message templates, broadcasts to people who opted in, a chatbot, a shared inbox, a CRM and a link to your Shopify or WooCommerce store.',
+        'Orizova Digital helps businesses across India decide what they need, choose a plan and get started. The platform, setup and support are provided by our technology partner.',
       ],
     },
     blocks: [
@@ -55,7 +59,7 @@ const whatsappPages = {
         type: 'dashboard',
         tag: 'In numbers',
         h2: 'One week of messages, on one screen',
-        intro: 'Pick a flow to see what went out, what came back and what still needs a person.',
+        intro: 'Pick a flow to see what went out, what came back and what still needs a person. This is a sample, so the platform’s own screens will look different.',
       },
       {
         type: 'prose',
@@ -72,11 +76,11 @@ const whatsappPages = {
       },
       {
         type: 'cards',
-        tag: 'What we set up',
-        h2: 'What you get with our WhatsApp Business API setup',
-        intro: 'You can start with the first three and add the rest when your team is ready.',
+        tag: 'What you get',
+        h2: 'What a WhatsApp Business API setup includes',
+        intro: 'Setup and support come through our technology partner. You can start with the first three and add the rest when your team is ready.',
         items: [
-          { title: 'Official Cloud API setup', desc: 'Meta Business Manager, phone number, display name, business profile and billing, set up in your own Meta account. We also prepare your blue tick application. Meta decides whether to approve it.' },
+          { title: 'Official Cloud API setup', desc: 'Meta Business Manager, phone number, display name, business profile and billing, set up in your own Meta account. You can also apply for the blue tick. Meta decides whether to approve it.' },
           { title: 'Broadcasts with approved templates', desc: 'Images, videos, PDFs, catalogues and buttons, sent to contacts who opted in. Upload a CSV, schedule the send, then see delivered, read and clicked.' },
           { title: 'Chatbot and automation builder', desc: 'A bot that answers common questions, shares price lists, asks qualifying questions and books appointments, then hands the chat to a person.' },
           { title: 'Shared team inbox', desc: 'Your team replies from one number on their own screens. Assign chats, leave notes and see what is still waiting.' },
@@ -130,14 +134,14 @@ const whatsappPages = {
       },
       {
         type: 'process',
-        tag: 'Onboarding',
-        h2: 'How onboarding works',
+        tag: 'Getting started',
+        h2: 'From first call to first message',
         steps: [
-          { title: 'Demo and plan', desc: 'We see how you handle chats today and agree on the first flows. You get a custom quote in writing.' },
-          { title: 'Documents and access', desc: 'You share the items listed below. We check that the names and addresses match before anything goes to Meta.' },
-          { title: 'Number and account', desc: 'We connect your number, submit your display name and add your payment card in your Meta account.' },
-          { title: 'Templates and flows', desc: 'We write the templates, send them to Meta for review, build the bot and connect your store or CRM.' },
-          { title: 'Test and handover', desc: 'We test on real phones, train your team and start with a small send before a large one.' },
+          { title: 'Consultation and demo', desc: 'We ask how you handle chats today, show you the options and suggest a plan. You get a custom quote in writing.' },
+          { title: 'Documents and access', desc: 'You collect the items listed below. Names and addresses should match on all of them before anything goes to Meta.' },
+          { title: 'Number and account', desc: 'Our technology partner connects your number and submits your display name. Your payment card goes into your own Meta account.' },
+          { title: 'Templates and flows', desc: 'Templates go to Meta for review. The bot is built and your store or CRM is connected as part of the partner’s setup.' },
+          { title: 'Test and go live', desc: 'Test on real phones first, then start with a small send before a large one. After that, platform support comes from our technology partner.' },
         ],
       },
       {
@@ -148,7 +152,7 @@ const whatsappPages = {
         bullets: [
           'A working **website** that shows your business name',
           'One **business proof**: GST certificate, Udyam registration, Certificate of Incorporation or Shop Act licence',
-          'Admin access to your **Meta Business Manager**, or we create one with you',
+          'Admin access to your **Meta Business Manager**, or a new one created during setup',
           'A **phone number**: a fresh one, or your current number if it can be moved',
           'A **payment card** for Meta’s message charges',
         ],
@@ -158,7 +162,7 @@ const whatsappPages = {
         tag: 'Pricing',
         h2: 'WhatsApp Business API pricing in India',
         paras: [
-          'You pay two separate things: our fee for the platform, setup and support, and Meta’s charge for each delivered message. Our fee is a **custom quote**, because a single-number inbox and a full store integration are very different jobs. Meta’s charges go from your card to Meta directly. **We add no markup on them.**',
+          'You pay two separate things: the plan, which covers the platform, setup and support from our technology partner, and Meta’s charge for each delivered message. The plan is a **custom quote**, because a single-number inbox and a full store integration are very different jobs. Meta’s charges go from your card to Meta directly. **We add no markup on them.**',
         ],
         table: metaRatesTable,
         after: [
@@ -168,13 +172,14 @@ const whatsappPages = {
       {
         type: 'prose',
         tag: 'Why Orizova',
-        h2: 'Why businesses set this up with Orizova Digital',
+        h2: 'How Orizova Digital helps you',
         bullets: [
           '**The account is yours.** Your Meta Business Manager, your number, your templates, your contacts.',
-          '**One team for the whole path.** We also build [websites](/services/website-development) and run [Meta ads](/services/meta-ads), so the ad, the page and the chat fit together.',
-          '**We write the messages.** Templates, bot replies and campaigns are done with you, in English, Hindi or both.',
+          '**Help before you buy.** We look at your chats, orders and team size, then suggest a plan that fits.',
+          '**A clear split of work.** We handle consultation and your quote. Our technology partner provides the platform, setup and support.',
+          '**Your ads and website too.** We also build [websites](/services/website-development) and run [Meta ads](/services/meta-ads), so the ad, the page and the chat fit together.',
           '**Plain answers.** We tell you what Meta decides, what it charges and when the free app is enough.',
-          '**Permission first.** We send only to people who agreed to hear from you, and every campaign has a way to stop.',
+          '**Permission first.** Messages should go only to people who agreed to hear from you, with a way to stop in every campaign.',
         ],
       },
       {
@@ -182,11 +187,12 @@ const whatsappPages = {
         h2: 'WhatsApp Business API: common questions',
         faqs: [
           ['What is the WhatsApp Business API?', 'It is Meta’s official way for a business to use WhatsApp through software instead of a phone app. It lets a team share one number, send approved templates to opted-in customers, run a chatbot and connect a store or CRM. Meta now calls it the WhatsApp Business Platform, and the hosted version is the Cloud API.'],
-          ['How much does the WhatsApp Business API cost in India?', 'There are two costs: the provider’s fee and Meta’s charge per delivered message. Meta lists ₹0.8631 for a marketing message and ₹0.115 for a utility message to an Indian number, before GST. Orizova gives a custom quote for its own fee and adds no markup on Meta’s charges.'],
+          ['Who provides the platform and support?', 'Our technology partner does. Orizova Digital helps you choose the plan and get started.'],
+          ['How much does the WhatsApp Business API cost in India?', 'There are two costs: the plan fee and Meta’s charge per delivered message. Meta lists ₹0.8631 for a marketing message and ₹0.115 for a utility message to an Indian number, before GST. Orizova Digital gives you a custom quote for the plan. Meta’s charges go to Meta directly, with no markup from us.'],
           ['Are replies to customers free?', 'Only up to a point. Since 1 October 2026, the first 1,000 service messages a month are free for each business number, and after that Meta charges for them. Utility templates are charged even inside the 24-hour window.'],
-          ['Can I use my existing WhatsApp number?', 'Often, yes. A number already on WhatsApp has to be freed or moved before it works with the API, and chat history can be lost if the account is deleted. We check your number and explain the safest route before you change anything. A fresh number is simplest.'],
-          ['Will I get the blue tick?', `We prepare and submit the application, but Meta decides. [Meta’s conditions](${DOCS}/official-business-accounts) include a verified business, an approved display name and at least 30 days on the platform. If a request is refused, you can apply again after 30 days.`],
-          ['Can I message people who never gave permission?', `No. [WhatsApp’s policy](${DOCS}/getting-opt-in) requires opt-in before you message someone. A bought list leads to blocks and reports, which can get your number limited. We help you collect permission on your website, checkout, ads and shop counter.`],
+          ['Can I use my existing WhatsApp number?', 'Often, yes. A number already on WhatsApp has to be freed or moved before it works with the API, and chat history can be lost if the account is deleted. Do not delete anything until your number has been checked and you know the route. A fresh number is simplest.'],
+          ['Will I get the blue tick?', `You can apply, but Meta decides. [Meta’s conditions](${DOCS}/official-business-accounts) include a verified business, an approved display name and at least 30 days on the platform. If a request is refused, you can apply again after 30 days.`],
+          ['Can I message people who never gave permission?', `No. [WhatsApp’s policy](${DOCS}/getting-opt-in) requires opt-in before you message someone. A bought list leads to blocks and reports, which can get your number limited. You can collect permission on your website, checkout, ads and shop counter.`],
           ['How many people can I message in a day?', `Meta starts new businesses at 250 unique people in a rolling 24 hours, outside open chats. Verifying your business is one way to reach 2,000. After that, [the limit can rise in steps](${DOCS}/messaging-limits) if your message quality stays good.`],
           ['Who owns the account and the contacts?', 'You do. The Meta Business Manager, phone number, templates and contact list are in your business’s name, and Meta bills your card directly.'],
         ],
@@ -210,12 +216,12 @@ const whatsappPages = {
         { title: 'Next message set', text: 'Goes out when the parcel ships' },
       ],
     },
-    banner: 'Cart reminders, COD confirmation, order updates and winback messages, connected to your Shopify or WooCommerce store and sent through the official WhatsApp API.',
+    banner: 'Cart reminders, COD confirmation, order updates and winback messages, sent from your Shopify or WooCommerce store through the official WhatsApp API. Setup and support through our technology partner.',
     intro: {
       h2: 'Your store already knows when to send a message',
       paras: [
         'A shopper leaves a cart. A cash-on-delivery order comes in from a new customer. A parcel goes out. A refill is due. Each of these is an event in your store, and each one is a good reason for a short WhatsApp message.',
-        'Orizova Digital connects those events to WhatsApp, writes the messages, gets the templates reviewed by Meta and shows your team how to run it. It works for D2C brands on Shopify and WooCommerce, on top of our [official WhatsApp API setup](/services/whatsapp-business-api).',
+        'Orizova Digital helps D2C brands on Shopify and WooCommerce choose which messages to start with and which plan fits. Our technology partner provides the platform, connects your store and supports you after launch. It all runs on the [official WhatsApp Business API](/services/whatsapp-business-api).',
       ],
     },
     blocks: [
@@ -223,7 +229,7 @@ const whatsappPages = {
         type: 'dashboard',
         tag: 'In numbers',
         h2: 'What a week of store messages looks like',
-        intro: 'Pick a flow to see how many messages went out, who replied and which orders still need a person.',
+        intro: 'Pick a flow to see how many messages went out, who replied and which orders still need a person. This is a sample, so the platform’s own screens will look different.',
       },
       {
         type: 'chat',
@@ -286,8 +292,9 @@ const whatsappPages = {
       },
       {
         type: 'cards',
-        tag: 'What we build',
-        h2: 'What is included for your store',
+        tag: 'What you get',
+        h2: 'What your store can automate',
+        intro: 'Setup and support come through our technology partner. Your quote lists the flows you choose.',
         items: [
           { title: 'Cart and checkout recovery', desc: 'Timed reminders with the product and a link back, which stop as soon as the order is placed. Read [how to set up cart recovery](/blog/whatsapp-abandoned-cart-recovery-shopify).' },
           { title: 'COD confirmation', desc: 'Confirm, edit or cancel buttons before dispatch, and a list of orders that did not reply. Read [how COD confirmation reduces RTO](/blog/reduce-cod-rto-whatsapp-confirmation).' },
@@ -302,8 +309,8 @@ const whatsappPages = {
         tag: 'Platforms',
         h2: 'How it connects to Shopify and WooCommerce',
         paras: [
-          'On **Shopify**, we connect your store so that checkouts, orders, payments and fulfilments can trigger messages. On **WooCommerce**, we connect through your WordPress site and check that your checkout, COD and shipping plugins send the right order status.',
-          'In both cases we place test orders first: one prepaid, one COD, one cancelled and one abandoned. If your store needs work before that, see our [e-commerce development service](/services/ecommerce-solutions).',
+          'On **Shopify**, your store is connected so that checkouts, orders, payments and fulfilments can trigger messages. On **WooCommerce**, the connection runs through your WordPress site, and your checkout, COD and shipping plugins must send the right order status. Our technology partner makes the connection.',
+          'In both cases, place test orders before going live: one prepaid, one COD, one cancelled and one abandoned. If your store itself needs work, we do that part ourselves: see our [e-commerce development service](/services/ecommerce-solutions).',
         ],
       },
       {
@@ -324,7 +331,7 @@ const whatsappPages = {
         tag: 'Pricing',
         h2: 'What WhatsApp automation for a store costs',
         paras: [
-          'Our fee is a **custom quote**, based on your order volume, platform and the flows you want. Meta’s message charges are separate. You pay Meta directly and we add no markup.',
+          'The plan is a **custom quote**, based on your order volume, store platform and the flows you want. It covers the platform, setup and support from our technology partner. Meta’s message charges are separate. You pay Meta directly and we add no markup.',
           `At Meta’s current India rates, a cart reminder is a marketing message at ₹0.8631 and a COD confirmation is a utility message at ₹0.115, both before GST ([Meta’s rate card](${META_PRICING_URL}), checked on 28 December 2026). The full table is on our [WhatsApp Business API page](/services/whatsapp-business-api).`,
         ],
       },
@@ -332,8 +339,9 @@ const whatsappPages = {
         type: 'faq',
         h2: 'WhatsApp automation for stores: common questions',
         faqs: [
-          ['Can I connect WhatsApp to my Shopify store?', 'Yes. With the WhatsApp Business API connected, Shopify events such as an abandoned checkout, a new COD order or a shipped parcel can send an approved WhatsApp message automatically. Orizova sets up the API, the connection and the messages.'],
-          ['Does it work with WooCommerce?', 'Yes. We connect it to your WordPress site and test it with your checkout, COD and shipping plugins, because order statuses differ from store to store.'],
+          ['Can I connect WhatsApp to my Shopify store?', 'Yes. With the WhatsApp Business API connected, Shopify events such as an abandoned checkout, a new COD order or a shipped parcel can send an approved WhatsApp message automatically.'],
+          ['Who provides the platform and support?', 'Our technology partner does. Orizova Digital helps you choose the plan and get started.'],
+          ['Does it work with WooCommerce?', 'Yes, through your WordPress site. It has to be tested with your checkout, COD and shipping plugins, because order statuses differ from store to store.'],
           ['Can I message every person who abandons a cart?', 'No. The shopper must have entered a phone number and agreed to receive messages. Someone who only browsed cannot be messaged.'],
           ['Is a cart reminder charged as marketing or utility?', 'Marketing. Meta lists cart reminders under marketing templates, even when they contain no discount. COD confirmations and delivery updates are utility messages when they have no promotion in them.'],
           ['How much will it recover?', 'Nobody can tell you that honestly in advance. It depends on your products, prices, traffic and how many shoppers opt in. Use the calculator with cautious numbers, then judge by your own orders after launch.'],

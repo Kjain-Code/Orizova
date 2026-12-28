@@ -97,7 +97,7 @@ const postsK = [
           'Average time from order to dispatch, so confirmation does not slow you down',
         ],
         tip: { tone: 'tip', title: 'Cancelled is not lost', text: 'An order cancelled on WhatsApp may feel like a lost sale. If it was going to be refused at the door, you have saved two courier charges.' },
-        after: ['Orizova Digital sets up COD confirmation together with cart reminders and order updates. See [WhatsApp automation for Shopify and WooCommerce](/services/whatsapp-shopify-automation), or our [marketing for D2C brands](/industries/ecommerce-d2c).'],
+        after: ['Orizova Digital can help you plan COD confirmation together with cart reminders and order updates. Setup and support are through our technology partner. See [WhatsApp automation for Shopify and WooCommerce](/services/whatsapp-shopify-automation), or our [marketing for D2C brands](/industries/ecommerce-d2c).'],
       },
     ],
     faqs: [
@@ -203,7 +203,7 @@ const postsK = [
       {
         h2: 'What to measure',
         paras: ['Count orders placed after a reminder, and also how many people finish without one. If you can, leave a small group without messages for two weeks. The difference between the two groups is your real recovery. Clicks and reads are useful for improving a message, but they are not sales.'],
-        after: ['If you want this built for you, see [WhatsApp automation for Shopify and WooCommerce](/services/whatsapp-shopify-automation). Still choosing a platform? Read [Shopify vs WooCommerce vs custom](/blog/shopify-vs-woocommerce-vs-custom-website-india).'],
+        after: ['If you want help choosing a plan, with setup through our technology partner, see [WhatsApp automation for Shopify and WooCommerce](/services/whatsapp-shopify-automation). Still choosing a platform? Read [Shopify vs WooCommerce vs custom](/blog/shopify-vs-woocommerce-vs-custom-website-india).'],
       },
     ],
     faqs: [
@@ -240,7 +240,7 @@ const postsK = [
             ['Phone number', 'A fresh number, or an existing one that can be moved', 'It can receive an OTP by SMS or call'],
             ['Payment card', 'A card for Meta’s message charges', 'It works for online recurring payments'],
           ],
-          note: 'Meta can ask for other documents, depending on your business. This is the list we ask for at the start.',
+          note: 'Meta can ask for other documents, depending on your business. This is a good list to start with.',
         },
         tip: { tone: 'tip', title: 'Match the name everywhere', text: 'Write your legal business name exactly as it appears on your proof, including “Private Limited” or “LLP”, in Business Manager and in your website footer.' },
       },
@@ -296,7 +296,7 @@ const postsK = [
           'Watch blocks, opt-outs and your quality rating in WhatsApp Manager',
           'Decide who replies, and until what time each day',
         ],
-        after: ['Orizova Digital handles this setup from documents to first campaign. See our [WhatsApp Business API service](/services/whatsapp-business-api), or read [what to ask any API provider](/blog/how-to-choose-whatsapp-api-provider-india) before you decide.'],
+        after: ['Orizova Digital helps you choose a plan and get started, and our technology partner handles the setup and support. See the [WhatsApp Business API service](/services/whatsapp-business-api), or read [what to ask any API provider](/blog/how-to-choose-whatsapp-api-provider-india) before you decide.'],
       },
     ],
     faqs: [
@@ -378,8 +378,8 @@ const postsK = [
       {
         h2: 'How Orizova Digital answers these',
         paras: [
-          'We set up the official Cloud API in your own Meta Business Manager. Meta bills your card directly and we add no markup. We write the templates and build the flows with you, message only opted-in contacts, and give you a custom quote in writing.',
-          'See what is included in our [WhatsApp Business API setup](/services/whatsapp-business-api), or check the [documents you will need](/blog/whatsapp-business-api-setup-documents) first.',
+          'We are not the platform ourselves. We help you choose a plan and give you a custom quote in writing. Our technology partner provides the platform, setup and support. It uses the official Cloud API in your own Meta Business Manager, and Meta bills your card directly with no markup from us. Ask us the other questions on this list in the demo.',
+          'See what is included in the [WhatsApp Business API setup](/services/whatsapp-business-api), or check the [documents you will need](/blog/whatsapp-business-api-setup-documents) first.',
         ],
       },
     ],

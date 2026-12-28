@@ -13,6 +13,7 @@ import { FaWhatsapp } from 'react-icons/fa';
 import { waLink } from '../../data/site/contact';
 import ServiceIllustration from '../../components/home/ServiceIllustrations';
 import GoalPicker from '../../components/common/GoalPicker';
+import { WA_API_SERVICES } from '../../data/site/whatsappApi';
 
 const GROUPS = [
   { name: 'Build', n: '01', desc: 'The digital assets you own — the place every ad, search and post sends people to.', cta: 'Need a website, store or app?', ask: 'Hi Orizova Digital, I need a website / online store / app. Can we discuss?' },
@@ -31,7 +32,7 @@ const ServicesPage = () => {
           '@type': 'Service',
           name: service.title,
           description: service.fullDesc,
-          provider: { '@id': `${SITE_URL}/#organization` },
+          [WA_API_SERVICES.includes(service.slug) ? 'broker' : 'provider']: { '@id': `${SITE_URL}/#organization` },
           areaServed: AREAS_SERVED.map((name) => ({ '@type': 'Place', name })),
           url: `${SITE_URL}/services/${service.slug}`,
         }))}

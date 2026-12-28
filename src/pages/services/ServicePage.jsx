@@ -75,6 +75,7 @@ const ServicePage = () => {
             ...(hasPricing(page.blocks) ? { offers: socialOffers(path) } : {}),
             ...(offer && offer.priceText ? { offers: aiVideoOffers(path) } : {}),
             serviceType: service.title,
+            viaPartner: waApi,
             areaServed: { '@type': 'Country', name: 'India' },
           }),
           ...(faqs.length ? [faqSchema(faqs)] : []),

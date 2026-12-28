@@ -17,13 +17,13 @@ import logo from '../../assets/logo-small.webp';
    page, but shorter, without the site menu, and noindex (seo.json). */
 const page = whatsappPages['whatsapp-business-api'];
 const byTag = (tag) => page.blocks.find((b) => b.tag === tag);
-const { intro: _skip, ...features } = byTag('What we set up');
+const features = byTag('What you get');
 const faq = page.blocks.find((b) => b.type === 'faq');
 const blocks = [
   { ...features, items: features.items.map(({ to, cta, ...item }) => item) },
   byTag('Checklist'),
   byTag('Pricing'),
-  { ...faq, faqs: faq.faqs.slice(1, 6) },
+  { ...faq, faqs: faq.faqs.slice(1, 7) },
 ];
 
 const WhatsAppAdsPage = () => {
