@@ -5,6 +5,46 @@
 // Section: blog posts (with takeaways).
 
 const answers = {
+  '/blog/reduce-cod-rto-whatsapp-confirmation': {
+    q: 'How does WhatsApp confirmation reduce COD RTO?',
+    a: 'Send a WhatsApp message soon after a COD order with the item, amount and area, and three buttons: confirm, change address or cancel. Ship the confirmed orders, correct the wrong addresses and stop the cancelled ones. This catches bad addresses, duplicates and buyers who changed their mind. It does not fix courier delays or every refusal at the door.',
+    takeaways: [
+      'Ask before dispatch, with buttons instead of open questions.',
+      'Send one reminder, then follow a clear rule for no reply.',
+      'Keep offers out, so it stays a utility message.',
+      'Compare RTO before and after for the same areas.',
+    ],
+  },
+  '/blog/whatsapp-abandoned-cart-recovery-shopify': {
+    q: 'How do I recover abandoned carts on Shopify with WhatsApp?',
+    a: 'Connect your Shopify store to the WhatsApp Business API, collect permission at checkout, and send an approved template when a checkout is left unfinished. Start with a helpful reminder after 30 to 60 minutes and one more the next day. Stop as soon as the order is placed. You can message only shoppers who gave a number and agreed.',
+    takeaways: [
+      'You need the API, a store connection and opt-in at checkout.',
+      'Cart reminders are marketing messages in Meta’s categories.',
+      'Help first. Keep any discount for the last message.',
+      'Send replies to a person who can answer.',
+    ],
+  },
+  '/blog/whatsapp-business-api-setup-documents': {
+    q: 'What documents are needed for the WhatsApp Business API in India?',
+    a: 'Keep five things ready: a live website, one business proof (GST certificate, Udyam registration, Certificate of Incorporation or Shop Act licence), admin access to Meta Business Manager, a phone number that can receive an OTP, and a payment card for Meta’s charges. The business name should match on the proof, the website and Business Manager.',
+    takeaways: [
+      'Use a fresh number if you can. Moving one can lose chat history.',
+      'Match your legal name everywhere before you apply.',
+      'New businesses start at 250 unique people in 24 hours.',
+      'Meta alone decides on verification and the blue tick.',
+    ],
+  },
+  '/blog/how-to-choose-whatsapp-api-provider-india': {
+    q: 'How do I choose a WhatsApp API provider in India?',
+    a: 'Check four things before you pay. The provider should use the official Cloud API, keep the account in your own Meta Business Manager, show the full monthly cost including any margin on Meta’s charges, and explain how you can leave with your number and contacts. Then ask for a live demo with your own use case, and get the answers in writing.',
+    takeaways: [
+      'The account and number should be in your name.',
+      'Ask for one worked example of the total monthly cost.',
+      'Avoid anyone who offers to message a bought list.',
+      'Nobody except Meta can approve a blue tick.',
+    ],
+  },
   '/blog/ai-ugc-vs-human-ugc-cost-india': {
     q: 'Is AI UGC cheaper than a human UGC creator in India?',
     a: 'Often, yes — especially for extra versions. Published 2026 estimates in India put a standard human creator video at about ₹5,000–₹25,000 and a short AI social video at about ₹3,000–₹25,000, so compare the cost of the full set of versions you need. Use AI UGC to test hooks and angles quickly, and real creators for testimonials and trust-heavy products.',

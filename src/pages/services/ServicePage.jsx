@@ -24,6 +24,12 @@ import AiVideoForm from '../../components/common/AiVideoForm';
 import AiVideoCtaBox from '../../components/common/AiVideoCtaBox';
 import { AI_VIDEO_SERVICES, AI_VIDEO_MESSAGE, AI_VIDEO_CTA, AI_VIDEO_FORM_ID } from '../../data/site/aiVideo';
 import { waLink } from '../../data/site/contact';
+import WhatsAppDemoForm from '../../components/common/WhatsAppDemoForm';
+import ChatIllustration from '../../components/content/ChatIllustration';
+import RecoveryCalculator from '../../components/content/RecoveryCalculator';
+import { WA_API_SERVICES, WA_API_CTA, WA_API_FORM_ID, WA_SHOP_PATH, waApiMessage } from '../../data/site/whatsappApi';
+
+const EXTRA_BLOCKS = { chat: ChatIllustration, calculator: RecoveryCalculator };
 
 const ServicePage = () => {
   const { slug } = useParams();
@@ -38,8 +44,11 @@ const ServicePage = () => {
   // AI video pages offer a free AI video idea & quote instead of the website audit.
   const aiVideo = AI_VIDEO_SERVICES.includes(service.slug);
   const aiTo = `${path}#${AI_VIDEO_FORM_ID}`;
+  // WhatsApp Business API pages offer a free demo.
+  const waApi = WA_API_SERVICES.includes(service.slug);
+  const waTo = `${path}#${WA_API_FORM_ID}`;
   const offer = offerFor(path);
-  const message = offer ? offer.message : (aiVideo && AI_VIDEO_MESSAGE);
+  const message = offer ? offer.message : ((aiVideo && AI_VIDEO_MESSAGE) || waApiMessage(path));
   const route = readRouteMeta(path) || {};
   const [h1Main, h1Place] = splitHeading(route.h1 || service.title, / (?=in [A-Z]|— )/);
   const faqs = collectFaqs(page.blocks);
@@ -70,7 +79,7 @@ const ServicePage = () => {
           ...videoObjectSchema([...offerVideoIds(offer), ...videoIdsInBlocks(page.blocks)]),
         ]}
       />
-      <PageBanner crumbs={[{ name: 'Services', path: '/services' }, { name: service.title, path }]} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={service.subServices.map((x) => x.split(/[(/]/)[0].trim()).slice(0, 5)} {...(aiVideo ? { ctaLabel: AI_VIDEO_CTA, auditTo: aiTo, waHref: waLink(AI_VIDEO_MESSAGE) } : {})} offer={offer} />
+      <PageBanner crumbs={[{ name: 'Services', path: '/services' }, { name: service.title, path }]} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={service.subServices.map((x) => x.split(/[(/]/)[0].trim()).slice(0, 5)} {...(aiVideo ? { ctaLabel: AI_VIDEO_CTA, auditTo: aiTo, waHref: waLink(AI_VIDEO_MESSAGE) } : {})} {...(waApi ? { ctaLabel: WA_API_CTA, auditTo: waTo, waHref: waLink(message) } : {})} offer={offer} />
 
       <section className="loc-section content-section">
         <div className="container">
@@ -80,8 +89,8 @@ const ServicePage = () => {
               <span className="section-tag">{service.title}</span>
               <h2 className="section-title content-h2">{page.intro.h2}</h2>
               {page.intro.paras.map((p) => <p className="loc-text" key={p.slice(0, 30)}><Inline text={p} /></p>)}
-              {aiVideo
-                ? <CtaButtons label={AI_VIDEO_CTA} auditTo={aiTo} message={message} />
+              {aiVideo || waApi
+                ? <CtaButtons label={waApi ? WA_API_CTA : AI_VIDEO_CTA} auditTo={waApi ? waTo : aiTo} message={message} />
                 : <CtaButtons message={message || `Hi Orizova Digital, I'm interested in ${service.title}. Can we discuss my requirement?`} />}
             </div>
             <aside className="loc-card">
@@ -103,20 +112,21 @@ const ServicePage = () => {
           <QuickAnswer answers={sectionAnswers} path={path} />
           {aiVideo && <AiVideoCtaBox to={aiTo} cta="service_ai_video_box" message={message} />}
 
-          <Blocks blocks={page.blocks} offer={offer} />
+          <Blocks blocks={page.blocks} offer={offer} extra={EXTRA_BLOCKS} />
 
           <RelatedGuides path={path} />
 
           {aiVideo && <AiVideoForm source={`service_ai_video_form_${service.slug}`} />}
+          {waApi && <WhatsAppDemoForm source={`wa_demo_${service.slug}`} store={path === WA_SHOP_PATH} />}
 
-          <LinkChips
+          {!waApi && <LinkChips
             h2={`${service.title} in your city`}
             links={
               cityServices.some((c) => c.service === slug)
                 ? cityServices.filter((c) => c.service === slug).map((c) => ({ to: `/locations/${c.city}/${c.service}`, label: c.label }))
                 : locations.map((loc) => ({ to: `/locations/${loc.slug}`, label: `Digital agency in ${loc.city}` }))
             }
-          />
+          />}
           {(serviceIndustries[slug] || []).length > 0 && (
             <LinkChips
               h2={`${service.title} for your industry`}
@@ -133,6 +143,7 @@ const ServicePage = () => {
         title={`Talk to us about ${service.title}`}
         subtitle="Share your goal on WhatsApp or the contact form — we'll reply with a clear plan and a fixed quote."
         {...(aiVideo ? { buttonText: AI_VIDEO_CTA, to: aiTo } : {})}
+        {...(waApi ? { title: 'See it working for your business', subtitle: 'Book a free demo and get a custom quote in writing.', buttonText: WA_API_CTA, to: waTo } : {})}
       />
     </PageTransition>
   );

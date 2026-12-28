@@ -44,7 +44,7 @@ const ServicesPage = () => {
             <span className="section-tag">What we do</span>
             <h2 className="section-title content-h2">Build, grow and create — with one team</h2>
             <p className="loc-text">
-              Our services fall into three groups. <strong>Build</strong> covers the assets you own: websites, online stores and apps. <strong>Grow</strong> covers how customers find you: SEO, local SEO, Google Ads, Meta Ads and social media. <strong>Create</strong> covers the content that makes people stop and trust you: video editing and branding.
+              Our services fall into three groups. <strong>Build</strong> covers the assets you own: websites, online stores and apps. <strong>Grow</strong> covers how customers find you: SEO, local SEO, Google Ads, Meta Ads, social media and <Link to="/services/whatsapp-business-api" className="content-link">WhatsApp Business API</Link>. <strong>Create</strong> covers the content that makes people stop and trust you: video editing and branding.
             </p>
             <p className="loc-text">
               Most businesses do not need everything at once. We usually start with the one or two services that will bring the quickest, most measurable improvement, then add the rest as you grow.

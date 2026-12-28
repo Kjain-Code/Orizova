@@ -92,6 +92,7 @@ const pageLoaders = {
   ContactPage: () => import('./pages/core/ContactPage'),
   ThankYou: () => import('./pages/core/ThankYou'),
   LandingPage: () => import('./pages/core/LandingPage'),
+  WhatsAppAdsPage: () => import('./pages/core/WhatsAppAdsPage'),
   NotFound: () => import('./pages/core/NotFound'),
 };
 const Home = lazyPage(pageLoaders.Home);
@@ -115,6 +116,7 @@ const ContactPage = lazyPage(pageLoaders.ContactPage);
 const ThankYou = lazyPage(pageLoaders.ThankYou);
 const NotFound = lazyPage(pageLoaders.NotFound);
 const LandingPage = lazyPage(pageLoaders.LandingPage);
+const WhatsAppAdsPage = lazyPage(pageLoaders.WhatsAppAdsPage);
 // Top-level landing pages (data/site/landingPages.js).
 export const LANDING_SLUGS = ['ai-video-samples', 'global', 'white-label-agency-partner', 'ai-video-ads-dubai-real-estate'];
 
@@ -144,6 +146,7 @@ const ROUTE_LOADERS = [
   [/^\/about\/?$/, 'AboutPage'],
   [/^\/contact\/?$/, 'ContactPage'],
   [/^\/thank-you\/?$/, 'ThankYou'],
+  [/^\/lp\/whatsapp-api\/?$/, 'WhatsAppAdsPage'],
   [/^\/(ai-video-samples|global|white-label-agency-partner|ai-video-ads-dubai-real-estate)\/?$/, 'LandingPage'],
 ];
 const prefetched = new Set();
@@ -236,11 +239,15 @@ const AnimatedRoutes = () => {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/thank-you" element={<ThankYou />} />
         {LANDING_SLUGS.map((s) => <Route key={s} path={`/${s}`} element={<LandingPage slug={s} />} />)}
+        <Route path="/lp/whatsapp-api" element={<WhatsAppAdsPage />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </AnimatePresence>
   );
 };
+
+/* Pages for paid ads (/lp/…) have one job, so they show no menu or footer. */
+const SiteChrome = ({ children }) => (/^\/lp\//.test(useLocation().pathname) ? null : children);
 
 /** Everything inside the router. Shared by the browser app and the
  *  build-time pre-renderer (src/ssr-entry.jsx). */
@@ -253,11 +260,11 @@ export const AppShell = () => (
     <LinkPrefetcher />
     {/* Suspense boundaries let React hydrate the menu, page and footer in
         separate small steps instead of one long task. Nothing here waits. */}
-    <Suspense fallback={null}><Navbar /></Suspense>
+    <Suspense fallback={null}><SiteChrome><Navbar /></SiteChrome></Suspense>
     <main id="main">
       <PageArea />
     </main>
-    <Suspense fallback={null}><Footer /></Suspense>
+    <Suspense fallback={null}><SiteChrome><Footer /></SiteChrome></Suspense>
     <Suspense fallback={null}><FloatingButtons /></Suspense>
   </LazyMotion>
 );

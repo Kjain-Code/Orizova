@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
   FiMenu, FiX, FiChevronDown, FiArrowRight, FiMonitor, FiSmartphone, FiTrendingUp,
-  FiPenTool, FiSearch, FiShoppingCart, FiInstagram, FiFacebook, FiLinkedin, FiTarget, FiMousePointer, FiMapPin, FiVideo, FiCpu, FiFilm,
+  FiPenTool, FiSearch, FiShoppingCart, FiInstagram, FiFacebook, FiLinkedin, FiTarget, FiMousePointer, FiMapPin, FiVideo, FiCpu, FiFilm, FiMessageCircle,
 } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
 import { whatsappLink } from '../../data/site/contact';
@@ -29,7 +29,7 @@ const chipsOf = (slug) => (BUILD_CHIPS[slug]
 
 const ICONS = {
   FiMonitor, FiSmartphone, FiTrendingUp, FiPenTool, FiSearch, FiShoppingCart,
-  FiInstagram, FiTarget, FiMousePointer, FiMapPin, FiVideo, FiCpu, FiFilm, FiFacebook, FiLinkedin,
+  FiInstagram, FiTarget, FiMousePointer, FiMapPin, FiVideo, FiCpu, FiFilm, FiFacebook, FiLinkedin, FiMessageCircle,
 };
 const GROUPS = [
   { name: 'Build', note: 'Websites, stores & apps' },

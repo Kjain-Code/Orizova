@@ -24,6 +24,7 @@ for (const r of seo.routes) {
   if (r.h1) entry.h1 = r.h1;
   if (r.lastmod) entry.lastmod = r.lastmod;
   if (r.noindex) entry.noindex = true;
+  if (r.image) entry.image = r.image;
   (groups[g] = groups[g] || {})[r.path] = entry;
 }
 

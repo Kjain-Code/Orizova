@@ -3,17 +3,18 @@
 // {{TODO: have these reviewed by a lawyer and add the registered business name/address}}
 
 const UPDATED = '2026-10-01';
+const PRIVACY_UPDATED = '2026-12-28';
 
 const legal = {
   privacy: {
     path: '/privacy-policy',
     title: 'Privacy Policy',
-    updated: UPDATED,
+    updated: PRIVACY_UPDATED,
     sections: [
       { h2: 'Who we are', paras: ['This website is operated by Orizova Digital, a web development and digital marketing agency serving Delhi NCR, Chandigarh and clients across India. You can contact us using the details on our [contact page](/contact).'] },
       { h2: 'Information we collect', paras: ['We collect only the information needed to respond to you and to understand how our website is used:'], bullets: [
-        '**Details you share with us** — your name, email, phone number, the service you are interested in and your message, when you use our contact form, WhatsApp, phone or email.',
-        '**Usage data** — pages visited, device and browser type, approximate location and how you reached our site, collected through cookies and similar technologies by analytics and advertising tools.',
+        '**Details you share with us** — your name, business name, email, phone or WhatsApp number, website or store address, the service you are interested in and your message, when you use our contact form, WhatsApp, phone or email.',
+        '**Usage data** — pages visited, device and browser type, approximate location and how you reached our site (including the ad or campaign link you used), collected through cookies and similar technologies by analytics and advertising tools.',
       ] },
       { h2: 'How we use your information', bullets: [
         'To reply to your enquiry and provide quotes or services you request',
@@ -21,7 +22,7 @@ const legal = {
         'To understand and improve our website and marketing',
         'To measure and improve our advertising, for example through the Meta Pixel',
         'To meet legal and accounting obligations',
-      ], after: ['We do not sell your personal information.'] },
+      ], after: ['When you tick the consent box on a form, we may contact you on WhatsApp, phone or email about that request. You can ask us to stop at any time by replying to the message or using our [contact page](/contact).', 'We do not sell your personal information.'] },
       { h2: 'Cookies and third-party tools', paras: ['Our website uses the Meta Pixel and may use Google Analytics and Google Search Console. These services may set cookies or collect information about your visit under their own privacy policies. You can block or delete cookies in your browser settings, and adjust ad preferences in your Meta and Google accounts.'] },
       { h2: 'Sharing', paras: ['We share information only with service providers who help us operate (for example email, hosting, form-handling, analytics and advertising platforms), and where required by law. These providers may process data outside India.'] },
       { h2: 'How long we keep data', paras: ['We keep enquiry details for as long as needed to respond and maintain business records, and delete or anonymise them when no longer required.'] },

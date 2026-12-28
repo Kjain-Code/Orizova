@@ -6,6 +6,7 @@ import aiVideoPages from './aiVideoPages';
 import socialPages from './socialPages';
 import clinicWebsitePage from './clinicWebsitePage';
 import realEstatePages from './realEstatePages';
+import whatsappPages from './whatsappPages';
 
 const servicePages = {
   /* ------------------------------------------------------------------ */
@@ -515,7 +516,7 @@ const servicePages = {
       h2: 'Meta ads that focus on lead quality, not cheap clicks',
       paras: [
         'Meta (Facebook and Instagram) lets you reach people in a specific area, age group or interest even before they start searching. That makes it powerful for real estate projects, clinics, cafes, coaching, fashion and local services. It also makes it easy to waste money: a form that is too easy to fill brings lots of "leads" who never pick up the phone.',
-        'We set campaigns up to attract fewer but better enquiries — with qualifying questions, the right campaign objective, a fast landing page or WhatsApp flow, and tracking that tells Meta which leads were actually useful. For the chat route, read [how click-to-WhatsApp ads work](/blog/click-to-whatsapp-ads-india).',
+        'We set campaigns up to attract fewer but better enquiries — with qualifying questions, the right campaign objective, a fast landing page or WhatsApp flow, and tracking that tells Meta which leads were actually useful. For the chat route, read [how click-to-WhatsApp ads work](/blog/click-to-whatsapp-ads-india). When chats outgrow one phone, add a team inbox and chatbot with the [WhatsApp Business API](/services/whatsapp-business-api).',
       ],
     },
     blocks: [
@@ -1189,6 +1190,7 @@ const servicePages = {
   ...socialPages,
   ...clinicWebsitePage,
   ...realEstatePages,
+  ...whatsappPages,
 };
 
 export default servicePages;

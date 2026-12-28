@@ -18,6 +18,7 @@ import { isFocusIndustry } from '../../data/site/navIndex';
 import AiVideoCtaBox from '../../components/common/AiVideoCtaBox';
 import AiVideoForm from '../../components/common/AiVideoForm';
 import { AI_VIDEO_MESSAGE, AI_VIDEO_CTA, AI_VIDEO_FORM_ID } from '../../data/site/aiVideo';
+import { WA_API_POSTS, WA_API_CTA, WA_API_FORM_ID, waApiMessage } from '../../data/site/whatsappApi';
 
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
@@ -36,6 +37,10 @@ const BlogPost = () => {
   const auditValue = hasAudit ? auditCtaPosts[post.slug] : null;
   const aiVideo = auditValue === 'ai-video';
   const aiTo = `${path}#${AI_VIDEO_FORM_ID}`;
+  // WhatsApp API guides lead to the demo form on their service page.
+  const waPage = WA_API_POSTS[post.slug];
+  const waTo = `${waPage}#${WA_API_FORM_ID}`;
+  const waMessage = waApiMessage(path);
   const auditInd = auditValue && !aiVideo ? industriesIndex.find((x) => x.slug === auditValue) : null;
   const auditAfter = Math.max(0, Math.floor(post.sections.length / 2) - 1);
   const related = posts.filter((p) => p.slug !== post.slug && p.category === post.category)
@@ -60,7 +65,7 @@ const BlogPost = () => {
             isPartOf: { '@id': `${SITE_URL}/#website` },
             about: post.category,
             mainEntityOfPage: `${SITE_URL}${path}`,
-            image: `${SITE_URL}/og-image.png`,
+            image: `${SITE_URL}${(readRouteMeta(path) || {}).image || '/og-image.png'}`,
             author: { '@type': 'Organization', name: AUTHOR.name, url: SITE_URL },
             publisher: { '@id': `${SITE_URL}/#organization`, name: SITE_NAME },
             inLanguage: 'en-IN',
@@ -96,6 +101,9 @@ const BlogPost = () => {
                 <div id={slugify(s.h2)}>
                   <Prose {...s} variant="article" />
                 </div>
+                {waPage && i === auditAfter && (
+                  <AuditCtaBox cta="blog_wa_demo_box" kicker="Free demo" title="Want this set up for you?" text="See the WhatsApp API working with your own use case, then get a custom quote in writing." buttonText={WA_API_CTA} auditTo={waTo} message={waMessage} />
+                )}
                 {hasAudit && i === auditAfter && (aiVideo ? (
                   <AiVideoCtaBox to={aiTo} cta="blog_ai_video_box" />
                 ) : (
@@ -116,7 +124,7 @@ const BlogPost = () => {
             <div className="loc-block">
               <h2 className="section-title content-h2">Need help with this?</h2>
               <p className="loc-text">Talk to Orizova Digital — we&apos;ll look at your situation and suggest practical next steps.</p>
-              {aiVideo ? <CtaButtons label={AI_VIDEO_CTA} auditTo={aiTo} message={AI_VIDEO_MESSAGE} /> : <CtaButtons />}
+              {aiVideo ? <CtaButtons label={AI_VIDEO_CTA} auditTo={aiTo} message={AI_VIDEO_MESSAGE} /> : <CtaButtons {...(waPage ? { label: WA_API_CTA, auditTo: waTo, message: waMessage } : {})} />}
             </div>
           </article>
 
@@ -130,6 +138,7 @@ const BlogPost = () => {
       <CtaBand
         title="Ready to grow online?"
         subtitle="Websites, SEO and ads for businesses across India."
+        {...(waPage ? { title: 'Ready to use WhatsApp properly?', subtitle: 'Book a free demo and get a custom quote in writing.', buttonText: WA_API_CTA, to: waTo } : {})}
         {...(aiVideo ? { title: 'Planning an AI video?', subtitle: 'Tell us what it is for — we’ll send a free idea and a fixed quote.', buttonText: AI_VIDEO_CTA, to: aiTo } : {})}
       />
     </PageTransition>

@@ -14,6 +14,21 @@ const Spark = ({ x, y, c = '#F5A623', s = 1 }) => (
 );
 
 const art = {
+  'whatsapp-business-api': (
+    <>
+      <Blob />
+      <rect x="22" y="24" width="82" height="34" rx="10" fill="#fff" stroke="#4C0E82" strokeWidth="3" />
+      <path d="M32 57v12l13-12z" fill="#fff" stroke="#4C0E82" strokeWidth="3" strokeLinejoin="round" />
+      <rect x="33" y="34" width="46" height="5" rx="2.5" fill="#4C0E82" />
+      <rect x="33" y="44" width="32" height="4" rx="2" fill="#C4B5FD" />
+      <rect x="62" y="68" width="74" height="28" rx="10" fill="#22C55E" />
+      <path d="M126 95v11l-12-11z" fill="#22C55E" />
+      <rect x="73" y="77" width="34" height="4" rx="2" fill="#fff" />
+      <rect x="73" y="85" width="22" height="4" rx="2" fill="#fff" opacity=".7" />
+      <path d="M113 83l4 4 8-9M120 87l8-9" fill="none" stroke="#fff" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+      <Spark x={122} y={34} /><Spark x={36} y={90} c="#8B5CF6" s={0.7} />
+    </>
+  ),
   'website-development': (
     <>
       <Blob />
@@ -288,7 +303,7 @@ const art = {
   ),
 };
 
-const ALIAS = { 'real-estate-website-development': 'website-development', 'ai-video-ads-real-estate': 'ai-video-production' };
+const ALIAS = { 'whatsapp-shopify-automation': 'whatsapp-business-api', 'real-estate-website-development': 'website-development', 'ai-video-ads-real-estate': 'ai-video-production' };
 
 const ServiceIllustration = ({ slug }) => (
   <svg viewBox="0 0 160 120" width="160" height="120" aria-hidden="true" focusable="false" className="svc-art">

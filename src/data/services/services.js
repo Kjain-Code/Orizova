@@ -396,6 +396,46 @@ allServices.push(
   },
 );
 
+// WhatsApp Business API (Dec 2026).
+allServices.push(
+  {
+    id: 22,
+    slug: "whatsapp-business-api",
+    group: "Grow",
+    icon: "FiMessageCircle",
+    title: "WhatsApp Business API",
+    shortDesc: "Broadcasts, chatbot and a team inbox on one WhatsApp number.",
+    fullDesc: "We set up the official Meta WhatsApp Cloud API for your business and build on it: approved templates, broadcasts to opted-in customers, a chatbot, a shared team inbox, CRM, and Shopify or WooCommerce order messages.",
+    color: "#16A34A",
+    subServices: [
+      "Official Cloud API setup",
+      "Broadcasts & approved templates",
+      "Chatbot & automation builder",
+      "Shared team inbox & CRM",
+      "WhatsApp store & catalogue",
+      "Shopify & WooCommerce sync",
+    ],
+  },
+  {
+    id: 23,
+    slug: "whatsapp-shopify-automation",
+    parent: "whatsapp-business-api",
+    group: "Grow",
+    icon: "FiMessageCircle",
+    title: "WhatsApp for Shopify & WooCommerce",
+    shortDesc: "Cart reminders, COD confirmation and order updates on WhatsApp.",
+    fullDesc: "WhatsApp automation for online stores: abandoned cart and checkout reminders, COD confirmation before dispatch, prepaid nudges, order and payment updates, and winback messages for opted-in customers of Shopify and WooCommerce stores.",
+    color: "#16A34A",
+    subServices: [
+      "Cart & checkout recovery",
+      "COD order confirmation",
+      "Prepaid payment nudge",
+      "Order & payment updates",
+      "Winback & repeat orders",
+    ],
+  },
+);
+
 /** Top-level services only (nav, home grid, footer, counts). */
 const services = allServices.filter((s) => !s.parent);
 

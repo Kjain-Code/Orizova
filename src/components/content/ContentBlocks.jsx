@@ -401,8 +401,10 @@ export const Examples = ({ tag = 'Examples', h2, intro, groups }) => (
   </div>
 );
 
-/** `offer` (data/site/offers.js) adds a WhatsApp + call row after the FAQs. */
-export const Blocks = ({ blocks, offer }) =>
+/** `offer` (data/site/offers.js) adds a WhatsApp + call row after the FAQs.
+ *  `extra` maps more block types to components ({ calculator: … }) that only
+ *  some pages need, so the other pages do not download them. */
+export const Blocks = ({ blocks, offer, extra = {} }) =>
   blocks.map((b, i) => {
     const key = `${b.type}-${i}`;
     switch (b.type) {
@@ -421,7 +423,10 @@ export const Blocks = ({ blocks, offer }) =>
       case 'videos': return <VideoSamples key={key} {...b} />;
       case 'examples': return <Examples key={key} {...b} />;
       case 'cta': return <div key={key} className="loc-block"><CtaButtons /></div>;
-      default: return null;
+      default: {
+        const Extra = extra[b.type];
+        return Extra ? <Extra key={key} {...b} /> : null;
+      }
     }
   });
 

@@ -1,5 +1,7 @@
 // Pre-filled WhatsApp messages that name the page's service, so the first
 // reply can be specific. Small on purpose: FloatingButtons (main bundle) uses it.
+import { waApiMessage } from './whatsappApi';
+
 const NAMES = {
   '/services/meta-ads': 'Meta ads',
   '/services/ai-video-production': 'AI video',
@@ -22,6 +24,8 @@ export const cityFromSlug = (slug) => slug.split('-').map((w) => w[0].toUpperCas
 /** Message for an enquiry page, or null when the page has no own message. */
 export const enquiryMessage = (rawPath) => {
   const path = String(rawPath || '').replace(/(.)\/$/, '$1');
+  const waApi = waApiMessage(path);
+  if (waApi) return waApi;
   let name = NAMES[path];
   let place = '';
   const m = path.match(/^\/locations\/([a-z-]+)\/([a-z-]+)$/);

@@ -5,6 +5,14 @@
 // Section: main service pages (India-wide).
 
 const answers = {
+  '/services/whatsapp-business-api': {
+    q: 'What does Orizova Digital’s WhatsApp Business API service include?',
+    a: 'Orizova Digital sets up the official Meta WhatsApp Cloud API for businesses across India: account and number setup, approved templates, broadcasts to opted-in contacts, a chatbot, a shared inbox, CRM, and Shopify or WooCommerce sync. Our fee is a custom quote. Meta’s message charges are separate, paid by you directly to Meta, with no markup from us.',
+  },
+  '/services/whatsapp-shopify-automation': {
+    q: 'What can WhatsApp automation do for a Shopify or WooCommerce store?',
+    a: 'It sends a WhatsApp message when something happens in your store: a reminder for an abandoned checkout, a confirmation request for a COD order, a delivery update, or a winback message weeks later. Orizova Digital connects your store to the official WhatsApp Business API, writes the messages and tests them. Only customers who agreed to receive messages are contacted.',
+  },
   '/services/website-development': {
     q: 'What does Orizova Digital’s website development service include?',
     a: 'Orizova Digital plans, designs, codes and launches business websites, landing pages, WordPress sites, online stores and web apps. The price is fixed in writing before work starts. At handover you get the domain, hosting, website files and Google accounts in your own name. A focused business website usually takes a few weeks once your text and photos are ready.',
