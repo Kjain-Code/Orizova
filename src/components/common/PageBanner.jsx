@@ -59,7 +59,7 @@ const ProofCard = () => (
   </aside>
 );
 
-const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true, auditTo = '/contact#audit', waHref = whatsappLink, ctaLabel = 'Get Free Audit', offer = null }) => {
+const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true, auditTo = '/contact#audit', waHref = whatsappLink, ctaLabel = 'Get Free Audit', offer = null, visual = null, backdrop = null, variant = '' }) => {
   const titleWords = String(title || '').split(' ').filter(Boolean).length;
   // A leading/trailing em dash is kept as a plain-text separator so the H1
   // reads "Local SEO Services — Rank on Google Maps", not "...Services Rank...".
@@ -69,10 +69,11 @@ const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, c
   // Small label above the H1: the section this page belongs to (e.g. "Services").
   const section = crumbs.length ? crumbs[0].name : '';
   const eyebrow = section && !cleanTitle.toLowerCase().startsWith(section.toLowerCase()) ? section : '';
-  const showProof = proof;
+  const showProof = proof || !!visual; // `visual` takes the place of the proof card
 
   return (
-    <section className={`pb ${compact ? 'pb--compact' : ''}${offer ? ' pb--offer' : ''}`}>
+    <section className={`pb ${compact ? 'pb--compact' : ''}${offer ? ' pb--offer' : ''}${variant ? ` pb--${variant}` : ''}`}>
+      {backdrop}
       <div className={`container pb-inner${showProof ? '' : ' pb-inner--solo'}`}>
         <div className="pb-copy">
           {eyebrow && <p className="pb-eyebrow">{eyebrow}</p>}
@@ -116,7 +117,7 @@ const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, c
           )}
         </div>
 
-        {showProof && <ProofCard />}
+        {visual || (showProof && <ProofCard />)}
       </div>
     </section>
   );

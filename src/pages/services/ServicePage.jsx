@@ -28,8 +28,10 @@ import WhatsAppDemoForm from '../../components/common/WhatsAppDemoForm';
 import ChatIllustration from '../../components/content/ChatIllustration';
 import RecoveryCalculator from '../../components/content/RecoveryCalculator';
 import { WA_API_SERVICES, WA_API_CTA, WA_API_FORM_ID, WA_SHOP_PATH, waApiMessage } from '../../data/site/whatsappApi';
+import HeroPhone, { HeroShapes } from '../../components/whatsapp/HeroPhone';
+import WaDashboard from '../../components/whatsapp/WaDashboard';
 
-const EXTRA_BLOCKS = { chat: ChatIllustration, calculator: RecoveryCalculator };
+const EXTRA_BLOCKS = { dashboard: WaDashboard, chat: ChatIllustration, calculator: RecoveryCalculator };
 
 const ServicePage = () => {
   const { slug } = useParams();
@@ -79,7 +81,7 @@ const ServicePage = () => {
           ...videoObjectSchema([...offerVideoIds(offer), ...videoIdsInBlocks(page.blocks)]),
         ]}
       />
-      <PageBanner crumbs={[{ name: 'Services', path: '/services' }, { name: service.title, path }]} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={service.subServices.map((x) => x.split(/[(/]/)[0].trim()).slice(0, 5)} {...(aiVideo ? { ctaLabel: AI_VIDEO_CTA, auditTo: aiTo, waHref: waLink(AI_VIDEO_MESSAGE) } : {})} {...(waApi ? { ctaLabel: WA_API_CTA, auditTo: waTo, waHref: waLink(message) } : {})} offer={offer} />
+      <PageBanner crumbs={[{ name: 'Services', path: '/services' }, { name: service.title, path }]} title={h1Main} highlight={h1Place} subtitle={page.banner} chips={service.subServices.map((x) => x.split(/[(/]/)[0].trim()).slice(0, 5)} {...(aiVideo ? { ctaLabel: AI_VIDEO_CTA, auditTo: aiTo, waHref: waLink(AI_VIDEO_MESSAGE) } : {})} {...(waApi ? { ctaLabel: WA_API_CTA, auditTo: waTo, waHref: waLink(message), variant: 'wa', visual: <HeroPhone chat={page.hero} />, backdrop: <HeroShapes /> } : {})} offer={offer} />
 
       <section className="loc-section content-section">
         <div className="container">

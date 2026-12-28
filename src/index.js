@@ -25,6 +25,7 @@ import './components/common/PageBanner.css';
 import './components/content/ContentPage.css';
 import './components/content/OfferBlocks.css';
 import './components/content/WhatsApp.css';
+import './components/whatsapp/WhatsAppHero.css';
 import './components/common/AuditForm.css';
 import './pages/locations/LocationPage.css';
 import './components/common/CtaBand.css';

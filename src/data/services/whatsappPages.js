@@ -26,6 +26,22 @@ export const metaRatesTable = {
 const whatsappPages = {
   /* ------------------------------------------------------------------ */
   'whatsapp-business-api': {
+    // Hero illustration: messages play in order, events are what the system does.
+    hero: {
+      business: 'Design studio',
+      status: 'Business account',
+      messages: [
+        ['you', 'Hi, do you do 2 BHK interiors?'],
+        ['biz', 'Yes, we do. Is this for a full home or one room?', ['Full home', 'One room']],
+        ['you', 'Full home'],
+        ['biz', 'Thank you. Our designer will take it from here.'],
+      ],
+      events: [
+        { title: 'Bot answered', text: 'And asked the next question' },
+        { title: 'Lead saved in CRM', text: '2 BHK, full home' },
+        { title: 'Chat assigned', text: 'To the design team' },
+      ],
+    },
     banner: 'We set up the official WhatsApp API on your number, then build the broadcasts, chatbot, team inbox and store flows your business will use.',
     intro: {
       h2: 'One number your whole team can sell and support from',
@@ -35,6 +51,12 @@ const whatsappPages = {
       ],
     },
     blocks: [
+      {
+        type: 'dashboard',
+        tag: 'In numbers',
+        h2: 'One week of messages, on one screen',
+        intro: 'Pick a flow to see what went out, what came back and what still needs a person.',
+      },
       {
         type: 'prose',
         tag: 'The problem',
@@ -174,6 +196,20 @@ const whatsappPages = {
 
   /* ------------------------------------------------------------------ */
   'whatsapp-shopify-automation': {
+    hero: {
+      business: 'Clothing store',
+      status: 'Business account',
+      messages: [
+        ['biz', 'We have your COD order 2107 for ₹1,150. Shall we ship it?', ['Yes, ship it', 'Change address', 'Cancel']],
+        ['you', 'Yes, ship it'],
+        ['biz', 'Done. We will message you when it leaves.'],
+      ],
+      events: [
+        { title: 'New COD order', text: 'Your store sends the message' },
+        { title: 'Order confirmed', text: 'Tagged in Shopify, ready to pack' },
+        { title: 'Next message set', text: 'Goes out when the parcel ships' },
+      ],
+    },
     banner: 'Cart reminders, COD confirmation, order updates and winback messages, connected to your Shopify or WooCommerce store and sent through the official WhatsApp API.',
     intro: {
       h2: 'Your store already knows when to send a message',
@@ -183,6 +219,12 @@ const whatsappPages = {
       ],
     },
     blocks: [
+      {
+        type: 'dashboard',
+        tag: 'In numbers',
+        h2: 'What a week of store messages looks like',
+        intro: 'Pick a flow to see how many messages went out, who replied and which orders still need a person.',
+      },
       {
         type: 'chat',
         tag: 'The order journey',

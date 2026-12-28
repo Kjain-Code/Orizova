@@ -28,6 +28,9 @@
 .wa-calc-out dd { margin: 0; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
 .wa-calc-note { margin: 16px 0 0; font-size: 14px; line-height: 1.6; color: rgba(255, 255, 255, .86); }
 
+.wd-box { margin-top: 24px; min-height: 806px; }
+@media (max-width: 860px) { .wd-box { min-height: 1322px; } }
+
 .lp-bar { background: var(--paper); border-bottom: 1px solid #ECE4F7; }
 .lp-bar .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
 .lp-bar img { display: block; }
@@ -42,3 +45,5 @@
   .wa-chat, .wa-calc-in, .wa-calc-out { padding: 20px 18px; }
   .wa-thread figcaption { padding: 14px 18px; }
 }
+@media (min-width: 700px) and (max-width: 860px) { .wd-box { min-height: 1384px; } }
+@media (min-width: 861px) and (max-width: 1180px) { .wd-box { min-height: 826px; } }

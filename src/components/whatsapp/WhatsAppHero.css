@@ -1,0 +1,87 @@
+/* Hero of the WhatsApp API pages. Colours are the site tokens only.
+   --px / --py: pointer (-1..1), --sy: scroll in px. Set by HeroPhone.jsx. */
+.pb--wa { overflow: hidden; isolation: isolate; background:
+  radial-gradient(46% 62% at 82% 38%, rgba(139, 92, 246, .34), transparent 72%),
+  radial-gradient(34% 46% at 62% 104%, rgba(245, 166, 35, .30), transparent 72%),
+  radial-gradient(30% 40% at 100% 96%, rgba(255, 107, 74, .22), transparent 72%),
+  radial-gradient(40% 60% at 0% 0%, rgba(139, 92, 246, .16), transparent 70%),
+  var(--cream); }
+.pb--wa .pb-inner { grid-template-columns: minmax(0, 1.1fr) minmax(0, 500px); gap: 40px; position: relative; }
+
+.wh-shapes { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.wh-shapes i { position: absolute; display: block; border-radius: 28px 28px 28px 6px; border: 1px solid rgba(255, 255, 255, .9); box-shadow: 0 24px 50px -18px rgba(76, 14, 130, .28);
+  background: linear-gradient(rgba(139, 92, 246, .28) 0 0) 24% 38% / 58% 9px no-repeat, linear-gradient(rgba(139, 92, 246, .18) 0 0) 18% 64% / 38% 9px no-repeat, linear-gradient(140deg, rgba(255, 255, 255, .85), rgba(255, 255, 255, .3));
+  transform: translate3d(calc(var(--px, 0) * var(--d) * -1px), calc(var(--py, 0) * var(--d) * -1px + var(--sy, 0) * var(--s) * 1px), 0) rotate(var(--r)); transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.wh-shapes i:nth-child(1) { --d: 26; --s: .22; --r: -8deg; width: 138px; height: 78px; left: 47%; top: 17%; }
+.wh-shapes i:nth-child(2) { --d: 44; --s: -.12; --r: 10deg; width: 104px; height: 60px; right: 2%; top: 21%; border-radius: 22px 22px 6px 22px; }
+.wh-shapes i:nth-child(3) { --d: 14; --s: .3; --r: 4deg; width: 170px; height: 92px; left: 3%; bottom: -34px; }
+
+.wh { margin: 0; min-width: 0; }
+.wh-scene { position: relative; height: 580px; perspective: 1300px; }
+.wh-halo { position: absolute; left: 50%; top: 50%; width: 430px; height: 430px; margin: -215px; border-radius: 50%;
+  background: radial-gradient(circle at 32% 26%, var(--violet), var(--primary) 58%, var(--primary-dark));
+  box-shadow: 0 0 110px 20px rgba(139, 92, 246, .45); animation: wh-halo 1.1s cubic-bezier(.2, 1.1, .3, 1) backwards; }
+.wh-phone { position: absolute; left: 50%; top: 0; width: 284px; height: 580px; margin-left: -166px; padding: 9px; border-radius: 44px; background: linear-gradient(150deg, #4a2a68, var(--ink) 40%, #120a1b);
+  box-shadow: 0 50px 80px -24px rgba(36, 24, 50, .55), 0 0 0 1px rgba(255, 255, 255, .22) inset;
+  transform: rotateY(calc(-9deg + var(--px, 0) * 9deg)) rotateX(calc(3deg - var(--py, 0) * 6deg)); transition: transform .45s cubic-bezier(.2, .7, .2, 1); animation: wh-phone 1.1s cubic-bezier(.16, 1, .3, 1) backwards; }
+.wh-screen { height: 100%; display: flex; flex-direction: column; overflow: hidden; border-radius: 36px; background: linear-gradient(180deg, var(--lavender), var(--cream)); }
+.wh-head { display: flex; align-items: center; gap: 10px; padding: 24px 16px 13px; background: var(--primary); color: #fff; line-height: 1.25; }
+.wh-head b { display: block; font-size: 14px; }
+.wh-head small { font-size: 12px; opacity: .85; }
+.wh-ava { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: var(--ink); font-weight: 800; }
+.wh-thread { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; gap: 11px; padding: 14px 12px 24px; }
+.wh-row { position: relative; display: flex; }
+.wh-row--you { justify-content: flex-end; }
+.wh-bubble { max-width: 86%; padding: 10px 13px; border-radius: 5px 17px 17px; background: #fff; color: var(--ink); font-size: 13.5px; line-height: 1.45; box-shadow: 0 5px 14px rgba(76, 14, 130, .10); transform-origin: 0 0; animation: wh-pop .55s cubic-bezier(.2, 1.35, .4, 1) var(--at) backwards; }
+.wh-row--you .wh-bubble { border-radius: 17px 5px 17px 17px; background: var(--primary); color: #fff; transform-origin: 100% 0; }
+.wh-btn { display: block; margin: 8px -13px 0; padding: 8px 13px 0; border-top: 1px solid #ECE4F7; text-align: center; font-weight: 700; color: var(--primary); }
+.wh-btn:last-child { margin-bottom: -1px; }
+.wh-btn--tap { animation: wh-tap .5s ease calc(var(--at) + .95s); }
+.wh-typing { position: absolute; left: 0; top: 0; display: flex; gap: 5px; padding: 13px 15px; border-radius: 5px 17px 17px; background: #fff; opacity: 0; animation: wh-typing .95s linear calc(var(--at) - .95s); }
+.wh-typing i { width: 6px; height: 6px; border-radius: 50%; background: var(--violet); animation: wh-dot .5s ease-in-out calc(var(--at) - .95s) 2 alternate; }
+.wh-typing i:nth-child(2) { animation-delay: calc(var(--at) - .83s); }
+.wh-typing i:nth-child(3) { animation-delay: calc(var(--at) - .71s); }
+/* Timeline: when each message lands */
+.wh-t0 { --at: .8s; } .wh-t1 { --at: 2.3s; } .wh-t2 { --at: 3.75s; } .wh-t3 { --at: 5.2s; }
+.wh-row--biz.wh-t0 { --at: 1.5s; } .wh-row--you.wh-t1 { --at: 2.95s; } .wh-row--biz.wh-t2 { --at: 4.4s; }
+
+.wh-card { position: absolute; z-index: 2; width: 172px; transform: translate3d(calc(var(--px, 0) * var(--d) * 1px), calc(var(--py, 0) * var(--d) * 1px), 0); transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.wh-card--0 { --d: 16; --at: 2.5s; --from: 130px; left: -14px; top: 84px; }
+.wh-card--1 { --d: 26; --at: 4s; --from: -130px; right: -8px; top: 292px; }
+.wh-card--2 { --d: 20; --at: 5.4s; --from: -130px; right: -14px; bottom: 28px; }
+.wh-glass { padding: 13px 16px 14px; border-radius: 18px; color: var(--ink); background: linear-gradient(140deg, rgba(255, 255, 255, .88), rgba(255, 255, 255, .66)); border: 1px solid rgba(255, 255, 255, .85);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 18px 40px -10px rgba(52, 9, 91, .38); animation: wh-card .85s cubic-bezier(.16, 1.15, .3, 1) var(--at) backwards; }
+.wh-glass b { display: block; font-size: 14px; line-height: 1.3; }
+.wh-glass span { display: block; margin-top: 3px; font-size: 13px; line-height: 1.4; color: #574f66; }
+
+/* "in India" stays together, so the headline wraps the same before and after the fonts load. */
+.pb--wa .pb-highlight { white-space: nowrap; }
+.wh figcaption { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; margin-top: 14px; font-size: 13.5px; color: var(--ink); }
+.wh-replay { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 8px; border: 0; background: none; font: inherit; font-weight: 700; color: var(--primary); cursor: pointer; }
+
+@keyframes wh-halo { from { opacity: 0; transform: scale(.55); } }
+@keyframes wh-phone { from { opacity: 0; transform: translateY(70px) rotateY(-38deg) rotateX(14deg) scale(.92); } }
+@keyframes wh-pop { from { opacity: 0; transform: translateY(14px) scale(.72); } }
+@keyframes wh-card { from { opacity: 0; transform: translateX(var(--from)) scale(.8); } }
+@keyframes wh-tap { 40% { background: var(--lavender); transform: scale(.95); } }
+@keyframes wh-typing { 0% { opacity: 0; } 12%, 90% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes wh-dot { to { transform: translateY(-4px); opacity: .5; } }
+
+@media (max-width: 991px) {
+  .pb--wa .pb-inner { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .wh { width: 100%; max-width: 440px; margin: 0 auto; }
+  /* Phones: the cards stack over the lower edge of the phone, clear of the chat. */
+  .wh-scene { height: 664px; }
+  .wh-phone { width: 274px; height: 500px; margin-left: -137px; transform: none; }
+  .wh-halo { top: 260px; width: 330px; height: 330px; margin: -165px; box-shadow: 0 0 60px 8px rgba(139, 92, 246, .4); }
+  .wh-thread { padding-bottom: 40px; }
+  .wh-card { width: 78%; }
+  .wh-card--0 { left: 0; right: auto; top: 470px; } .wh-card--1 { right: 0; top: 536px; } .wh-card--2 { left: 0; right: auto; top: 602px; bottom: auto; --from: 130px; }
+  .wh-glass { padding: 10px 12px; background: rgba(255, 255, 255, .94); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .wh-shapes i:nth-child(1) { left: auto; right: -46px; top: 47%; }
+  .wh-shapes i:nth-child(2) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wh-shapes i, .wh-phone, .wh-card { transition: none; }
+  .wh-replay { display: none; }
+}

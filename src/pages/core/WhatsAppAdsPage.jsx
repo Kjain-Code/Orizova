@@ -7,6 +7,7 @@ import Seo from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
 import { Blocks } from '../../components/content/ContentBlocks';
 import WhatsAppDemoForm from '../../components/common/WhatsAppDemoForm';
+import HeroPhone, { HeroShapes } from '../../components/whatsapp/HeroPhone';
 import CONTACT, { waLink } from '../../data/site/contact';
 import { WA_API_CTA, WA_API_FORM_ID, WA_API_PATH, WA_LP_PATH, waApiMessage } from '../../data/site/whatsappApi';
 import whatsappPages from '../../data/services/whatsappPages';
@@ -39,7 +40,7 @@ const WhatsAppAdsPage = () => {
             <a href={`tel:${CONTACT.phoneTel}`} className="lp-call" data-cta="lp_header"><FiPhone aria-hidden="true" /> {CONTACT.phoneDisplay}</a>
           </div>
         </div>
-        <PageBanner title={main} highlight={tail} subtitle={page.banner} proof={false} ctaLabel={WA_API_CTA} auditTo={`${WA_LP_PATH}#${WA_API_FORM_ID}`} waHref={waLink(message)} />
+        <PageBanner title={main} highlight={tail} subtitle={page.banner} variant="wa" visual={<HeroPhone chat={page.hero} />} backdrop={<HeroShapes />} ctaLabel={WA_API_CTA} auditTo={`${WA_LP_PATH}#${WA_API_FORM_ID}`} waHref={waLink(message)} />
         <section className="loc-section content-section">
           <div className="container">
             <WhatsAppDemoForm source="wa_demo_lp" />
