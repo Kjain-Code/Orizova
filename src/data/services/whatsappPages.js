@@ -127,7 +127,7 @@ const whatsappPages = {
       {
         type: 'examples',
         tag: 'Use cases',
-        h2: 'How different businesses use the WhatsApp API',
+        h2: 'WhatsApp API for D2C brands, shops and services',
         groups: [
           { title: 'D2C and online stores', items: ['Remind shoppers who left a cart', 'Confirm cash-on-delivery orders before dispatch', 'Send order, payment and delivery updates', 'Bring past buyers back when a refill is due'] },
           { title: 'Local shops and showrooms', items: ['Share the catalogue when someone asks “what do you have?”', 'Announce new stock to customers who opted in', 'Send bills and pickup messages', 'Ask for a Google review after a purchase'] },
@@ -149,7 +149,7 @@ const whatsappPages = {
       {
         type: 'cards',
         tag: 'What you get',
-        h2: 'What a WhatsApp Business API setup includes',
+        h2: 'What you get with the official WhatsApp API',
         intro: 'Setup and support come through our technology partner. You can start with the first three and add the rest when your team is ready.',
         items: [
           { title: 'Official Cloud API setup', desc: 'Meta Business Manager, phone number, display name, business profile and billing, set up in your own Meta account. You can also apply for the blue tick. Meta decides whether to approve it.' },
@@ -192,7 +192,8 @@ const whatsappPages = {
       {
         type: 'prose',
         tag: 'Why Orizova',
-        h2: 'How Orizova Digital helps you',
+        h2: 'Choosing a WhatsApp Business API provider in India',
+        paras: ['Before you sign with anyone, read our [12 questions to ask a WhatsApp API provider](/blog/how-to-choose-whatsapp-api-provider-india) and our guide to [WhatsApp API pricing in India](/blog/whatsapp-business-api-pricing-india). This is how Orizova Digital works:'],
         bullets: [
           '**The account is yours.** Your Meta Business Manager, your number, your templates, your contacts.',
           '**Help before you buy.** We look at your chats, orders and team size, then suggest a plan that fits.',
@@ -312,11 +313,11 @@ const whatsappPages = {
       {
         type: 'cards',
         tag: 'What you get',
-        h2: 'What your store can automate',
+        h2: 'WhatsApp automation for Shopify: what your store can send',
         intro: 'Setup and support come through our technology partner. Your quote lists the flows you choose.',
         items: [
-          { title: 'Cart and checkout recovery', desc: 'Timed reminders with the product and a link back, which stop as soon as the order is placed. Read [how to set up cart recovery](/blog/whatsapp-abandoned-cart-recovery-shopify).' },
-          { title: 'COD confirmation', desc: 'Confirm, edit or cancel buttons before dispatch, and a list of orders that did not reply. Read [how COD confirmation reduces RTO](/blog/reduce-cod-rto-whatsapp-confirmation).' },
+          { title: 'Abandoned cart recovery on WhatsApp', desc: 'Timed reminders with the product and a link back, which stop as soon as the order is placed. Read [how to set up cart recovery](/blog/whatsapp-abandoned-cart-recovery-shopify).' },
+          { title: 'COD confirmation on WhatsApp', desc: 'Confirm, edit or cancel buttons before dispatch, and a list of orders that did not reply. Read [how COD confirmation reduces RTO](/blog/reduce-cod-rto-whatsapp-confirmation).' },
           { title: 'Order and payment alerts', desc: 'Messages for payment received, shipped, out for delivery and delivered, triggered by your store.' },
           { title: 'Catalogue and WhatsApp store', desc: 'Customers browse products and place an order without leaving the chat.' },
           { title: 'Winback and repeat orders', desc: 'Refill reminders and new-arrival messages based on what a customer bought.' },
@@ -335,7 +336,7 @@ const whatsappPages = {
       {
         type: 'prose',
         tag: 'Platforms',
-        h2: 'How it connects to Shopify and WooCommerce',
+        h2: 'Shopify WhatsApp integration: how your store connects',
         paras: [
           'On **Shopify**, your store is connected so that checkouts, orders, payments and fulfilments can trigger messages. On **WooCommerce**, the connection runs through your WordPress site, and your checkout, COD and shipping plugins must send the right order status. Our technology partner makes the connection.',
           'In both cases, place test orders before going live: one prepaid, one COD, one cancelled and one abandoned. If your store itself needs work, we do that part ourselves: see our [e-commerce development service](/services/ecommerce-solutions).',

@@ -5,7 +5,7 @@ import PageBanner, { splitHeading } from '../../components/common/PageBanner';
 import PageTransition from '../../components/layout/PageTransition';
 import Seo from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
-import { Blocks } from '../../components/content/ContentBlocks';
+import { Blocks, collectFaqs, faqSchema } from '../../components/content/ContentBlocks';
 import HeroPhone, { HeroShapes } from '../../components/whatsapp/HeroPhone';
 import Near from '../../components/whatsapp/Near';
 import StickyCta from '../../components/whatsapp/StickyCta';
@@ -34,7 +34,7 @@ const WhatsAppAdsPage = () => {
   const to = `${WA_LP_PATH}#${WA_API_FORM_ID}`;
   return (
     <PageTransition>
-      <Seo path={WA_LP_PATH} noindex breadcrumbs={[]} />
+      <Seo path={WA_LP_PATH} noindex selfCanonical schema={[faqSchema(collectFaqs(blocks))]} />
       <div className="lp-page">
         <div className="lp-bar">
           <div className="container">

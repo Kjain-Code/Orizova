@@ -238,10 +238,11 @@ const loadWaCss = () => {
 // starts just after the first paint and does not compete with the text and
 // fonts. The page is already complete HTML by then. The timer covers tabs opened in the background, where
 // no frame is painted.
+const LATE_JS = /^\/(services|lp|blog)\/[^/]*whatsapp/; // the WhatsApp pages and guides
 const MAIN_JS = /<script defer="defer" src="(\/static\/js\/main\.[a-f0-9]+\.js)"><\/script>/;
 const afterFirstPaint = (src) => `<script>(function(){var d;function r(){if(d)return;d=1;var s=document.createElement("script");s.src="${src}";document.head.appendChild(s)}function p(){requestAnimationFrame(function(){setTimeout(r,0)});setTimeout(r,1500)}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",p):p()})()</script>`;
 
-const buildPage = (template, html, extraCss = '') => {
+const buildPage = (template, html, extraCss = '', lateJs = false) => {
   const { tags, body: rawBody } = splitHead(html);
   const body = unhideAnimated(rawBody);
   let out = template;
@@ -259,10 +260,8 @@ const buildPage = (template, html, extraCss = '') => {
   // Inline the main stylesheet (≈14 KB gzipped): removes the render-blocking
   // CSS request, so text paints sooner on slow mobile connections.
   if (MAIN_CSS) out = out.replace(MAIN_CSS.tag, `<style>${MAIN_CSS.css}</style>`);
-  if (extraCss) {
-    out = out.replace('</head>', () => `<style>${extraCss}</style></head>`);
-    out = out.replace(MAIN_JS, (tag, src) => afterFirstPaint(src));
-  }
+  if (extraCss) out = out.replace('</head>', () => `<style>${extraCss}</style></head>`);
+  if (lateJs) out = out.replace(MAIN_JS, (tag, src) => afterFirstPaint(src));
   out = out.replace(/<div id="root">[\s\S]*?<\/div>(?=\s*<!--\s*Meta Pixel|\s*<script)/i, `<div id="root">${body}</div>`);
   return out;
 };
@@ -413,7 +412,7 @@ const main = async () => {
   for (const route of seo.routes) {
     try {
       const html = await render(route.path);
-      const page = buildPage(template, html, WA_PATHS.includes(route.path) ? waCss : '');
+      const page = buildPage(template, html, WA_PATHS.includes(route.path) ? waCss : '', LATE_JS.test(route.path));
       const outDir = route.path === '/' ? BUILD : path.join(BUILD, route.path);
       fs.mkdirSync(outDir, { recursive: true });
       fs.writeFileSync(path.join(outDir, 'index.html'), page);
