@@ -25,18 +25,21 @@ const plans = {
     {
       key: 'full',
       label: 'Plan B',
-      name: 'Full Automation + Shopify',
+      name: 'Full Automation + Shopify or WooCommerce',
       text: 'For online stores that want messages to go out by themselves.',
       features: [
         { text: 'Everything in Plan A' },
         { text: 'CRM', detail: 'Up to 10,00,000 contacts' },
         { text: 'Shopify integration', detail: 'COD confirmation, COD-to-prepaid nudges, order and shipping updates, abandoned cart recovery' },
+        { text: 'WooCommerce integration' },
+        { text: 'Custom webhook integration' },
         { text: 'DIY bot builder' },
         { text: 'DIY automation builder' },
         { text: 'Built-in WhatsApp Commerce Store' },
       ],
     },
   ],
+  note: 'Shared team inbox available (per-user add-on).',
   limitsTitle: 'Plan limits & fair usage',
   limits: [
     'WhatsApp Commerce Store: up to 100 products',

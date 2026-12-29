@@ -36,7 +36,7 @@ const PlanCard = ({ plan, order }) => {
   );
 };
 
-const Plans = ({ id, tag, h2, intro, plans, limitsTitle, limits }) => {
+const Plans = ({ id, tag, h2, intro, plans, note, limitsTitle, limits }) => {
   const [open, setOpen] = useState(false);
   const panel = useId();
   return (
@@ -46,6 +46,7 @@ const Plans = ({ id, tag, h2, intro, plans, limitsTitle, limits }) => {
       <div className="pl">
         {plans.map((p, i) => <PlanCard key={p.key} plan={p} order={i} />)}
       </div>
+      {note && <p className="pl-note">{note}</p>}
       <div className={`pl-more${open ? ' is-open' : ''}`}>
         <h3>
           <button type="button" aria-expanded={open} aria-controls={panel} onClick={() => setOpen((v) => !v)}>

@@ -7,6 +7,12 @@ test('the plans section makes no price, guarantee, refund, unlimited or 24x7 cla
 });
 
 test('both plans and all seven limits are listed', () => {
-  expect(plans.plans.map((p) => p.name)).toEqual(['Bulk Messaging Only', 'Full Automation + Shopify']);
+  expect(plans.plans.map((p) => p.name)).toEqual(['Bulk Messaging Only', 'Full Automation + Shopify or WooCommerce']);
   expect(plans.limits).toHaveLength(7);
+});
+
+test('Plan B lists every integration and the inbox is shown as an add-on without a price', () => {
+  const full = plans.plans[1].features.map((f) => f.text);
+  expect(full).toEqual(expect.arrayContaining(['Shopify integration', 'WooCommerce integration', 'Custom webhook integration']));
+  expect(plans.note).toBe('Shared team inbox available (per-user add-on).');
 });
