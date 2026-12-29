@@ -378,3 +378,7 @@ Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Check
 - **WooCommerce:** the plans list only Shopify, so it is no longer a target in titles, descriptions or H1s. Body copy still mentions it, owner to confirm.
 - **Tags:** twitter:url on every page. The ads page has its own canonical, breadcrumb and FAQ schema and stays noindex.
 - **Speed:** the later app script now also covers the WhatsApp guides (LATE_JS in prerender.js).
+
+## 29 Dec 2026 — Forms moved to Web3Forms
+- FormSubmit was down (Cloudflare 521) all day, so every enquiry form failed. submitLead.js now sends through Web3Forms only. The access key is public by design; REACT_APP_WEB3FORMS_KEY in Vercel overrides it.
+- Web3Forms refuses server and headless requests (403), so test the form from a normal browser.

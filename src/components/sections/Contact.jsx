@@ -11,7 +11,7 @@ import { trackFormLead } from '../../utils/leadTracking';
 import submitLead from '../../utils/submitLead';
 
 // Every enquiry is emailed to CONTACT.email through src/utils/submitLead.js
-// (Web3Forms when REACT_APP_WEB3FORMS_KEY is set, otherwise FormSubmit).
+// (Web3Forms).
 // Success → /thank-you. Failure → a clear error with WhatsApp / call options,
 // so nobody sees a "thank you" for an enquiry that never arrived.
 
