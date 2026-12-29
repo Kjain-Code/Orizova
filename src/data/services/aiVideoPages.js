@@ -37,7 +37,7 @@ const aiVideoPages = {
       {
         type: 'cards',
         tag: 'What we make',
-        h2: 'AI videos we produce',
+        h2: 'What our AI video agency produces',
         items: [
           { title: 'AI UGC video ads', desc: 'Creator-style talking-head ads with AI presenters — many hooks and angles for ad testing.', to: '/services/ai-ugc-ads' },
           { title: 'AI product videos', desc: 'Studio-style product shots, lifestyle scenes and launch ads made from your product photos.', to: '/services/ai-product-videos' },

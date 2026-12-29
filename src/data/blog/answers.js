@@ -5,6 +5,16 @@
 // Section: blog posts (with takeaways).
 
 const answers = {
+  '/blog/whatsapp-automation-for-business-india': {
+    q: 'How can a business automate WhatsApp in India?',
+    a: 'Start with the free WhatsApp Business app for greeting messages, away messages and quick replies. Move to the official WhatsApp Business API when several people share one number, or when your store, form or CRM should send messages by itself. Automate one repeated message first, collect permission from customers, and always let them reach a person.',
+    takeaways: [
+      'Automate repeated messages. Keep complaints and pricing talks human.',
+      'A good chatbot asks one question at a time and hands over early.',
+      'Bulk messages need permission and, on the API, an approved template.',
+      'Unofficial bulk sender tools can get your number blocked.',
+    ],
+  },
   '/blog/whatsapp-business-api-pricing-india': {
     q: 'How much does the WhatsApp Business API cost in India?',
     a: 'Meta charges per delivered message. For an Indian number it lists ₹0.8631 for marketing and ₹0.115 for utility messages, before GST. The first 1,000 service replies a month are free for each business number, then ₹0.115 each. The platform with the inbox and automation is a separate fee. Orizova Digital gives a custom quote for the plan.',

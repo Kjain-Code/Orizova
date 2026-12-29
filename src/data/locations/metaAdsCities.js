@@ -14,6 +14,9 @@ const SHARED_FAQ = [
 // (The 5-step process lives once on /services/meta-ads, not on every city page.)
 
 
+// Cities without their own AI video page link to the national one.
+const NO_AI_VIDEO_PAGE = ['ahmedabad', 'chennai', 'kolkata', 'indore', 'surat', 'kochi', 'coimbatore'];
+
 // Build one city page from its own content.
 const page = (city, name, d) => ({
   city,
@@ -32,7 +35,9 @@ const page = (city, name, d) => ({
       links: [
         { to: `/locations/${city}`, label: `Digital marketing in ${name}` },
         { to: `/locations/${city}/website-development`, label: `Website development in ${name}` },
-        { to: `/locations/${city}/ai-video-production`, label: `AI video ads in ${name}` },
+        NO_AI_VIDEO_PAGE.includes(city)
+          ? { to: '/services/ai-video-production', label: 'AI video ads' }
+          : { to: `/locations/${city}/ai-video-production`, label: `AI video ads in ${name}` },
         { to: '/blog/meta-ads-cost-india', label: 'What Meta ads cost in India' },
         ...(d.extraLinks || []),
       ],
@@ -720,9 +725,201 @@ const pages = [
       ['Do you work with Mumbai brands remotely?', 'Yes, over calls, shared dashboards and WhatsApp.'],
     ],
   }),
+
+  /* Added 29 Dec 2026: cities where Search Console showed that small-city Meta ads pages do get clicks. */
+  page('ahmedabad', 'Ahmedabad', {
+    banner: 'Facebook and Instagram ads for Ahmedabad garment and home brands, jewellers, builders, clinics, food businesses and institutes, with enquiries sent to WhatsApp and checked for quality.',
+    h2: 'Ahmedabad asks the price first, so the ad should prepare for it',
+    intro: [
+      'Ahmedabad customers compare. They message three sellers, ask for the rate and disappear if the answer is vague. An ad that hides the price range or minimum order simply collects chats that go nowhere.',
+      'We run [Meta ads](/services/meta-ads) that say who the offer is for, what it starts with and what happens next. For B2B sellers in Naroda or Vatva we ask for quantity; for a showroom on CG Road we ask when the customer wants to visit.',
+    ],
+    cards: [
+      { title: 'Navratri & wedding wear', desc: 'Chaniya choli, kurta and jewellery campaigns that start weeks before the season.', to: '/industries/retail-showrooms' },
+      { title: 'Flats, plots & offices', desc: 'Project ads for Shela, Bopal and SG Highway with GujRERA details and budget questions.', to: '/industries/real-estate' },
+      { title: 'D2C from Gujarat', desc: 'Home textile, snack and beauty brands selling across India, with catalogue ads.', to: '/industries/ecommerce-d2c' },
+      { title: 'Dealer enquiries', desc: 'Hindi and Gujarati ads for manufacturers looking for distributors.', to: '/industries/manufacturers-exporters' },
+      { title: 'Institutes', desc: 'Demo lectures and new batches, aimed at students and parents separately.', to: '/industries/education' },
+    ],
+    localH2: 'What we adjust for Ahmedabad',
+    local: [
+      '**Gujarati creative for families**, Hindi or English for buyers outside the state',
+      '**West and east of the river as separate audiences** when the shop depends on walk-ins',
+      '**Price range or minimum order in the ad**, so the chat starts seriously',
+      '**Navratri and Diwali budgets fixed early**, before local advertisers crowd the same weeks',
+    ],
+    faqs: [
+      ['Can Meta ads work for a B2B company in a GIDC estate?', 'They can, mainly for dealers and distributors. If you need purchase managers searching for a product, begin with [SEO in Ahmedabad](/locations/ahmedabad/seo) or Google Ads.'],
+      ['Do you make Gujarati ads?', 'Yes. We prepare the creative and you approve the Gujarati text before it runs.'],
+    ],
+    extraLinks: [{ to: '/locations/ahmedabad/seo', label: 'SEO in Ahmedabad' }],
+  }),
+
+  page('chennai', 'Chennai', {
+    banner: 'Facebook and Instagram ads for Chennai hospitals, colleges, silk and jewellery stores, property projects, home services and software firms, in Tamil or English.',
+    h2: 'Careful buyers, longer decisions',
+    intro: [
+      'Chennai buyers take their time. A family choosing a school, a flat in OMR or a silk saree will look at your page several times and speak to someone at home before calling. One ad and one form is rarely enough.',
+      'We plan [Meta ads](/services/meta-ads) in Chennai as a short sequence: a first video that explains, a reminder with proof, then an ad that opens WhatsApp. That suits a city where trust matters more than urgency.',
+    ],
+    cards: [
+      { title: 'Colleges & training', desc: 'Course and counselling campaigns timed around exam results.', to: '/industries/education' },
+      { title: 'Property on OMR, GST Road & Porur', desc: 'Project ads with TNRERA number, location and site-visit questions.', to: '/industries/real-estate' },
+      { title: 'Silk, gold & bridal', desc: 'Collection videos and store visits for T. Nagar and Purasawalkam retailers.', to: '/industries/retail-showrooms' },
+      { title: 'Hospitals & clinics', desc: 'Factual announcements within NMC and Meta health rules, such as a new branch or camp.', to: '/industries/clinics' },
+      { title: 'Home services', desc: 'AC, interiors, solar and repair enquiries by area.', to: '/industries/home-services' },
+    ],
+    localH2: 'What we adjust for Chennai',
+    local: [
+      '**Tamil voice and captions** for family decisions, English for IT staff around OMR',
+      '**Aadi, Deepavali and Pongal** planned as different campaigns, since each has a different buying mood',
+      '**Retargeting for longer**, because people come back before they enquire',
+      '**Calls during working hours only**, so no paid enquiry reaches an unanswered phone',
+    ],
+    faqs: [
+      ['Should our Chennai ads be in Tamil or English?', 'Test both. Tamil usually fits local families and shops, English fits software, premium property and corporate buyers. Results, not opinions, should decide the split.'],
+      ['Can we advertise only near our branch?', 'Yes. We can target a radius around it or chosen areas such as Velachery, Anna Nagar or Tambaram.'],
+    ],
+    extraLinks: [{ to: '/locations/chennai/seo', label: 'SEO in Chennai' }],
+  }),
+
+  page('kolkata', 'Kolkata', {
+    banner: 'Facebook and Instagram ads for Kolkata saree shops, jewellers, coaching centres, restaurants, sweet brands, clinics and property sellers, in Bengali, Hindi or English.',
+    h2: 'Be ready before the Puja rush, not during it',
+    intro: [
+      'From late summer, almost every fashion, gift and food business in Kolkata advertises to the same people. The brands that do well have already tested their photos and know which offer gets replies.',
+      'We run [Meta ads](/services/meta-ads) for Kolkata businesses on a yearly calendar: a small steady budget through the year, a testing phase before Durga Puja and a clear plan for the wedding months. Enquiries open on WhatsApp, where Kolkata customers like to ask questions.',
+    ],
+    cards: [
+      { title: 'Sarees & boutiques', desc: 'Video ads by fabric and occasion, with shipping for buyers outside Bengal.', to: '/industries/ecommerce-d2c' },
+      { title: 'Jewellers', desc: 'Dhanteras, Akshaya Tritiya and wedding campaigns that lead to a store visit.', to: '/industries/retail-showrooms' },
+      { title: 'Coaching & tuition', desc: 'Batch enquiries by class, subject and area.', to: '/industries/education' },
+      { title: 'Restaurants, cafes & sweets', desc: 'New menu, table booking and gift-box campaigns around your outlet.', to: '/industries/restaurants-cafes' },
+      { title: 'Flats in New Town & Rajarhat', desc: 'Project ads with WBRERA details and a budget question.', to: '/industries/real-estate' },
+    ],
+    localH2: 'What we adjust for Kolkata',
+    local: [
+      '**Bengali copy that sounds spoken**, checked by you, never a word-for-word translation',
+      '**Howrah, Salt Lake and south Kolkata separately** for shops that need people to visit',
+      '**Close-up product video**, because weave, border and hallmark sell better than a poster',
+      '**Slower months used for testing**, when it usually costs less to learn',
+    ],
+    faqs: [
+      ['How early should Puja ads begin?', 'Test creatives two to three months before, then put most of the budget behind the ones that brought real orders.'],
+      ['Can you bring buyers from Assam, Odisha and Bihar too?', 'Yes. We run them as separate audiences and check delivery areas and COD rules with you first.'],
+    ],
+  }),
+
+  page('indore', 'Indore', {
+    banner: 'Facebook and Instagram ads for Indore coaching institutes, hospitals, food brands, garment stores and property projects, reaching the city and nearby districts.',
+    h2: 'Your audience is Indore plus a two-hour drive',
+    intro: [
+      'An institute in Bhawarkua, a hospital in Vijay Nagar or a bridal store near Rajwada gets customers from Ujjain, Dewas, Dhar and Khargone. If ads run only inside city limits, half the market never sees them.',
+      'We set up [Meta ads](/services/meta-ads) for Indore with the city and the surrounding districts as separate groups, so you can see where good enquiries come from and move the budget there.',
+    ],
+    cards: [
+      { title: 'Coaching & hostels', desc: 'Admission campaigns for students and a separate message for parents.', to: '/industries/education' },
+      { title: 'Food & namkeen brands', desc: 'Online orders and distributor enquiries from other states.', to: '/industries/ecommerce-d2c' },
+      { title: 'Plots & flats', desc: 'Super Corridor and bypass projects with MP RERA number and visit booking.', to: '/industries/real-estate' },
+      { title: 'Hospitals', desc: 'Camps, new departments and timings, stated factually.', to: '/industries/clinics' },
+      { title: 'Wedding shopping', desc: 'Lehenga, sherwani and jewellery campaigns for families travelling in.', to: '/industries/retail-showrooms' },
+    ],
+    localH2: 'What we adjust for Indore',
+    local: [
+      '**Simple Hindi**, with the offer spoken in the first line of the video',
+      '**District-wise budgets**, so Ujjain and Dewas do not get lost inside Indore',
+      '**A “when will you visit?” question** for customers who have to travel',
+      '**Directions sent on WhatsApp** straight after the enquiry',
+    ],
+    faqs: [
+      ['Can you target villages and towns around Indore?', 'Yes, by district, by pin code areas or by distance from your address, as far as Meta’s rules allow for your category.'],
+      ['Will ads work for a new coaching institute?', 'They can bring enquiries, but parents will check reviews and faculty. Get your Google profile and a simple website ready first.'],
+    ],
+  }),
+
+  page('surat', 'Surat', {
+    banner: 'Facebook and Instagram ads for Surat saree wholesalers, D2C fashion brands, lab-grown diamond sellers, builders and clinics, with a clear split between resellers and retail buyers.',
+    h2: 'Decide first: reseller or retail customer?',
+    intro: [
+      'The most common complaint from Surat sellers is that ads bring people asking for one saree at the wholesale rate. The ad never said who it was for.',
+      'We run [Meta ads](/services/meta-ads) with separate campaigns for each buyer. Reseller ads show sets and minimum order, and ask for the buyer’s city and shop. Retail ads show one piece, the delivered price you choose and COD.',
+    ],
+    cards: [
+      { title: 'Saree resellers', desc: 'Hindi ads for shopkeepers in UP, Bihar, Rajasthan and the south, opening on WhatsApp.', to: '/industries/manufacturers-exporters' },
+      { title: 'Retail fashion stores', desc: 'Catalogue and sales campaigns with fresh designs every week.', to: '/industries/ecommerce-d2c' },
+      { title: 'Lab-grown diamond jewellery', desc: 'Education videos, certificate details and video-call booking.', to: '/industries/retail-showrooms' },
+      { title: 'Vesu, Pal & Sarthana projects', desc: 'Flat and shop enquiries with GujRERA details.', to: '/industries/real-estate' },
+      { title: 'Salons & clinics', desc: 'Area-wise campaigns for Adajan, Athwa and Vesu.', to: '/industries/salons-beauty' },
+    ],
+    localH2: 'What we adjust for Surat',
+    local: [
+      '**Real fabric video**: movement and border close-ups instead of edited posters',
+      '**New creatives often**, because designs get old quickly in this market',
+      '**COD orders confirmed on WhatsApp** before packing',
+      '**Repeat resellers kept separate** from new ones, so you do not pay to find the same person twice',
+    ],
+    faqs: [
+      ['Can you stop single-piece enquiries on wholesale ads?', 'We can reduce them a lot by stating the minimum order in the ad, the first message and the form. A few will always come through.'],
+      ['Can AI videos be used for saree ads?', 'Yes, made from your real product photos, with colour and border checked. See [AI product videos](/services/ai-product-videos).'],
+    ],
+  }),
+
+  page('kochi', 'Kochi', {
+    banner: 'Facebook and Instagram ads for Kochi resorts, study-abroad consultants, gold and bridal stores, hospitals and builders, aimed at Kerala, the rest of India and NRIs in the Gulf.',
+    h2: 'One business, three audiences',
+    intro: [
+      'A Kochi builder may sell to a family in Kakkanad and another in Abu Dhabi. A resort needs couples from Delhi in winter and Kerala families in the school holidays. Showing everyone the same ad makes it weak for all of them.',
+      'We build [Meta ads](/services/meta-ads) in separate groups with their own language, timing and next step. Enquiries from abroad get a call-back time question, so nobody is phoned at midnight.',
+    ],
+    cards: [
+      { title: 'Resorts & houseboats', desc: 'Package ads for north and west India with travel-month questions.', to: '/industries/hotels-travel' },
+      { title: 'Study abroad & nursing jobs', desc: 'Intake campaigns that ask for qualification, country and language test.', to: '/industries/immigration-consultants' },
+      { title: 'NRI property', desc: 'Project videos, K-RERA number and video-call visits.', to: '/industries/real-estate' },
+      { title: 'Gold & bridal wear', desc: 'Onam and wedding-season campaigns leading to store appointments.', to: '/industries/retail-showrooms' },
+      { title: 'Hospitals & Ayurveda', desc: 'Factual campaigns within health advertising rules.', to: '/industries/clinics' },
+    ],
+    localH2: 'What we adjust for Kochi',
+    local: [
+      '**Malayalam for Kerala**, reviewed by your team; Hindi and English for travellers',
+      '**Gulf audiences in their own time zone**, with ads and calls planned for evenings there',
+      '**Honest travel photos**, since guests compare them with reviews',
+      '**No promised visas, jobs or cures**. Meta rejects such ads and they damage trust',
+    ],
+    faqs: [
+      ['Can Meta ads reach Malayalis in the UAE and Saudi Arabia?', 'Yes. We can choose the country and the ad language. Housing, job and credit ads have tighter targeting rules, and we plan within them.'],
+      ['Do ads work for a small homestay?', 'They can in season, with a small budget and quick replies. Keep your Google listing and photos updated as well, because guests will check.'],
+    ],
+  }),
+
+  page('coimbatore', 'Coimbatore', {
+    banner: 'Facebook and Instagram ads for Coimbatore appliance brands, colleges, hospitals, jewellers, property projects and manufacturers who want dealers in other states.',
+    h2: 'Use Meta for dealers and families, Google for engineers',
+    intro: [
+      'An engineer who needs a pump today will search on Google. A shopkeeper in Nagpur who might become your dealer, or a parent choosing a college, can be reached much earlier on Facebook and Instagram.',
+      'So we use [Meta ads](/services/meta-ads) in Coimbatore where they fit: dealer recruitment, admissions, appliances, jewellery and healthcare. If your buyers only search, we will tell you to spend on Google instead.',
+    ],
+    cards: [
+      { title: 'Dealer recruitment', desc: 'State-wise Hindi and English campaigns asking about current business and territory.', to: '/industries/manufacturers-exporters' },
+      { title: 'College admissions', desc: 'Tamil and Malayalam audiences, timed around results and counselling.', to: '/industries/education' },
+      { title: 'Wet grinders & appliances', desc: 'Demonstration videos and online orders.', to: '/industries/ecommerce-d2c' },
+      { title: 'Jewellery & silk', desc: 'Wedding and festival campaigns for RS Puram and Cross Cut Road stores.', to: '/industries/retail-showrooms' },
+      { title: 'Plots & villas', desc: 'Project ads with TNRERA details and visit booking.', to: '/industries/real-estate' },
+    ],
+    localH2: 'What we adjust for Coimbatore',
+    local: [
+      '**The product working**: a running machine holds attention better than a brochure cover',
+      '**Tiruppur, Erode, Pollachi and Palakkad** added when customers travel from there',
+      '**Territory and turnover questions** for dealer enquiries',
+      '**Tamil for local families**, Hindi for northern dealers',
+    ],
+    faqs: [
+      ['Can Meta ads find dealers for our pumps or grinders?', 'Yes, this is one of the better uses. The form should ask about city, present business and brands handled, so your sales team calls only suitable people.'],
+      ['Should we choose Meta or Google Ads?', 'Google for buyers already searching, Meta for dealers and consumers. Read [Meta Ads vs Google Ads](/blog/meta-ads-vs-google-ads).'],
+    ],
+  }),
 ];
 
-const NAMES = { delhi: 'Delhi', noida: 'Noida', 'greater-noida': 'Greater Noida', ghaziabad: 'Ghaziabad', indirapuram: 'Indirapuram', gurugram: 'Gurugram', faridabad: 'Faridabad', lucknow: 'Lucknow', meerut: 'Meerut', agra: 'Agra', kanpur: 'Kanpur', varanasi: 'Varanasi', chandigarh: 'Chandigarh', mohali: 'Mohali', panchkula: 'Panchkula', ludhiana: 'Ludhiana', jaipur: 'Jaipur', dehradun: 'Dehradun', hyderabad: 'Hyderabad', bengaluru: 'Bengaluru', pune: 'Pune', mumbai: 'Mumbai' };
+const NAMES = { ahmedabad: 'Ahmedabad', chennai: 'Chennai', kolkata: 'Kolkata', indore: 'Indore', surat: 'Surat', kochi: 'Kochi', coimbatore: 'Coimbatore', delhi: 'Delhi', noida: 'Noida', 'greater-noida': 'Greater Noida', ghaziabad: 'Ghaziabad', indirapuram: 'Indirapuram', gurugram: 'Gurugram', faridabad: 'Faridabad', lucknow: 'Lucknow', meerut: 'Meerut', agra: 'Agra', kanpur: 'Kanpur', varanasi: 'Varanasi', chandigarh: 'Chandigarh', mohali: 'Mohali', panchkula: 'Panchkula', ludhiana: 'Ludhiana', jaipur: 'Jaipur', dehradun: 'Dehradun', hyderabad: 'Hyderabad', bengaluru: 'Bengaluru', pune: 'Pune', mumbai: 'Mumbai' };
 
 // Quick answers reuse each page's own banner, framed as a question.
 const answers = Object.fromEntries(pages.map((p) => [

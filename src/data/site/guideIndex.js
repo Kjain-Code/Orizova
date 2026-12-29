@@ -3,6 +3,7 @@
 // industry and city pages it helps (previously most posts were reachable only
 // from /blog and their siblings).
 export const guideIndex = [
+  { slug: 'whatsapp-automation-for-business-india', label: 'Guide: WhatsApp automation for business', pages: ['/services/whatsapp-business-api', '/services/whatsapp-shopify-automation', '/services/meta-ads', '/services/digital-marketing', '/industries/clinics', '/industries/education', '/industries/real-estate', '/industries/salons-beauty', '/industries/restaurants-cafes', '/locations/kolkata', '/locations/indore', '/locations/surat', '/locations/kochi', '/locations/coimbatore'] },
   { slug: 'whatsapp-business-api-pricing-india', label: 'Guide: WhatsApp API pricing in India', pages: ['/services/whatsapp-business-api', '/services/whatsapp-shopify-automation', '/industries/ecommerce-d2c'] },
   { slug: 'whatsapp-business-app-vs-api', label: 'Guide: WhatsApp Business app or API?', pages: ['/services/whatsapp-business-api', '/services/whatsapp-shopify-automation', '/industries/retail-showrooms'] },
   { slug: 'whatsapp-business-api-setup-documents', label: 'Guide: WhatsApp Business API documents and steps', pages: ['/services/whatsapp-business-api'] },

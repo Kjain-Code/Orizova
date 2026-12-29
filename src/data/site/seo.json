@@ -27,7 +27,7 @@
       "title": "Website Development Company in India | Orizova Digital",
       "description": "Website development company in India: fast, mobile-first business websites, online stores and web apps for businesses in every city, delivered remotely.",
       "h1": "Website Development Company — Websites That Bring Enquiries",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-29"
     },
     {
       "key": "service:clinic-website-development",
@@ -117,7 +117,7 @@
       "title": "Meta Ads Agency in India – Facebook & Instagram Ads",
       "description": "Meta ads agency for businesses across India: Facebook and Instagram ads, click-to-WhatsApp campaigns and lead forms that bring real enquiries, not junk.",
       "h1": "Meta Ads Agency — Facebook & Instagram Ads That Bring Enquiries",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-29"
     },
     {
       "key": "service:google-ads",
@@ -162,7 +162,7 @@
       "title": "AI Video Production in India (2026): UGC, Product & Avatar",
       "description": "AI video agency for Indian brands: UGC ads, product videos and AI presenters in Hindi & English, scripted and edited. AI video ads from ₹1,299 per ad.",
       "h1": "AI Video Production Company — UGC Ads, Product & Avatar Videos",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-29"
     },
     {
       "key": "service:ai-ugc-ads",
@@ -245,7 +245,7 @@
       "title": "Cities We Serve Across India | Orizova Digital",
       "description": "Orizova Digital works with businesses across India — local website, SEO and ads pages for Delhi NCR, Lucknow, Chandigarh, Jaipur, Hyderabad, Bengaluru and more.",
       "h1": "Working Across India — Websites, SEO & Ads in Your City",
-      "lastmod": "2026-10-25"
+      "lastmod": "2026-12-29"
     },
     {
       "key": "city:ghaziabad",
@@ -1238,6 +1238,69 @@
       "lastmod": "2026-12-26"
     },
     {
+      "key": "cityservice:ahmedabad/meta-ads",
+      "path": "/locations/ahmedabad/meta-ads",
+      "priority": "0.9",
+      "title": "Meta Ads Agency in Ahmedabad – Facebook & Instagram Ads",
+      "description": "Facebook and Instagram ads for Ahmedabad garment, jewellery, property, food and education businesses, in Gujarati or Hindi, with WhatsApp enquiries.",
+      "h1": "Meta Ads Agency in Ahmedabad",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:chennai/meta-ads",
+      "path": "/locations/chennai/meta-ads",
+      "priority": "0.9",
+      "title": "Meta Ads Agency in Chennai – Facebook & Instagram Ads",
+      "description": "Facebook and Instagram ads for Chennai colleges, hospitals, silk and jewellery stores, property projects and home services, in Tamil or English.",
+      "h1": "Meta Ads Agency in Chennai",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:kolkata/meta-ads",
+      "path": "/locations/kolkata/meta-ads",
+      "priority": "0.9",
+      "title": "Meta Ads Agency in Kolkata – Facebook & Instagram Ads",
+      "description": "Facebook and Instagram ads for Kolkata saree shops, jewellers, coaching centres, restaurants and property, in Bengali, Hindi or English.",
+      "h1": "Meta Ads Agency in Kolkata",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:indore/meta-ads",
+      "path": "/locations/indore/meta-ads",
+      "priority": "0.9",
+      "title": "Meta Ads Agency in Indore – Facebook & Instagram Ads",
+      "description": "Facebook and Instagram ads for Indore institutes, hospitals, food brands, stores and property, reaching Ujjain, Dewas and Dhar as well.",
+      "h1": "Meta Ads Agency in Indore",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:surat/meta-ads",
+      "path": "/locations/surat/meta-ads",
+      "priority": "0.9",
+      "title": "Meta Ads Agency in Surat – Facebook & Instagram Ads",
+      "description": "Facebook and Instagram ads for Surat saree wholesalers, fashion brands, diamond jewellery and builders. Separate ads for resellers and retail buyers.",
+      "h1": "Meta Ads Agency in Surat",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:kochi/meta-ads",
+      "path": "/locations/kochi/meta-ads",
+      "priority": "0.9",
+      "title": "Meta Ads Agency in Kochi – Facebook & Instagram Ads",
+      "description": "Facebook and Instagram ads for Kochi resorts, study-abroad consultants, jewellers, hospitals and builders, for Kerala, India and NRI buyers.",
+      "h1": "Meta Ads Agency in Kochi",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:coimbatore/meta-ads",
+      "path": "/locations/coimbatore/meta-ads",
+      "priority": "0.9",
+      "title": "Meta Ads Agency in Coimbatore – Facebook & Instagram Ads",
+      "description": "Facebook and Instagram ads for Coimbatore appliance brands, colleges, hospitals and jewellers, and for manufacturers who want dealers.",
+      "h1": "Meta Ads Agency in Coimbatore",
+      "lastmod": "2026-12-29"
+    },
+    {
       "key": "cityservice:delhi/social-media-marketing",
       "path": "/locations/delhi/social-media-marketing",
       "priority": "0.9",
@@ -1490,6 +1553,96 @@
       "lastmod": "2026-12-10"
     },
     {
+      "key": "city:kolkata",
+      "path": "/locations/kolkata",
+      "priority": "0.8",
+      "title": "Digital Marketing Agency in Kolkata | Orizova Digital",
+      "description": "Websites, Meta ads, SEO, AI videos and WhatsApp automation for Kolkata shops, exporters, coaching centres and clinics, in Bengali, Hindi or English.",
+      "h1": "Digital Marketing Agency in Kolkata",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:kolkata/website-development",
+      "path": "/locations/kolkata/website-development",
+      "priority": "0.9",
+      "title": "Website Development Company in Kolkata | Orizova",
+      "description": "Website design for Kolkata saree stores, jewellers, wholesalers, exporters, coaching centres and clinics. Mobile-first, WhatsApp-ready, fixed quote.",
+      "h1": "Website Development Company in Kolkata",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "city:indore",
+      "path": "/locations/indore",
+      "priority": "0.8",
+      "title": "Digital Marketing Agency in Indore | Orizova Digital",
+      "description": "Websites, Meta ads, SEO, AI videos and WhatsApp automation for Indore food brands, institutes, clinics, property projects and suppliers.",
+      "h1": "Digital Marketing Agency in Indore",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:indore/website-development",
+      "path": "/locations/indore/website-development",
+      "priority": "0.9",
+      "title": "Website Development Company in Indore | Orizova",
+      "description": "Hindi and English websites for Indore food brands, coaching institutes, hospitals, property projects and suppliers. WhatsApp-ready, with a fixed quote.",
+      "h1": "Website Development Company in Indore",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "city:surat",
+      "path": "/locations/surat",
+      "priority": "0.8",
+      "title": "Digital Marketing Agency in Surat | Orizova Digital",
+      "description": "Websites, Meta ads, AI product videos, SEO and WhatsApp automation for Surat saree sellers, textile units, jewellery brands, builders and clinics.",
+      "h1": "Digital Marketing Agency in Surat",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:surat/website-development",
+      "path": "/locations/surat/website-development",
+      "priority": "0.9",
+      "title": "Website Development Company in Surat | Orizova",
+      "description": "Online saree stores, wholesale textile catalogues, jewellery and builder websites for Surat, with COD and WhatsApp enquiries. Fixed quote after a call.",
+      "h1": "Website Development Company in Surat",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "city:kochi",
+      "path": "/locations/kochi",
+      "priority": "0.8",
+      "title": "Digital Marketing Agency in Kochi | Orizova Digital",
+      "description": "Websites, Meta ads, SEO, AI videos and WhatsApp automation for Kochi resorts, hospitals, consultants, exporters and builders, including NRI buyers.",
+      "h1": "Digital Marketing Agency in Kochi",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:kochi/website-development",
+      "path": "/locations/kochi/website-development",
+      "priority": "0.9",
+      "title": "Website Development Company in Kochi | Orizova",
+      "description": "Websites for Kochi resorts, hospitals, study-abroad consultants, exporters and builders, planned for customers across India and the Gulf. Fixed quote.",
+      "h1": "Website Development Company in Kochi",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "city:coimbatore",
+      "path": "/locations/coimbatore",
+      "priority": "0.8",
+      "title": "Digital Marketing Agency in Coimbatore | Orizova",
+      "description": "Websites, SEO, Meta ads, AI videos and WhatsApp automation for Coimbatore manufacturers, textile firms, colleges, hospitals and stores.",
+      "h1": "Digital Marketing Agency in Coimbatore",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "cityservice:coimbatore/website-development",
+      "path": "/locations/coimbatore/website-development",
+      "priority": "0.9",
+      "title": "Website Design & Development Company in Coimbatore",
+      "description": "Website design for Coimbatore pump, motor, textile and appliance makers, colleges and hospitals: product pages that get found, with a fixed quote.",
+      "h1": "Website Design & Development Company in Coimbatore",
+      "lastmod": "2026-12-29"
+    },
+    {
       "key": "industries",
       "path": "/industries",
       "priority": "0.7",
@@ -1677,6 +1830,16 @@
       "description": "Practical guides for business owners in India: website, SEO, Meta Ads, Google Ads and social media costs, WhatsApp marketing, AI video and B2B leads.",
       "h1": "Practical Guides on Websites, SEO & Digital Marketing",
       "lastmod": "2026-12-29"
+    },
+    {
+      "key": "post:whatsapp-automation-for-business-india",
+      "path": "/blog/whatsapp-automation-for-business-india",
+      "priority": "0.7",
+      "title": "WhatsApp Automation for Business in India: Where to Start",
+      "description": "WhatsApp automation for business: what to automate first, how a chatbot should hand over to a person, bulk message rules, costs and the first steps.",
+      "h1": "WhatsApp Automation for Business: What to Automate and How to Start",
+      "lastmod": "2026-12-29",
+      "image": "/og-whatsapp-business-api.png"
     },
     {
       "key": "post:whatsapp-business-api-pricing-india",

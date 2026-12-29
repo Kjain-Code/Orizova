@@ -216,6 +216,8 @@ const whatsappPages = {
           ['Can I message people who never gave permission?', `No. [WhatsApp’s policy](${DOCS}/getting-opt-in) requires opt-in before you message someone. A bought list leads to blocks and reports, which can get your number limited. You can collect permission on your website, checkout, ads and shop counter.`],
           ['How many people can I message in a day?', `Meta starts new businesses at 250 unique people in a rolling 24 hours, outside open chats. Verifying your business is one way to reach 2,000. After that, [the limit can rise in steps](${DOCS}/messaging-limits) if your message quality stays good.`],
           ['Who owns the account and the contacts?', 'You do. The Meta Business Manager, phone number, templates and contact list are in your business’s name, and Meta bills your card directly.'],
+          ['Can I get WhatsApp automation and a chatbot for my business?', 'Yes. A chatbot can answer common questions, collect details and pass the chat to your team. Our technology partner builds it as part of the setup. Our [WhatsApp automation guide](/blog/whatsapp-automation-for-business-india) shows what to automate first.'],
+          ['Can I send bulk WhatsApp messages with the API?', 'Yes, to people who agreed to hear from you, using templates approved by Meta and within your sending limit. Bulk sender tools that use ordinary WhatsApp are not the official API and can get a number blocked.'],
         ],
       },
     ],

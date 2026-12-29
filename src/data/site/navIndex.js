@@ -16,7 +16,7 @@ export const isFocusIndustry = (slug) => focusIndustries.some((f) => f.slug === 
 // by siteIndex.test.js, so the full list need not be downloaded for a count.
 export const INDUSTRY_COUNT = 19;
 
-export const cityZones = ['Delhi NCR', 'Uttar Pradesh', 'Punjab, Haryana & Chandigarh Tricity', 'Rajasthan & Uttarakhand', 'South & West India'];
+export const cityZones = ['Delhi NCR', 'Uttar Pradesh', 'Punjab, Haryana & Chandigarh Tricity', 'Rajasthan & Uttarakhand', 'South & West India', 'East & Central India'];
 
 export const citiesIndex = [
   { slug: 'delhi', city: 'Delhi', region: 'Delhi', zone: 'Delhi NCR' },
@@ -43,4 +43,9 @@ export const citiesIndex = [
   { slug: 'pune', city: 'Pune', region: 'Maharashtra', zone: 'South & West India' },
   { slug: 'mumbai', city: 'Mumbai', region: 'Maharashtra', zone: 'South & West India' },
   { slug: 'ahmedabad', city: 'Ahmedabad', region: 'Gujarat', zone: 'South & West India' },
+  { slug: 'surat', city: 'Surat', region: 'Gujarat', zone: 'South & West India' },
+  { slug: 'coimbatore', city: 'Coimbatore', region: 'Tamil Nadu', zone: 'South & West India' },
+  { slug: 'kochi', city: 'Kochi', region: 'Kerala', zone: 'South & West India' },
+  { slug: 'kolkata', city: 'Kolkata', region: 'West Bengal', zone: 'East & Central India' },
+  { slug: 'indore', city: 'Indore', region: 'Madhya Pradesh', zone: 'East & Central India' },
 ];

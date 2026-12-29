@@ -378,3 +378,8 @@ Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Check
 - **WooCommerce:** the plans list only Shopify, so it is no longer a target in titles, descriptions or H1s. Body copy still mentions it, owner to confirm.
 - **Tags:** twitter:url on every page. The ads page has its own canonical, breadcrumb and FAQ schema and stays noindex.
 - **Speed:** the later app script now also covers the WhatsApp guides (LATE_JS in prerender.js).
+
+## 29 Dec 2026 — India keyword expansion (branch india-keywords, not deployed)
+- **New cities:** Kolkata, Indore, Surat, Kochi, Coimbatore (hub, website development, Meta ads). Meta ads pages also for Ahmedabad and Chennai. City count 24 → 29. New zone "East & Central India".
+- **New guide:** /blog/whatsapp-automation-for-business-india (posts-m.js).
+- **Service pages:** Facebook/Instagram ads agency, website design company and WhatsApp automation wording added as sections and FAQs. Keyword list in INDIA-KEYWORD-PLAN.md.
