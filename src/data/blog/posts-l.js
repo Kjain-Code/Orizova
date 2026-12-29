@@ -168,7 +168,7 @@ const postsL = [
             ['Home business, a few orders a day', 'App', 'One person can answer everything'],
             ['Local shop with walk-in customers', 'App', 'A catalogue and quick replies are enough'],
             ['Shopify or WooCommerce store with daily COD orders', 'API', 'Confirmations and updates run without typing'],
-            ['Brand with a support team', 'API', 'Shared inbox, assigned chats, notes'],
+            ['Brand with a support team', 'API', 'Shared inbox (per-user add-on), assigned chats, notes'],
             ['Growing store where the owner still replies', 'Both', 'Keep the app, automate the order messages'],
           ],
         },

@@ -14,5 +14,7 @@ test('both plans and all seven limits are listed', () => {
 test('Plan B lists every integration and the inbox is shown as an add-on without a price', () => {
   const full = plans.plans[1].features.map((f) => f.text);
   expect(full).toEqual(expect.arrayContaining(['Shopify integration', 'WooCommerce integration', 'Custom webhook integration']));
+  const notInA = plans.plans[0].features.filter((f) => f.no).map((f) => f.text);
+  expect(notInA).toEqual(expect.arrayContaining(['Shopify integration', 'WooCommerce integration', 'Custom webhook integration']));
   expect(plans.note).toBe('Shared team inbox available (per-user add-on).');
 });

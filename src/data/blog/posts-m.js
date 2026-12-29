@@ -27,7 +27,7 @@ const postsM = [
           head: ['Level', 'What it does', 'Suits'],
           rows: [
             ['WhatsApp Business app', 'Greeting message, away message, quick replies, labels and a catalogue', 'One person answering a manageable number of chats'],
-            ['API with a chatbot and inbox', 'Answers common questions, collects details, assigns chats to staff', 'Teams that share one number'],
+            ['API with a chatbot and shared inbox (per-user add-on)', 'Answers common questions, collects details, assigns chats to staff', 'Teams that share one number'],
             ['API connected to a store or CRM', 'Sends a message when something happens: an order, a missed payment, a booked visit', 'Online stores, clinics, institutes and sales teams'],
           ],
         },
@@ -94,7 +94,7 @@ const postsM = [
     ],
     faqs: [
       ['What is WhatsApp automation?', 'It is the use of software to send or answer WhatsApp messages without typing each one: a welcome reply, an order update, an appointment reminder or a chatbot that collects details before a person joins.'],
-      ['Can I automate WhatsApp for free?', 'Partly. The WhatsApp Business app has greeting messages, away messages and quick replies at no charge. Chatbots, shared inboxes and store-triggered messages need the API and a platform.'],
+      ['Can I automate WhatsApp for free?', 'Partly. The WhatsApp Business app has greeting messages, away messages and quick replies at no charge. Chatbots, shared inboxes (per-user add-on) and store-triggered messages need the API and a platform.'],
       ['Is WhatsApp automation legal in India?', 'Automating messages is allowed when you follow WhatsApp’s rules, message people who agreed to hear from you and respect requests to stop. Privacy law also applies to the customer data you store, so ask a professional if you are unsure.'],
       ['Can automation work in Hindi and other Indian languages?', 'Yes. Templates and chatbot replies can be written in Hindi, English and many regional languages. Have a native speaker check them.'],
       ['Will a chatbot replace my staff?', 'It should not. It handles repeated questions and collects details, so your staff can spend their time on people who are ready to buy.'],

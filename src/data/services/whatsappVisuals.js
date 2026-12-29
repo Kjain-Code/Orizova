@@ -54,7 +54,7 @@ const visuals = {
         { kind: 'Message', title: 'Welcome with buttons', text: 'Prices, sizes, talk to us' },
         { kind: 'Reply', title: 'Customer taps one', text: '“Talk to us”' },
       ],
-      ends: ['Asked for a person: goes to the team inbox', 'Tapped prices: gets the catalogue'],
+      ends: ['Asked for a person: goes to the team inbox (per-user add-on)', 'Tapped prices: gets the catalogue'],
     },
     calculator: {
       tag: 'Calculator',

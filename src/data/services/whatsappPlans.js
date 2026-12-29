@@ -18,6 +18,8 @@ const plans = {
         { text: 'Bulk broadcasts, template management and delivery tracking' },
         { text: 'CRM', no: true },
         { text: 'Shopify integration', no: true },
+        { text: 'WooCommerce integration', no: true },
+        { text: 'Custom webhook integration', no: true },
         { text: 'DIY bot builder and automation builder', no: true },
         { text: 'WhatsApp Commerce Store', no: true },
       ],

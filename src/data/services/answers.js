@@ -7,7 +7,7 @@
 const answers = {
   '/services/whatsapp-business-api': {
     q: 'What does the WhatsApp Business API service from Orizova Digital include?',
-    a: 'Orizova Digital helps businesses across India choose a WhatsApp Business API plan and get started. Our technology partner provides the platform, setup and support: approved templates, broadcasts to opted-in contacts, a chatbot, a shared inbox, CRM, and Shopify or WooCommerce sync. You get a custom quote. Meta’s message charges are separate, and you pay them directly to Meta.',
+    a: 'Orizova Digital helps businesses across India choose a WhatsApp Business API plan and get started. Our technology partner provides the platform, setup and support: approved templates, broadcasts to opted-in contacts, a chatbot, a shared inbox (per-user add-on), CRM, and Shopify or WooCommerce sync. You get a custom quote. Meta’s message charges are separate, and you pay them directly to Meta.',
   },
   '/services/whatsapp-shopify-automation': {
     q: 'What can WhatsApp automation do for a Shopify store?',

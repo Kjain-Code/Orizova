@@ -44,16 +44,16 @@ const whatsappPages = {
       events: [
         { title: 'Bot answered', text: 'And offered the next step' },
         { title: 'Contact saved in CRM', text: 'Oily skin, vitamin C serum' },
-        { title: 'Chat assigned', text: 'To Riya in the team inbox' },
+        { title: 'Chat assigned', text: 'Team inbox (per-user add-on)' },
       ],
     },
     points: ['Official Meta WhatsApp Cloud API', 'The number and Meta account stay yours', 'Setup and support through our technology partner'],
-    banner: 'Broadcasts, chatbot, team inbox and store messages on one WhatsApp number. We help you choose the right plan, with setup and support through our technology partner.',
+    banner: 'Broadcasts, chatbot, team inbox (per-user add-on) and store messages on one WhatsApp number. We help you choose the right plan, with setup and support through our technology partner.',
     intro: {
       h2: 'One number your whole team can sell and support from',
       paras: [
         'WhatsApp usually starts on one phone. Then enquiries grow. Two people need to reply, an offer has to reach hundreds of customers, and somebody forgets to follow up. The free app was not built for that.',
-        'The official Meta WhatsApp Cloud API was. It brings approved message templates, broadcasts to people who opted in, a chatbot, a shared inbox, a CRM and a link to your Shopify or WooCommerce store.',
+        'The official Meta WhatsApp Cloud API was. It brings approved message templates, broadcasts to people who opted in, a chatbot, a shared inbox (per-user add-on), a CRM and a link to your Shopify or WooCommerce store.',
         'Orizova Digital helps businesses across India decide what they need, choose a plan and get started. The platform, setup and support are provided by our technology partner.',
       ],
     },
@@ -97,7 +97,7 @@ const whatsappPages = {
           },
           {
             when: 'The next morning',
-            what: 'The chat is in the CRM with her notes. A team member replies from the shared inbox.',
+            what: 'The chat is in the CRM with her notes. A team member replies from the shared inbox (per-user add-on).',
             category: 'service',
             messages: [
               ['biz', 'Good morning, Riya here. Use the serum in the morning and retinol at night.'],
@@ -155,7 +155,7 @@ const whatsappPages = {
           { title: 'Official Cloud API setup', desc: 'Meta Business Manager, phone number, display name, business profile and billing, set up in your own Meta account. You can also apply for the blue tick. Meta decides whether to approve it.' },
           { title: 'Broadcasts with approved templates', desc: 'Images, videos, PDFs, catalogues and buttons, sent to contacts who opted in. Upload a CSV, schedule the send, then see delivered, read and clicked.' },
           { title: 'Chatbot and automation builder', desc: 'A bot that answers common questions, shares price lists, asks qualifying questions and books appointments, then hands the chat to a person.' },
-          { title: 'Shared team inbox', desc: 'Your team replies from one number on their own screens. Assign chats, leave notes and see what is still waiting.' },
+          { title: 'Shared team inbox (per-user add-on)', desc: 'Your team replies from one number on their own screens. Assign chats, leave notes and see what is still waiting.' },
           { title: 'Built-in CRM', desc: 'Tag contacts, move leads through stages and set follow-ups, so a chat does not disappear up the screen.' },
           { title: 'WhatsApp store and Shopify sync', desc: 'Show products inside WhatsApp and take orders there, or connect your Shopify or WooCommerce store.', to: '/services/whatsapp-shopify-automation', cta: 'WhatsApp for online stores' },
         ],
@@ -323,7 +323,7 @@ const whatsappPages = {
           { title: 'Order and payment alerts', desc: 'Messages for payment received, shipped, out for delivery and delivered, triggered by your store.' },
           { title: 'Catalogue and WhatsApp store', desc: 'Customers browse products and place an order without leaving the chat.' },
           { title: 'Winback and repeat orders', desc: 'Refill reminders and new-arrival messages based on what a customer bought.' },
-          { title: 'Replies in one inbox', desc: 'When a customer answers an automated message, your team sees it with the order details.' },
+          { title: 'Replies in one inbox', desc: 'When a customer answers an automated message, your team sees it with the order details in the shared inbox (per-user add-on).' },
         ],
       },
       { type: 'flow', ...visuals.shop.flow },

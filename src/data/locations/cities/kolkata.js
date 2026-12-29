@@ -30,7 +30,7 @@ const hub = {
         { title: 'Website development in Kolkata', desc: 'Shop, exporter, coaching and clinic websites with WhatsApp and Google set up.', to: '/locations/kolkata/website-development', cta: 'Websites in Kolkata' },
         { title: 'Meta ads in Kolkata', desc: 'Facebook and Instagram ads for sarees, jewellery, admissions and food brands.', to: '/locations/kolkata/meta-ads', cta: 'Meta ads in Kolkata' },
         { title: 'AI video ads', desc: 'Presenter and product videos in Hindi or English, made without a shoot.', to: '/services/ai-video-production' },
-        { title: 'WhatsApp automation', desc: 'Order updates, broadcasts and a shared inbox. Setup and support come through our technology partner.', to: '/services/whatsapp-business-api' },
+        { title: 'WhatsApp automation', desc: 'Order updates, broadcasts and a shared inbox (per-user add-on). Setup and support come through our technology partner.', to: '/services/whatsapp-business-api' },
       ],
     },
     {
