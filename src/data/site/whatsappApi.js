@@ -9,6 +9,7 @@ export const WA_API_SERVICES = ['whatsapp-business-api', 'whatsapp-shopify-autom
 
 // Blog posts that lead to one of the two service pages (and its enquiry form).
 export const WA_API_POSTS = {
+  'whatsapp-automation-for-business-india': WA_API_PATH,
   'reduce-cod-rto-whatsapp-confirmation': WA_SHOP_PATH,
   'whatsapp-abandoned-cart-recovery-shopify': WA_SHOP_PATH,
   'whatsapp-business-api-pricing-india': WA_API_PATH,
@@ -21,6 +22,7 @@ const MESSAGES = {
   [WA_API_PATH]: 'Hi Orizova, I am on your WhatsApp Business API page and want a custom quote. My business is: ',
   [WA_SHOP_PATH]: 'Hi Orizova, I am on your WhatsApp for Shopify & WooCommerce page and want a custom quote. My store is: ',
   [WA_LP_PATH]: 'Hi Orizova, I saw your WhatsApp API ad and want a custom quote. My business is: ',
+  'whatsapp-automation-for-business-india': 'Hi Orizova, I read your WhatsApp automation guide and want a custom quote. My business is: ',
   'reduce-cod-rto-whatsapp-confirmation': 'Hi Orizova, I read your guide on COD confirmation and want a custom quote. My store is: ',
   'whatsapp-abandoned-cart-recovery-shopify': 'Hi Orizova, I read your guide on WhatsApp cart recovery and want a custom quote. My store is: ',
   'whatsapp-business-api-pricing-india': 'Hi Orizova, I read your WhatsApp API pricing guide and want a custom quote. My business is: ',

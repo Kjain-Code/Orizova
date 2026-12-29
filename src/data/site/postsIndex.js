@@ -1,5 +1,6 @@
 // Blog cards for the home page.
 export const postsIndex = [
+  { slug: 'whatsapp-automation-for-business-india', category: 'Marketing', readMins: 8, title: 'WhatsApp Automation for Business: What to Automate and How to Start', excerpt: 'Three levels of automation, the first flow for each type of business and what to know about bulk messages.' },
   { slug: 'whatsapp-business-api-pricing-india', category: 'Marketing', readMins: 7, title: 'WhatsApp Business API Pricing in India: Meta’s Rates and Sample Bills', excerpt: 'Meta’s rate for each message type, which replies are free and three sample monthly bills.' },
   { slug: 'whatsapp-business-app-vs-api', category: 'Marketing', readMins: 7, title: 'WhatsApp Business App vs API: Which One Does Your Store Need?', excerpt: 'A short test, what changes when you switch, and how one number can use both.' },
   { slug: 'reduce-cod-rto-whatsapp-confirmation', category: 'E-commerce', readMins: 7, title: 'How to Reduce COD RTO with WhatsApp Order Confirmation', excerpt: 'The confirmation flow, sample messages and what to do when a COD customer does not reply.' },

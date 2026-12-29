@@ -382,3 +382,8 @@ Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Check
 ## 29 Dec 2026 — Forms moved to Web3Forms
 - FormSubmit was down (Cloudflare 521) all day, so every enquiry form failed. submitLead.js now sends through Web3Forms only. The access key is public by design; REACT_APP_WEB3FORMS_KEY in Vercel overrides it.
 - Web3Forms refuses server and headless requests (403), so test the form from a normal browser.
+
+## 29 Dec 2026 — India keyword expansion (branch india-keywords, deployed 29 Dec)
+- **New cities:** Kolkata, Indore, Surat, Kochi, Coimbatore (hub, website development, Meta ads). Meta ads pages also for Ahmedabad and Chennai. City count 24 → 29. New zone "East & Central India".
+- **New guide:** /blog/whatsapp-automation-for-business-india (posts-m.js).
+- **Service pages:** Facebook/Instagram ads agency, website design company and WhatsApp automation wording added as sections and FAQs. Keyword list in INDIA-KEYWORD-PLAN.md.

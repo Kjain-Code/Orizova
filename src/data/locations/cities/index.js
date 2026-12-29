@@ -21,10 +21,16 @@ import bengaluru from './bengaluru';
 import mumbai from './mumbai';
 import ahmedabad from './ahmedabad';
 import chennai from './chennai';
+import kolkata from './kolkata';
+import indore from './indore';
+import surat from './surat';
+import kochi from './kochi';
+import coimbatore from './coimbatore';
 
 const cities = [
   lucknow, indirapuram, gurugram, faridabad, greaterNoida, meerut, mohali, panchkula,
   jaipur, agra, kanpur, dehradun, ludhiana, hyderabad, pune, bengaluru, mumbai, ahmedabad, chennai,
+  kolkata, indore, surat, kochi, coimbatore,
 ];
 
 export default cities;

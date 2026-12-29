@@ -97,6 +97,15 @@ const servicePages = {
       },
       {
         type: 'prose',
+        tag: 'Design and development',
+        h2: 'Website design company or web development company?',
+        paras: [
+          'People search for both, and usually need both. A website designer decides how each page looks and what it says. A web developer builds it so it loads quickly, works on every phone and sends you the enquiry. At Orizova Digital one team does the two together, so nothing is lost between them.',
+          'If you run a small business, you may not need a large site at all. Five good pages, a WhatsApp button and a complete Google listing are a sensible beginning.',
+        ],
+      },
+      {
+        type: 'prose',
         tag: 'Pricing',
         h2: 'What affects the cost of a website?',
         paras: [
@@ -143,6 +152,7 @@ const servicePages = {
         type: 'faq',
         faqs: [
           ['Can I see websites you have already made?', 'Yes. The five projects at the top of this page link to their own write-ups, and our [portfolio](/portfolio) has the live links where the client’s site is online.'],
+          ['I am looking for a website designer near me. Do you work in my city?', 'We work from Delhi NCR with businesses across India. Planning, design approval and training happen on calls and WhatsApp, so you do not need to visit. We have [local pages for many cities](/locations), including [Mumbai](/locations/mumbai/website-development), [Kolkata](/locations/kolkata/website-development) and [Coimbatore](/locations/coimbatore/website-development).'],
           ['Which technology will you use for my website?', 'It depends on who updates it. Custom sites are usually built with Next.js or React. We suggest WordPress when your team edits often, and Shopify or WooCommerce for stores.'],
           ['How long does it take to build a website?', 'A focused business website usually takes a few weeks once your text and photos are ready. Stores, portals and larger sites are split into stages with their own dates.'],
           ['What do you need from me to begin?', 'Your logo, contact details, a list of services, any photos you have and two or three sites you like. We can write the page text from a call, and you approve it before launch.'],
@@ -541,6 +551,18 @@ const servicePages = {
       },
       {
         type: 'prose',
+        tag: 'One team',
+        h2: 'Facebook ads agency and Instagram ads agency in one',
+        paras: ['Facebook and Instagram ads are bought from the same Meta account, so you do not need two agencies. What changes is where each one does the heavy lifting:'],
+        bullets: [
+          '**Facebook ads** often suit property, finance, education and home services, where people read before they enquire',
+          '**Instagram ads** often suit fashion, food, beauty and D2C brands, where the picture or Reel makes the first impression',
+          '**Small businesses** can start with one campaign, one area and one WhatsApp number, then add more once the enquiries are good',
+        ],
+        after: ['We test both placements and move the budget to the one that brings better enquiries. Only want your page posts handled? See [Facebook page management](/services/facebook-page-management) and [Instagram management](/services/instagram-management).'],
+      },
+      {
+        type: 'prose',
         tag: 'Lead quality',
         h2: 'How we improve the quality of Meta leads',
         bullets: [
@@ -617,6 +639,13 @@ const servicePages = {
           { to: '/locations/bengaluru/meta-ads', label: 'Meta ads agency in Bengaluru' },
           { to: '/locations/pune/meta-ads', label: 'Meta ads agency in Pune' },
           { to: '/locations/mumbai/meta-ads', label: 'Meta ads agency in Mumbai' },
+          { to: '/locations/ahmedabad/meta-ads', label: 'Meta ads agency in Ahmedabad' },
+          { to: '/locations/chennai/meta-ads', label: 'Meta ads agency in Chennai' },
+          { to: '/locations/kolkata/meta-ads', label: 'Meta ads agency in Kolkata' },
+          { to: '/locations/indore/meta-ads', label: 'Meta ads agency in Indore' },
+          { to: '/locations/surat/meta-ads', label: 'Meta ads agency in Surat' },
+          { to: '/locations/kochi/meta-ads', label: 'Meta ads agency in Kochi' },
+          { to: '/locations/coimbatore/meta-ads', label: 'Meta ads agency in Coimbatore' },
         ],
       },
       {
