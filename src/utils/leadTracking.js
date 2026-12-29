@@ -30,6 +30,7 @@ const PAGE_TYPES = [
   [/^\/blog\//, 'blog_post'],
   [/^\/(portfolio|case-studies|creative-work)/, 'work'],
   [/^\/contact/, 'contact'],
+  [/^\/lp\//, 'ads_landing'],
 ];
 
 export const pageType = (path = window.location.pathname) => {

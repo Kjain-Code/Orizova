@@ -16,6 +16,7 @@ import './components/home/TrustSections.css';
 import './components/common/GoalPicker.css';
 import reportWebVitals from './reportWebVitals';
 import { installLeadTracking } from './utils/leadTracking';
+import { captureCampaign } from './utils/campaign';
 import { loadRouteMeta } from './data/site/routeMeta';
 // Styles for the code-split pages ship in the main stylesheet. The
 // pre-rendered HTML only links main.css, so when these lived in lazy chunks the
@@ -23,6 +24,7 @@ import { loadRouteMeta } from './data/site/routeMeta';
 import './components/common/PageBanner.css';
 import './components/content/ContentPage.css';
 import './components/content/OfferBlocks.css';
+import './components/common/AuditForm.css';
 import './pages/locations/LocationPage.css';
 import './components/common/CtaBand.css';
 import './components/sections/About.css';
@@ -78,6 +80,8 @@ if (GA_ID && !window.gtag && !window.__ORZ_GTM__) { // GTM present → GA4 runs 
 
 // WhatsApp / call / email clicks → GA4 + Meta Pixel events (src/utils/leadTracking.js).
 installLeadTracking();
+// Keep UTM / click ids for this visit, so the enquiry email shows the campaign.
+captureCampaign();
 
 // Every URL ships fully pre-rendered HTML (scripts/prerender.js). Hydrating it
 // — instead of throwing it away and rendering again — keeps the text that is

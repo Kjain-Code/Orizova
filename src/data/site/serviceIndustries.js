@@ -1,6 +1,8 @@
 // Which industries to link from each main service page ("Industries we do
 // this for"), so services, industries and cities are all cross-linked.
 export const serviceIndustries = {
+  'whatsapp-business-api': ['ecommerce-d2c', 'real-estate', 'education', 'architects', 'retail-showrooms', 'salons-beauty', 'hotels-travel', 'professional-services'],
+  'whatsapp-shopify-automation': ['ecommerce-d2c', 'retail-showrooms'],
   'website-development': ['clinics', 'real-estate', 'architects', 'education', 'dental-clinics', 'hotels-travel', 'manufacturers-exporters', 'startups-saas', 'professional-services'],
   'clinic-website-development': ['clinics', 'dental-clinics', 'skin-hair-clinics'],
   'ecommerce-solutions': ['ecommerce-d2c', 'retail-showrooms', 'manufacturers-exporters'],

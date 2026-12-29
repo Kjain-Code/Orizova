@@ -39,7 +39,7 @@ const ServicePage = () => {
   const aiVideo = AI_VIDEO_SERVICES.includes(service.slug);
   const aiTo = `${path}#${AI_VIDEO_FORM_ID}`;
   const offer = offerFor(path);
-  const message = offer ? offer.message : (aiVideo && AI_VIDEO_MESSAGE);
+  const message = offer ? offer.message : ((aiVideo && AI_VIDEO_MESSAGE) || null);
   const route = readRouteMeta(path) || {};
   const [h1Main, h1Place] = splitHeading(route.h1 || service.title, / (?=in [A-Z]|— )/);
   const faqs = collectFaqs(page.blocks);

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
   FiMenu, FiX, FiChevronDown, FiArrowRight, FiMonitor, FiSmartphone, FiTrendingUp,
-  FiPenTool, FiSearch, FiShoppingCart, FiInstagram, FiFacebook, FiLinkedin, FiTarget, FiMousePointer, FiMapPin, FiVideo, FiCpu, FiFilm,
+  FiPenTool, FiSearch, FiShoppingCart, FiInstagram, FiFacebook, FiLinkedin, FiTarget, FiMousePointer, FiMapPin, FiVideo, FiCpu, FiFilm, FiMessageCircle,
 } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
 import { whatsappLink } from '../../data/site/contact';
@@ -29,7 +29,7 @@ const chipsOf = (slug) => (BUILD_CHIPS[slug]
 
 const ICONS = {
   FiMonitor, FiSmartphone, FiTrendingUp, FiPenTool, FiSearch, FiShoppingCart,
-  FiInstagram, FiTarget, FiMousePointer, FiMapPin, FiVideo, FiCpu, FiFilm, FiFacebook, FiLinkedin,
+  FiInstagram, FiTarget, FiMousePointer, FiMapPin, FiVideo, FiCpu, FiFilm, FiFacebook, FiLinkedin, FiMessageCircle,
 };
 const GROUPS = [
   { name: 'Build', note: 'Websites, stores & apps' },
@@ -44,13 +44,24 @@ const Navbar = () => {
   const [mobileSvcOpen, setMobileSvcOpen] = useState(false);
   const [mobileIndOpen, setMobileIndOpen] = useState(false);
   const closeTimer = React.useRef(null);
+  const svcLink = React.useRef(null);
+  const escaped = React.useRef(false);
   const { pathname } = useLocation();
 
   // close menus whenever the page changes
   useEffect(() => { setMegaOpen(false); setMenuOpen(false); }, [pathname]);
 
   const openMega = () => { clearTimeout(closeTimer.current); setMegaOpen(true); };
-  const closeMega = () => { clearTimeout(closeTimer.current); closeTimer.current = setTimeout(() => setMegaOpen(false), 140); };
+  const closeMega = () => { clearTimeout(closeTimer.current); closeTimer.current = setTimeout(() => setMegaOpen(false), 220); };
+  // Escape closes the menu and puts the focus back on "Services" without reopening it.
+  const onMegaKey = (e) => {
+    if (e.key !== 'Escape' || !megaOpen) return;
+    escaped.current = true;
+    clearTimeout(closeTimer.current);
+    setMegaOpen(false);
+    if (svcLink.current) svcLink.current.focus();
+    escaped.current = false;
+  };
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
@@ -86,11 +97,12 @@ const Navbar = () => {
               className={`has-mega ${megaOpen ? 'is-open' : ''}`}
               onMouseEnter={openMega}
               onMouseLeave={closeMega}
-              onFocus={openMega}
+              onFocus={() => { if (!escaped.current) openMega(); }}
               onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) closeMega(); }}
-              onKeyDown={(e) => { if (e.key === 'Escape') setMegaOpen(false); }}
+              onKeyDown={onMegaKey}
             >
               <NavLink
+                ref={svcLink}
                 to={link.to}
                 className={({ isActive }) => `nav-link nav-link--mega ${isActive || pathname.startsWith('/services') ? 'active' : ''}`}
                 aria-haspopup="true"
@@ -99,9 +111,10 @@ const Navbar = () => {
                 {link.name} <FiChevronDown className="nav-caret" aria-hidden="true" />
               </NavLink>
               <div className="mega" role="region" aria-label="Services menu">
+                <div className="mega-panel">
                 <div className="mega-inner">
                   {GROUPS.map((g) => (
-                    <div className="mega-col" key={g.name}>
+                    <div className={`mega-col mega-col--${g.name.toLowerCase()}`} key={g.name}>
                       <p className="mega-head">{g.name}<span>{g.note}</span></p>
                       <ul>
                         {services.filter((x) => x.group === g.name).map((x) => {
@@ -148,6 +161,7 @@ const Navbar = () => {
                 <div className="mega-foot">
                   <Link to="/services" onClick={() => setMegaOpen(false)}>View all services <FiArrowRight aria-hidden="true" /></Link>
                   <span>Websites · SEO · Google &amp; Meta Ads · Social Media · Video — for businesses across India</span>
+                </div>
                 </div>
               </div>
             </li>

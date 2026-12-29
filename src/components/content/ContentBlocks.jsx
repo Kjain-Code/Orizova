@@ -287,14 +287,14 @@ const FaqItem = ({ q, a, defaultOpen }) => {
   );
 };
 
-export const Faqs = ({ h2 = 'Frequently asked questions', faqs, tag = 'FAQs', message }) => (
+export const Faqs = ({ h2 = 'Frequently asked questions', faqs, tag = 'FAQs', message, ask = true }) => (
   <div className="loc-block cb-faqs">
     <div className="cb-faqs-left">
       <SectionHead tag={tag} h2={h2} />
-      <p className="loc-text">Can&apos;t find your answer? Ask us directly — we usually reply quickly on WhatsApp.</p>
-      <a href={message ? waLink(message) : whatsappLink} target="_blank" rel="noopener noreferrer" className="cb-faq-cta" data-cta="faq">
+      {ask && <p className="loc-text">Can&apos;t find your answer? Ask us directly — we usually reply quickly on WhatsApp.</p>}
+      {ask && <a href={message ? waLink(message) : whatsappLink} target="_blank" rel="noopener noreferrer" className="cb-faq-cta" data-cta="faq">
         <FaWhatsapp aria-hidden="true" /> Ask on WhatsApp
-      </a>
+      </a>}
     </div>
     <div className="cb-faqs-list">
       {faqs.map(([q, a], i) => <FaqItem key={q} q={q} a={a} defaultOpen={i === 0} />)}
@@ -401,8 +401,10 @@ export const Examples = ({ tag = 'Examples', h2, intro, groups }) => (
   </div>
 );
 
-/** `offer` (data/site/offers.js) adds a WhatsApp + call row after the FAQs. */
-export const Blocks = ({ blocks, offer }) =>
+/** `offer` (data/site/offers.js) adds a WhatsApp + call row after the FAQs.
+ *  `extra` maps more block types to components ({ calculator: … }) that only
+ *  some pages need, so the other pages do not download them. */
+export const Blocks = ({ blocks, offer, extra = {} }) =>
   blocks.map((b, i) => {
     const key = `${b.type}-${i}`;
     switch (b.type) {
@@ -421,7 +423,10 @@ export const Blocks = ({ blocks, offer }) =>
       case 'videos': return <VideoSamples key={key} {...b} />;
       case 'examples': return <Examples key={key} {...b} />;
       case 'cta': return <div key={key} className="loc-block"><CtaButtons /></div>;
-      default: return null;
+      default: {
+        const Extra = extra[b.type];
+        return Extra ? <Extra key={key} {...b} /> : null;
+      }
     }
   });
 
@@ -478,13 +483,14 @@ export const faqSchema = (faqs) => ({
   })),
 });
 
-export const serviceSchema = ({ name, description, path, areaServed, serviceType, offers }) => ({
+export const serviceSchema = ({ name, description, path, areaServed, serviceType, offers, viaPartner }) => ({
   '@context': 'https://schema.org',
   '@type': 'Service',
   name,
   description,
   serviceType: serviceType || name,
-  provider: { '@id': `${SITE_URL}/#organization` },
+  // viaPartner: we arrange the service, a technology partner delivers it.
+  [viaPartner ? 'broker' : 'provider']: { '@id': `${SITE_URL}/#organization` },
   areaServed,
   url: `${SITE_URL}${path}`,
   ...(offers ? { hasOfferCatalog: offers } : {}),

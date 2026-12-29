@@ -69,7 +69,7 @@ const ecommerceD2c = {
       h2: 'Shopify store development for D2C brands',
       paras: [
         'Shopify store development is where most D2C growth problems start or end. A store that loads slowly on mobile, hides shipping costs or has a long checkout loses the customers your ads paid for. We build Shopify stores around speed and conversion: a lightweight theme, product pages with clear benefits, real photos and video, size or variant guides, reviews from real customers only, and visible delivery, COD and return information.',
-        'We set up UPI, cards and COD with Shopify Payments or Indian gateways such as Razorpay, shipping integrations, abandoned-cart WhatsApp or email flows, and the Meta Pixel with the Conversions API plus Google Analytics 4 so ad platforms see real purchases. You own the store, the data and all apps. See [e-commerce development](/services/ecommerce-solutions).',
+        'We set up UPI, cards and COD with Shopify Payments or Indian gateways such as Razorpay, shipping integrations, and the Meta Pixel with the Conversions API plus Google Analytics 4 so ad platforms see real purchases. [Abandoned-cart and COD messages on WhatsApp](/services/whatsapp-shopify-automation) are set up through our technology partner. You own the store, the data and all apps. See [e-commerce development](/services/ecommerce-solutions).',
       ],
     },
     {
@@ -142,7 +142,7 @@ const ecommerceD2c = {
         ['Can you improve the ROAS of our current Meta ads?', 'Often, yes — but we start with the store and tracking, because a slow product page or a broken pixel limits ROAS more than any targeting change. Then we add catalogue ads, retargeting and a steady flow of new creatives. We don’t promise a specific ROAS figure before seeing your account.'],
         ['Do you work with brands outside Noida?', 'Yes. We work with D2C and e-commerce brands in Noida, across Delhi NCR and all over India, mostly over calls, video and WhatsApp.'],
         ['Can you migrate our store from WooCommerce or another platform to Shopify?', 'Yes, including products, customers, orders where possible, and 301 redirects so your Google rankings are protected.'],
-        ['How do you handle COD orders and returns?', 'We set up COD with clear rules, order-confirmation messages on WhatsApp before dispatch, and partial-prepaid options if you want them, which usually reduces fake COD orders.'],
+        ['How do you handle COD orders and returns?', 'We set up COD with clear rules and partial-prepaid options if you want them. Order-confirmation messages on WhatsApp before dispatch, set up through our technology partner, help catch fake COD orders.'],
         ['Are AI product videos allowed in ads?', 'Yes, when they show the real product honestly. We don’t use AI to show features, results or people that mislead buyers, and we follow Meta’s rules on AI-generated content. See our [AI product video service](/services/ai-product-videos).'],
         ['Do you do Amazon or Flipkart marketing?', 'Our focus is your own store, Meta and Google. We can make your product content consistent across marketplaces, and we help you move repeat buyers to your own store.'],
       ],
@@ -153,6 +153,7 @@ const ecommerceD2c = {
       links: [
         { to: '/services/ecommerce-solutions', label: 'E-commerce website development' },
         { to: '/services/meta-ads', label: 'Meta ads management' },
+        { to: '/services/whatsapp-shopify-automation', label: 'WhatsApp automation for Shopify' },
         { to: '/services/ai-product-videos', label: 'AI product videos' },
         { to: '/locations/noida/website-development', label: 'Website development company in Noida' },
         { to: '/blog/shopify-vs-woocommerce-vs-custom-website-india', label: 'Shopify vs WooCommerce vs custom store' },

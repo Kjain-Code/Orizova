@@ -55,7 +55,7 @@ const businessSchema = {
     'Website Development', 'Web Design', 'Mobile App Development', 'Search Engine Optimization',
     'Local SEO', 'Digital Marketing', 'Performance Marketing', 'Meta Ads', 'Google Ads',
     'Social Media Marketing', 'Branding', 'E-commerce Development',
-    'AI Video Production', 'AI UGC Ads', 'AI Avatar Videos', 'White-label Web Development',
+    'WhatsApp Business API', 'WhatsApp Automation', 'AI Video Production', 'AI UGC Ads', 'AI Avatar Videos', 'White-label Web Development',
   ],
   contactPoint: {
     '@type': 'ContactPoint',
@@ -113,6 +113,7 @@ const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex
   const resolvedTitle = title || route.title;
   const resolvedDescription = description || route.description;
   const isNoindex = noindex ?? route.noindex;
+  const image = route.image ? `${SITE_URL}${route.image}` : DEFAULT_IMAGE;
   const canonical = `${SITE_URL}${resolvedPath === '/' ? '/' : resolvedPath}`;
 
   const crumbs = breadcrumbs || (resolvedPath !== '/' ? [{ name: route.h1 || resolvedTitle, path: resolvedPath }] : []);
@@ -130,7 +131,7 @@ const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex
     inLanguage: 'en-IN',
     isPartOf: { '@id': `${SITE_URL}/#website` },
     about: { '@id': `${SITE_URL}/#organization` },
-    primaryImageOfPage: { '@type': 'ImageObject', url: DEFAULT_IMAGE },
+    primaryImageOfPage: { '@type': 'ImageObject', url: image },
     ...(route.lastmod ? { dateModified: route.lastmod } : {}),
     ...(speakable ? { speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.qa-q', '.qa-a'] } } : {}),
   };
@@ -159,14 +160,14 @@ const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex
       <meta property="og:title" content={resolvedTitle} />
       <meta property="og:description" content={resolvedDescription} />
       <meta property="og:url" content={canonical} />
-      <meta property="og:image" content={DEFAULT_IMAGE} />
+      <meta property="og:image" content={image} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt" content={`${SITE_NAME} — websites, SEO & digital marketing`} />
+      <meta property="og:image:alt" content={route.image ? `${route.h1} | ${SITE_NAME}` : `${SITE_NAME} — websites, SEO & digital marketing`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={resolvedTitle} />
       <meta name="twitter:description" content={resolvedDescription} />
-      <meta name="twitter:image" content={DEFAULT_IMAGE} />
+      <meta name="twitter:image" content={image} />
       {schemas.map((item, index) => (
         <script type="application/ld+json" key={`${item['@type']}-${index}`}>
           {jsonLd(item)}

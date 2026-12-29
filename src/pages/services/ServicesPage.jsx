@@ -13,6 +13,7 @@ import { FaWhatsapp } from 'react-icons/fa';
 import { waLink } from '../../data/site/contact';
 import ServiceIllustration from '../../components/home/ServiceIllustrations';
 import GoalPicker from '../../components/common/GoalPicker';
+import { WA_API_SERVICES } from '../../data/site/whatsappApi';
 
 const GROUPS = [
   { name: 'Build', n: '01', desc: 'The digital assets you own — the place every ad, search and post sends people to.', cta: 'Need a website, store or app?', ask: 'Hi Orizova Digital, I need a website / online store / app. Can we discuss?' },
@@ -31,7 +32,7 @@ const ServicesPage = () => {
           '@type': 'Service',
           name: service.title,
           description: service.fullDesc,
-          provider: { '@id': `${SITE_URL}/#organization` },
+          [WA_API_SERVICES.includes(service.slug) ? 'broker' : 'provider']: { '@id': `${SITE_URL}/#organization` },
           areaServed: AREAS_SERVED.map((name) => ({ '@type': 'Place', name })),
           url: `${SITE_URL}/services/${service.slug}`,
         }))}
@@ -44,7 +45,7 @@ const ServicesPage = () => {
             <span className="section-tag">What we do</span>
             <h2 className="section-title content-h2">Build, grow and create — with one team</h2>
             <p className="loc-text">
-              Our services fall into three groups. <strong>Build</strong> covers the assets you own: websites, online stores and apps. <strong>Grow</strong> covers how customers find you: SEO, local SEO, Google Ads, Meta Ads and social media. <strong>Create</strong> covers the content that makes people stop and trust you: video editing and branding.
+              Our services fall into three groups. <strong>Build</strong> covers the assets you own: websites, online stores and apps. <strong>Grow</strong> covers how customers find you: SEO, local SEO, Google Ads, Meta Ads, social media and <Link to="/services/whatsapp-business-api" className="content-link">WhatsApp Business API</Link>. <strong>Create</strong> covers the content that makes people stop and trust you: video editing and branding.
             </p>
             <p className="loc-text">
               Most businesses do not need everything at once. We usually start with the one or two services that will bring the quickest, most measurable improvement, then add the rest as you grow.

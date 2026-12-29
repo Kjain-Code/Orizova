@@ -8,10 +8,12 @@ import postsG from './posts-g';
 import postsH from './posts-h';
 import postsI from './posts-i';
 import postsJ from './posts-j';
+import postsK from './posts-k';
+import postsL from './posts-l';
 
 // Newest first. Add new posts to posts-a/posts-b (or a new file) and to
 // src/data/site/seo.json so they are pre-rendered and listed in the sitemap.
-const posts = [...postsJ, ...postsI, ...postsH, ...postsG, ...postsF, ...postsE, ...postsD, ...postsC, ...postsA, ...postsB];
+const posts = [...postsL, ...postsK, ...postsJ, ...postsI, ...postsH, ...postsG, ...postsF, ...postsE, ...postsD, ...postsC, ...postsA, ...postsB];
 
 export const AUTHOR = { name: 'Orizova Digital Team' }; // {{TODO: add a named author + short bio for E-E-A-T}}
 

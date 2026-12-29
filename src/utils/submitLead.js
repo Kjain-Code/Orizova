@@ -14,24 +14,26 @@
  * error message — never a fake "thank you".
  */
 import CONTACT from '../data/site/contact';
+import { readCampaign } from './campaign';
 
 export const FORM_KEY = process.env.REACT_APP_WEB3FORMS_KEY;
 
 /** fields: flat object of strings. subject: email subject line. */
 const submitLead = async ({ subject, fields }) => {
   const page = typeof window !== 'undefined' ? window.location.href : '';
+  const campaign = readCampaign(); // utm_*, gclid, fbclid, landing_page (may be empty)
   let res;
   if (FORM_KEY) {
     res = await fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ access_key: FORM_KEY, subject, from_name: 'Orizova Digital website', page, ...fields }),
+      body: JSON.stringify({ access_key: FORM_KEY, subject, from_name: 'Orizova Digital website', page, ...campaign, ...fields }),
     });
   } else {
     res = await fetch(`https://formsubmit.co/ajax/${CONTACT.email}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ _subject: subject, _template: 'table', _captcha: 'false', page, ...fields }),
+      body: JSON.stringify({ _subject: subject, _template: 'table', _captcha: 'false', page, ...campaign, ...fields }),
     });
   }
   let data = {};

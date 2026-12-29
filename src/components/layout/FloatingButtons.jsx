@@ -6,6 +6,7 @@ import CONTACT, { whatsappLink, waLink } from '../../data/site/contact';
 import { loadRouteMeta, peekRouteMeta } from '../../data/site/routeMeta';
 import { enquiryMessage } from '../../data/site/waMessages';
 import { isAiVideoPath, AI_VIDEO_MESSAGE } from '../../data/site/aiVideo';
+import { isWaApiPath, WA_API_CTA } from '../../data/site/whatsappApi';
 import './FloatingButtons.css';
 
 /* The WhatsApp chat opens with a message that says which page the visitor was
@@ -36,8 +37,8 @@ const contextualWaLink = (path, h1) => {
    Neither the stack nor the bubble may cover a form or a CTA button: while
    they would overlap one, they fade out of the way. */
 const SEEN_KEY = 'orz-greet-shown';
-const NO_GREET = /^\/(contact|thank-you)$/;
-const NO_STACK = /^\/thank-you$/;
+const NO_GREET = /^\/(contact|thank-you|services\/whatsapp-.*)$/; // the WhatsApp API pages have their own bar
+const NO_STACK = /^\/(thank-you$|lp\/)/; // ads pages have one call to action
 // What the floating UI must never sit on top of.
 const AVOID = 'form, .hm-actions, .pb-actions, .cta-buttons, .audit-box-actions, .cta-band .btn-gold, .svc-card--cta';
 
@@ -126,6 +127,7 @@ const FloatingButtons = () => {
   }, [path]);
   const chatLink = contextualWaLink(path, meta.path === path ? meta.h1 : (peekRouteMeta(path) || {}).h1);
   const ai = isAiVideoPath(path);
+  const waApi = isWaApiPath(path);
   const noGreet = NO_GREET.test(path);
   // Keep the stack and the bubble off forms and CTA buttons.
   const stackAway = useOverlap(stackRef, path, !NO_STACK.test(path));
@@ -159,11 +161,11 @@ const FloatingButtons = () => {
             <FiX aria-hidden="true" />
           </button>
           <p className="float-greet-title">Hi there 👋</p>
-          <p className="float-greet-text">{ai
-            ? 'Planning an AI video? Tell us what it’s for — we’ll send a free idea and a fixed quote on WhatsApp.'
+          <p className="float-greet-text">{ai || waApi
+            ? (waApi ? 'Planning to use the WhatsApp API? Tell us about your business and get a custom quote.' : 'Planning an AI video? Tell us what it’s for — we’ll send a free idea and a fixed quote on WhatsApp.')
             : <>Want more enquiries from Google and Instagram? Get a free Website &amp; Google audit — just say hi on WhatsApp.</>}</p>
           <a href={chatLink} target="_blank" rel="noopener noreferrer" className="float-greet-btn" onClick={() => setGreet(false)} tabIndex={greetAway ? -1 : 0}>
-            <FaWhatsapp aria-hidden="true" /> {ai ? 'Get AI video quote' : <span>Get Free Audit<span className="float-greet-long"> on WhatsApp</span></span>}
+            <FaWhatsapp aria-hidden="true" /> {ai || waApi ? (waApi ? WA_API_CTA : 'Get AI video quote') : <span>Get Free Audit<span className="float-greet-long"> on WhatsApp</span></span>}
           </a>
         </div>
       )}
@@ -193,11 +195,11 @@ const FloatingButtons = () => {
           target="_blank"
           rel="noopener noreferrer"
           className="float-btn float-whatsapp"
-          aria-label={ai ? 'Get an AI video quote on WhatsApp' : 'Get a free audit on WhatsApp'}
+          aria-label={waApi ? 'Get a custom quote on WhatsApp' : (ai ? 'Get an AI video quote on WhatsApp' : 'Get a free audit on WhatsApp')}
           tabIndex={stackAway ? -1 : 0}
         >
           <FaWhatsapp aria-hidden="true" />
-          <span className="float-tooltip">{ai ? 'Get AI Video Quote' : 'Get Free Audit'}</span>
+          <span className="float-tooltip">{waApi ? WA_API_CTA : (ai ? 'Get AI Video Quote' : 'Get Free Audit')}</span>
         </a>
       </div>
     </>

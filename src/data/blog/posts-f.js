@@ -355,18 +355,19 @@ const postsF = [
             ['Users', 'One phone (plus linked devices)', 'Many team members on one number'],
             ['Bulk messages', 'Broadcast lists — only reach people who saved your number', 'Approved template messages to opted-in contacts'],
             ['Automation', 'Greeting and away messages, quick replies', 'Chatbots, CRM links, automatic reminders'],
-            ['Green tick', 'Not available through the app alone', 'Can apply through the official process'],
+            ['Blue tick (earlier green)', 'Not available through the app alone', 'Can apply through the official process'],
             ['Best for', 'Small shops and solo professionals', 'Clinics, institutes, brands and teams with many chats'],
           ],
         },
         after: [
           'The API is not an app you download. You use it through a provider (such as WATI, Interakt, AiSensy and others) that gives your team a shared inbox, broadcasts and automation.',
+          'Not sure which side you are on? Our [app vs API guide](/blog/whatsapp-business-app-vs-api) has a short test, and explains how one number can use both.',
         ],
       },
       {
         h2: 'How WhatsApp API pricing works',
         paras: [
-          'Meta charges the WhatsApp Business Platform **per message delivered**, at rates that depend on the message category and the customer’s country. You pay Meta’s charges and, separately, your provider’s subscription. The rules changed on 1 October 2026: some replies that used to be free are now charged.',
+          'Meta charges the WhatsApp Business Platform **per message delivered**, at rates that depend on the message category and the customer’s country. You pay Meta’s charges and, separately, your provider’s subscription. The rules changed on 1 October 2026: some replies that used to be free are now charged. For sample monthly bills, see our [WhatsApp API pricing guide](/blog/whatsapp-business-api-pricing-india).',
         ],
         bullets: [
           '**Marketing messages** — offers, launches, reminders to come back — about ₹0.86 each to Indian numbers.',
@@ -426,7 +427,7 @@ const postsF = [
       {
         h2: 'Need help setting up WhatsApp marketing?',
         paras: [
-          'Orizova Digital connects WhatsApp to your [website](/services/website-development), [Meta Ads](/services/meta-ads) and lead process — click-to-WhatsApp campaigns, pre-filled chat buttons, message templates written to Meta’s rules and follow-up messages. We run click-to-WhatsApp ads for businesses across India, for example in [Hyderabad](/locations/hyderabad/meta-ads) and [Delhi](/locations/delhi/meta-ads). [Tell us how you handle enquiries today](/contact) and we will suggest a setup.',
+          'Orizova Digital connects WhatsApp to your [website](/services/website-development), [Meta Ads](/services/meta-ads) and lead process — click-to-WhatsApp campaigns, pre-filled chat buttons, message templates written to Meta’s rules and follow-up messages. We run click-to-WhatsApp ads for businesses across India, for example in [Hyderabad](/locations/hyderabad/meta-ads) and [Delhi](/locations/delhi/meta-ads). For a team inbox, chatbot and broadcasts on one number, see the [WhatsApp Business API](/services/whatsapp-business-api), with setup and support through our technology partner. [Tell us how you handle enquiries today](/contact) and we will suggest a setup.',
         ],
       },
     ],
@@ -435,7 +436,7 @@ const postsF = [
       ['How much does WhatsApp advertising cost in India?', 'It depends which kind you mean. Click-to-WhatsApp ads use your normal Meta ad budget; published estimates are about ₹30–₹200 per conversation (see our [Meta ads cost guide](/blog/meta-ads-cost-india)). Marketing messages to opted-in customers cost about ₹0.86 each before GST and provider charges.'],
       ['Can I send bulk WhatsApp messages in India?', 'Yes, through the WhatsApp Business API using approved templates — and only to people who have agreed to receive your messages.'],
       ['Why was my WhatsApp number banned?', 'Usually because of messaging people who did not opt in, many blocks or reports, or using unofficial bulk-sending tools.'],
-      ['How do I get the green tick on WhatsApp?', 'Through the official verification process on the WhatsApp Business Platform. It depends on your brand’s public presence and is not guaranteed.'],
+      ['How do I get the blue tick (earlier the green tick) on WhatsApp?', 'Through the official verification process on the WhatsApp Business Platform. It depends on your brand’s public presence and is not guaranteed.'],
       ['Can I use my existing number for the API?', 'Usually yes, but the number has to be moved off the normal WhatsApp or WhatsApp Business app first. Back up important chats before switching.'],
     ],
   },

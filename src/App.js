@@ -7,6 +7,7 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import FloatingButtons from './components/layout/FloatingButtons';
 import { loadRouteMeta } from './data/site/routeMeta';
+import { WA_API_SERVICES } from './data/site/whatsappApi';
 import ScrollToTop, { showAllSections } from './components/layout/ScrollToTop';
 import ScrollProgress from './components/layout/ScrollProgress';
 import ScrollReveal from './components/layout/ScrollReveal';
@@ -92,6 +93,8 @@ const pageLoaders = {
   ContactPage: () => import('./pages/core/ContactPage'),
   ThankYou: () => import('./pages/core/ThankYou'),
   LandingPage: () => import('./pages/core/LandingPage'),
+  WhatsAppServicePage: () => import('./pages/services/WhatsAppServicePage'),
+  WhatsAppAdsPage: () => import('./pages/core/WhatsAppAdsPage'),
   NotFound: () => import('./pages/core/NotFound'),
 };
 const Home = lazyPage(pageLoaders.Home);
@@ -115,6 +118,8 @@ const ContactPage = lazyPage(pageLoaders.ContactPage);
 const ThankYou = lazyPage(pageLoaders.ThankYou);
 const NotFound = lazyPage(pageLoaders.NotFound);
 const LandingPage = lazyPage(pageLoaders.LandingPage);
+const WhatsAppServicePage = lazyPage(pageLoaders.WhatsAppServicePage);
+const WhatsAppAdsPage = lazyPage(pageLoaders.WhatsAppAdsPage);
 // Top-level landing pages (data/site/landingPages.js).
 export const LANDING_SLUGS = ['ai-video-samples', 'global', 'white-label-agency-partner', 'ai-video-ads-dubai-real-estate'];
 
@@ -127,6 +132,7 @@ export const LANDING_SLUGS = ['ai-video-samples', 'global', 'white-label-agency-
 const ROUTE_LOADERS = [
   [/^\/$/, 'Home'],
   [/^\/services\/?$/, 'ServicesPage'],
+  [/^\/services\/whatsapp-(business-api|shopify-automation)\/?$/, 'WhatsAppServicePage'],
   [/^\/services\/[^/]+\/?$/, 'ServicePage'],
   [/^\/locations\/?$/, 'LocationsPage'],
   [/^\/locations\/[^/]+\/?$/, 'LocationPage'],
@@ -144,6 +150,7 @@ const ROUTE_LOADERS = [
   [/^\/about\/?$/, 'AboutPage'],
   [/^\/contact\/?$/, 'ContactPage'],
   [/^\/thank-you\/?$/, 'ThankYou'],
+  [/^\/lp\/whatsapp-api\/?$/, 'WhatsAppAdsPage'],
   [/^\/(ai-video-samples|global|white-label-agency-partner|ai-video-ads-dubai-real-estate)\/?$/, 'LandingPage'],
 ];
 const prefetched = new Set();
@@ -217,6 +224,7 @@ const AnimatedRoutes = () => {
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<Home />} />
         <Route path="/services" element={<ServicesPage />} />
+        {WA_API_SERVICES.map((s) => <Route key={s} path={`/services/${s}`} element={<WhatsAppServicePage slug={s} />} />)}
         <Route path="/services/:slug" element={<ServicePage />} />
         <Route path="/locations" element={<LocationsPage />} />
         <Route path="/locations/:city" element={<LocationPage />} />
@@ -236,11 +244,15 @@ const AnimatedRoutes = () => {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/thank-you" element={<ThankYou />} />
         {LANDING_SLUGS.map((s) => <Route key={s} path={`/${s}`} element={<LandingPage slug={s} />} />)}
+        <Route path="/lp/whatsapp-api" element={<WhatsAppAdsPage />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </AnimatePresence>
   );
 };
+
+/* Pages for paid ads (/lp/…) have one job, so they show no menu or footer. */
+const SiteChrome = ({ children }) => (/^\/lp\//.test(useLocation().pathname) ? null : children);
 
 /** Everything inside the router. Shared by the browser app and the
  *  build-time pre-renderer (src/ssr-entry.jsx). */
@@ -253,11 +265,11 @@ export const AppShell = () => (
     <LinkPrefetcher />
     {/* Suspense boundaries let React hydrate the menu, page and footer in
         separate small steps instead of one long task. Nothing here waits. */}
-    <Suspense fallback={null}><Navbar /></Suspense>
+    <Suspense fallback={null}><SiteChrome><Navbar /></SiteChrome></Suspense>
     <main id="main">
       <PageArea />
     </main>
-    <Suspense fallback={null}><Footer /></Suspense>
+    <Suspense fallback={null}><SiteChrome><Footer /></SiteChrome></Suspense>
     <Suspense fallback={null}><FloatingButtons /></Suspense>
   </LazyMotion>
 );

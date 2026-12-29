@@ -1,0 +1,30 @@
+/* WhatsApp Business API pages: consent tick, calculator, ads page. */
+.wa-consent { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.55; color: var(--ink); cursor: pointer; }
+.wa-consent input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--primary); }
+
+.wa-calc { display: grid; grid-template-columns: 1fr 1fr; margin-top: 24px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid #ECE4F7; background: var(--paper); }
+.wa-calc-in { display: grid; gap: 18px; padding: 32px; }
+.wa-calc-hint { margin: 0; font-size: 14px; color: var(--text-light); }
+.wa-calc-out { padding: 32px; background: var(--primary-dark); color: #fff; }
+.wa-calc-label { margin: 0; font-weight: 700; }
+.wa-calc-big { margin: 6px 0 20px; font-family: 'Bricolage Grotesque', 'Bricolage Fallback', sans-serif; font-weight: 700; font-size: var(--fs-display); line-height: 1.1; color: var(--gold); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.wa-calc-out dl { margin: 0; }
+.wa-calc-out dl div { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-top: 1px solid rgba(255, 255, 255, .2); font-size: 15px; }
+.wa-calc-out dd { margin: 0; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.wa-calc-note { margin: 16px 0 0; font-size: 14px; line-height: 1.6; color: rgba(255, 255, 255, .86); }
+
+.lp-bar { background: var(--paper); border-bottom: 1px solid #ECE4F7; }
+.lp-bar .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
+.lp-bar img { display: block; }
+.lp-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 100px; font-weight: 700; font-size: 15px; background: var(--primary); color: #fff; }
+.lp-foot { padding: 26px 0 96px; font-size: 14px; color: var(--text-light); }
+.lp-foot a { display: inline-block; padding: 12px 8px; color: var(--primary); text-decoration: underline; }
+.lp-page .pb { padding-top: 64px; }
+
+@media (max-width: 760px) {
+  .wa-calc { grid-template-columns: minmax(0, 1fr); }
+  .wa-calc-in, .wa-calc-out { padding: 24px 20px; }
+}
+/* Long dropdown options must not push the form wider than a phone. */
+#quote .audit-form, #quote .form-group { min-width: 0; }
+#quote .form-group select { width: 100%; min-width: 0; text-overflow: ellipsis; }

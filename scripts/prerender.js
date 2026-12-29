@@ -222,7 +222,26 @@ const loadMainCss = (template) => {
   return { tag: m[0], css };
 };
 
-const buildPage = (template, html) => {
+/** The WhatsApp pages keep their styles in their own file (components/whatsapp/
+ *  styles.js). Without this, their HTML would paint unstyled until that file loads. */
+const WA_PATHS = ['/services/whatsapp-business-api', '/services/whatsapp-shopify-automation', '/lp/whatsapp-api'];
+const loadWaCss = () => {
+  const dir = path.join(BUILD, 'static', 'css');
+  const css = fs.readdirSync(dir).filter((f) => f.endsWith('.chunk.css'))
+    .map((f) => fs.readFileSync(path.join(dir, f), 'utf8'))
+    .find((c) => c.includes('.wh-scene'));
+  if (!css) throw new Error('prerender: WhatsApp stylesheet not found in build/static/css');
+  return css.replace(/\/\*# sourceMappingURL=.*?\*\//g, '');
+};
+
+// The WhatsApp pages have the heaviest first screen, so there the app script
+// starts just after the first paint and does not compete with the text and
+// fonts. The page is already complete HTML by then. The timer covers tabs opened in the background, where
+// no frame is painted.
+const MAIN_JS = /<script defer="defer" src="(\/static\/js\/main\.[a-f0-9]+\.js)"><\/script>/;
+const afterFirstPaint = (src) => `<script>(function(){var d;function r(){if(d)return;d=1;var s=document.createElement("script");s.src="${src}";document.head.appendChild(s)}function p(){requestAnimationFrame(function(){setTimeout(r,0)});setTimeout(r,1500)}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",p):p()})()</script>`;
+
+const buildPage = (template, html, extraCss = '') => {
   const { tags, body: rawBody } = splitHead(html);
   const body = unhideAnimated(rawBody);
   let out = template;
@@ -240,6 +259,10 @@ const buildPage = (template, html) => {
   // Inline the main stylesheet (≈14 KB gzipped): removes the render-blocking
   // CSS request, so text paints sooner on slow mobile connections.
   if (MAIN_CSS) out = out.replace(MAIN_CSS.tag, `<style>${MAIN_CSS.css}</style>`);
+  if (extraCss) {
+    out = out.replace('</head>', () => `<style>${extraCss}</style></head>`);
+    out = out.replace(MAIN_JS, (tag, src) => afterFirstPaint(src));
+  }
   out = out.replace(/<div id="root">[\s\S]*?<\/div>(?=\s*<!--\s*Meta Pixel|\s*<script)/i, `<div id="root">${body}</div>`);
   return out;
 };
@@ -372,6 +395,7 @@ const main = async () => {
   MAIN_CSS = loadMainCss(template);
   if (MAIN_CSS) console.log(`  ✓ main CSS inlined (${Math.round(MAIN_CSS.css.length / 1024)} KB)`);
 
+  const waCss = loadWaCss();
   const ssr = await buildSsrBundle();
   const { render } = ssr;
   const fullText = [];
@@ -389,7 +413,7 @@ const main = async () => {
   for (const route of seo.routes) {
     try {
       const html = await render(route.path);
-      const page = buildPage(template, html);
+      const page = buildPage(template, html, WA_PATHS.includes(route.path) ? waCss : '');
       const outDir = route.path === '/' ? BUILD : path.join(BUILD, route.path);
       fs.mkdirSync(outDir, { recursive: true });
       fs.writeFileSync(path.join(outDir, 'index.html'), page);
