@@ -45,7 +45,6 @@ const plans = {
     'Broadcast throughput: up to 10 messages/second',
     'Payment gateway actions on the Commerce Store are not included',
     'Higher limits available on request at a revised price',
-    'All prices are before GST and Meta’s own message charges',
     'Support: Monday to Saturday, 10am to 7pm IST, with a 3-business-day SLA for backend WABA/CRM issues',
   ],
 };
