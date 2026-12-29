@@ -105,7 +105,7 @@ const breadcrumbSchema = (crumbs) => ({
  * prerender script (scripts/prerender.js) outputs the exact same tags as
  * static HTML for Google and social previews.
  */
-const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex, type = 'website', speakable = false }) => {
+const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex, type = 'website', speakable = false, selfCanonical = false }) => {
   const lookupPath = page === 'notFound' ? null : (path || KEY_PATHS[page] || '/');
   const meta = readRouteMeta(lookupPath);
   const route = page === 'notFound' ? NOT_FOUND : { path: lookupPath, title: SITE_NAME, ...(meta || {}) };
@@ -153,7 +153,7 @@ const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex
         name="robots"
         content={isNoindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}
       />
-      {!isNoindex && <link rel="canonical" href={canonical} />}
+      {(!isNoindex || selfCanonical) && <link rel="canonical" href={canonical} />}
       <meta property="og:type" content={type} />
       <meta property="og:locale" content="en_IN" />
       <meta property="og:site_name" content={SITE_NAME} />
@@ -165,6 +165,7 @@ const Seo = ({ page, path, title, description, schema = [], breadcrumbs, noindex
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content={route.image ? `${route.h1} | ${SITE_NAME}` : `${SITE_NAME} — websites, SEO & digital marketing`} />
       <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:url" content={canonical} />
       <meta name="twitter:title" content={resolvedTitle} />
       <meta name="twitter:description" content={resolvedDescription} />
       <meta name="twitter:image" content={image} />

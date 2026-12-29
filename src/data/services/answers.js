@@ -10,7 +10,7 @@ const answers = {
     a: 'Orizova Digital helps businesses across India choose a WhatsApp Business API plan and get started. Our technology partner provides the platform, setup and support: approved templates, broadcasts to opted-in contacts, a chatbot, a shared inbox, CRM, and Shopify or WooCommerce sync. You get a custom quote. Meta’s message charges are separate, and you pay them directly to Meta.',
   },
   '/services/whatsapp-shopify-automation': {
-    q: 'What can WhatsApp automation do for a Shopify or WooCommerce store?',
+    q: 'What can WhatsApp automation do for a Shopify store?',
     a: 'It sends a WhatsApp message when something happens in your store: a reminder for an abandoned checkout, a confirmation request for a COD order, a delivery update, or a winback message weeks later. Orizova Digital helps you choose the flows and the plan. Our technology partner connects your store to the official WhatsApp Business API and supports it. Only customers who agreed to receive messages are contacted.',
   },
   '/services/website-development': {

@@ -372,3 +372,9 @@ Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Check
 - **Services menu:** one-line descriptions now show down to a 600px window height.
 - **Speed:** on the three WhatsApp paths the app script starts after the first paint (afterFirstPaint in prerender.js).
 - **Plans:** /services/whatsapp-business-api#plans compares the two plans and lists the limits (whatsappPlans.js, Plans.jsx), linked from the store automation page. The numbers are the owner's own. whatsappPlans.test.js blocks prices, guarantees, refunds, "unlimited" and "24x7" there.
+
+## 29 Dec 2026 — SEO pass on the WhatsApp pages (branch whatsapp-seo-pass, not deployed)
+- **One keyword per page:** service page "WhatsApp Business API India", store page "WhatsApp automation for Shopify". New titles, descriptions, H1s and subheadings; the two new guides got keyword subheadings. Plans, prices and claims untouched.
+- **WooCommerce:** the plans list only Shopify, so it is no longer a target in titles, descriptions or H1s. Body copy still mentions it, owner to confirm.
+- **Tags:** twitter:url on every page. The ads page has its own canonical, breadcrumb and FAQ schema and stays noindex.
+- **Speed:** the later app script now also covers the WhatsApp guides (LATE_JS in prerender.js).

@@ -24,7 +24,7 @@ const postsL = [
     ],
     sections: [
       {
-        h2: 'Meta’s rates for Indian numbers',
+        h2: 'WhatsApp API charges in India: Meta’s rates',
         paras: ['Meta charges when a message is **delivered**, not when you press send. The price depends on the type of message and the country of the person receiving it.'],
         table: {
           caption: 'Meta’s charge per delivered message to an Indian number, before GST',
@@ -49,7 +49,7 @@ const postsL = [
         tip: { tone: 'warn', title: 'Add a payment method', text: 'Without one, service replies stop being delivered once the 1,000 free ones are used. On a busy sale day, that can happen in the middle of a conversation.' },
       },
       {
-        h2: 'Three sample monthly bills',
+        h2: 'WhatsApp API cost in India: three sample monthly bills',
         paras: ['These stores are made up. The arithmetic is real, using the rates above, before GST and without the platform fee.'],
         table: {
           caption: 'Illustration: Meta’s charge for three sample stores',
@@ -63,7 +63,7 @@ const postsL = [
         after: ['Look at the third row. Offers make up almost the whole bill, while order messages cost little. To cut the total, start with who gets your broadcasts. You can try your own volumes with the [message cost sliders](/services/whatsapp-business-api#message-costs).'],
       },
       {
-        h2: 'When messages are free',
+        h2: 'When WhatsApp messages are free',
         paras: ['Apart from the 1,000 monthly service replies, there is one more case. A customer taps a click-to-WhatsApp ad on the Android or iPhone app and writes to you. If you answer within 24 hours, a free window opens that may last up to 7 days, and your marketing, utility and service messages to that person are not charged while it is open. Replies from Meta’s own AI agent still are.'],
         after: ['The ad click itself is paid for in your ad budget. Our [click-to-WhatsApp ads guide](/blog/click-to-whatsapp-ads-india) covers that side.'],
       },
@@ -87,7 +87,7 @@ const postsL = [
       },
     ],
     faqs: [
-      ['How much does one WhatsApp marketing message cost in India?', 'Meta lists ₹0.8631 for each delivered marketing message to an Indian number, before GST. This was checked on Meta’s INR rate card on 29 December 2026.'],
+      ['What is the WhatsApp marketing message price in India?', 'Meta lists ₹0.8631 for each delivered marketing message to an Indian number, before GST. This was checked on Meta’s INR rate card on 29 December 2026.'],
       ['Is the WhatsApp Business API free?', 'No. The first 1,000 service replies a month are free for each number, but marketing, utility and authentication messages are charged, and the platform that runs on top of the API has its own fee.'],
       ['Do I pay for messages that are not delivered?', 'No. Meta charges when a message is delivered, not when it is sent.'],
       ['Is a cart reminder a utility message?', 'No. Meta treats cart reminders as marketing, even without a discount.'],
@@ -110,7 +110,7 @@ const postsL = [
     ],
     sections: [
       {
-        h2: 'The short test',
+        h2: 'When to upgrade to the WhatsApp API: a short test',
         paras: ['Count how many of these were true last month:'],
         bullets: [
           'A customer waited more than an hour because the person with the phone was busy',
@@ -122,7 +122,7 @@ const postsL = [
         after: ['**None or one:** stay on the app. **Two or three:** tidy up the app first, with labels, quick replies and a catalogue, then review in a month. **Four or five:** the API is likely to save you real hours.'],
       },
       {
-        h2: 'What a normal day looks like on each',
+        h2: 'WhatsApp Business API vs app: the difference in a normal day',
         table: {
           caption: 'The same jobs, done two ways',
           head: ['Job', 'On the app', 'On the API'],
@@ -137,7 +137,7 @@ const postsL = [
         },
       },
       {
-        h2: 'What you give up when you move',
+        h2: 'What you give up when you move to the API',
         paras: ['The API is not simply a better app. Know the trade-offs:'],
         bullets: [
           '**It costs money.** Meta charges for most messages, and the platform has a fee. See [WhatsApp API pricing in India](/blog/whatsapp-business-api-pricing-india).',
