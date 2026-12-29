@@ -11,6 +11,7 @@
 // replies inside 24 hours are free: only the first 1,000 a month per number are.
 import { META_PRICING_URL } from '../site/whatsappApi';
 import visuals from './whatsappVisuals';
+import plans, { WA_PLANS_ID } from './whatsappPlans';
 
 const DOCS = 'https://developers.facebook.com/documentation/business-messaging/whatsapp';
 
@@ -175,6 +176,7 @@ const whatsappPages = {
           'A **payment card** for Meta’s message charges',
         ],
       },
+      { type: 'plans', id: WA_PLANS_ID, ...plans },
       {
         type: 'prose',
         tag: 'Pricing',
@@ -357,7 +359,7 @@ const whatsappPages = {
         tag: 'Pricing',
         h2: 'What WhatsApp automation for a store costs',
         paras: [
-          'The plan is a **custom quote**, based on your order volume, store platform and the flows you want. It covers the platform, setup and support from our technology partner. Meta’s message charges are separate. You pay those to Meta directly.',
+          'There are two plans: bulk messaging only, or full automation with Shopify. [Compare the two plans](/services/whatsapp-business-api#plans). Each one is a **custom quote**, based on your order volume, store platform and the flows you want. It covers the platform, setup and support from our technology partner. Meta’s message charges are separate. You pay those to Meta directly.',
           `At Meta’s current India rates, a cart reminder is a marketing message at ₹0.8631 and a COD confirmation is a utility message at ₹0.115, both before GST ([Meta’s rate card](${META_PRICING_URL}), checked on 29 December 2026). The full table is on our [WhatsApp Business API page](/services/whatsapp-business-api).`,
         ],
       },

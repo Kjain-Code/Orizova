@@ -29,7 +29,7 @@ import { WA_API_CTA, WA_API_FORM_ID, WA_SHOP_PATH, waApiMessage } from '../../da
 // Block type → component name in components/whatsapp/sections.js
 const VISUALS = {
   dashboard: 'Dashboard', chat: 'PinnedChat', beforeafter: 'BeforeAfter', stats: 'StatsBand', journey: 'Journey',
-  stack: 'StackSteps', flow: 'FlowBuilder', calculator: 'Calculator', cost: 'CostChart',
+  stack: 'StackSteps', flow: 'FlowBuilder', calculator: 'Calculator', cost: 'CostChart', plans: 'Plans',
 };
 export const visualBlocks = (path) => Object.fromEntries(Object.entries(VISUALS).map(([type, name]) => [
   type, (data) => <Near id={`${path}:${type}`} name={name} data={data} />,

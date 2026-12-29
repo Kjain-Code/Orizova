@@ -43,7 +43,8 @@ const Near = React.memo(({ id, name, data, minHeight = 600 }) => {
 
   useEffect(() => {
     const { open } = gate(id);
-    if (!('IntersectionObserver' in window)) { open(); return undefined; }
+    // A link to a #section needs every section in place: the target and the true height above it.
+    if (window.location.hash || !('IntersectionObserver' in window)) { open(); return undefined; }
     const io = new IntersectionObserver((entries) => {
       if (entries.some((e) => e.isIntersecting)) { io.disconnect(); open(); }
     }, { rootMargin: '900px 0px' });

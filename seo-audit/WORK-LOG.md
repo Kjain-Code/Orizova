@@ -371,3 +371,4 @@ Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Check
 - **Meta rates:** checked on 29 Dec 2026 against Meta's INR rate card (messageCost.js, whatsappApi.js). "Before GST" is our wording, Meta's page does not mention GST. Check again when Meta changes its card.
 - **Services menu:** one-line descriptions now show down to a 600px window height.
 - **Speed:** on the three WhatsApp paths the app script starts after the first paint (afterFirstPaint in prerender.js).
+- **Plans:** /services/whatsapp-business-api#plans compares the two plans and lists the limits (whatsappPlans.js, Plans.jsx), linked from the store automation page. The numbers are the owner's own. whatsappPlans.test.js blocks prices, guarantees, refunds, "unlimited" and "24x7" there.
