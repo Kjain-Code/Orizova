@@ -1,4 +1,4 @@
-/* Dashboard illustration. Loaded with its own script, near the viewport. */
+/* Dashboard illustration. */
 .wd { position: relative; overflow: hidden; padding: 26px; border-radius: var(--radius-lg); color: #fff; isolation: isolate; box-shadow: 0 40px 80px -30px rgba(52, 9, 91, .6); background:
   radial-gradient(50% 60% at 12% 0%, rgba(139, 92, 246, .55), transparent 70%),
   radial-gradient(40% 55% at 100% 100%, rgba(255, 107, 74, .30), transparent 70%),
@@ -12,8 +12,8 @@
 .wd-pill { position: absolute; left: 5px; top: 5px; width: 116px; height: 44px; border-radius: 100px; background: var(--gold); box-shadow: 0 6px 22px rgba(245, 166, 35, .45); transition: transform .5s cubic-bezier(.3, 1.35, .4, 1); }
 .wd-note { margin: 0; font-size: 14px; color: rgba(255, 255, 255, .88); }
 
-.wd-glass { padding: 18px 20px; border-radius: 20px; background: linear-gradient(150deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .06)); border: 1px solid rgba(255, 255, 255, .18); opacity: 0; transform: translateY(34px) scale(.97); transition: opacity .6s calc(var(--i) * 70ms), transform .8s cubic-bezier(.16, 1, .3, 1) calc(var(--i) * 70ms); }
-.wd.is-in .wd-glass { opacity: 1; transform: none; }
+.wd-glass { padding: 18px 20px; border-radius: 20px; background: linear-gradient(150deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .06)); border: 1px solid rgba(255, 255, 255, .18); transition: opacity .6s calc(var(--i) * 70ms), transform .8s cubic-bezier(.16, 1, .3, 1) calc(var(--i) * 70ms); }
+.wd.is-wait .wd-glass { opacity: 0; transform: translateY(34px) scale(.97); transition: none; }
 .wd-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 14px; }
 .wd-kpis b { display: block; font-family: 'Bricolage Grotesque', 'Bricolage Fallback', sans-serif; font-size: 2.1rem; line-height: 1.15; }
 .wd-kpis span { display: block; font-size: 14px; line-height: 1.4; color: rgba(255, 255, 255, .84); }
@@ -24,13 +24,20 @@
 .wd-h em { font-style: normal; font-weight: 500; font-variant-numeric: tabular-nums; color: rgba(255, 255, 255, .84); }
 .wd-plot, .wd-cols { touch-action: pan-y; cursor: crosshair; }
 .wd-plot svg { display: block; width: 100%; height: auto; overflow: visible; }
-.wd-stroke, .wd-glow { fill: none; stroke: var(--gold); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 1 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.7s cubic-bezier(.6, 0, .2, 1) .35s; }
+.wd-stroke, .wd-glow { fill: none; stroke: var(--gold); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 1 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1.7s cubic-bezier(.6, 0, .2, 1) .35s; }
 .wd-glow { stroke-width: 14; opacity: .2; }
-.wd.is-in .wd-stroke, .wd.is-in .wd-glow { stroke-dashoffset: 0; }
-.wd-area { opacity: 0; transition: opacity .9s 1.5s; }
-.wd-dot { fill: #fff; stroke: var(--gold); stroke-width: 4; opacity: 0; transition: opacity .3s 1.9s; }
-.wd.is-in .wd-area, .wd.is-in .wd-dot { opacity: 1; }
+.wd.is-wait .wd-stroke, .wd.is-wait .wd-glow { stroke-dashoffset: 1; transition: none; }
+.wd-area { transition: opacity .9s 1.5s; }
+.wd-dot { fill: #fff; stroke: var(--gold); stroke-width: 4; transition: opacity .3s 1.9s; }
+.wd.is-wait .wd-area, .wd.is-wait .wd-dot { opacity: 0; transition: none; }
 .wd-cross { stroke: rgba(255, 255, 255, .5); stroke-width: 1.5; }
+
+.wd-funnel { margin-bottom: 14px; }
+.wd-funnel svg { display: block; width: 100%; height: 130px; filter: drop-shadow(0 0 18px rgba(139, 92, 246, .5)); }
+.wd-cut { stroke: #3b1a60; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.wd-funnel ol { display: grid; grid-template-columns: repeat(5, 1fr); margin: 12px 0 0; padding: 0; list-style: none; }
+.wd-funnel li b { display: block; font-size: 1.25rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.wd-funnel li span { font-size: 14px; color: rgba(255, 255, 255, .84); }
 
 .wd-cols { display: grid; grid-template-columns: repeat(7, 1fr); }
 .wd-col { text-align: center; }
@@ -67,5 +74,8 @@
   .wd-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .wd-donut { grid-column: auto; grid-row: auto; }
   .wd-slot { height: 110px; }
+  .wd-funnel { margin-bottom: 10px; padding: 16px 12px; } .wd-funnel svg { height: 96px; } .wd-funnel li span { font-size: 12.5px; } .wd-funnel li b { font-size: 1.1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .wd *, .wd { transition: none !important; } }
+
+@media (max-width: 480px) { .wd-funnel ol { grid-template-columns: .85fr 1.3fr .85fr 1.05fr .95fr; } .wd-funnel li span { font-size: 11.5px; } }

@@ -1,5 +1,7 @@
 // Blog cards for the home page.
 export const postsIndex = [
+  { slug: 'whatsapp-business-api-pricing-india', category: 'Marketing', readMins: 7, title: 'WhatsApp Business API Pricing in India: Meta’s Rates and Sample Bills', excerpt: 'Meta’s rate for each message type, which replies are free and three sample monthly bills.' },
+  { slug: 'whatsapp-business-app-vs-api', category: 'Marketing', readMins: 7, title: 'WhatsApp Business App vs API: Which One Does Your Store Need?', excerpt: 'A short test, what changes when you switch, and how one number can use both.' },
   { slug: 'reduce-cod-rto-whatsapp-confirmation', category: 'E-commerce', readMins: 7, title: 'How to Reduce COD RTO with WhatsApp Order Confirmation', excerpt: 'The confirmation flow, sample messages and what to do when a COD customer does not reply.' },
   { slug: 'whatsapp-abandoned-cart-recovery-shopify', category: 'E-commerce', readMins: 8, title: 'WhatsApp Abandoned Cart Recovery for Shopify: Setup and Message Examples', excerpt: 'What you need, when to send, five messages to adapt and what Meta charges.' },
   { slug: 'whatsapp-business-api-setup-documents', category: 'Marketing', readMins: 8, title: 'WhatsApp Business API Setup: Documents, Verification and Steps', excerpt: 'The documents, phone number and Meta access you need, and the setup steps in order.' },

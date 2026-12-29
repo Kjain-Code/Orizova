@@ -86,7 +86,7 @@ const postsK = [
       },
       {
         h2: 'What it costs to send',
-        paras: [`Meta lists ₹0.115 for a utility message to an Indian number, before GST ([rate card](${META_PRICING_URL}), checked on 28 December 2026). A confirmation and one reminder come to about ₹0.23 per order, plus your provider’s fee. This is charged even if the customer messaged you in the last 24 hours. For everything Meta charges for, see [WhatsApp Business API pricing](/services/whatsapp-business-api).`],
+        paras: [`Meta lists ₹0.115 for a utility message to an Indian number, before GST ([rate card](${META_PRICING_URL}), checked on 29 December 2026). A confirmation and one reminder come to about ₹0.23 per order, plus your provider’s fee. This is charged even if the customer messaged you in the last 24 hours. For everything Meta charges for, see [WhatsApp Business API pricing](/services/whatsapp-business-api).`],
       },
       {
         h2: 'How to check if it is working',
@@ -185,7 +185,7 @@ const postsK = [
       {
         h2: 'What it costs',
         paras: [
-          `Cart reminders are **marketing** messages in Meta’s categories, even without a discount. Meta’s list rate for an Indian number is ₹0.8631 per delivered message, before GST ([rate card](${META_PRICING_URL}), checked on 28 December 2026). Your platform or provider fee is separate.`,
+          `Cart reminders are **marketing** messages in Meta’s categories, even without a discount. Meta’s list rate for an Indian number is ₹0.8631 per delivered message, before GST ([rate card](${META_PRICING_URL}), checked on 29 December 2026). Your platform or provider fee is separate.`,
           'For example, 300 shoppers with permission and two reminders each is at most 600 messages, or about ₹518 plus GST. Compare that with the margin on the orders that come back, not with their full value. Our [cart recovery calculator](/services/whatsapp-shopify-automation#calculator) does the sums with your numbers.',
         ],
       },
@@ -378,7 +378,7 @@ const postsK = [
       {
         h2: 'How Orizova Digital answers these',
         paras: [
-          'We are not the platform ourselves. We help you choose a plan and give you a custom quote in writing. Our technology partner provides the platform, setup and support. It uses the official Cloud API in your own Meta Business Manager, and Meta bills your card directly with no markup from us. Ask us the other questions on this list in the demo.',
+          'We are not the platform ourselves. We help you choose a plan and give you a custom quote in writing. Our technology partner provides the platform, setup and support. It uses the official Cloud API in your own Meta Business Manager, and Meta bills your card directly. Ask us the other questions on this list when we talk.',
           'See what is included in the [WhatsApp Business API setup](/services/whatsapp-business-api), or check the [documents you will need](/blog/whatsapp-business-api-setup-documents) first.',
         ],
       },

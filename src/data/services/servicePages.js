@@ -6,7 +6,6 @@ import aiVideoPages from './aiVideoPages';
 import socialPages from './socialPages';
 import clinicWebsitePage from './clinicWebsitePage';
 import realEstatePages from './realEstatePages';
-import whatsappPages from './whatsappPages';
 
 const servicePages = {
   /* ------------------------------------------------------------------ */
@@ -1190,7 +1189,6 @@ const servicePages = {
   ...socialPages,
   ...clinicWebsitePage,
   ...realEstatePages,
-  ...whatsappPages,
 };
 
 export default servicePages;

@@ -189,7 +189,7 @@
       "title": "WhatsApp Business API Setup in India | Orizova Digital",
       "description": "WhatsApp Business API for businesses in India: broadcasts, chatbot, team inbox, CRM. Get a custom quote, with setup through our technology partner.",
       "h1": "WhatsApp Business API Setup for Businesses in India",
-      "lastmod": "2026-12-28",
+      "lastmod": "2026-12-29",
       "image": "/og-whatsapp-business-api.png"
     },
     {
@@ -199,7 +199,7 @@
       "title": "WhatsApp Automation for Shopify & WooCommerce | Orizova",
       "description": "WhatsApp automation for Shopify and WooCommerce stores in India: cart recovery, COD confirmation, order updates and winback, with a free calculator.",
       "h1": "WhatsApp Automation for Shopify and WooCommerce Stores",
-      "lastmod": "2026-12-28",
+      "lastmod": "2026-12-29",
       "image": "/og-whatsapp-store-automation.png"
     },
     {
@@ -1595,7 +1595,7 @@
       "title": "Shopify Website Development Agency in Noida | Orizova",
       "description": "Fast Shopify stores, product page SEO, Meta catalogue ads and AI product reels for D2C and e-commerce brands in Noida, Delhi NCR and India.",
       "h1": "Shopify Website Development Agency in Noida for D2C Brands",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-29"
     },
     {
       "key": "industry:retail-showrooms",
@@ -1676,7 +1676,27 @@
       "title": "Digital Marketing Blog – Website, SEO & Ads Guides",
       "description": "Practical guides for business owners in India: website, SEO, Meta Ads, Google Ads and social media costs, WhatsApp marketing, AI video and B2B leads.",
       "h1": "Practical Guides on Websites, SEO & Digital Marketing",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-29"
+    },
+    {
+      "key": "post:whatsapp-business-api-pricing-india",
+      "path": "/blog/whatsapp-business-api-pricing-india",
+      "priority": "0.7",
+      "title": "WhatsApp Business API Pricing in India (2027 Rates)",
+      "description": "WhatsApp Business API pricing in India: Meta’s rate for marketing, utility and service messages, what is free, and three sample monthly bills.",
+      "h1": "WhatsApp Business API Pricing in India: Meta’s Rates and Sample Bills",
+      "lastmod": "2026-12-29",
+      "image": "/og-whatsapp-business-api.png"
+    },
+    {
+      "key": "post:whatsapp-business-app-vs-api",
+      "path": "/blog/whatsapp-business-app-vs-api",
+      "priority": "0.7",
+      "title": "WhatsApp Business App vs API: Which Do You Need?",
+      "description": "WhatsApp Business app vs API: a five-point test, the same jobs done both ways, what you give up when you move, and how one number can use both.",
+      "h1": "WhatsApp Business App vs API: Which One Does Your Store Need?",
+      "lastmod": "2026-12-29",
+      "image": "/og-whatsapp-business-api.png"
     },
     {
       "key": "post:reduce-cod-rto-whatsapp-confirmation",
@@ -1685,7 +1705,7 @@
       "title": "How to Reduce COD RTO with WhatsApp Confirmation",
       "description": "Reduce COD RTO by confirming orders on WhatsApp before dispatch: the step-by-step flow, messages to copy, no-reply rules and what each message costs.",
       "h1": "How to Reduce COD RTO with WhatsApp Order Confirmation",
-      "lastmod": "2026-12-28",
+      "lastmod": "2026-12-29",
       "image": "/og-whatsapp-store-automation.png"
     },
     {
@@ -1695,7 +1715,7 @@
       "title": "WhatsApp Abandoned Cart Recovery for Shopify: Setup",
       "description": "Set up WhatsApp abandoned cart recovery on Shopify: what you need, when to send, five message examples, Meta’s charges and the mistakes to avoid.",
       "h1": "WhatsApp Abandoned Cart Recovery for Shopify: Setup and Message Examples",
-      "lastmod": "2026-12-28",
+      "lastmod": "2026-12-29",
       "image": "/og-whatsapp-store-automation.png"
     },
     {
@@ -1705,7 +1725,7 @@
       "title": "WhatsApp Business API Setup: Documents & Steps (India)",
       "description": "Documents needed for the WhatsApp Business API in India: business proof, website, Meta access and number, plus eight setup steps and rejection fixes.",
       "h1": "WhatsApp Business API Setup: Documents, Verification and Steps",
-      "lastmod": "2026-12-28",
+      "lastmod": "2026-12-29",
       "image": "/og-whatsapp-business-api.png"
     },
     {
@@ -1715,7 +1735,7 @@
       "title": "Choose a WhatsApp API Provider in India: 12 Questions",
       "description": "How to choose a WhatsApp API provider in India: 12 questions on ownership, total cost, setup, permission and leaving, with the answers to look for.",
       "h1": "How to Choose a WhatsApp API Provider in India: 12 Questions to Ask",
-      "lastmod": "2026-12-28",
+      "lastmod": "2026-12-29",
       "image": "/og-whatsapp-business-api.png"
     },
     {
@@ -1797,7 +1817,7 @@
       "title": "WhatsApp Marketing & Advertising in India 2026: Cost, Rules",
       "description": "What WhatsApp marketing costs in India: about ₹0.86 per marketing message, what is still free after October 2026, app vs API, ads and opt-in rules.",
       "h1": "WhatsApp Marketing and Advertising in India: Costs, App vs API and Rules",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-29"
     },
     {
       "key": "post:what-does-a-social-media-manager-do",
@@ -2203,7 +2223,7 @@
       "title": "Privacy Policy | Orizova Digital",
       "description": "How Orizova Digital collects, uses and protects information shared through this website, contact form, WhatsApp, cookies and analytics tools.",
       "h1": "Privacy Policy",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-29"
     },
     {
       "key": "terms",
@@ -2218,12 +2238,12 @@
       "key": "lp:whatsapp-api",
       "path": "/lp/whatsapp-api",
       "priority": "0.1",
-      "title": "WhatsApp Business API for Your Team | Orizova Digital",
-      "description": "WhatsApp Business API with broadcasts, chatbot, team inbox and CRM. Book a free demo and get a custom quote. Setup through our technology partner.",
-      "h1": "Broadcasts, Chatbot and Team Inbox on One WhatsApp Number",
+      "title": "WhatsApp Automation for Online Stores | Orizova Digital",
+      "description": "Cart reminders, COD confirmation and order updates for Shopify and WooCommerce stores. Get a custom quote. Setup through our technology partner.",
+      "h1": "Recover Carts and Confirm COD Orders on WhatsApp",
       "noindex": true,
-      "lastmod": "2026-12-28",
-      "image": "/og-whatsapp-business-api.png"
+      "lastmod": "2026-12-29",
+      "image": "/og-whatsapp-store-automation.png"
     }
   ]
 }

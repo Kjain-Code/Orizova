@@ -55,7 +55,7 @@
 .wh-glass span { display: block; margin-top: 3px; font-size: 13px; line-height: 1.4; color: #574f66; }
 
 /* "in India" stays together, so the headline wraps the same before and after the fonts load. */
-.pb--wa .pb-highlight { white-space: nowrap; }
+.pb--short .pb-highlight { white-space: nowrap; }
 .wh figcaption { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; margin-top: 14px; font-size: 13.5px; color: var(--ink); }
 .wh-replay { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 8px; border: 0; background: none; font: inherit; font-weight: 700; color: var(--primary); cursor: pointer; }
 
@@ -72,6 +72,8 @@
   .wh { width: 100%; max-width: 440px; margin: 0 auto; }
   /* Phones: the cards stack over the lower edge of the phone, clear of the chat. */
   .wh-scene { height: 664px; }
+  /* Below the fold at load: show the finished chat, and play it when it is reached (HeroPhone.jsx). */
+  .wh-scene:not(.is-live) *, .wh-scene:not(.is-live) *::before, .wh-scene:not(.is-live) *::after { animation: none; }
   .wh-phone { width: 274px; height: 500px; margin-left: -137px; transform: none; }
   .wh-halo { top: 260px; width: 330px; height: 330px; margin: -165px; box-shadow: 0 0 60px 8px rgba(139, 92, 246, .4); }
   .wh-thread { padding-bottom: 40px; }

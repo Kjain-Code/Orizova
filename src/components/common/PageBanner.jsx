@@ -59,7 +59,7 @@ const ProofCard = () => (
   </aside>
 );
 
-const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true, auditTo = '/contact#audit', waHref = whatsappLink, ctaLabel = 'Get Free Audit', offer = null, visual = null, backdrop = null, variant = '' }) => {
+const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, compact = false, proof = true, auditTo = '/contact#audit', waHref = whatsappLink, ctaLabel = 'Get Free Audit', offer = null, visual = null, backdrop = null, variant = '', points = null }) => {
   const titleWords = String(title || '').split(' ').filter(Boolean).length;
   // A leading/trailing em dash is kept as a plain-text separator so the H1
   // reads "Local SEO Services — Rank on Google Maps", not "...Services Rank...".
@@ -107,14 +107,16 @@ const PageBanner = ({ title, highlight, subtitle, crumbs = [], actions = true, c
               <Link to={auditTo} className="pb-btn pb-btn--primary" data-cta="page_hero_audit">
                 {ctaLabel} <FiArrowRight aria-hidden="true" />
               </Link>
-              <a href={waHref} target="_blank" rel="noopener noreferrer" className="pb-btn pb-btn--ghost" data-cta="page_hero">
+              {waHref && <a href={waHref} target="_blank" rel="noopener noreferrer" className="pb-btn pb-btn--ghost" data-cta="page_hero">
                 <FaWhatsapp aria-hidden="true" /> WhatsApp us
-              </a>
-              <a href={`tel:${CONTACT.phoneTel}`} className="pb-link" data-cta="page_hero">
+              </a>}
+              {!points && <a href={`tel:${CONTACT.phoneTel}`} className="pb-link" data-cta="page_hero">
                 <FiPhone aria-hidden="true" /> {CONTACT.phoneDisplay}
-              </a>
+              </a>}
             </div>
           )}
+          {/* `points`: three short trust points instead of the phone link (WhatsApp API pages). */}
+          {points && <ul className="pb-points">{points.map((p) => <li key={p}><FiCheck aria-hidden="true" /> {p}</li>)}</ul>}
         </div>
 
         {visual || (showProof && <ProofCard />)}

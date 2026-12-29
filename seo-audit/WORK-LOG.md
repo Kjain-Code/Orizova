@@ -361,3 +361,13 @@ Report: seo-audit/orizovadigital.co.in-audit/ (score before fixes 81/100). Check
 - **Proof near the top:** real videos, websites or the verified Hyderabad case study, then WhatsApp again after the proof and after the FAQs (OfferBlocks.jsx).
 - **Price:** "from ₹1,299 per ad" is back, only for AI video ads in India (aiVideo.js). offers.test.js guards this. No other Orizova prices.
 - **Copy:** new FAQs, H1s on three pages, descriptions and links from related blogs and industries. No title or URL changed.
+
+## 29 Dec 2026 — WhatsApp API pages, second round (branch whatsapp-api-launch, not deployed)
+- **Service pages:** /services/whatsapp-business-api and /services/whatsapp-shopify-automation use their own page file (WhatsAppServicePage.jsx) and their own CSS chunk, which prerender.js inlines on the three WhatsApp paths only. New sections: before/after, three numbers, customer journey, stacking steps, flow builder, message cost sliders, pinned chat, sticky quote bar. Copy lives in whatsappPages.js and whatsappVisuals.js.
+- **Lower visuals:** Near.jsx keeps the prerendered HTML until the section is close, then loads its code. The HTML always holds the final numbers.
+- **Button and form:** "Get a Custom Quote" everywhere. Name, phone, email, store URL and monthly orders are required. The enquiry carries the source page and UTM tags.
+- **Landing page:** /lp/whatsapp-api has one action only and stays noindex.
+- **New guides:** whatsapp-business-api-pricing-india and whatsapp-business-app-vs-api.
+- **Meta rates:** checked on 29 Dec 2026 against Meta's INR rate card (messageCost.js, whatsappApi.js). "Before GST" is our wording, Meta's page does not mention GST. Check again when Meta changes its card.
+- **Services menu:** one-line descriptions now show down to a 600px window height.
+- **Speed:** on the three WhatsApp paths the app script starts after the first paint (afterFirstPaint in prerender.js).

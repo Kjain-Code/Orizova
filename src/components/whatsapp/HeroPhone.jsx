@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { FiRotateCcw } from 'react-icons/fi';
+import ChatRows from './ChatRows';
 
 /* Hero visual of the WhatsApp API pages: a phone where a short chat plays once,
    and glass cards that slide out from behind it when a message triggers
@@ -58,21 +59,13 @@ const HeroPhone = ({ chat }) => {
 
   return (
     <figure className="wh" ref={root}>
-      <div className="wh-scene" key={run} aria-hidden="true">
+      <div className={`wh-scene${run ? ' is-live' : ''}`} key={run} aria-hidden="true">
         <span className="wh-halo" />
         <div className="wh-phone">
           <div className="wh-screen">
             <div className="wh-head"><span className="wh-ava">{chat.business.charAt(0)}</span><span><b>{chat.business}</b><small>{chat.status}</small></span></div>
             <div className="wh-thread">
-              {chat.messages.map(([from, text, buttons], i) => (
-                <div className={`wh-row wh-row--${from} wh-t${i}`} key={text}>
-                  {from === 'biz' && <span className="wh-typing"><i /><i /><i /></span>}
-                  <div className="wh-bubble">
-                    {text}
-                    {buttons && buttons.map((b, n) => <span className={`wh-btn${n === 0 ? ' wh-btn--tap' : ''}`} key={b}>{b}</span>)}
-                  </div>
-                </div>
-              ))}
+              <ChatRows messages={chat.messages} />
             </div>
           </div>
         </div>

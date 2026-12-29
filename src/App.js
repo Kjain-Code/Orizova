@@ -7,6 +7,7 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import FloatingButtons from './components/layout/FloatingButtons';
 import { loadRouteMeta } from './data/site/routeMeta';
+import { WA_API_SERVICES } from './data/site/whatsappApi';
 import ScrollToTop, { showAllSections } from './components/layout/ScrollToTop';
 import ScrollProgress from './components/layout/ScrollProgress';
 import ScrollReveal from './components/layout/ScrollReveal';
@@ -92,6 +93,7 @@ const pageLoaders = {
   ContactPage: () => import('./pages/core/ContactPage'),
   ThankYou: () => import('./pages/core/ThankYou'),
   LandingPage: () => import('./pages/core/LandingPage'),
+  WhatsAppServicePage: () => import('./pages/services/WhatsAppServicePage'),
   WhatsAppAdsPage: () => import('./pages/core/WhatsAppAdsPage'),
   NotFound: () => import('./pages/core/NotFound'),
 };
@@ -116,6 +118,7 @@ const ContactPage = lazyPage(pageLoaders.ContactPage);
 const ThankYou = lazyPage(pageLoaders.ThankYou);
 const NotFound = lazyPage(pageLoaders.NotFound);
 const LandingPage = lazyPage(pageLoaders.LandingPage);
+const WhatsAppServicePage = lazyPage(pageLoaders.WhatsAppServicePage);
 const WhatsAppAdsPage = lazyPage(pageLoaders.WhatsAppAdsPage);
 // Top-level landing pages (data/site/landingPages.js).
 export const LANDING_SLUGS = ['ai-video-samples', 'global', 'white-label-agency-partner', 'ai-video-ads-dubai-real-estate'];
@@ -129,6 +132,7 @@ export const LANDING_SLUGS = ['ai-video-samples', 'global', 'white-label-agency-
 const ROUTE_LOADERS = [
   [/^\/$/, 'Home'],
   [/^\/services\/?$/, 'ServicesPage'],
+  [/^\/services\/whatsapp-(business-api|shopify-automation)\/?$/, 'WhatsAppServicePage'],
   [/^\/services\/[^/]+\/?$/, 'ServicePage'],
   [/^\/locations\/?$/, 'LocationsPage'],
   [/^\/locations\/[^/]+\/?$/, 'LocationPage'],
@@ -220,6 +224,7 @@ const AnimatedRoutes = () => {
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<Home />} />
         <Route path="/services" element={<ServicesPage />} />
+        {WA_API_SERVICES.map((s) => <Route key={s} path={`/services/${s}`} element={<WhatsAppServicePage slug={s} />} />)}
         <Route path="/services/:slug" element={<ServicePage />} />
         <Route path="/locations" element={<LocationsPage />} />
         <Route path="/locations/:city" element={<LocationPage />} />

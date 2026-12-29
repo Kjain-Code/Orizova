@@ -352,17 +352,18 @@
 .mega-foot a svg { transition: transform .25s; }
 .mega-foot a:hover svg { transform: translateX(4px); }
 
-/* Short windows (most laptops once the browser's own bars are counted):
-   names only, so every service shows without scrolling. */
+/* Short windows (most laptops once the browser's own bars are counted): no
+   chips, and below 600px no descriptions, so every service shows without scrolling. */
 @media (max-height: 720px) {
   .mega-panel { padding: 14px 18px 0; }
-  .mega-txt small, .mega-kids, .mega-cta span { display: none; }
+  .mega-kids, .mega-cta span { display: none; }
   .mega-head { padding-bottom: 6px; }
   .mega-item { padding: 6px 8px; }
   .mega-side { padding: 12px 10px; margin-bottom: 10px; }
   .mega-ind a { padding: 5px 10px; }
   .mega-foot { margin: 4px -18px 0; padding: 9px 26px; }
 }
+@media (max-height: 600px) { .mega-txt small { display: none; } }
 
 /* mobile services accordion */
 .mobile-group-btn {

@@ -361,12 +361,13 @@ const postsF = [
         },
         after: [
           'The API is not an app you download. You use it through a provider (such as WATI, Interakt, AiSensy and others) that gives your team a shared inbox, broadcasts and automation.',
+          'Not sure which side you are on? Our [app vs API guide](/blog/whatsapp-business-app-vs-api) has a short test, and explains how one number can use both.',
         ],
       },
       {
         h2: 'How WhatsApp API pricing works',
         paras: [
-          'Meta charges the WhatsApp Business Platform **per message delivered**, at rates that depend on the message category and the customer’s country. You pay Meta’s charges and, separately, your provider’s subscription. The rules changed on 1 October 2026: some replies that used to be free are now charged.',
+          'Meta charges the WhatsApp Business Platform **per message delivered**, at rates that depend on the message category and the customer’s country. You pay Meta’s charges and, separately, your provider’s subscription. The rules changed on 1 October 2026: some replies that used to be free are now charged. For sample monthly bills, see our [WhatsApp API pricing guide](/blog/whatsapp-business-api-pricing-india).',
         ],
         bullets: [
           '**Marketing messages** — offers, launches, reminders to come back — about ₹0.86 each to Indian numbers.',

@@ -1,39 +1,15 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { animate } from 'framer-motion';
-import { DAYS, FLOWS, sum } from '../../data/site/waDashboard';
-import './DashboardCharts.css';
+import React, { useMemo, useRef, useState } from 'react';
+import { DAYS, FLOWS, FUNNEL, delivered, sum } from '../../data/site/waDashboard';
+import { SectionHead } from '../content/ContentBlocks';
+import { enterClass, inr, useEnter, useTween } from './motion';
 
-/* The charts of the WhatsApp dashboard illustration. Downloaded only when the
-   visitor scrolls near it (WaDashboard.jsx). One tween drives every mark, so
-   bars, line, donut and numbers always move together. */
+/* The dashboard illustration: tabs, funnel, line, bars and donut. One tween
+   drives every mark, so they always move together. The finished state is in
+   the pre-rendered HTML. */
 
 const COLORS = ['#C98500', '#8B5CF6', '#E4572E', 'rgba(255,255,255,.26)']; // checked for colour-blind separation on the dark panel
 const W = 600;
 const H = 170;
-const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/** Moves an array of numbers to `target`. Each value starts a little after the
- *  one before it (`lag`, 0..1), which gives the one-by-one growth. */
-const useTween = (target, lag, on, seconds) => {
-  const [values, setValues] = useState(() => (reduced() ? target : target.map(() => 0)));
-  const now = useRef(values);
-  useEffect(() => {
-    if (!on) return undefined;
-    const set = (v) => { now.current = v; setValues(v); };
-    if (reduced()) { set(target); return undefined; }
-    const from = now.current;
-    const anim = animate(0, 1, {
-      duration: seconds,
-      ease: 'linear',
-      onUpdate: (t) => set(target.map((to, i) => {
-        const p = Math.min(1, Math.max(0, (t - lag[i] * 0.5) / 0.5));
-        return from[i] + (to - from[i]) * (1 - (1 - p) ** 4);
-      })),
-    });
-    return () => anim.stop();
-  }, [target, on, lag, seconds]);
-  return values;
-};
 
 const smooth = (pts) => pts.reduce((d, [x, y], i) => {
   if (!i) return `M${x},${y}`;
@@ -41,22 +17,15 @@ const smooth = (pts) => pts.reduce((d, [x, y], i) => {
   const mid = (px + x) / 2;
   return `${d}C${mid},${py} ${mid},${y} ${x},${y}`;
 }, '');
-const inr = (n) => Math.round(n).toLocaleString('en-IN');
-const LAG = [...DAYS.map((_, i) => i / 7), ...DAYS.map((_, i) => i / 14), 0, 0, 0, 0, 0, 0.15, 0.3, 0.45];
+const LAG = [...DAYS.map((_, i) => i / 7), ...DAYS.map((_, i) => i / 14), 0, 0, 0, 0, 0, 0.15, 0.3, 0.45, 0, 0.2, 0.4, 0.6, 0.8];
 
-const DashboardCharts = () => {
+const DashboardCharts = ({ tag, h2, intro }) => {
   const [tab, setTab] = useState(0);
-  const [seen, setSeen] = useState(false);
   const [day, setDay] = useState(null);
   const box = useRef(null);
   const tabs = useRef([]);
+  const phase = useEnter(box);
   const f = FLOWS[tab];
-
-  useEffect(() => {
-    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setSeen(true); io.disconnect(); } }, { threshold: 0.25 });
-    io.observe(box.current);
-    return () => io.disconnect();
-  }, []);
 
   const target = useMemo(() => {
     const total = sum(f.sent);
@@ -66,13 +35,16 @@ const DashboardCharts = () => {
       ...f.sent.map((n) => (n / top) * 100),
       ...f.replies.map((n) => (n / topR) * 100),
       ...f.outcomes.map(([, n]) => (n / total) * 100),
-      total, sum(f.replies), f.key[1], total * f.rate,
+      total, sum(f.replies), f.key[1], delivered(f) * f.rate,
+      ...f.funnel,
     ];
   }, [f]);
-  const v = useTween(target, LAG, seen, seen && tab === 0 ? 1.9 : 1.2);
+  const v = useTween(target, phase, { lag: LAG, seconds: tab === 0 ? 1.9 : 1.2 });
   const bars = v.slice(0, 7);
   const parts = v.slice(14, 18);
-  const kpis = v.slice(18);
+  const kpis = v.slice(18, 22);
+  const funnel = v.slice(22);
+  const half = (n) => (n / (f.funnel[0] || 1)) * 62; // half height of the funnel at a stage
 
   const pts = v.slice(7, 14).map((n, i) => [((i + 0.5) / 7) * W, H - 14 - (n / 100) * (H - 34)]);
   const line = smooth(pts);
@@ -94,7 +66,10 @@ const DashboardCharts = () => {
 
   let start = 0;
   return (
-    <div className={`wd ${seen ? 'is-in' : ''}`} ref={box}>
+    <div className="loc-block">
+    <SectionHead tag={tag} h2={h2} />
+    {intro && <p className="loc-text cb-intro">{intro}</p>}
+    <div className={`wd${enterClass(phase)}`} ref={box}>
       <div className="wd-top">
         <div className="wd-tabs" role="tablist" aria-label="Choose a flow">
           <span className="wd-pill" style={{ transform: `translateX(${tab * 100}%)` }} />
@@ -112,8 +87,27 @@ const DashboardCharts = () => {
           ))}
         </div>
 
+        <div className="wd-glass wd-funnel" style={{ '--i': 4 }}>
+          <p className="wd-h">From sent to ordered</p>
+          <svg viewBox="0 0 500 130" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="wd-fun" x1="0" x2="1"><stop offset="0" stopColor="#8B5CF6" /><stop offset="1" stopColor="#F5A623" /></linearGradient></defs>
+            <g fill="url(#wd-fun)">
+              <path d={FUNNEL.map((_, i) => {
+                const a = half(funnel[i]);
+                const b = half(i < 4 ? funnel[i + 1] : funnel[i]);
+                const x = i * 100;
+                return `M${x},${65 - a}C${x + 55},${65 - a} ${x + 45},${65 - b} ${x + 100},${65 - b}V${65 + b}C${x + 45},${65 + b} ${x + 55},${65 + a} ${x},${65 + a}Z`;
+              }).join('')} />
+            </g>
+            {[1, 2, 3, 4].map((i) => <line key={i} x1={i * 100} x2={i * 100} y1="0" y2="130" className="wd-cut" />)}
+          </svg>
+          <ol>
+            {FUNNEL.map((label, i) => <li key={label}><b>{inr(funnel[i])}</b><span>{label}</span></li>)}
+          </ol>
+        </div>
+
         <div className="wd-grid" aria-hidden="true">
-          <div className="wd-glass wd-line" style={{ '--i': 4 }}>
+          <div className="wd-glass wd-line" style={{ '--i': 5 }}>
             <p className="wd-h">Replies by day <em>{day === null ? 'This week' : `${DAYS[day]}: ${f.replies[day]}`}</em></p>
             <div className="wd-plot" {...hover}>
               <svg viewBox={`0 0 ${W} ${H}`}>
@@ -129,7 +123,7 @@ const DashboardCharts = () => {
             </div>
           </div>
 
-          <div className="wd-glass wd-bars" style={{ '--i': 5 }}>
+          <div className="wd-glass wd-bars" style={{ '--i': 6 }}>
             <p className="wd-h">Sent by day <em>{day === null ? 'This week' : `${DAYS[day]}: ${f.sent[day]}`}</em></p>
             <div className="wd-cols" {...hover}>
               {bars.map((n, i) => (
@@ -138,7 +132,7 @@ const DashboardCharts = () => {
             </div>
           </div>
 
-          <div className="wd-glass wd-donut" style={{ '--i': 6 }}>
+          <div className="wd-glass wd-donut" style={{ '--i': 7 }}>
             <p className="wd-h">What people did</p>
             <div className="wd-ring">
               <svg viewBox="0 0 40 40">{/* r is 100 / 2π, so lengths are percentages */}
@@ -174,6 +168,7 @@ const DashboardCharts = () => {
           </div>
         </details>
       </div>
+    </div>
     </div>
   );
 };

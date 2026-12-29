@@ -50,15 +50,15 @@ const ThankYou = () => {
             <h1 className="section-title">Thank you{name ? `, ${name}` : ''} — we have your request</h1>
             <p className="loc-text">
               {waApi
-                ? 'Your demo request reached us. We will contact you on WhatsApp or by phone to set it up.'
+                ? 'Your request reached us. We will contact you on WhatsApp, by phone or by email.'
                 : 'Your details reached us. We will look at your business and get back to you on WhatsApp or by phone as soon as we can on working days.'}
             </p>
             <h2 className="cb-chips-title">What happens next</h2>
             {waApi ? (
               <ol className="thanks-steps">
-                <li>We agree on a time and ask how you handle chats and orders today. Our technology partner may join the demo.</li>
-                <li>You see the inbox, broadcasts and bot builder with an example from your kind of business.</li>
-                <li>We suggest a plan, list the documents you need and send a custom quote in writing.</li>
+                <li>We ask how you handle chats and orders today. Our technology partner may join the call.</li>
+                <li>We go through the flows that fit your kind of business.</li>
+                <li>You get a custom quote in writing and a list of the documents you need.</li>
               </ol>
             ) : (
             <ol className="thanks-steps">

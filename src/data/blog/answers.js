@@ -5,6 +5,26 @@
 // Section: blog posts (with takeaways).
 
 const answers = {
+  '/blog/whatsapp-business-api-pricing-india': {
+    q: 'How much does the WhatsApp Business API cost in India?',
+    a: 'Meta charges per delivered message. For an Indian number it lists ₹0.8631 for marketing and ₹0.115 for utility messages, before GST. The first 1,000 service replies a month are free for each business number, then ₹0.115 each. The platform with the inbox and automation is a separate fee. Orizova Digital gives a custom quote for the plan.',
+    takeaways: [
+      'You pay on delivery, not on sending.',
+      'Offers make up most of the bill. Order updates cost little.',
+      'Since 1 October 2026, utility messages are charged inside the 24-hour window too.',
+      'India rates stay the same on Meta’s 1 January 2027 card.',
+    ],
+  },
+  '/blog/whatsapp-business-app-vs-api': {
+    q: 'Should I use the WhatsApp Business app or the API?',
+    a: 'Use the app if one person can answer every chat and you have only a few orders a day. Use the API when a team shares one number, COD orders need confirming every day, or your store should send messages by itself. Meta also lets one number use both, so the owner can keep the app while order messages run through the API.',
+    takeaways: [
+      'The app is for a person. The API is for a team and a store.',
+      'The API needs approved templates to start a conversation.',
+      'New businesses start at 250 people in 24 hours.',
+      'Do not delete your account before checking the route for your number.',
+    ],
+  },
   '/blog/reduce-cod-rto-whatsapp-confirmation': {
     q: 'How does WhatsApp confirmation reduce COD RTO?',
     a: 'Send a WhatsApp message soon after a COD order with the item, amount and area, and three buttons: confirm, change address or cancel. Ship the confirmed orders, correct the wrong addresses and stop the cancelled ones. This catches bad addresses, duplicates and buyers who changed their mind. It does not fix courier delays or every refusal at the door.',

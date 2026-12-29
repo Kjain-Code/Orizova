@@ -102,7 +102,7 @@ const BlogPost = () => {
                   <Prose {...s} variant="article" />
                 </div>
                 {waPage && i === auditAfter && (
-                  <AuditCtaBox cta="blog_wa_demo_box" kicker="Free demo" title="Want this set up for you?" text="See the WhatsApp API working with your own use case, then get a custom quote in writing." buttonText={WA_API_CTA} auditTo={waTo} message={waMessage} />
+                  <AuditCtaBox cta="blog_wa_quote_box" kicker="WhatsApp API" title="Want this for your business?" text="Tell us about your store and we will suggest where to start. Setup and support come through our technology partner." buttonText={WA_API_CTA} auditTo={waTo} message={waMessage} />
                 )}
                 {hasAudit && i === auditAfter && (aiVideo ? (
                   <AiVideoCtaBox to={aiTo} cta="blog_ai_video_box" />
@@ -138,7 +138,7 @@ const BlogPost = () => {
       <CtaBand
         title="Ready to grow online?"
         subtitle="Websites, SEO and ads for businesses across India."
-        {...(waPage ? { title: 'Ready to use WhatsApp properly?', subtitle: 'Book a free demo and get a custom quote in writing.', buttonText: WA_API_CTA, to: waTo } : {})}
+        {...(waPage ? { title: 'Ready to use WhatsApp properly?', subtitle: 'Tell us about your store and get a custom quote in writing.', buttonText: WA_API_CTA, to: waTo } : {})}
         {...(aiVideo ? { title: 'Planning an AI video?', subtitle: 'Tell us what it is for — we’ll send a free idea and a fixed quote.', buttonText: AI_VIDEO_CTA, to: aiTo } : {})}
       />
     </PageTransition>

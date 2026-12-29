@@ -6,10 +6,11 @@
 // messages only to opted-in people.
 // Who does what (owner, Dec 2026): Orizova handles consultation and sales. Setup,
 // platform and support come from "our technology partner", which is never named.
-// So never write "we set up", "our platform" or "our dashboard". Meta facts were read on Meta's own pages on
-// 28 Dec 2026; rates also live in data/site/whatsappApi.js. Never write that all
+// So never write "we set up", "our platform" or "our dashboard", and make no markup or
+// commission claims. Meta facts were read on Meta's own pages on 29 Dec 2026; rates also live in data/site/whatsappApi.js. Never write that all
 // replies inside 24 hours are free: only the first 1,000 a month per number are.
 import { META_PRICING_URL } from '../site/whatsappApi';
+import visuals from './whatsappVisuals';
 
 const DOCS = 'https://developers.facebook.com/documentation/business-messaging/whatsapp';
 
@@ -23,7 +24,7 @@ export const metaRatesTable = {
     ['Authentication', 'One-time passwords', '₹0.115'],
     ['Service', 'Free-form replies after a customer messages you', 'First 1,000 a month per number free, then ₹0.115'],
   ],
-  note: `Source: [Meta’s WhatsApp pricing page and INR rate card](${META_PRICING_URL}), checked on 28 December 2026. Meta can change rates every quarter.`,
+  note: `Source: [Meta’s WhatsApp pricing page and INR rate card](${META_PRICING_URL}), checked on 29 December 2026. The card for 1 January 2027 lists the same India rates. Meta can change them every quarter.`,
 };
 
 const whatsappPages = {
@@ -31,20 +32,21 @@ const whatsappPages = {
   'whatsapp-business-api': {
     // Hero illustration: messages play in order, events are what the system does.
     hero: {
-      business: 'Design studio',
+      business: 'Skincare store',
       status: 'Business account',
       messages: [
-        ['you', 'Hi, do you do 2 BHK interiors?'],
-        ['biz', 'Yes, we do. Is this for a full home or one room?', ['Full home', 'One room']],
-        ['you', 'Full home'],
-        ['biz', 'Thank you. Our designer will take it from here.'],
+        ['you', 'Is the vitamin C serum okay for oily skin?'],
+        ['biz', 'Yes, it is a light, oil-free serum. Do you want to see it?', ['Show product', 'Ask a person']],
+        ['you', 'Ask a person'],
+        ['biz', 'Sure. Riya from our team will reply here.'],
       ],
       events: [
-        { title: 'Bot answered', text: 'And asked the next question' },
-        { title: 'Lead saved in CRM', text: '2 BHK, full home' },
-        { title: 'Chat assigned', text: 'To the design team' },
+        { title: 'Bot answered', text: 'And offered the next step' },
+        { title: 'Contact saved in CRM', text: 'Oily skin, vitamin C serum' },
+        { title: 'Chat assigned', text: 'To Riya in the team inbox' },
       ],
     },
+    points: ['Official Meta WhatsApp Cloud API', 'The number and Meta account stay yours', 'Setup and support through our technology partner'],
     banner: 'Broadcasts, chatbot, team inbox and store messages on one WhatsApp number. We help you choose the right plan, with setup and support through our technology partner.',
     intro: {
       h2: 'One number your whole team can sell and support from',
@@ -65,13 +67,82 @@ const whatsappPages = {
         type: 'prose',
         tag: 'The problem',
         h2: 'Signs you have outgrown the WhatsApp Business app',
-        paras: ['If three or more of these sound familiar, the API is worth a look. If not, stay on the free app for now. Our [WhatsApp marketing guide](/blog/whatsapp-marketing-for-business-india) explains what each one can do.'],
+        paras: ['If three or more of these sound familiar, the API is worth a look. If not, stay on the free app for now. Our [app vs API guide](/blog/whatsapp-business-app-vs-api) has a short test.'],
         bullets: [
           'Enquiries wait because only one person has the phone',
           'Offers go out through broadcast lists, and reach only people who saved your number',
           'The same five questions get typed out all day: price, address, timings, sizes, delivery',
           'Nobody can say which chats became orders or appointments',
           'Order updates and reminders are sent by hand, or not at all',
+        ],
+      },
+      {
+        type: 'chat',
+        tag: 'How it feels',
+        h2: 'One customer, from first question to second order',
+        intro: 'The bot takes the routine questions. A person takes over when it matters.',
+        name: 'Skincare store',
+        business: 'a skincare store',
+        stages: [
+          {
+            when: 'A question at 9:40 pm',
+            what: 'The bot answers from your product details and offers to bring in a person.',
+            category: 'service',
+            messages: [
+              ['you', 'Is the vitamin C serum okay for oily skin?'],
+              ['biz', 'Yes, it is a light, oil-free serum. Shall I ask our skin team to reply?', 'Ask the team'],
+              ['you', 'Yes please. I also use retinol.'],
+            ],
+          },
+          {
+            when: 'The next morning',
+            what: 'The chat is in the CRM with her notes. A team member replies from the shared inbox.',
+            category: 'service',
+            messages: [
+              ['biz', 'Good morning, Riya here. Use the serum in the morning and retinol at night.'],
+              ['you', 'Perfect, ordering now'],
+            ],
+          },
+          {
+            when: 'Order placed, cash on delivery',
+            what: 'An approved template asks for a yes before the parcel is packed.',
+            category: 'utility',
+            messages: [
+              ['biz', 'We have your COD order 3318 for ₹649. Shall we ship it?', 'Yes, ship it'],
+              ['you', 'Yes, ship it'],
+            ],
+          },
+          {
+            when: 'Six weeks later',
+            what: 'A refill reminder goes only to buyers who agreed to offers, with a way to stop.',
+            category: 'marketing',
+            messages: [['biz', 'Your serum may be running low. Want the same one again? Reply STOP to end these messages.', 'Order again']],
+          },
+        ],
+      },
+      { type: 'beforeafter', ...visuals.api.beforeAfter },
+      { type: 'stats', ...visuals.stats },
+      { type: 'journey', ...visuals.api.journey },
+      {
+        type: 'examples',
+        tag: 'Use cases',
+        h2: 'How different businesses use the WhatsApp API',
+        groups: [
+          { title: 'D2C and online stores', items: ['Remind shoppers who left a cart', 'Confirm cash-on-delivery orders before dispatch', 'Send order, payment and delivery updates', 'Bring past buyers back when a refill is due'] },
+          { title: 'Local shops and showrooms', items: ['Share the catalogue when someone asks “what do you have?”', 'Announce new stock to customers who opted in', 'Send bills and pickup messages', 'Ask for a Google review after a purchase'] },
+          { title: 'Services and appointments', items: ['Collect the need, area and budget before a call', 'Book, confirm and move appointments', 'Send price lists and brochures as PDFs', 'Follow up on quotes that went quiet'] },
+        ],
+      },
+      {
+        type: 'stack',
+        tag: 'How it works',
+        h2: 'From first call to first message',
+        steps: [
+          { title: 'Consultation', desc: 'We ask how you handle chats and orders today, explain the options and suggest a plan. You get a custom quote in writing.' },
+          { title: 'Documents and access', desc: 'You collect the items listed below. Names and addresses should match on all of them before anything goes to Meta.' },
+          { title: 'Number and account', desc: 'Our technology partner connects your number and submits your display name. Your payment card goes into your own Meta account.' },
+          { title: 'Templates and flows', desc: 'Templates go to Meta for review. The bot is built and your store or CRM is connected as part of the partner’s setup.' },
+          { title: 'Test and go live', desc: 'Test on real phones first, then start with a small send before a large one. After that, platform support comes from our technology partner.' },
         ],
       },
       {
@@ -88,62 +159,9 @@ const whatsappPages = {
           { title: 'WhatsApp store and Shopify sync', desc: 'Show products inside WhatsApp and take orders there, or connect your Shopify or WooCommerce store.', to: '/services/whatsapp-shopify-automation', cta: 'WhatsApp for online stores' },
         ],
       },
-      {
-        type: 'chat',
-        tag: 'How it feels',
-        h2: 'One enquiry, from first message to booking',
-        intro: 'The bot takes the routine questions. A person takes over when it matters.',
-        business: 'an interior design studio',
-        stages: [
-          {
-            when: 'A new enquiry at 9:40 pm',
-            what: 'The bot answers at once and asks what your team would have asked.',
-            category: 'service',
-            messages: [
-              ['you', 'Hi, do you do 2 BHK interiors?'],
-              ['biz', 'Yes, we do. Is this for a full home or one room?', 'Full home'],
-              ['you', 'Full home. Possession is in March.'],
-            ],
-          },
-          {
-            when: 'The next morning',
-            what: 'The lead is in the CRM with the details filled in. A designer replies from the shared inbox.',
-            category: 'service',
-            messages: [
-              ['biz', 'Good morning, this is the design team. Would a site visit on Saturday at 11 work?'],
-              ['you', 'Saturday 11 is fine'],
-            ],
-          },
-          {
-            when: 'The day before the visit',
-            what: 'A reminder goes out from an approved template.',
-            category: 'utility',
-            messages: [['biz', 'Reminder: your site visit is tomorrow at 11:00 am. Need another time?', 'Change time']],
-          },
-        ],
-      },
-      {
-        type: 'examples',
-        tag: 'Use cases',
-        h2: 'How different businesses use the WhatsApp API',
-        groups: [
-          { title: 'D2C and online stores', items: ['Remind shoppers who left a cart', 'Confirm cash-on-delivery orders before dispatch', 'Send order, payment and delivery updates', 'Bring past buyers back when a refill is due'] },
-          { title: 'Local shops and showrooms', items: ['Share the catalogue when someone asks “what do you have?”', 'Announce new stock to customers who opted in', 'Send bills and pickup messages', 'Ask for a Google review after a purchase'] },
-          { title: 'Services and appointments', items: ['Collect the need, area and budget before a call', 'Book, confirm and move appointments', 'Send price lists and brochures as PDFs', 'Follow up on quotes that went quiet'] },
-        ],
-      },
-      {
-        type: 'process',
-        tag: 'Getting started',
-        h2: 'From first call to first message',
-        steps: [
-          { title: 'Consultation and demo', desc: 'We ask how you handle chats today, show you the options and suggest a plan. You get a custom quote in writing.' },
-          { title: 'Documents and access', desc: 'You collect the items listed below. Names and addresses should match on all of them before anything goes to Meta.' },
-          { title: 'Number and account', desc: 'Our technology partner connects your number and submits your display name. Your payment card goes into your own Meta account.' },
-          { title: 'Templates and flows', desc: 'Templates go to Meta for review. The bot is built and your store or CRM is connected as part of the partner’s setup.' },
-          { title: 'Test and go live', desc: 'Test on real phones first, then start with a small send before a large one. After that, platform support comes from our technology partner.' },
-        ],
-      },
+      { type: 'flow', ...visuals.api.flow },
+      { type: 'calculator', ...visuals.api.calculator },
+      { type: 'cost', ...visuals.api.cost },
       {
         type: 'prose',
         tag: 'Checklist',
@@ -162,11 +180,11 @@ const whatsappPages = {
         tag: 'Pricing',
         h2: 'WhatsApp Business API pricing in India',
         paras: [
-          'You pay two separate things: the plan, which covers the platform, setup and support from our technology partner, and Meta’s charge for each delivered message. The plan is a **custom quote**, because a single-number inbox and a full store integration are very different jobs. Meta’s charges go from your card to Meta directly. **We add no markup on them.**',
+          'You pay two separate things: the plan, which covers the platform, setup and support from our technology partner, and Meta’s charge for each delivered message. The plan is a **custom quote**, because a single-number inbox and a full store integration are very different jobs. Meta’s charges go from your card to Meta directly.',
         ],
         table: metaRatesTable,
         after: [
-          'There is one more exception. If a customer messages you from a click-to-WhatsApp ad on their phone and you reply within 24 hours, a free window opens that can last up to 7 days. Messages from Meta’s own AI agent are still charged in it. See our [click-to-WhatsApp ads guide](/blog/click-to-whatsapp-ads-india).',
+          'There is one more exception. If a customer messages you from a click-to-WhatsApp ad on their phone and you reply within 24 hours, a free window opens that can last up to 7 days. Messages from Meta’s own AI agent are still charged in it. See our [click-to-WhatsApp ads guide](/blog/click-to-whatsapp-ads-india), or the [pricing guide](/blog/whatsapp-business-api-pricing-india) for sample monthly bills.',
         ],
       },
       {
@@ -188,7 +206,7 @@ const whatsappPages = {
         faqs: [
           ['What is the WhatsApp Business API?', 'It is Meta’s official way for a business to use WhatsApp through software instead of a phone app. It lets a team share one number, send approved templates to opted-in customers, run a chatbot and connect a store or CRM. Meta now calls it the WhatsApp Business Platform, and the hosted version is the Cloud API.'],
           ['Who provides the platform and support?', 'Our technology partner does. Orizova Digital helps you choose the plan and get started.'],
-          ['How much does the WhatsApp Business API cost in India?', 'There are two costs: the plan fee and Meta’s charge per delivered message. Meta lists ₹0.8631 for a marketing message and ₹0.115 for a utility message to an Indian number, before GST. Orizova Digital gives you a custom quote for the plan. Meta’s charges go to Meta directly, with no markup from us.'],
+          ['How much does the WhatsApp Business API cost in India?', 'There are two costs: the plan fee and Meta’s charge per delivered message. Meta lists ₹0.8631 for a marketing message and ₹0.115 for a utility message to an Indian number, before GST. Orizova Digital gives you a custom quote for the plan. Meta’s charges go to Meta directly.'],
           ['Are replies to customers free?', 'Only up to a point. Since 1 October 2026, the first 1,000 service messages a month are free for each business number, and after that Meta charges for them. Utility templates are charged even inside the 24-hour window.'],
           ['Can I use my existing WhatsApp number?', 'Often, yes. A number already on WhatsApp has to be freed or moved before it works with the API, and chat history can be lost if the account is deleted. Do not delete anything until your number has been checked and you know the route. A fresh number is simplest.'],
           ['Will I get the blue tick?', `You can apply, but Meta decides. [Meta’s conditions](${DOCS}/official-business-accounts) include a verified business, an approved display name and at least 30 days on the platform. If a request is refused, you can apply again after 30 days.`],
@@ -216,6 +234,7 @@ const whatsappPages = {
         { title: 'Next message set', text: 'Goes out when the parcel ships' },
       ],
     },
+    points: ['Works with Shopify and WooCommerce', 'Official Meta WhatsApp Cloud API', 'Setup and support through our technology partner'],
     banner: 'Cart reminders, COD confirmation, order updates and winback messages, sent from your Shopify or WooCommerce store through the official WhatsApp API. Setup and support through our technology partner.',
     intro: {
       h2: 'Your store already knows when to send a message',
@@ -236,6 +255,7 @@ const whatsappPages = {
         tag: 'The order journey',
         h2: 'Six automations, in the order your customer meets them',
         intro: 'Meta bills each message by category, so every stage shows which one applies.',
+        name: 'Clothing store',
         business: 'a clothing store',
         stages: [
           {
@@ -283,13 +303,10 @@ const whatsappPages = {
           },
         ],
       },
-      {
-        type: 'calculator',
-        tag: 'Calculator',
-        h2: 'Estimate what cart recovery could be worth',
-        intro: 'Enter your own store’s numbers. The recovery rate is your assumption: try a low one first.',
-        note: 'This is an estimate, not a promise. It assumes every abandoned checkout has a WhatsApp number with permission, which is rarely true. Real results depend on your products, prices, traffic and messages.',
-      },
+      { type: 'beforeafter', ...visuals.shop.beforeAfter },
+      { type: 'stats', ...visuals.stats },
+      { type: 'journey', ...visuals.shop.journey },
+      { type: 'stack', ...visuals.shop.stack },
       {
         type: 'cards',
         tag: 'What you get',
@@ -304,6 +321,15 @@ const whatsappPages = {
           { title: 'Replies in one inbox', desc: 'When a customer answers an automated message, your team sees it with the order details.' },
         ],
       },
+      { type: 'flow', ...visuals.shop.flow },
+      {
+        type: 'calculator',
+        tag: 'Calculator',
+        h2: 'Estimate what cart recovery could be worth',
+        intro: 'Enter your own store’s numbers. The recovery rate is your assumption: try a low one first.',
+        note: 'This is an estimate, not a promise. It assumes every abandoned checkout has a WhatsApp number with permission, which is rarely true. Real results depend on your products, prices, traffic and messages.',
+      },
+      { type: 'cost', ...visuals.shop.cost },
       {
         type: 'prose',
         tag: 'Platforms',
@@ -331,8 +357,8 @@ const whatsappPages = {
         tag: 'Pricing',
         h2: 'What WhatsApp automation for a store costs',
         paras: [
-          'The plan is a **custom quote**, based on your order volume, store platform and the flows you want. It covers the platform, setup and support from our technology partner. Meta’s message charges are separate. You pay Meta directly and we add no markup.',
-          `At Meta’s current India rates, a cart reminder is a marketing message at ₹0.8631 and a COD confirmation is a utility message at ₹0.115, both before GST ([Meta’s rate card](${META_PRICING_URL}), checked on 28 December 2026). The full table is on our [WhatsApp Business API page](/services/whatsapp-business-api).`,
+          'The plan is a **custom quote**, based on your order volume, store platform and the flows you want. It covers the platform, setup and support from our technology partner. Meta’s message charges are separate. You pay those to Meta directly.',
+          `At Meta’s current India rates, a cart reminder is a marketing message at ₹0.8631 and a COD confirmation is a utility message at ₹0.115, both before GST ([Meta’s rate card](${META_PRICING_URL}), checked on 29 December 2026). The full table is on our [WhatsApp Business API page](/services/whatsapp-business-api).`,
         ],
       },
       {

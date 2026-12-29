@@ -1,35 +1,37 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FiPhone } from 'react-icons/fi';
+import '../../components/whatsapp/styles';
 import PageBanner, { splitHeading } from '../../components/common/PageBanner';
 import PageTransition from '../../components/layout/PageTransition';
 import Seo from '../../components/seo/Seo';
 import { readRouteMeta } from '../../data/site/routeMeta';
 import { Blocks } from '../../components/content/ContentBlocks';
-import WhatsAppDemoForm from '../../components/common/WhatsAppDemoForm';
 import HeroPhone, { HeroShapes } from '../../components/whatsapp/HeroPhone';
-import CONTACT, { waLink } from '../../data/site/contact';
-import { WA_API_CTA, WA_API_FORM_ID, WA_API_PATH, WA_LP_PATH, waApiMessage } from '../../data/site/whatsappApi';
+import Near from '../../components/whatsapp/Near';
+import StickyCta from '../../components/whatsapp/StickyCta';
+import WhatsAppQuoteForm from '../../components/whatsapp/WhatsAppQuoteForm';
+import { WA_API_CTA, WA_API_FORM_ID, WA_LP_PATH } from '../../data/site/whatsappApi';
 import whatsappPages from '../../data/services/whatsappPages';
+import visuals from '../../data/services/whatsappVisuals';
 import logo from '../../assets/logo-small.webp';
 
-/* /lp/whatsapp-api: for paid ads only. Same offer as the WhatsApp Business API
-   page, but shorter, without the site menu, and noindex (seo.json). */
-const page = whatsappPages['whatsapp-business-api'];
-const byTag = (tag) => page.blocks.find((b) => b.tag === tag);
-const features = byTag('What you get');
-const faq = page.blocks.find((b) => b.type === 'faq');
+/* /lp/whatsapp-api: for paid ads only. Shorter than the service pages, without
+   the site menu, noindex (seo.json). Every button leads to the same form. */
+const api = whatsappPages['whatsapp-business-api'];
+const shop = whatsappPages['whatsapp-shopify-automation'];
+const byTag = (page, tag) => page.blocks.find((b) => b.tag === tag);
+const plain = (text) => text.replace(/ Read \[[^\]]+\]\([^)]+\)\./g, '');
+const features = byTag(shop, 'What you get');
 const blocks = [
-  { ...features, items: features.items.map(({ to, cta, ...item }) => item) },
-  byTag('Checklist'),
-  byTag('Pricing'),
-  { ...faq, faqs: faq.faqs.slice(1, 7) },
+  { ...features, items: features.items.map(({ to, cta, ...item }) => ({ ...item, desc: plain(item.desc) })) },
+  { ...byTag(api, 'Checklist'), paras: ['Five things. If one is missing, tell us and we will explain how to arrange it.'] },
+  { type: 'faq', h2: 'Common questions', ask: false, faqs: api.blocks.find((b) => b.type === 'faq').faqs.slice(1, 7) },
 ];
 
 const WhatsAppAdsPage = () => {
   const route = readRouteMeta(WA_LP_PATH) || {};
-  const [main, tail] = splitHeading(route.h1 || 'WhatsApp Business API', / (?=on One )/);
-  const message = waApiMessage(WA_LP_PATH);
+  const [main, tail] = splitHeading(route.h1 || 'WhatsApp Business API', / (?=on WhatsApp)/);
+  const to = `${WA_LP_PATH}#${WA_API_FORM_ID}`;
   return (
     <PageTransition>
       <Seo path={WA_LP_PATH} noindex breadcrumbs={[]} />
@@ -37,13 +39,14 @@ const WhatsAppAdsPage = () => {
         <div className="lp-bar">
           <div className="container">
             <img src={logo} alt="Orizova Digital" width="68" height="50" />
-            <a href={`tel:${CONTACT.phoneTel}`} className="lp-call" data-cta="lp_header"><FiPhone aria-hidden="true" /> {CONTACT.phoneDisplay}</a>
+            <Link to={to} className="lp-cta" data-cta="lp_header">{WA_API_CTA}</Link>
           </div>
         </div>
-        <PageBanner title={main} highlight={tail} subtitle={page.banner} variant="wa" visual={<HeroPhone chat={page.hero} />} backdrop={<HeroShapes />} ctaLabel={WA_API_CTA} auditTo={`${WA_LP_PATH}#${WA_API_FORM_ID}`} waHref={waLink(message)} />
-        <section className="loc-section content-section">
+        <PageBanner title={main} highlight={tail} subtitle={shop.banner} points={shop.points} variant="wa pb--short" visual={<HeroPhone chat={shop.hero} />} backdrop={<HeroShapes />} ctaLabel={WA_API_CTA} auditTo={to} waHref={null} />
+        <section className="loc-section content-section wa-page">
           <div className="container">
-            <WhatsAppDemoForm source="wa_demo_lp" />
+            <WhatsAppQuoteForm source="wa_quote_lp" store />
+            <Near id="lp:beforeafter" name="BeforeAfter" data={visuals.shop.beforeAfter} />
             <Blocks blocks={blocks} />
           </div>
         </section>
@@ -52,9 +55,9 @@ const WhatsAppAdsPage = () => {
             © {new Date().getFullYear()} Orizova Digital, Delhi NCR, India.
             <Link to="/privacy-policy">Privacy policy</Link>
             <Link to="/terms">Terms</Link>
-            <Link to={WA_API_PATH}>Full service details</Link>
           </div>
         </footer>
+        <StickyCta to={to} text="WhatsApp automation for your store" />
       </div>
     </PageTransition>
   );

@@ -6,31 +6,30 @@ import { WA_API_FORM_ID, WA_API_CTA } from '../../data/site/whatsappApi';
 import submitLead from '../../utils/submitLead';
 import { trackFormLead } from '../../utils/leadTracking';
 import '../sections/Contact.css';
-import './AuditForm.css';
-import '../content/WhatsApp.css';
+import '../common/AuditForm.css';
 
-/* "Book a free demo" form for the WhatsApp Business API pages.
- * Name, business, WhatsApp number, store URL, monthly orders, store platform and
- * current WhatsApp use (last two optional), and a consent tick that also covers
- * sharing the details with the technology partner (see data/site/legal.js).
- * Same delivery as the other forms: submitLead → /thank-you, or a clear error
- * with a WhatsApp fallback. Email subject starts with "WhatsApp API demo". */
+/* Quote form of the WhatsApp Business API pages.
+ * Name, phone, email, store URL, monthly orders, store platform and current
+ * WhatsApp use (last two optional), and a consent tick that also covers sharing
+ * the details with the technology partner (see data/site/legal.js).
+ * Same delivery as the other forms: submitLead (adds the page address and UTM
+ * values) → /thank-you, or a clear error with a WhatsApp fallback. */
 
 const WHAT_YOU_GET = [
-  'A walkthrough of the inbox, broadcasts and bot builder',
+  'A look at how you handle chats and orders today',
   'The two or three flows worth starting with, and a plan that fits',
   'A list of the documents and access Meta will ask you for',
   'A custom quote in writing, with Meta’s charges shown separately',
 ];
-export const CONSENT = 'I agree that Orizova Digital may contact me on WhatsApp, phone or email about this request, and may share these details with its technology partner for the demo and setup.';
+export const CONSENT = 'I agree that Orizova Digital may contact me on WhatsApp, phone or email about this request, and may share these details with its technology partner for the quote and setup.';
 const PLATFORMS = ['Shopify', 'WooCommerce', 'Other'];
 const MONTHLY_ORDERS = ['No online orders yet', 'Under 100', '100 to 500', '501 to 2,000', 'More than 2,000'];
 const WHATSAPP_USE = ['Not using it for business yet', 'WhatsApp on a personal number', 'WhatsApp Business app', 'WhatsApp Business API already'];
 
 const Options = ({ list }) => [<option value="" key="">Select…</option>, ...list.map((o) => <option key={o}>{o}</option>)];
 
-const WhatsAppDemoForm = ({ id = WA_API_FORM_ID, source = 'wa_demo_form', title = 'Book a free demo', store = false }) => {
-  const [form, setForm] = useState({ name: '', business: '', whatsapp: '', store_url: '', platform: '', monthly_orders: '', whatsapp_use: '' });
+const WhatsAppQuoteForm = ({ id = WA_API_FORM_ID, source = 'wa_quote_form', title = 'Get a custom quote', store = false }) => {
+  const [form, setForm] = useState({ name: '', phone: '', email: '', store_url: '', platform: '', monthly_orders: '', whatsapp_use: '' });
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState('idle'); // idle | sending | error
   const navigate = useNavigate();
@@ -38,9 +37,10 @@ const WhatsAppDemoForm = ({ id = WA_API_FORM_ID, source = 'wa_demo_form', title 
   const onChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
 
   const waText = () => [
-    'Hi Orizova, I want a free WhatsApp API demo.',
+    'Hi Orizova, I want a custom quote for the WhatsApp API.',
     `Name: ${form.name || '-'}`,
-    `Business: ${form.business || '-'}`,
+    `Phone: ${form.phone || '-'}`,
+    form.email && `Email: ${form.email}`,
     form.store_url && `Store: ${form.store_url}`,
     form.platform && `Platform: ${form.platform}`,
     form.monthly_orders && `Monthly orders: ${form.monthly_orders}`,
@@ -55,8 +55,8 @@ const WhatsAppDemoForm = ({ id = WA_API_FORM_ID, source = 'wa_demo_form', title 
     setStatus('sending');
     try {
       await submitLead({
-        subject: `WhatsApp API demo request: ${form.business || form.name}`,
-        fields: { form: 'WhatsApp API demo', ...form, platform: form.platform || 'Not given', whatsapp_use: form.whatsapp_use || 'Not given', consent: `Yes: ${CONSENT}` },
+        subject: `WhatsApp API enquiry: ${form.name} (${form.store_url.trim()})`,
+        fields: { form: 'WhatsApp API quote', source_page: window.location.pathname, form_location: source, ...form, platform: form.platform || 'Not given', whatsapp_use: form.whatsapp_use || 'Not given', consent: `Yes: ${CONSENT}` },
       });
       trackFormLead({ service: 'WhatsApp API' }, source);
       navigate('/thank-you', { state: { name: form.name, source, topic: 'whatsapp-api' } });
@@ -69,7 +69,7 @@ const WhatsAppDemoForm = ({ id = WA_API_FORM_ID, source = 'wa_demo_form', title 
     <section className="audit" id={id} aria-labelledby={`${id}-h`}>
       <div className="audit-copy">
         <h2 className="audit-title" id={`${id}-h`}>{title}</h2>
-        <p className="audit-intro">Tell us about your business. We help you choose a plan and show you what the setup would need. The demo is free. Setup and support are provided by our technology partner.</p>
+        <p className="audit-intro">Tell us about your business. We help you choose a plan and show you what the setup would need. The platform, setup and support are provided by our technology partner.</p>
         <p className="audit-list-title">What you get</p>
         <ul className="audit-list">
           {WHAT_YOU_GET.map((c) => <li key={c}><FiCheckCircle aria-hidden="true" /> {c}</li>)}
@@ -77,19 +77,19 @@ const WhatsAppDemoForm = ({ id = WA_API_FORM_ID, source = 'wa_demo_form', title 
       </div>
 
       <form className="contact-form audit-form" onSubmit={onSubmit}>
+        <div className="form-group">
+          <label htmlFor={fid('name')}>Your name *</label>
+          <input id={fid('name')} name="name" type="text" autoComplete="name" required maxLength={80} value={form.name} onChange={onChange} placeholder="Full name" />
+        </div>
         <div className="form-row">
           <div className="form-group">
-            <label htmlFor={fid('name')}>Your name *</label>
-            <input id={fid('name')} name="name" type="text" autoComplete="name" required maxLength={80} value={form.name} onChange={onChange} placeholder="Full name" />
+            <label htmlFor={fid('phone')}>Phone (WhatsApp) *</label>
+            <input id={fid('phone')} name="phone" type="tel" autoComplete="tel" inputMode="tel" required pattern="[0-9+\s\-]{10,16}" title="A 10-digit mobile number, with or without +91" value={form.phone} onChange={onChange} placeholder="+91 XXXXX XXXXX" />
           </div>
           <div className="form-group">
-            <label htmlFor={fid('business')}>Business name *</label>
-            <input id={fid('business')} name="business" type="text" autoComplete="organization" required maxLength={120} value={form.business} onChange={onChange} placeholder="Your brand or company" />
+            <label htmlFor={fid('email')}>Email *</label>
+            <input id={fid('email')} name="email" type="email" autoComplete="email" required maxLength={120} value={form.email} onChange={onChange} placeholder="you@yourstore.com" />
           </div>
-        </div>
-        <div className="form-group">
-          <label htmlFor={fid('whatsapp')}>WhatsApp number *</label>
-          <input id={fid('whatsapp')} name="whatsapp" type="tel" autoComplete="tel" inputMode="tel" required pattern="[0-9+\s\-]{10,16}" title="A 10-digit mobile number, with or without +91" value={form.whatsapp} onChange={onChange} placeholder="+91 XXXXX XXXXX" />
         </div>
         <div className="form-group">
           <label htmlFor={fid('store')}>{store ? 'Store URL' : 'Store or website URL'} *</label>
@@ -126,10 +126,10 @@ const WhatsAppDemoForm = ({ id = WA_API_FORM_ID, source = 'wa_demo_form', title 
             </p>
           )}
         </div>
-        <p className="form-note">We use these details for your demo, quote and setup. See our <a href="/privacy-policy" className="content-link">privacy policy</a>.</p>
+        <p className="form-note">We use these details for your quote and setup. See our <a href="/privacy-policy" className="content-link">privacy policy</a>.</p>
       </form>
     </section>
   );
 };
 
-export default WhatsAppDemoForm;
+export default WhatsAppQuoteForm;
