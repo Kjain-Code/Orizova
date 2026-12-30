@@ -427,7 +427,7 @@ const postsF = [
       {
         h2: 'Need help setting up WhatsApp marketing?',
         paras: [
-          'Orizova Digital connects WhatsApp to your [website](/services/website-development), [Meta Ads](/services/meta-ads) and lead process — click-to-WhatsApp campaigns, pre-filled chat buttons, message templates written to Meta’s rules and follow-up messages. We run click-to-WhatsApp ads for businesses across India, for example in [Hyderabad](/locations/hyderabad/meta-ads) and [Delhi](/locations/delhi/meta-ads). For a team inbox (per-user add-on), chatbot and broadcasts on one number, see the [WhatsApp Business API](/services/whatsapp-business-api), with setup and support through our technology partner. [Tell us how you handle enquiries today](/contact) and we will suggest a setup.',
+          'Orizova Digital connects WhatsApp to your [website](/services/website-development), [Meta Ads](/services/meta-ads) and lead process — click-to-WhatsApp campaigns, pre-filled chat buttons, message templates written to Meta’s rules and follow-up messages. We run click-to-WhatsApp ads for businesses across India, for example in [Hyderabad](/locations/hyderabad/meta-ads) and [Delhi](/locations/delhi/meta-ads). For a team inbox (per-user add-on), chatbot and broadcasts on one number, see the [WhatsApp Business API](/services/whatsapp-business-api). The platform, templates, and store or CRM connection are set up through our technology partner, while you build and configure your bots and automation flows using the DIY builders. [Tell us how you handle enquiries today](/contact) and we will suggest a setup.',
         ],
       },
     ],

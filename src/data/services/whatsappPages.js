@@ -142,7 +142,7 @@ const whatsappPages = {
           { title: 'Consultation', desc: 'We ask how you handle chats and orders today, explain the options and suggest a plan. You get a custom quote in writing.' },
           { title: 'Documents and access', desc: 'You collect the items listed below. Names and addresses should match on all of them before anything goes to Meta.' },
           { title: 'Number and account', desc: 'Our technology partner connects your number and submits your display name. Your payment card goes into your own Meta account.' },
-          { title: 'Templates and flows', desc: 'Templates go to Meta for review. The bot is built and your store or CRM is connected as part of the partner’s setup.' },
+          { title: 'Templates and flows', desc: 'Your platform, templates, and store connection are set up with DIY bot and automation builders ready to configure.' },
           { title: 'Test and go live', desc: 'Test on real phones first, then start with a small send before a large one. After that, platform support comes from our technology partner.' },
         ],
       },
@@ -216,7 +216,7 @@ const whatsappPages = {
           ['Can I message people who never gave permission?', `No. [WhatsApp’s policy](${DOCS}/getting-opt-in) requires opt-in before you message someone. A bought list leads to blocks and reports, which can get your number limited. You can collect permission on your website, checkout, ads and shop counter.`],
           ['How many people can I message in a day?', `Meta starts new businesses at 250 unique people in a rolling 24 hours, outside open chats. Verifying your business is one way to reach 2,000. After that, [the limit can rise in steps](${DOCS}/messaging-limits) if your message quality stays good.`],
           ['Who owns the account and the contacts?', 'You do. The Meta Business Manager, phone number, templates and contact list are in your business’s name, and Meta bills your card directly.'],
-          ['Can I get WhatsApp automation and a chatbot for my business?', 'Yes. A chatbot can answer common questions, collect details and pass the chat to your team. Our technology partner builds it as part of the setup. Our [WhatsApp automation guide](/blog/whatsapp-automation-for-business-india) shows what to automate first.'],
+          ['Can I get WhatsApp automation and a chatbot for my business?', 'Yes. The platform, templates, and store or CRM connection are set up through our technology partner. You build and configure your chatbot and automation flows using the DIY builders. Our [WhatsApp automation guide](/blog/whatsapp-automation-for-business-india) shows what to automate first.'],
           ['Can I send bulk WhatsApp messages with the API?', 'Yes, to people who agreed to hear from you, using templates approved by Meta and within your sending limit. Bulk sender tools that use ordinary WhatsApp are not the official API and can get a number blocked.'],
         ],
       },
@@ -245,7 +245,7 @@ const whatsappPages = {
       h2: 'Your store already knows when to send a message',
       paras: [
         'A shopper leaves a cart. A cash-on-delivery order comes in from a new customer. A parcel goes out. A refill is due. Each of these is an event in your store, and each one is a good reason for a short WhatsApp message.',
-        'Orizova Digital helps D2C brands on Shopify and WooCommerce choose which messages to start with and which plan fits. Our technology partner provides the platform, connects your store and supports you after launch. It all runs on the [official WhatsApp Business API](/services/whatsapp-business-api).',
+        'Orizova Digital helps D2C brands on Shopify and WooCommerce choose which messages to start with and which plan fits. Our technology partner provides the platform, connects your store and supports you after launch. You build and configure your own automation flows using the DIY builders. It all runs on the [official WhatsApp Business API](/services/whatsapp-business-api).',
       ],
     },
     blocks: [
@@ -316,7 +316,7 @@ const whatsappPages = {
         type: 'cards',
         tag: 'What you get',
         h2: 'WhatsApp automation for Shopify: what your store can send',
-        intro: 'Setup and support come through our technology partner. Your quote lists the flows you choose.',
+        intro: 'Setup and support come through our technology partner. Your quote lists the flows you choose, and you build and configure them using the DIY bot and automation builders.',
         items: [
           { title: 'Abandoned cart recovery on WhatsApp', desc: 'Timed reminders with the product and a link back, which stop as soon as the order is placed. Read [how to set up cart recovery](/blog/whatsapp-abandoned-cart-recovery-shopify).' },
           { title: 'COD confirmation on WhatsApp', desc: 'Confirm, edit or cancel buttons before dispatch, and a list of orders that did not reply. Read [how COD confirmation reduces RTO](/blog/reduce-cod-rto-whatsapp-confirmation).' },

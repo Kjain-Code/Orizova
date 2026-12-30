@@ -206,7 +206,7 @@ const postsJ = [
           'Judging the campaign by cost per conversation alone, without tracking which chats bought',
         ],
         after: [
-          'We set up and run click-to-WhatsApp campaigns as part of [Meta ads management](/services/meta-ads). If more people chat than one phone can handle, the [WhatsApp Business API](/services/whatsapp-business-api) adds a team inbox (per-user add-on) and chatbot, set up through our technology partner. For the broader picture, see our [WhatsApp marketing guide](/blog/whatsapp-marketing-for-business-india) and [Meta ads cost in India](/blog/meta-ads-cost-india).',
+          'We set up and run click-to-WhatsApp campaigns as part of [Meta ads management](/services/meta-ads). If more people chat than one phone can handle, the [WhatsApp Business API](/services/whatsapp-business-api) adds a team inbox (per-user add-on) and chatbot. The platform, templates, and store or CRM connection are set up through our technology partner, while you build and configure your bots and automation flows using the DIY builders. For the broader picture, see our [WhatsApp marketing guide](/blog/whatsapp-marketing-for-business-india) and [Meta ads cost in India](/blog/meta-ads-cost-india).',
         ],
       },
     ],
